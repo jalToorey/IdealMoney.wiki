@@ -6,10 +6,10 @@
 * [Ideal Money Revolutionary Reforms](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-Revolutionary-Reforms)
 * [Ideal Money and the Motivation of Savings and Thrift (Honesty)](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-the-Motivation-of-Savings-and-Thrift-(Honesty))
 * [Ideal Money and Asymptotically Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-Asymptotically-Ideal-Money)
-## The Theory of Bitcoin and Money
+## The Nashian Orientation of Bitcoin
 * [Introduction to Ideal Money and the Value Thereof](https://github.com/jalToorey/IdealMoney/wiki/Introduction-to-Ideal-Money-and-the-Value-Thereof)
 * [The ICPI and Bitcoin as an Ideal Money Basis](https://github.com/jalToorey/IdealMoney/wiki/The-ICPI-and-Bitcoin-as-an-Ideal-Money-Basis)
 * [Hal Finney's Theory of Bitcoin Backed Banks](https://github.com/jalToorey/IdealMoney/wiki/Hal-Finney's-Theory-of-Bitcoin-Backed-Banks)
 * [The Theory of Bitcoin Backed Central Banks](https://github.com/jalToorey/IdealMoney/wiki/The-Theory-of-Bitcoin-Backed-Central-Banks)
-* [The Nashian Orientation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
+* [The Nashian Orientation of Bitcoin: A Theory of Bitcoin and Money](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
 * [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
