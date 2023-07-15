@@ -1,0 +1,3 @@
+Ideal Poker was an insight found from generalizing the insight in Nash's Ideal Money and specifically applying it to poker.  This was expounded on at the blog site https://thewealthofchips.wordpress.com/ as well as other places I will gather and list here eventually.  Later it was shown to me that there is a parallel formal mathematical term for this called 'without loss of generality'. The intention of such a specific application was to illuminate the generalization.  
+
+In other words when the insight in Nash's Ideal Money struck me, I realized it applied to all fields involving 'networks' (or in another sense 'all fields' if we can render our observations of them to have a network).
