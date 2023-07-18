@@ -17,7 +17,7 @@ It's notable to consider that the location of the mines associated with the comm
 
 Although at this point to the reader, it might seem absurd to consider Bitcoin for this role, these disadvantages of gold, which are alleviated by the convention of an ICPI (aka a basket of commodity prices), are ALSO NOT weaknesses that would significantly affect Bitcoin if Bitcoin were to be used as the single global basis for currency stability. 
 
-**Where the ICPI Fails Is Where Bitcoin Succeeds**
+### Where the ICPI Fails Is Where Bitcoin Succeeds
 
 This is where it gets important to understand the nuance that Back et al appear to have missed.  Nash explains a fatal problem with the implementation of an ICPI:
 
