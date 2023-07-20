@@ -20,4 +20,4 @@ This political component is avoided by the novelty of Bitcoin’s difficulty adj
 
 Asymptotically viewed, the price of bitcoin is a discovery of the cost required to produce a block. This, in conjunction with the decentralized nature of mining, suggests a Bitcoin standard can serve as a perfect international basis for value stabilization not unlike gold standards observed in favorable economic times in our history.
 
-Our proposal is that any changes to Bitcoin should be made with full consideration towards maintaining the apolitical nature of its price signal.
+**Our proposal is that any changes to Bitcoin should be made with full consideration towards maintaining the apolitical nature of its price signal.**
