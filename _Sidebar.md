@@ -15,3 +15,5 @@
 * [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
 ## Ideal Poker
 [Ideal Poker](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Poker)
+##Bip
+[A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
