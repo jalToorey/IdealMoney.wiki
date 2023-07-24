@@ -22,7 +22,7 @@ This writing explores the early limitations implicit in bitcoin's code and why t
 
 [The Nashian Orientation of Bitcoin: A Theory of Bitcoin and Money](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
 
-This writing extends Nick's Szabo's concept of 'collectibles' and their quality of 'unforgeable costliness' and compares this quality of a money to the vector of quality Nash highlights with his ICPI concept. From this viewpoint and comparison we can understand how bitcoin might be ideally suited to play the role of quality comparator for existing major currencies.
+This writing extends Nick's Szabo's theory of 'collectibles' and their quality of 'unforgeable costliness' and compares this quality of a money to the vector of quality Nash highlights with his ICPI concept. From this viewpoint and comparison we can understand how bitcoin might be ideally suited to play the role of quality comparator for existing major currencies.
 
 [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
 
