@@ -1,6 +1,6 @@
 ### A Not So Secret History of Bitcoin
 
-We will explore the origins of a certain source of contention surrounding Bitcoin and how Bitcoin will unfold with respect to our global financial system.  This contention refers to the introduction of a transactional throughput limitation that Satoshi committed to bitcoin’s source code: 
+We will explore the origins of a certain source of contention surrounding Bitcoin and the relevant ramifications of how Bitcoin will unfold with respect to our global financial system.  This contention refers to the introduction of a transactional throughput limitation that Satoshi committed to bitcoin’s source code: 
 
 > Originally, Bitcoin's block size was limited by the number of database locks required to process it (at most 10000). This limit was effectively around 500-750k in serialized bytes, and was forgotten until 2013 March. In 2010, an explicit block size limit of 1 MB was introduced into Bitcoin by Satoshi Nakamoto. He added it hidden in two commits[1][2][3] in secret. This limit was effectively a no-op due to the aforementioned forgotten limit.
 
