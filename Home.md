@@ -14,7 +14,7 @@ This writing explains the purpose of invoking the concept of what Nash calls the
 
 [Hal Finney's Theory of Bitcoin Backed Banks](https://github.com/jalToorey/IdealMoney/wiki/Hal-Finney's-Theory-of-Bitcoin-Backed-Banks)
 
-This writing explores the reference Hal Finney made to George Selgin which lead Finney to his theory of Bitcoin Backed Banks.  It introduced new lexicon into the crypto-community in order for people to better understand and reference Hal's extension of Selgin's work.  This framework is helpful for not only understanding the nature of the evolving digital money realm that Satoshi birthed but also for understanding how digital money might affect our legacy systems.  It is often thought that the lightning network innovation precludes the theory of bitcoin backed banks but this writing suggests otherwise.
+This writing explores the reference Hal Finney made to George Selgin which lead Finney to his theory of Bitcoin Backed Banks.  It also introduces new lexicon into the crypto-community in order for people to better understand and reference Hal's extension of Selgin's work.  This framework is helpful for not only understanding the nature of the evolving digital money realm that Satoshi birthed but also for understanding how digital money might affect our legacy systems.  It is often thought that the lightning network innovation precludes the theory of bitcoin backed banks but this writing suggests otherwise.
 
 [The Theory of Bitcoin Backed Central Banks](https://github.com/jalToorey/IdealMoney/wiki/The-Theory-of-Bitcoin-Backed-Central-Banks)
 
