@@ -68,7 +68,7 @@ This foreshadows our first interesting point and contribution that will become t
 
 Furthermore in regard to whether or not lightning transactions serve the demand that would otherwise inspire what Finney foresaw as ‘Bitcoin backed banks’ the author here feels it is best understood with an inquiry into the nature of the types of banks that might unfold if such demand wasn’t served.  
 
-### Cryptoexchangelandea and the Introduction of Proto-Digital Deposit Money**
+### Cryptoexchangelandea and the Introduction of Proto-Digital Deposit Money
 
 In order to make this inquiry we refer to a hypothetical extension of Ruritania we call “cryptoexchangelandea”.  As silly as it sounds the name has a purpose in its similarity to the name Pangea referring to the interconnectedness of the different entities considered.  The entities are hypothetical crypto-exchanges, hypothetical because they refer to no particular existing exchange, but referring to the evolving phenomenon of emerging crypto-currency exchanges of the time of 2022.  
 
