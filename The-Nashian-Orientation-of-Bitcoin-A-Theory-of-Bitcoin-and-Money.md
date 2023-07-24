@@ -179,7 +179,7 @@ Eric attempts to give a proper critique of John Nash’s Ideal Money however we 
 
 > Ideal Money is state money with a zero rate of price inflation
 
-In both Nash’s arguments the attempt or desire to construct a useful basis for centrally banked currencies is not an attempt at price stability but rather to give a basis for an apolitical rule set to replace political based monetary policy. In both Nash and Selgin’s work this would alter nature of the centrally banked currency from their respective domestic stand points. 
+In both Nash’s arguments the attempt or desire to construct a useful basis for centrally banked currencies is not an attempt at price stability but rather to give a basis for an apolitical rule set to replace political based monetary policy. In both Nash and Selgin’s work this would alter the nature of the centrally banked currency from their respective domestic stand points. 
 
 Regardless of that point Voskuil has a remaining contention that Ideal Money:
 
