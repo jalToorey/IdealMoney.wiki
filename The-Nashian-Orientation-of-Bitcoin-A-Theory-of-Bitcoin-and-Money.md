@@ -177,7 +177,7 @@ Eric attempts to give a proper critique of John Nash’s Ideal Money however we 
 
 > The leverage envisioned is the option to leave certain state monies for others. The movement is from monies of higher inflation to lower, based on comparison with the index. The consequence is that states must increasingly target their individual rates of price inflation to the index. This result is state monies "asymptotically" approaching the condition of Ideal Money represented by the index.
 
-> #Ideal Money is state money with a zero rate of price inflation
+> Ideal Money is state money with a zero rate of price inflation
 
 In both Nash’s arguments the attempt or desire to construct a useful basis for centrally banked currencies is not an attempt at price stability but rather to give a basis for an apolitical rule set to replace political based monetary policy. In both Nash and Selgin’s work this would alter nature of the centrally banked currency from their respective domestic stand points. 
 
