@@ -44,7 +44,7 @@ Put another way, we want to understand how a market participant might value mone
 	
 ### The Szabonian Theory of Collectibles 
 
-Nick Szabo is widely believed to be either Satoshi Nakamoto himself or part of the group that made up Satoshi Nakamoto.  But most people haven’t taken the time to dive into Nick Szabo’s works to really understand why he is such a prime candidate.  Here we expose just one such work of many that comprise a very broad understanding of our emerging knowledge of the history of our evolution and the cosmos as well as a projection of the evolution of technology and our society.  More specifically Szabo offers some theories based on his expertise and studies notably which include computer science and law.  
+Nick Szabo is widely believed to be either Satoshi Nakamoto himself or part of the group that made up Satoshi Nakamoto.  Even so most bitcoin enthusiasts haven’t taken the time to dive into Nick Szabo’s works to really understand why he is such a prime candidate.  Here we expose just one such work of many that comprise a very broad understanding of our emerging knowledge of the history of our evolution and the cosmos as well as a projection of the evolution of technology and our society.  More specifically Szabo offers some theories based on his expertise and studies notably which include computer science and law.  
 
 It is not at this time so widely pointed out or discussed but in his essay Shelling Out: The Origins of Money Nick Szabo proposes a theory that extends from Mises and Menger’s theories. 
 
