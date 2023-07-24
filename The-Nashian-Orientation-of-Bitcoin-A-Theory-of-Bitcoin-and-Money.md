@@ -201,7 +201,7 @@ Of the concept of moving central bank policy to target bitcoin (thus implying a 
 
 > Given the near universal use of gold as a comparably objective index prior to the evolution of global fiat, it is not clear how fiat ever took hold if we can assume people will react to it in this manner.
 
-In our argument we will show that it is the cost to arbitrage gold which increases the interest rate window available to central banks conforming to a gold standard. We extended this out to reason we are effectively still on a gold standard where Ruritania rules otherwise would apply except for the effects of the  cost to arbitrage using gold as the settlement medium. 
+In our theory it is the cost to arbitrage gold which increases the interest rate window available to central banks conforming to a gold standard. We extended this out to reason we are effectively still on a gold standard where Ruritania rules otherwise would apply except for the effects of the  cost to arbitrage using gold as the settlement medium. 
 
 Gold doesn't cost the same to transport around that world as it is highly dependent on the political circumstances of the world.  For example in today’s geopolitical landscape Russia would like access to its gold which is held by western forces: 
 
@@ -209,6 +209,6 @@ Gold doesn't cost the same to transport around that world as it is highly depend
 
 This is as if the cost to arbitrage has increased to infinite. Thus we have a theory for why the gold standard broke which is often approached from the wrong direction as the question of “What broke the gold standard and led to the world wars?” becomes framed as “What is it about the wars that led to breaking from the gold standard?”
 
-We suggest the global circumstances of the wars increased the cost to arbitrage using gold to a point of fragmenting the global economy. That economics would miss this simple observation is because the cause is seen as an externality to the 'science'.
+Then the suggestion is the global circumstances of the wars increased the cost to arbitrage using gold to a point of fragmenting the global economy. That economics would miss this simple observation is because the cause is seen as an externality to the 'science'.
 
 It is thus our observation that breaking from the standard is simply "transmutable" between not having a single basis for money and having one that is simply too costly to transport.
