@@ -1,5 +1,5 @@
 ## Home
-[Home](https://github.com/JalsNicknameFor/IdealMoney/wiki)
+[Home](https://github.com/jalToorey/IdealMoney/wiki)
 ## Ideal Money
 * [Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money)
 * [Ideal Money Southern Economic Journal](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-Southern-Economic-Journal)
