@@ -8,7 +8,7 @@ It is noteworthy to point out the basis for the proposal is stated to be ‘non-
 
 ### Why Multiple Commodities for a Standard and Not (Just) Gold
 
-The idea of using a basket of commodities and/or commodity pricing extends from the consideration and observations of using gold as a global standard for money.  Whereas economists are left fighting about whether or not a gold standard is a favorable scenario for the global economy, Nash instead, inquires about the advantages and disadvantages.
+The idea of using a basket of commodities and/or commodity pricing extends from the consideration and observations of using gold as a global standard for money.  Whereas economists are left arguing about whether or not a gold standard is a favorable scenario for the global economy, Nash instead, inquires about the advantages and disadvantages.
 	The disadvantages are what lead Nash towards a direction of an ideal basis for our existing currencies:
 
 > Nowadays, however, few would propose a return to the actual use of simply the metal gold as a standard, for the following reasons.(i) The cost of mining gold effectively does depend on the technology. Recent cyanide leaching techniques have made it possible again to profitably mine gold at formerly abandoned sites in the U.S. so that it is now a big producer.  However, the unpredictability of the cost is a negative factor.(ii) The location of potential gold-mining locations may not be “politically appealing.” So it would seem undesirable to make a political choice to enhance the economic importance of those particular areas.(iii) There is some negative psychology about gold such that even if it were the most logical choice after all, the unpopularity of the idea could be very obstructive.
