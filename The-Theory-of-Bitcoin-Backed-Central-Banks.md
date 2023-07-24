@@ -58,7 +58,7 @@ In the white paper nodes both mine and verify transactions:
 > 5) Nodes accept the block only if all transactions in it are valid and not already spent.
 > 6) Nodes express their acceptance of the block by working on creating the next block in the chain, using the hash of the accepted block as the previous hash.
 
-There aren't nodes that aren’t miners expressed in the paper nor are the miners that aren’t nodes references.  But in actuality today there are mining pools that arose by which many different mining machines reference a single node implementation and many people run nodes to verify their transactions without hashing for new blocks. 
+There aren't nodes that aren’t miners expressed in the paper nor miners that aren’t nodes.  But in actuality today there are mining pools that arose by which many different mining machines reference a single node implementation and many people run nodes to verify their transactions without hashing for new blocks. 
 
 It is commonly understood that Satoshi didn’t foresee this division or perhaps we can say he never discussed his design in relation to this evolution.  But at least in hindsight it's easy to say once there is competition for profits that not all users can be miners.
 
