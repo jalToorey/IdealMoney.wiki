@@ -26,4 +26,4 @@ This writing extends Nick's Szabo's theory of 'collectibles' and their quality o
 
 [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
 
-In conclusion, this writing extends Nick Szabo's bitgold concept to Satoshi's bitgold implementation through a basic process control solution and show how this solution and implementation match the formal definition of Nash's asymptotically Ideal Money. 
+In conclusion, this writing extends Nick Szabo's bitgold concept to Satoshi's bitgold implementation through a basic process control solution and shows how this solution and implementation match the formal definition of Nash's (asymptotically) Ideal Money. 
