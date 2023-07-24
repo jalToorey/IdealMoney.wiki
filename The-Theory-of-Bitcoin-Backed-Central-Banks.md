@@ -353,4 +353,4 @@ If Satoshi were to want to model Bitcoin to gold with respect to the Selginian q
 
 > Most of the easily accessible gold seems to have been mined already. For this reason gold mining today is more institutional than it was in the past, making its supply even less prone to supply shocks.
 
-To this end it is the difficulty adjustment algorithm provides the damping effect gold’s production process has on its supply and allows it to be considered as a Selginian Synthetic commodity money.
+To this end it is the difficulty adjustment algorithm provides the damping effect gold’s production process has on its supply and allows it to be considered as a Selginian synthetic commodity money.
