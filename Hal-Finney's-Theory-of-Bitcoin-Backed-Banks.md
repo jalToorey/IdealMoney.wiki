@@ -66,7 +66,7 @@ This scenario with multiple banks competing to issue their own private currencie
 
 This foreshadows our first interesting point and contribution that will become the theme of this paper which is the effects of the cost of ‘holding’ (or what Bitcoiners readily know as self-custody) of the base layer commodity money on the need or want to use a custodial service. Without such a need or want there is not the basis for the natural order of Ruritania to evolve privately backed currencies. 
 
-Furthermore in regard to whether or not lightning transactions serve the demand that would otherwise inspire what Finney foresaw as ‘Bitcoin backed banks’ the author here feels is best understood with an inquiry into the nature of the types of banks that might unfold if such demand wasn’t served.  
+Furthermore in regard to whether or not lightning transactions serve the demand that would otherwise inspire what Finney foresaw as ‘Bitcoin backed banks’ the author here feels it is best understood with an inquiry into the nature of the types of banks that might unfold if such demand wasn’t served.  
 
 ### Cryptoexchangelandea and the Introduction of Proto-Digital Deposit Money**
 
