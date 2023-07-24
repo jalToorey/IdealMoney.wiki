@@ -66,7 +66,7 @@ Szabo suggests that this form of collectibles extended reciprocal altruism to a 
 
 Szabo suggests that ‘collectibles’ of this nature, which facilitated an evolved form of reciprocal altruism, have specific qualities that humans thus evolved to naturally desire:
 
-M> enger called this first money an "intermediate commodity" – what this paper calls collectibles. An artifact useful for other things, such as cutting, could also be used as a collectible. However, once institutions involving wealth transfer became valuable, collectibles would be manufactured just for their collectible properties. What are these properties? For a particular commodity to be chosen as a valuable collectible, it would have had, relative to products less valuable as collectibles, at least the following desirable qualities:
+> Menger called this first money an "intermediate commodity" – what this paper calls collectibles. An artifact useful for other things, such as cutting, could also be used as a collectible. However, once institutions involving wealth transfer became valuable, collectibles would be manufactured just for their collectible properties. What are these properties? For a particular commodity to be chosen as a valuable collectible, it would have had, relative to products less valuable as collectibles, at least the following desirable qualities:
 
 > More secure from accidental loss and theft. For most of history this meant carriable on the person and easy to hide.
 
