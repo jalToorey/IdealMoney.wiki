@@ -20,7 +20,7 @@ Our instinctive use of money, regardless of our difficulty in understanding it, 
 
 A general misconception about money stems from a specific distinction between two types of ‘money’ that most people might not make even though they are quite accustomed to the use of each type.
 
-**We treat them as the same even though there is a significant underlying difference.  **
+**We treat them as the same even though there is a significant underlying difference.**
 
 Since there are different schools of economics and different levels of formalness when it comes to discussing money, and since by definition everyone uses it and thus has a lexicon for it, making observations about money for a general readership can be difficult.  
 
