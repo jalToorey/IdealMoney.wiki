@@ -299,7 +299,7 @@ Weber's conclusion speaks to the reason he feels a Bitcoin standard would be unl
 
 It might become important then if Bitcoin’s globally observed exchange price were to gain a perpetual momentum that central banks do in fact realize they have a counter-strategy which would keep their respective currencies relevant and on par value with Bitcoin. 
 
-If this type of scenario were to happen we can see that the equilibrium result would be that Bitcoin, being both held on central bank balance sheets, and targeted as if it were a BPI Bitcoin price index’, would then have forced a transition of the global economy into a setting where not only Ruritania rules apply but are in full and mature effect. 
+If this type of scenario were to happen we can see that the equilibrium result would be that Bitcoin, being both held on central bank balance sheets, and targeted as if it were a 'Bitcoin price index’ or BPI, would then have forced a transition of the global economy into a setting where not only Ruritania rules apply but are in full and mature effect. 
 
 In this end Bitcoin’s value trend can be no better than the money of the central banks that hold and target it. 
 
