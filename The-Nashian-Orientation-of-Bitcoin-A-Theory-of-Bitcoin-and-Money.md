@@ -189,7 +189,7 @@ Regardless of that point Voskuil has a remaining contention that Ideal Money:
 
 While Nash’s proposal does not offer an explanation for how people or states will evade capital controls it is our argument that the advent of Bitcoin and the evolution of it as a Selginian commodity money and a Szabonian collectible provides this explanation which also thus rests on the axiom of resistance. 
 
-Eric concludes the theory of Ideal Money to be invalid.  He believes the implications of ending the ability of central banks create seigniorage is something central banks will not willingly surrender:
+Eric concludes the theory of Ideal Money to be invalid.  He believes the implications of ending the ability of central banks to create seigniorage is something central banks will not willingly surrender:
 
 > The theory is therefore invalid. Either fiat will cease to exist or it will collect tax. States only surrender this tax under extreme duress and in such cases only briefly. If anything the "ideal money" will be Bitcoin, and it will not trade freely with state monies (to the extent they remain).
 
