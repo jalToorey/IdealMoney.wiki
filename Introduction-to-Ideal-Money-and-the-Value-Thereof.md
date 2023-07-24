@@ -24,7 +24,7 @@ Extending the concept of globally stabilizing the inter-relational value of majo
 
 > A concept that we thought of later than at the time of developing our first ideas about Ideal Money is that of the importance of the comparative quality of the money used in an economic society to the possible precision, as an indicator of quality, of the contracts for performances of future contractual obligations.
 
-In conjunction with a reasonably stable standard (as defined in Ideal Money) for value that all currencies would stabilize with the reliability of the standard and currency bloc formation has implications for contract formation:
+And that a reasonably stable standard (as defined in Ideal Money) has long term beneficial economic implications:
 
 > …as the currency of the Sovereign tends to have less stability and less reliability of its value then the circumstances affecting the formation of business-relevant contracts become quite perturbed.
 
@@ -32,7 +32,7 @@ In conjunction with a reasonably stable standard (as defined in Ideal Money) for
 
 ### The Search for an Implementational Basis for Ideal Money
 
-Then it is understood that the works Ideal Money is the inquiry, explanation, solution, and ultimately the implementation of the solution, to the problem of bringing the world economy onto a single global monetary order as described by Nash.  
+Then it is understood that the works Ideal Money is the inquiry, explanation, solution, and ultimately the implementation of the solution, to the problem of bringing the world economy onto a single global monetary order as described by John Nash.  
 
 _It should be noted here at least in short form that the above is generally NOT the pursuit of the present day economist, and that the reasoning as to how and why such a pursuit was or should be taken are not given here._
 
