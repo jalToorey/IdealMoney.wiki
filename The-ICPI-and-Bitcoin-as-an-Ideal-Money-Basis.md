@@ -25,7 +25,7 @@ This is where it gets important to understand the nuance that Back et al appear 
 
 What is also said here is that one or some of the commodities chosen for all of the central banks to target could have dramatic price  fluctuations if there happened to be technological advances that affected the cost to produce the commodities.  
 	
-Nash chooses the thought experiment of a miracle energy source to make his point that you would then need to re-weight the basket to adjust for this market imbalance.  Re-adjusting the weighting of the ICPI composition would require political based discourse and intervention which was what the concept was meant to replace in the first place.
+Nash chooses the thought experiment of a miracle energy source to make his point that it would then be necessary to re-weight the basket to adjust for this market imbalance.  Re-adjusting the weighting of the ICPI composition would require political based discourse and intervention which was what the concept was meant to replace in the first place.
 
 ### Satoshi Solved the Problem Nash Posed
 
