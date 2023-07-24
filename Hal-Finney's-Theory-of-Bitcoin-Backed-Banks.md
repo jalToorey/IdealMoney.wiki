@@ -226,9 +226,9 @@ Here again we observe the recursive field of our economic history.  We can imagi
 
 What's notable so far is that today’s reality reflects the story of cryptoexchangelandea to the extent that it needs to for the premise or axioms to hold. What is left is to argue how much value can be captured specifically from providing scaling solutions and especially now that there are lighting transactions available.  It is also left to argue whether or not an issuer of a private digital currency has the possibility at all of providing captured value in the form of a token above and beyond a scaling solution that may or may not exist.  
 
-Perhaps this is why the mantra ‘not your keys not your Bitcoin; keep your keys of exchanges’ is so popular with Bitcoin maximalists.  The premise for Ruratian order certainly exists and so doesn’t need to argue for a bootstrapping mechanism for the value of privately issued digital currencies. As long as people hold Bitcoin on exchanges there is funding for this kind of scenario to continue. 
+Perhaps this is why the mantra ‘not your keys not your Bitcoin; keep your keys ofs exchanges’ is so popular with Bitcoin maximalists.  The premise for Ruritanian order certainly exists and so doesn’t need to argue for a bootstrapping mechanism for the value of privately issued digital currencies. As long as people hold Bitcoin on exchanges there is funding for this kind of scenario to continue. 
 
-The Decentralization of Clearance Coins as Peaceful Cooperation and Truces
+##The Decentralization of Clearance Coins as Peaceful Cooperation and Truces
 
 With multiple competing exchanges or network of exchanges there is the decision for each player or team to allow competing privately issued digital currencies to trade on their own exchanges and thus the opportunity to make agreements to swap the adoption of such currencies between otherwise competing exchanges. 
 
