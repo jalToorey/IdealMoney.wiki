@@ -145,7 +145,7 @@ Here we can think about central banks as players in a non-cooperative game of su
 
 This is the crux of the opposition to the argument for Hyperbitcoinization, an argument for the future implication of the existence of Bitcoin which foretells of , “...a voluntary transition from an inferior currency to a superior one…”.  In this theory Daniel Krawisz suggests:
 
-> #If this happens, the currency will rapidly lose value as Bitcoin supplants it
+> If this happens, the currency will rapidly lose value as Bitcoin supplants it
 
 The hyperbitcoinization theory believes that Bitcoin will induce a self perpetuating process much like an unwinding of the origin of money in regard to the market participants feelings about it essentially causing ‘fiat’ or traditional major currencies to hyperinflation out of relevance and existence.  Ironically and coincidentally this type of induced inflation has been referred to formally as “Nash Inflation”. 
 
