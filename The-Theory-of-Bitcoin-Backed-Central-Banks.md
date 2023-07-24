@@ -275,7 +275,7 @@ Hyperbitcoinization is contrasted with a hyperinflation event where the former c
 
 > There are two essential differences between hyperinflation and hyperbitcoinization. The first is that a currency hyperinflates with restricted competition from other currencies, whereas hyperbitcoinization happens because of competition with Bitcoin. This is because capital controls are much more effective on other fiat currencies than on Bitcoin, so it is easy for Bitcoin to cross borders and compete with anything.
 
-> The second is that in a hyperinflation, the government expands the money supply to outpace people's inflation expectations. Demonetization occurs as a result of their destructive interaction. Whereas a hyperbitcoinization event need not be accompanied by any change in the supply of either currency.
+> The second is that in a hyperinflation, the government expands the money supply to outpace people's inflation expectations. Demonetization occurs as a result of their destructive interaction. Whereas a hyperbitcoinization event need not be accompanied by any change in the supply of either currency.~https://nakamotoinstitute.org/mempool/hyperbitcoinization/
 
 ### A Gold Like Bitcoin Standard
 
