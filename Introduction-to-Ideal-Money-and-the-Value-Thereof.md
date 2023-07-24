@@ -8,7 +8,7 @@ The significance of works Ideal Money is observed when fitting Bitcoin as a basi
 
 ### What Does Ideal Money Refer To?
 
-It is recommended that “Ideal Money” with capital first letters as opposed to “ideal money” be used to refer to Nash’s concept of having the entire world on a single monetary order (as opposed to discussion on what would be the best or ‘ideal’  money medium or ‘ideal’ qualities a money medium could have).
+The suggestion here is that “Ideal Money” with capital first letters as opposed to “ideal money” be used to refer to Nash’s concept of having the entire world on a single monetary order (as opposed to discussion on what would be the best or ‘ideal’  money medium or ‘ideal’ qualities a money medium could have).
 
 ### On the Value of Achieving an Ideal Money Scenario
 
