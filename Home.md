@@ -10,7 +10,7 @@ This introduction begins to define what an Ideal Money scenario refers to which 
 
 [The ICPI and Bitcoin as an Ideal Money Basis](https://github.com/jalToorey/IdealMoney/wiki/The-ICPI-and-Bitcoin-as-an-Ideal-Money-Basis)
 
-This writing explains the purpose of invoking the concept of what Nash calls the ICPI and dispels the misconceptions of it perpetuated by those notably including Adam Back, George Selgin, and Saifedean Ammous. The concept of the ICPI as an extension of a Gold standard helps us philosophically paint the concept of a vector of quality for money that is otherwise difficulty to describe or point to in dialogue.  It is from this philosophical view that we are able to derive an implementable path to Ideal Money.
+This writing explains the purpose of invoking the concept of what Nash calls the ICPI and dispels the misconceptions of it perpetuated by those notably including Adam Back, George Selgin, and Saifedean Ammous. The concept of the ICPI as an extension of a gold standard helps us philosophically paint the concept of a vector of quality for money that is otherwise difficulty to describe or point to in dialogue.  It is from this philosophical view that we are able to derive an implementable path to Ideal Money.
 
 [Hal Finney's Theory of Bitcoin Backed Banks](https://github.com/jalToorey/IdealMoney/wiki/Hal-Finney's-Theory-of-Bitcoin-Backed-Banks)
 
