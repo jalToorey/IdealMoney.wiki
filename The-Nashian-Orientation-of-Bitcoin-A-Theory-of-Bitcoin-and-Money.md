@@ -195,7 +195,7 @@ Eric concludes the theory of Ideal Money to be invalid.  He believes the implica
 
 In our argument we accept this premise and use it to suggest that central banks will use Nash’s Ideal Money strategy in order to survive a hyperbitcoinization trend or event.
 
-### On Breaking Off the Gold Standard
+### On Breaking Off the Gold Standard (and the revelation of a possible pretense for Godwin's law)
 
 Of the concept of moving central bank policy to target bitcoin (thus implying a gold like Bitcoin standard) Voskuil argues:
 
