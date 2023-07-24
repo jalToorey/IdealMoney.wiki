@@ -205,7 +205,7 @@ Selgin goes on in more detail about what a synthetic commodity money implies and
 
 ### Notes On Transmutation
 
-Here we make a step towards a more formal consideration of the type backwards/forwards recursion we have been referring to in the previous essay. Although at this time there is a lack for better wording Selgin refers gives an example of this concept here:
+Here we make a step towards a more formal consideration of the type of backwards/forwards recursion we have been referring to in the previous essay. Although at this time there is a lack for better wording Selgin refers gives an example of this concept here:
 
 > While no government has ever deliberately established a synthetic commodity money, and though it is not even clear what steps would be required to officially establish such a money—that is, what steps a government might take in order to truly deprive itself of the means for authorizing new forms of money— synthetic commodity money is not just a hypothetical possibility. One recent, unplanned instance of such money was the so-called Iraqi Swiss dinar.
 
