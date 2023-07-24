@@ -211,4 +211,4 @@ This is as if the cost to arbitrage has increased to infinite. Thus we have a th
 
 We suggest the global circumstances of the wars increased the cost to arbitrage using gold to a point of fragmenting the global economy. That economics would miss this simple observation is because the cause is seen as an externality to the 'science'.
 
-We will show breaking from the standard is simply "transmutable" between not having a single basis for money and having one that is simply too costly to transport.
+It is thus our observation that breaking from the standard is simply "transmutable" between not having a single basis for money and having one that is simply too costly to transport.
