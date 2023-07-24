@@ -48,7 +48,7 @@ Nick Szabo is widely believed to be either Satoshi Nakamoto himself or part of t
 
 It is not at this time so widely pointed out or discussed but in his essay Shelling Out: The Origins of Money Nick Szabo proposes a theory that extends from Mises and Menger’s theories. 
 
-Here we must digress because since Mises and Mengers time the darwinian theory of evolution has been upgraded to consider survival of the fittest on the level of the gene such that we now expect natural order to imply gene’s as an artifact of evolutionary stable survival strategies.  The relevant observation Szabo draws from Dawkin’s work is the biological ability to act altruistically as an organism, or survival machine for genes as Dawkin’s calls them and us, even though altruism is otherwise seen as an evolutionary unstable strategy.  
+Here we must digress because since Mises and Mengers time the darwinian theory of evolution has been upgraded to consider survival of the fittest on the level of the gene such that we now expect natural order to imply genes as an artifact of evolutionary stable survival strategies.  The relevant observation Szabo draws from Dawkin’s work is the biological ability to act altruistically as an organism, or survival machine for genes as Dawkin’s calls them and us, even though altruism is otherwise seen as an evolutionary unstable strategy.  
 
 Here it's important to note that when animals are altruistic towards their own kin this would not be to the detriment to the survival/reproduction of the genes of the altruistic survival machine (the animal) since by definition the kin also have the same gene’s to pass on.  Kin altruism promotes the wants of the self-gene. 
 
