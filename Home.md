@@ -6,7 +6,7 @@ The writings under the "Ideal Money" heading are all John Nash's versions of it 
 
 [Introduction to Ideal Money and the Value Thereof](https://github.com/jalToorey/IdealMoney/wiki/Introduction-to-Ideal-Money-and-the-Value-Thereof)
 
-This introduction begins to define what an Ideal Money scenario refers to which is the (re-)levation of a politically held global standard for money comparison.  Furthermore, using  Nick Szabo's formalization of Adam Smith, it begins to formalize the efficiency gains from such a global setting as well as highlights the natural and favorable effects of a global money standard on long term contract formation.
+This introduction begins to define what an Ideal Money scenario refers to which is the (re-)levation of a politically held global standard for money comparison.  Furthermore, using  Nick Szabo's formalization of Adam Smith, it introduces the formalization of the efficiency gains from such a global setting as well as highlights the natural and favorable effects of a global money standard on long term contract formation.
 
 [The ICPI and Bitcoin as an Ideal Money Basis](https://github.com/jalToorey/IdealMoney/wiki/The-ICPI-and-Bitcoin-as-an-Ideal-Money-Basis)
 
