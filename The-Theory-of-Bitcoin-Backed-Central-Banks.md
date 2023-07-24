@@ -38,9 +38,9 @@ Satoshi goes on in a post the next day, and the timeline becomes relevant:
 
 > Currently, paying a fee is controlled manually with the -paytxfee switch.  It would be very easy to make the software automatically check the size of recent blocks to see if it should pay a fee.  We're so far from reaching the threshold, we don't need that yet.  It's a good idea to see how things go with controlling it manually first anyway.
 
-> It's not a big deal if we reach the threshold.  Free transactions would just take longer to get into a block.  Here Satoshi puts forth an idea and reveals his intentions behind the usage of the phrase to ‘always allow’. 
+> It's not a big deal if we reach the threshold.  Free transactions would just take longer to get into a block.  
 
-This causes MoonShadow to ask, “ What is the current threshold, and how does a client know to pay for this in advance?”
+Here Satoshi puts forth an idea and reveals his intentions behind the usage of the phrase to ‘always allow’. This causes MoonShadow to ask, “ What is the current threshold, and how does a client know to pay for this in advance?”
 
 ### A Hidden Paradigm 
 
