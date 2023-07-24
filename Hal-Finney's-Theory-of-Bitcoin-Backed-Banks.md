@@ -18,7 +18,7 @@ Our instinctive use of money, regardless of our difficulty in understanding it, 
 
 **Money is not intuitive.**
 
-The biggest problem most people have today in understanding money stems from a specific distinction between two types of ‘money’ that most people might not make even though they are quite accustomed to the use of each type.
+A general misconception about money stems from a specific distinction between two types of ‘money’ that most people might not make even though they are quite accustomed to the use of each type.
 
 **We treat them as the same even though there is a significant underlying difference.  **
 
