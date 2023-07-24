@@ -279,7 +279,7 @@ Hyperbitcoinization is contrasted with a hyperinflation event where the former c
 
 ### A Gold Like Bitcoin Standard
 
-We contrast this event with an apparent strategy that accidentally arises in Warren Weber’s report for the Bank of Canada A Bitcoin Standard where he considers the consequences of central banks moving on to a gold-like bitcoin standard.  Weber’s orientation for a Bitcoin standard is outline as follows:
+We contrast this event with an apparent strategy that accidentally arises in Warren Weber’s report for the Bank of Canada [A Bitcoin Standard](https://www.bankofcanada.ca/2016/03/staff-working-paper-2016-14/) where he considers the consequences of central banks moving on to a gold-like bitcoin standard.  Weber’s orientation for a Bitcoin standard is outline as follows:
 
 > If a country adopted the gold standard, its monetary authority was supposedly to follow certain “rules of the game.” The usual specification of the “rules” applied to how monetary authorities should adjust their bank rates in the face of persistent gold inflows or outflows. The “rule” was that a country’s monetary authority was supposed to take actions to supplement that effects that the gold inflows or outflows were having on the country’s balance of payments.
 
