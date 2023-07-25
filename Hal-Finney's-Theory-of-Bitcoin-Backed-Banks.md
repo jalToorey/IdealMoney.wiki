@@ -10,7 +10,7 @@ This article sets out to explain the comparison of what Finney foresaw in refere
 
 Whether or not this article succeeds in defending the relevance or reasonableness of Hal Finney's theory is up to the reader however as a side quest we are able to update the general lexicon of the ‘crypto-community’ to include references to Selgin’s work. Such an upgrade is helpful for this author to gain a larger readership for the general theory of Bitcoin presented in the totality of this series of work.
 
-The inquiry here is not meant to be controversial in regard to the application of Selgin's work.  It is fortunate that he can be consulted today about his work.  The indentation here is that he would approve of the correctness of any expression of his work and that this writing would be corrected otherwise.  The truest intention here is to call attention the nature of Ruritania by George Selgin's account of it and compare it to emerging (crypto-) currency technology. 
+The inquiry here is not meant to be controversial in regard to the application of Selgin's work.  It is fortunate that he can be consulted today about his work.  The intention here is that he would approve of the correctness of any expression of his work and that this writing would be corrected otherwise.  The truest intention here is to call attention the nature of Ruritania by George Selgin's account of it and compare it to emerging (crypto-) currency technology. 
 
 ### On Relevant Selginian Distinctions of Money
 
