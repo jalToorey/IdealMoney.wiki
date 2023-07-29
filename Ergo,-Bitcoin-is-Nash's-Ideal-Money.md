@@ -112,7 +112,7 @@ With bitgold for any next period we can ‘assay’ the sum of the previous peri
 
 When, for each new period, we measure and re-target for a constant supply of production units the adjustment is the deviation of the average cost to produce/unit from Nash’s Ideal Money,  For this the process is such that it asymptotically fluctuates around what is Ideal by Nash’s accord.
 
-Notice we haven’t limited the supply but only governed quality of units from the Nashian and Szabian sense (of unforgeable costliness for Szabo)...
+Notice we haven’t limited the supply but only governed quality of units from the Nashian and Szabian sense (of unforgeable costliness for Szabo).
 
 > A Means for Introducing a Money with a Standard Value
 
