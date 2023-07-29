@@ -76,13 +76,13 @@ The total supply of bitgold:
 
 `Supply = sum of the periods of (problem difficulty / total architecture output)`
 
-`Thus for each period: `
+`Thus for each period:`
 
 `Diffp = Sp (Wp)`
 
 With bitgold, anyone could mine as much as they want, but timestamps allowed for the distinctions of periods in which bitgold was mined. Szabo noticed we can equate pieces of bitgold by considering their value as ratios of their supply in a given period which values them at a ratio of their total POW.
 
-``Wp = Diffp/Sp
+`Wp = Diffp/Sp`
 
 If 100 production units are mined in a time period and 200 production units in the next time period, the first bundle of 100 production  units might be called 1 bitgold unit but the 200 production units mined in the next time period would also be 1 additional bitcoin gold unit.  
 
