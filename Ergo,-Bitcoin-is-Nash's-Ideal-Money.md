@@ -100,7 +100,7 @@ In real life this is a reasonable consideration also because it removes the need
 
 The difference between the latter scenario as the optimal schedule and the former as the measured is the adjustment needed to recalibrate the ‘production unit supply’ aka stabilize refinement.
 
-Consider NIck Szabo’s essay on dead reckoning which requires tuples involving direction, speed, time:
+Consider [Nick Szabo’s essay on dead reckoning](https://unenumerated.blogspot.com/2012/10/dead-reckoning-maps-and-errors.html) which requires tuples involving direction, speed, time:
 
 > A dead reckoning itinerary can be specified as a sequence of tuples { direction, speed, time }. It can be drawn as a diagram of vectors laid down head-to-tail. However, as mentioned above, this diagram by itself, for nontrivial sea and ocean voyages, contains insufficient information to map the arrows accurately onto a Ptolemaic map (i.e. maps as we commonly understand them, based on celestial latitudes and longitudes), yet sufficient at least in theory to guide a pilot following such directions to their destination.
 
