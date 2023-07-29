@@ -66,7 +66,69 @@ Then then we have, I am told, a simple process control problem.  We can simply s
 
 This process control solution then, if we are allowed to call Szabo’s intent to “re-group” different period’s supplies of bitgold in an optimized fashion an effort to ‘idealize’ the units, would be referable as ‘asymptotically’ Ideal Money.  In such a scenario the cost to produce the units would constantly be behind the optimized goal but always re-averaging to ‘try’ to catch up to it the next period.  For Szabo’s end it would be evermore so Ideal; for Nash’s end it would have the special stress resistance characteristic needed for use an Ideal basis.
 
+### Bitgold As a Formalized Implementation of John Nash's Ideal Money
+
+From Nick Szabo’s BitGold:
+
+> …however, since bit gold is timestamped, the time created as well as the mathematical difficulty of the work can be automatically proven. From this, it can usually be inferred what the cost of producing during that time period was.
+
+The total supply of bitgold:
+
+`Supply = sum of the periods of (problem difficulty / total architecture output)`
+
+`Thus for each period: `
+
+`Diffp = Sp (Wp)`
+
+With bitgold, anyone could mine as much as they want, but timestamps allowed for the distinctions of periods in which bitgold was mined. Szabo noticed we can equate pieces of bitgold by considering their value as ratios of their supply in a given period which values them at a ratio of their total POW.
+
+``Wp = Diffp/Sp
+
+If 100 production units are mined in a time period and 200 production units in the next time period, the first bundle of 100 production  units might be called 1 bitgold unit but the 200 production units mined in the next time period would also be 1 additional bitcoin gold unit.  
+
+Bitgold is a Eureka moment. In proto-cryptoexchangelandea all of a sudden there is digital gold everywhere.
+
+Interestingly Nash calls for a money that has a supply governed in relation to the underlying production cost. Pieces of bitgold assayed with respect to the cost/production ratio are units of Nashian Ideal Money (whereas the production units are comparatively not Ideal).
+
+The differences in production units per period and the effect on cost can be thought of as ore sent to be refined. We can consider 100 production units  in a period versus 200 production units in a period each equalling 1 unit of Bitgold as if the former went through a doubly efficient refinement process.  
+
+``Supply = sum of the periods of (problem difficulty / total architecture output)
+
+Consider our formula where produced units are constant such that refinement is effectively at its optimum or negated as a factor. This is not unlike a scenario where miners are extracting ore and refining it at their optimums.
+
+In real life this is a reasonable consideration also because it removes the need for an assaying mechanism/market.
+
+The difference between the latter scenario as the optimal schedule and the former as the measured is the adjustment needed to recalibrate the ‘production unit supply’ aka stabilize refinement.
+
+Consider NIck Szabo’s essay on dead reckoning which requires tuples involving direction, speed, time:
+
+> A dead reckoning itinerary can be specified as a sequence of tuples { direction, speed, time }. It can be drawn as a diagram of vectors laid down head-to-tail. However, as mentioned above, this diagram by itself, for nontrivial sea and ocean voyages, contains insufficient information to map the arrows accurately onto a Ptolemaic map (i.e. maps as we commonly understand them, based on celestial latitudes and longitudes), yet sufficient at least in theory to guide a pilot following such directions to their destination.
+
+Here the direction gets us to our goal which is supply/period and thus to be over or under the rate in a given period is to be missing our direction (perhaps by left or right or west versus east etc). Every period the captain wakes up, reprimands his crews for veering off course, straightens the course and goes back to sleep. 
+
+With bitgold for any next period we can ‘assay’ the sum of the previous periods and adjust the difficulty based on the assumption of the previous period's architecture (the assumption being in an efficient market the previous period is the best guess of the POW of the next period).  
+
+**This is comparable to governing by moving averages.**
+
+When, for each new period, we measure and re-target for a constant supply of production units the adjustment is the deviation of the average cost to produce/unit from Nash’s Ideal Money,  For this the process is such that it asymptotically fluctuates around what is Ideal by Nash’s accord.
+
+Notice we haven’t limited the supply but only governed quality of units from the Nashian and Szabian sense (of unforgeable costliness for Szabo)...
+
+> A Means for Introducing a Money with a Standard Value
+
+> We had originally thought, at the time of writing the paper in the Southern Economic Journal, that the way to introduce a money which would have a value corresponding to the current market value of a "basket" of commodities having well-defined international market values would be to have, essentially, a variety of "currency board" which would issue the primary currency as well as functioning to stabilize the value of the currency.
+
+> But I also knew that, for commodities with typically fluctuating values, that it would be more desirable to use "moving averages" to stabilize the values used for those commodities.
+
+> But really, fundamentally, a link to a commodity like silver or gold has been, historically, a means for keeping governments, and the politicians in governments, honest about their service to society in providing a medium for exchange, for reserves, for savings, etc.
+
+> IF the concept can be accepted that "honesty is the best policy" then, achieved by honestly striving "central bankers" and governments, a procedure analogous to "inflation targeting" would be sufficient (and perhaps ideal). The inflation rate target would be ZERO (!!), but this would be measured in relation to commodities and/or services that are not in intrinsically limited supply. (There is a subtle point here.)~Ideal Money
+
 ### What’s So Bitgold and Ideal about Bitcoin? 
+
+> Thus, for example, were the “basket” of goods forming the index composed ONLY of the single item of gold, Element 79, then the rule would be for the gold price to be, in an average sense, constant. (So this is the same as a sort of "gold standard".) On the other hand typical standard "cost of living" commodities could be used.
+
+> My opinion now is that it is desirable that a standard for a comparatively "ideal" currency should be structured so that the form of money established would have some attractiveness for "hoarding" (so that sometimes people might hide some of it in their mattresses!). Thus, connecting with this desideratum, the use of commodities with more stable and more permanent values seems to have merits.~Ideal Money
 
 Bitgold with a process control solution does render Bitgold to have a similar characteristic that Bitcoin has with the difficulty adjustment algorithm.  Bitcoin has much more complex stages of evolution, however, here we mean to call attention to the concept of mean block time that is the effect of the difficulty adjustment algorithm that Satoshi implemented with Bitcoin.  
 
