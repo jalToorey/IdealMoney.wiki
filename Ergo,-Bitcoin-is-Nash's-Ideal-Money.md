@@ -76,7 +76,7 @@ The total supply of bitgold:
 
 `Supply = sum of the periods of (problem difficulty / total architecture output)`
 
-`Thus for each period:`
+Thus for each period:
 
 `Diffp = Sp (Wp)`
 
