@@ -92,7 +92,7 @@ Interestingly Nash calls for a money that has a supply governed in relation to t
 
 The differences in production units per period and the effect on cost can be thought of as ore sent to be refined. We can consider 100 production units  in a period versus 200 production units in a period each equalling 1 unit of Bitgold as if the former went through a doubly efficient refinement process.  
 
-``Supply = sum of the periods of (problem difficulty / total architecture output)
+`Supply = sum of the periods of (problem difficulty / total architecture output)`
 
 Consider our formula where produced units are constant such that refinement is effectively at its optimum or negated as a factor. This is not unlike a scenario where miners are extracting ore and refining it at their optimums.
 
