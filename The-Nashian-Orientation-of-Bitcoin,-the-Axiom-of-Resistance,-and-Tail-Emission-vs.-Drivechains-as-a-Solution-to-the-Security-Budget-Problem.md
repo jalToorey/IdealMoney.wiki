@@ -104,10 +104,9 @@ In his work he created the concept of an ICPI for the layman to use as a visuali
 
 Thus proponents of Drivechains are tasked with showing why changing the protocol is a necessary security trade-off compared to preserving the Nashian Idealness of Bitcoin as a basis to a global pricing system, understanding that the problem of the security budget doesn’t force the former to be necessary since at the very least a tail emission added to the system is a possible solution within the realm of the Nashian orientation.
 
-
 ### Post-Conclusion
 
-The security budget paid and the value of the network are the factors that effectively determine the cost to invalidate the relevance of the Axiom of Resistance.  The future concern is the uncertainty of the effects of moving from a predetermined security structure to a fee based one. 
+The security budget paid and the value of the network are the factors that effectively determine the cost to invalidate the relevance of the Axiom of Resistance. The future concern is the uncertainty of the effects of moving from a predetermined security structure to a fee based one. 
  
 Here we call attention to the relationship between the demand for a black market money and the willingness of a potential attacker, or state, to pay the cost to invalidate the relevance of the Axiom of the Resistance. 
 
