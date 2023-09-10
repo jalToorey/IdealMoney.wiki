@@ -1,5 +1,5 @@
 ### Bitcoin's Value Proposition Rests On its Ability to Resist State Control
-It is [said by Eric Voskuil in CryptoEconomics](https://github.com/libbitcoin/libbitcoin-system/wiki/Axiom-of-Resistance) that Bitcoin is implicitly premised on an axiom of resistance:
+It is [said by Eric Voskuil in CryptoEconomics](https://github.com/libbitcoin/libbitcoin-system/wiki/Axiom-of-Resistance) that Bitcoin is implicitly premised on an Axiom of Resistance:
 
 > …there is an assumption that it is possible for a system to resist state control. This is not accepted as a fact but deemed to be a reasonable assumption, due to the behavior of similar systems, on which to base the system.
 
@@ -107,9 +107,9 @@ Thus proponents of Drivechains are tasked with showing why changing the protocol
 
 ### Post-Conclusion
 
-The security budget paid and the value of the network are the factors that effectively determine the cost to invalidate the relevance of Bitcoin’s axiom of resistance.  The future concern is the uncertainty of the effects of moving from a predetermined security structure to a fee based one. 
+The security budget paid and the value of the network are the factors that effectively determine the cost to invalidate the relevance of the Axiom of Resistance.  The future concern is the uncertainty of the effects of moving from a predetermined security structure to a fee based one. 
  
-Here we call attention to the relationship between the demand for a black market money and the willingness of a potential attacker, or state, to pay the cost to invalidate the relevance  axiom of the resistance. 
+Here we call attention to the relationship between the demand for a black market money and the willingness of a potential attacker, or state, to pay the cost to invalidate the relevance of the Axiom of the Resistance. 
 
 If we consider the willingness as related to the increase or decrease in the tyrannical nature of a state we implicitly illuminate a relationship between such a state and the citizenry’s demand for a black market money. 
 
