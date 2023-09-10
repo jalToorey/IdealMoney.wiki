@@ -65,17 +65,25 @@ But in regard to a steady and constant rate of inflation he notes that it doesn�
 
 > But, simply to improve the conditions under which agreements regarding long-term lending and borrowing would be made, a money would be more or less equivalently good if it had a completely steady and constant rate of inflation.  Then this inflation rate could be added to all lending and borrowing contracts.  Hence, the problem of a money that would be too good is avoidable.
 
-Philosophically viewed, but not in programmatic implementation, bitcoin has such a constant steady rate, as Satoshi put it in the whitepaper:
+And philosophically viewed, although not in programmatic implementation, Bitcoin has such a constant steady rate, as Satoshi put it in the whitepaper:
 
-The steady addition of a constant of amount of new coins is analogous to gold miners expending resources to add gold to circulation.
+> The steady addition of a constant of amount of new coins is analogous to gold miners expending resources to add gold to circulation.
+
 This analogy lends to our argument for the suitability of bitcoin as a basis for Nash’s proposal. It’s important to understand the predictability (synonymous with honesty in a centrally controlled system) is the important factor rather than the finiteness of the supply of the referenced commodity (or commodities):
-IF the concept can be accepted that "honesty is the best policy" then, achieved by honestly striving "central bankers" and governments, a procedure analogous to "inflation targeting" would be sufficient (and perhaps ideal). The inflation rate target would be ZERO (!!), but this would be measured in relation to commodities and/or services that are not in intrinsically limited supply. (There is a subtle point here.) And a form of "ideal" money would also be, of itself, a sort of artifact that would be, more or less, worthy of hoard- ing, to some extent, rather than being like a collapsing Argentine, German, or Zimbabwean currency that should be exchanged as quickly as possible by any worker being paid in that currency.
-Here we note that regardless of the debate about the optimal supply of bitcoin, giving an entity control of the supply would effect its idealness as a basis for Nahs’s argument.
-Is There a Way of Living in a World Beyond Needing Bitcoin?
-Nash’s point out:
-...philosophically viewed, money exists only because humanity does not live under “Garden of Eden” conditions and there are specializations of labor functions. So we are always exchanging, mediated by money transfers, the differing fruits of our varied forms of labor.
-Bitcoin is seen as the catalyst to a new economic order, it might be that we needn’t carry the canoe after we cross the shore. Such considerations should be considered a necessary part of a full discourse on the path and implication of bitcoin’s development.
-Because of bitcoin’s scarcity implications in its earlier phases we would expect such content to be less palatable as compared to a future where the expected value trend would be more flat and stable (at least comparatively).
+
+> IF the concept can be accepted that "honesty is the best policy" then, achieved by honestly striving "central bankers" and governments, a procedure analogous to "inflation targeting" would be sufficient (and perhaps ideal). The inflation rate target would be ZERO (!!), but this would be measured in relation to commodities and/or services that are not in intrinsically limited supply. (There is a subtle point here.) And a form of "ideal" money would also be, of itself, a sort of artifact that would be, more or less, worthy of hoard- ing, to some extent, rather than being like a collapsing Argentine, German, or Zimbabwean currency that should be exchanged as quickly as possible by any worker being paid in that currency.
+
+Here we note that regardless of the debate about the optimal supply of bitcoin, giving an entity control of the supply would effect its idealness as a basis for Nash’s argument.
+
+### Is There a Way of Living in a World Beyond Needing Bitcoin?
+
+> ...philosophically viewed, money exists only because humanity does not live under “Garden of Eden” conditions and there are specializations of labor functions. So we are always exchanging, mediated by money transfers, the differing fruits of our varied forms of labor.~Ideal Money
+
+Nash describes money as, "an artifact of practical usefulness in human societies and/or civilizations" and Nick Szabo expounds on this and lays a theoretical and anthropologically testable grounds for it by extending Dawkins observation that "money is a formal token of delayed reciprocal altruism". Szabo gives numerous examples how this unit of delayed reciprocal altruism replace the need for trust and memory in social and economic interactions between humans and groups of humans.  This allowed our economies to link and scale in ways that trust based economies wouldn't be able to at such a magnitude.
+
+However, the nature of humans and society might change in the far off future. If Bitcoin is seen as the catalyst to a new economic order, it might be that we needn’t carry the canoe after we cross the shore. Such considerations should be considered a necessary part of a full discourse on the path and implication of bitcoin’s development. Because of bitcoin’s scarcity implications in its earlier phases we would expect such content to be less palatable as compared to a future where the expected value trend would be more flat and stable (at least comparatively).
+
+But for a proper philosophical discourse it should be considered whether or not Bitcoin's value proposition need always increase and perhaps more importantly whether or not the system needs to have an implicit self-preservation for all time principle.
 
 
 
