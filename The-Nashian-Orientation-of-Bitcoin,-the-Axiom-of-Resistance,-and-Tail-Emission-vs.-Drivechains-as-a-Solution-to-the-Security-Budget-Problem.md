@@ -1,4 +1,4 @@
-### Bitcoin's Value Proposition Rests On its Ability to Resist State Control
+### Bitcoin's Value Proposition Rests On its Ability to Resist State Control aka the Axiom of Resistance
 It is [said by Eric Voskuil in CryptoEconomics](https://github.com/libbitcoin/libbitcoin-system/wiki/Axiom-of-Resistance) that Bitcoin is implicitly premised on an Axiom of Resistance:
 
 > …there is an assumption that it is possible for a system to resist state control. This is not accepted as a fact but deemed to be a reasonable assumption, due to the behavior of similar systems, on which to base the system.
