@@ -123,4 +123,4 @@ It seems clear then that the leading philosophical debate on the future implicat
 
 ### Cooperative Game Theory Considerations and the Security Budget
 
-Although usually security analysis involving game theory rests on non-cooperative assumptions there may be real life implementations of cooperative game theoretical solutions that can eventually be used to address the problem of the security budget. 
+Although usually security analysis involving game theory rests on non-cooperative assumptions there may be real life implementations of cooperative game theoretical solutions that can eventually be used to address the problem of the security budget if its seen as such. 
