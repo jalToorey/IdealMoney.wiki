@@ -85,16 +85,6 @@ This analogy lends to our argument for the suitability of Bitcoin as a basis for
 
 Here we note that regardless of the debate about the optimal supply of bitcoin, giving an entity control of the supply would effect its idealness as a basis for Nash’s argument.
 
-### Is There a Way of Living in a World Beyond Needing Bitcoin?
-
-> ...philosophically viewed, money exists only because humanity does not live under “Garden of Eden” conditions and there are specializations of labor functions. So we are always exchanging, mediated by money transfers, the differing fruits of our varied forms of labor.~Ideal Money
-
-Nash describes money as, "an artifact of practical usefulness in human societies and/or civilizations". [In his essay Shelling Out Nick Szabo expounds on this ](https://nakamotoinstitute.org/shelling-out/) and lays a theoretical and anthropologically testable grounds for it by extending Dawkins observation that "money is a formal token of delayed reciprocal altruism". Szabo gives numerous examples how this unit of delayed reciprocal altruism replaced the need for trust and memory in social and economic interactions between humans and groups of humans.  This allowed our economies to link and scale in ways that trust based economies wouldn't be able to at such a magnitude.
-
-However, the nature of humans and society might change in the far off future. If Bitcoin is seen as the catalyst to a new economic order, it might be that we needn’t carry the canoe after we cross the shore. Such considerations should be considered a necessary part of a full discourse on the path and implication of Bitcoin’s development. Because of Bitcoin’s scarcity implications in its earlier phases we would expect such content to be less palatable as compared to a future where the expected value trend would be more flat and stable (at least comparatively).
-
-But for a proper philosophical discourse it should be considered whether or not Bitcoin's value proposition need always increase and perhaps more importantly whether or not the system needs to have an implicit self-preservation for all time principle.
-
 ### The GRAND Nash Equilibrium
 
 The Nashian orientation argues that Bitcoin, in its current and previous forms (ie perhaps even without lightning channels) serves as an ideal basis for Nash’s proposal for a single global pricing system. Stability to this basis, in the context that is relevant, is thus seen as critical for the advancement of our global civilization through the contract based linking of the existing sub-economies (effectively denoted by their centrally banked currencies). The basis itself is higher order than Bitcoin but hidden to the laymen that functions in a world pre-Ideal Money or pre-stable global pricing system.  It is an equilibrium illuminated by John Nash’s work in the best way he could explain.  
@@ -104,6 +94,16 @@ In his work he created the concept of an ICPI for the layman to use as a concept
 ### The Nashian Orientation of Bitcoin and Drivechains
 
 Thus proponents of Drivechains are tasked with showing why changing the protocol is a necessary security trade-off compared to preserving the Nashian Idealness of Bitcoin as a basis to a global pricing system, understanding that the problem of the security budget doesn’t force the former to be necessary since at the very least a tail emission added to the system is a possible solution within the realm of the Nashian orientation.
+
+### Is There a Way of Living in a World Beyond Needing Bitcoin?
+
+> ...philosophically viewed, money exists only because humanity does not live under “Garden of Eden” conditions and there are specializations of labor functions. So we are always exchanging, mediated by money transfers, the differing fruits of our varied forms of labor.~Ideal Money
+
+Nash describes money as, "an artifact of practical usefulness in human societies and/or civilizations". [In his essay Shelling Out Nick Szabo expounds on this ](https://nakamotoinstitute.org/shelling-out/) and lays a theoretical and anthropologically testable grounds for it by extending Dawkins observation that "money is a formal token of delayed reciprocal altruism". Szabo gives numerous examples how this unit of delayed reciprocal altruism replaced the need for trust and memory in social and economic interactions between humans and groups of humans.  This allowed our economies to link and scale in ways that trust based economies wouldn't be able to at such a magnitude.
+
+However, the nature of humans and society might change in the far off future. If Bitcoin is seen as the catalyst to a new economic order, it might be that we needn’t carry the canoe after we cross the shore. Such considerations should be considered a necessary part of a full discourse on the path and implication of Bitcoin’s development. Because of Bitcoin’s scarcity implications in its earlier phases we would expect such content to be less palatable as compared to a future where the expected value trend would be more flat and stable (at least comparatively).
+
+But for a proper philosophical discourse it should be considered whether or not Bitcoin's value proposition need always increase and perhaps more importantly whether or not the system needs to have an implicit self-preservation for all time principle.
 
 ### Post-Conclusion
 
