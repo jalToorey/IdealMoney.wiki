@@ -1,5 +1,5 @@
 ### Bitcoin's Value Proposition Rests On its Ability to Resist State Control
-It is [said by Eric Voskuil in CryptoEconomics](https://github.com/libbitcoin/libbitcoin-system/wiki/Axiom-of-Resistance) that bitcoin is implicitly premised on an axiom of resistance:
+It is [said by Eric Voskuil in CryptoEconomics](https://github.com/libbitcoin/libbitcoin-system/wiki/Axiom-of-Resistance) that Bitcoin is implicitly premised on an axiom of resistance:
 
 > …there is an assumption that it is possible for a system to resist state control. This is not accepted as a fact but deemed to be a reasonable assumption, due to the behavior of similar systems, on which to base the system.
 
@@ -41,7 +41,7 @@ The above illuminates the usefulness of Nash’s concept the ICPI in dialogues o
 
 ### Bitcoin's Usefulness Derives From Black Market Transaction's
 
-Extending on the acceptance of the Axiom of Resistance [Voskuil explains the permissionless principle](https://github.com/libbitcoin/libbitcoin-system/wiki/Permissionless-Principle) suggests bitcoin's utility draw from its ability to serve black market transactions:
+Extending on the acceptance of the Axiom of Resistance [Voskuil explains the permissionless principle](https://github.com/libbitcoin/libbitcoin-system/wiki/Permissionless-Principle) suggests Bitcoin's utility draw from its ability to serve black market transactions:
 
 > Bitcoin is designed to operate without permission from any authority. Its value proposition is entirely based on this property.
 
@@ -50,7 +50,7 @@ Extending on the acceptance of the Axiom of Resistance [Voskuil explains the per
 
 ### The Asymptotic Nature of Tail Emissioned Money
 
-In regard to the security budget debate [Peter Todd makes observations about a hypothetical tail emission for bitcoin’s supply](https://petertodd.org/2022/surprisingly-tail-emission-is-not-inflationary):
+In regard to the security budget debate [Peter Todd makes observations about a hypothetical tail emission for Bitcoin’s supply](https://petertodd.org/2022/surprisingly-tail-emission-is-not-inflationary):
 
 > If an existing coin decides to implement tail emission as a means to fund security, choosing an appropriate emission rate is simple: decide on the maximum amount of inflation you are willing to have in the worst case, and set the tail emission accordingly. In reality monetary inflation will be even lower on day zero due to lost coins, and in the long run, it will converge towards zero.
 
@@ -78,7 +78,7 @@ And philosophically viewed, although not in programmatic implementation, Bitcoin
 
 > The steady addition of a constant of amount of new coins is analogous to gold miners expending resources to add gold to circulation.
 
-This analogy lends to our argument for the suitability of bitcoin as a basis for Nash’s proposal. It’s important to understand the predictability (synonymous with honesty in a centrally controlled system) is the important factor rather than the finiteness of the supply of the referenced commodity (or commodities):
+This analogy lends to our argument for the suitability of Bitcoin as a basis for Nash’s proposal. It’s important to understand the predictability (synonymous with honesty in a centrally controlled system) is the important factor rather than the finiteness of the supply of the referenced commodity (or commodities):
 
 > IF the concept can be accepted that "honesty is the best policy" then, achieved by honestly striving "central bankers" and governments, a procedure analogous to "inflation targeting" would be sufficient (and perhaps ideal). The inflation rate target would be ZERO (!!), but this would be measured in relation to commodities and/or services that are not in intrinsically limited supply. (There is a subtle point here.) And a form of "ideal" money would also be, of itself, a sort of artifact that would be, more or less, worthy of hoard- ing, to some extent, rather than being like a collapsing Argentine, German, or Zimbabwean currency that should be exchanged as quickly as possible by any worker being paid in that currency.
 
@@ -90,7 +90,7 @@ Here we note that regardless of the debate about the optimal supply of bitcoin, 
 
 Nash describes money as, "an artifact of practical usefulness in human societies and/or civilizations" and Nick Szabo expounds on this and lays a theoretical and anthropologically testable grounds for it by extending Dawkins observation that "money is a formal token of delayed reciprocal altruism". Szabo gives numerous examples how this unit of delayed reciprocal altruism replace the need for trust and memory in social and economic interactions between humans and groups of humans.  This allowed our economies to link and scale in ways that trust based economies wouldn't be able to at such a magnitude.
 
-However, the nature of humans and society might change in the far off future. If Bitcoin is seen as the catalyst to a new economic order, it might be that we needn’t carry the canoe after we cross the shore. Such considerations should be considered a necessary part of a full discourse on the path and implication of bitcoin’s development. Because of bitcoin’s scarcity implications in its earlier phases we would expect such content to be less palatable as compared to a future where the expected value trend would be more flat and stable (at least comparatively).
+However, the nature of humans and society might change in the far off future. If Bitcoin is seen as the catalyst to a new economic order, it might be that we needn’t carry the canoe after we cross the shore. Such considerations should be considered a necessary part of a full discourse on the path and implication of Bitcoin’s development. Because of Bitcoin’s scarcity implications in its earlier phases we would expect such content to be less palatable as compared to a future where the expected value trend would be more flat and stable (at least comparatively).
 
 But for a proper philosophical discourse it should be considered whether or not Bitcoin's value proposition need always increase and perhaps more importantly whether or not the system needs to have an implicit self-preservation for all time principle.
 
