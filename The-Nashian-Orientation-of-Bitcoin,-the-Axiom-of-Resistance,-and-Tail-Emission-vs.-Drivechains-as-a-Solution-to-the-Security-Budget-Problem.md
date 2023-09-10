@@ -113,7 +113,7 @@ Here we call attention to the relationship between the demand for a black market
 
 If we consider the willingness as related to the increase or decrease in the tyrannical nature of a state we implicitly illuminate a relationship between such a state and the citizenry’s demand for a black market money (also really we can think of players, entities, coalitions etc rather than only state vs. citizen framing-this allows then for state vs. state game theoretic considerations). 
 
-Thus it can be said that the want and willingness to pay for the security for the use of a black market money does adjust in proportion to the need for such security. 
+Thus it can be said that the want and willingness to pay for the security for the use of a black market money, here we are thinking about fee pressure, does adjust in proportion to the need for such security. 
 
 This relates to the concept of a declining security factor where there is a missing consideration of whether or not or how much security is needed or demanded. This suggests, compared to a world of freedom and abundance, in a world of tyranny Bitcoin is more valued/valueable, and thus and therefore more secured, ie if the demand for freedom is equal. (note: the inflation of forced currency options would be an example of such a tyranny that would increase the value of a Bitcoin in many people's opinion and which is the crux of Nash's works Ideal Money).
 
