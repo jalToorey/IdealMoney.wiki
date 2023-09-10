@@ -116,3 +116,7 @@ If we consider the willingness as related to the increase or decrease in the tyr
 Thus it can be said that the security paid for the use of a black market money does adjust in proportion to the need for such security. 
 
 This relates to the concept of a declining security factor where there is a missing consideration of whether or not or how much security is needed or demanded. This suggests, compared to a world of freedom and abundance,  in a world of tyranny Bitcoin is more valuable, but thus and therefore more secured.
+
+### Game Theory Considerations of Coalitional Based Formations
+
+It seems clear then that the leading philosophical debate on the future implications for Bitcoin and its design path must consideration games of coalitional formation. Considering the state vs. state framework (as perhaps considerations between the greatest economic forces available) it seems appropriate to consider the attacker as an entity vs and counter coalitions that could form as the defender or funder of the protocols ability to defend the relevance of the Axiom of Resistance. And for security sakes it might prove useful or be possible to solve the consideration of the great superpowers as attackers (and or different or grand coalitions of them against other state or citizenry coalitions).
