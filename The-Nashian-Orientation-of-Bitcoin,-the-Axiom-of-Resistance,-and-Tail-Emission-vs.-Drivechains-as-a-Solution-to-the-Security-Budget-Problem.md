@@ -46,6 +46,7 @@ Extending on the acceptance of the Axiom of Resistance [Voskuil explains the per
 > Bitcoin is designed to operate without permission from any authority. Its value proposition is entirely based on this property.
 
 > A market can be divided into permissioned and permissionless from the perspective of the state. For ease of reference the former is often referred to as "white market" and the latter "black market". White market trade, by definition, requires permission, and black market does not.
+
 > As a simple matter of definition, Bitcoin operations cannot be both white market and permissionless. Any person operating in the white market requires permission to do so. Bitcoin is therefore inherently a black market money.
 
 ### The Asymptotic Nature of Tail Emissioned Money
@@ -114,7 +115,7 @@ If we consider the willingness as related to the increase or decrease in the tyr
 
 Thus it can be said that the security paid for the use of a black market money does adjust in proportion to the need for such security. 
 
-This relates to the concept of a declining security factor where there is a missing consideration of whether or not or how much security is needed or demanded. This suggests, compared to a world of freedom and abundance,  in a world of tyranny Bitcoin is more valuable, but thus and therefore more secured.
+This relates to the concept of a declining security factor where there is a missing consideration of whether or not or how much security is needed or demanded. This suggests, compared to a world of freedom and abundance, in a world of tyranny Bitcoin is more valued/valueable, and thus and therefore more secured, ie if the demand for freedom is equal. (note: the inflation of forced currency options would be a an example of such a tyranny that would increase the value of a Bitcoin in many people's opinion including the opinion Nash's work).
 
 ### Game Theory Considerations of Coalitional Based Formations
 
