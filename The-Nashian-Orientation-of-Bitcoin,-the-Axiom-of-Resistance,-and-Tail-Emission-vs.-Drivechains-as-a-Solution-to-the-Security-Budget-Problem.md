@@ -94,7 +94,7 @@ However, the nature of humans and society might change in the far off future. If
 
 But for a proper philosophical discourse it should be considered whether or not Bitcoin's value proposition need always increase and perhaps more importantly whether or not the system needs to have an implicit self-preservation for all time principle.
 
-### The GRAND Nashian Equilibrium
+### The GRAND Nash Equilibrium
 
 The Nashian orientation argues that Bitcoin, in its current and previous forms (ie perhaps even without lightning channels) serves as an ideal basis for Nash’s proposal for a single global pricing system. Stability to this basis, in the context that is relevant, is thus seen as critical for the advancement of our global civilization through the contract based linking of the existing sub-economies (effectively denoted by their centrally banked currencies). The basis itself is higher order than Bitcoin but hidden to the laymen that functions in a world pre-Ideal Money or pre-stable global pricing system.  It is an equilibrium illuminated by John Nash’s work in the best way he could explain.  
 
