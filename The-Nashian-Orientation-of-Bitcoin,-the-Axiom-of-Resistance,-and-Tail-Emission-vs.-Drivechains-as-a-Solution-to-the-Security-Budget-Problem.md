@@ -102,13 +102,4 @@ In his work he created the concept of an ICPI for the layman to use as a visuali
 
 ### The Nashian Orientation of Bitcoin and Drivechains
 
-Thus proponents of Drivechains are tasked with showing why changing the protocol is a necessary security trade-off compared to preserving the Nashian Idealness of Bitcoin as a basis to a global pricing system, understanding that the problem of the security budget doesn’t force the former to be necessary since at the very least a tail emission added to the system is a possible solution without the realm of the Nashian orientation.
-
-
-
-
-
-
-
-
-
+Thus proponents of Drivechains are tasked with showing why changing the protocol is a necessary security trade-off compared to preserving the Nashian Idealness of Bitcoin as a basis to a global pricing system, understanding that the problem of the security budget doesn’t force the former to be necessary since at the very least a tail emission added to the system is a possible solution within the realm of the Nashian orientation.
