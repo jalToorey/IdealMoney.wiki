@@ -39,7 +39,7 @@ One thing to note from Paul’s explanation:
 
 The above illuminates the usefulness of Nash’s concept the ICPI in dialogues on these related subjects.
 
-### Bitcoin's Usefulness Derives From Black Market Transaction's
+### Bitcoin's Usefulness Derives From Black Market Transactions
 
 Extending on the acceptance of the Axiom of Resistance [Voskuil explains the permissionless principle](https://github.com/libbitcoin/libbitcoin-system/wiki/Permissionless-Principle) suggests Bitcoin's utility draw from its ability to serve black market transactions:
 
