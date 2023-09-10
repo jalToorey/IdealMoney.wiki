@@ -113,10 +113,14 @@ Here we call attention to the relationship between the demand for a black market
 
 If we consider the willingness as related to the increase or decrease in the tyrannical nature of a state we implicitly illuminate a relationship between such a state and the citizenry’s demand for a black market money (also really we can think of players, entities, coalitions etc rather than only state vs. citizen framing-this allows then for state vs. state game theoretic considerations). 
 
-Thus it can be said that the security paid for the use of a black market money does adjust in proportion to the need for such security. 
+Thus it can be said that the want and willingness to pay for the security for the use of a black market money does adjust in proportion to the need for such security. 
 
 This relates to the concept of a declining security factor where there is a missing consideration of whether or not or how much security is needed or demanded. This suggests, compared to a world of freedom and abundance, in a world of tyranny Bitcoin is more valued/valueable, and thus and therefore more secured, ie if the demand for freedom is equal. (note: the inflation of forced currency options would be an example of such a tyranny that would increase the value of a Bitcoin in many people's opinion and which is the crux of Nash's works Ideal Money).
 
 ### Game Theory Considerations of Coalitional Based Formations
 
 It seems clear then that the leading philosophical debate on the future implications for Bitcoin and its design path must take serious consideration of  games of coalitional (and thus contract) formation. Considering the state vs. state framework (as perhaps considerations between the greatest economic forces available) it seems appropriate to consider the attacker as an entity vs any counter coalitions that could form as the defender or funder coalition of the protocol's ability to defend the relevance of the Axiom of Resistance. And for security sakes it might prove useful or be possible to solve (or meaningfully analyze) the consideration of the major economic superpowers of our time as attackers (and or different or grand coalitions of them against other state or citizenry framed coalitions).
+
+### Cooperative Game Theory Considerations and the Security Budget
+
+Although usually security analysis involving game theory rests on non-cooperative assumptions there may be real life implementations of cooperative game theoretical solutions that can eventually be used to address the problem of the security budget. 
