@@ -94,6 +94,15 @@ However, the nature of humans and society might change in the far off future. If
 
 But for a proper philosophical discourse it should be considered whether or not Bitcoin's value proposition need always increase and perhaps more importantly whether or not the system needs to have an implicit self-preservation for all time principle.
 
+### The GRAND Nashian Equilibrium
+
+It has been shown that Bitcoin, in its current and previous forms (ie perhaps even without lightning channels) serves as an ideal basis for Nash’s proposal for a single global pricing system. Stability to this basis, in the context that is relevant, is thus seen as critical for the advancement of our global civilization through the contract based linking of the existing sub-economies (effectively denoted by their centrally banked currencies). The basis itself is higher order than Bitcoin but hidden to the laymen that functions in a world pre-Ideal Money or pre-stable global pricing system.  It is an equilibrium illuminated by John Nash’s work in the best way he could explain.  
+
+In his work he created the concept of an ICPI for the layman to use as a visualization tool.  Today we have Bitcoin as a worthy approximation of the theoretical basis to the higher order equilibrium Nash exposes. Intrinsic in other solutions to otherwise unknown problems Nash put forth, it might be the implementation was effectively drawn out of the higher order equilibrium, that Nash somehow foresaw, without that equilibrium being properly formalized (ie only philosophically).
+
+### The Nashian Orientation of Bitcoin and Drivechains
+
+Thus proponents of Drivechains are tasked with showing why changing the protocol is a necessary security trade-off compared to preserving the Nashian Idealness of Bitcoin as a basis to a global pricing system, understanding that the problem of the security budget doesn’t force the former to be necessary since at the very least a tail emission added to the system is a possible solution without the realm of the Nashian orientation.
 
 
 
