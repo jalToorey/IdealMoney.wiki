@@ -66,7 +66,7 @@ In an earlier writing we have already noted the effects of uncertainty of the re
 
 > In this context we can see how the “quality” of a money standard can strongly influence areas of the economy involving financing with longer-term credits.
 
-But in regard to a steady and constant rate of inflation he notes that it doesn’t effect the idealness of the money with respect to contract formation: 
+But in regard to a steady and constant rate of inflation he notes that it doesn’t effect the idealness of the money with respect to contract formation.  The predictability of the supply can be translated into the extending contracts: 
 
 > There is a problem for the issuer of a currency, whether in coinage, paper, or electronic form, that if this currency (or money) is too good, then it could be exploited by all sorts of parties and interests that might simply wish to safely deposit a store of wealth or even to conservatively invest some assets for future good value. (The word good is used here in terms of comparative value trends, as in good investments.)
 
