@@ -17,3 +17,5 @@
 [Ideal Poker](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Poker)
 ## Bip
 [A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
+## Nashian Orientation vs. Drivechains
+[The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
