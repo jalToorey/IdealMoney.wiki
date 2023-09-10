@@ -119,6 +119,8 @@ This relates to the concept of a declining security factor where there is a miss
 
 ### Game Theory Considerations of Coalitional Based Formations
 
+> ...unless the opponent has a very low budget and is thus limited to standard personal computers, it does not make sense to analyze the security or cost of these schemes without reference to machine architecture.~Nick Szabo Intrapolynomial Cryptography
+
 It seems clear then that the leading philosophical debate on the future implications for Bitcoin and its design path must take serious consideration of  games of coalitional (and thus contract) formation. Considering the state vs. state framework (as perhaps considerations between the greatest economic forces available) it seems appropriate to consider the attacker as an entity vs any counter coalitions that could form as the defender or funder coalition of the protocol's ability to defend the relevance of the Axiom of Resistance. And for security sakes it might prove useful or be possible to solve (or meaningfully analyze) the consideration of the major economic superpowers of our time as attackers (and or different or grand coalitions of them against other state or citizenry framed coalitions).
 
 ### Cooperative Game Theory Considerations and the Security Budget
