@@ -55,7 +55,7 @@ In regard to the security budget debate [Peter Todd makes observations about a h
 
 > If an existing coin decides to implement tail emission as a means to fund security, choosing an appropriate emission rate is simple: decide on the maximum amount of inflation you are willing to have in the worst case, and set the tail emission accordingly. In reality monetary inflation will be even lower on day zero due to lost coins, and in the long run, it will converge towards zero.
 
-> The fact is, economic volatility dwarfs the effect of small amounts of inflation. Even a 0.5% inflation rate over 50 years only leads to a 22% drop. Meanwhile at the time of writing, Bitcoin has dropped 36% in the past year, and gained 993% over the past 5 years. 
+> The fact is, economic volatility dwarfs the affect of small amounts of inflation. Even a 0.5% inflation rate over 50 years only leads to a 22% drop. Meanwhile at the time of writing, Bitcoin has dropped 36% in the past year, and gained 993% over the past 5 years. 
 
 Here we are noting the asymptotic nature of the supply curve tending towards zero.
 
