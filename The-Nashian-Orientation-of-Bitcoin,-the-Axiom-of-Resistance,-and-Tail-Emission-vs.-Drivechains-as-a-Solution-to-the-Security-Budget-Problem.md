@@ -1,3 +1,4 @@
+### Bitcoin's Value Proposition Rests On its Ability to Resist State Control
 It is [said by Eric Voskuil in CryptoEconomics](https://github.com/libbitcoin/libbitcoin-system/wiki/Axiom-of-Resistance) that bitcoin is implicitly premised on an axiom of resistance:
 
 > …there is an assumption that it is possible for a system to resist state control. This is not accepted as a fact but deemed to be a reasonable assumption, due to the behavior of similar systems, on which to base the system.
@@ -5,6 +6,8 @@ It is [said by Eric Voskuil in CryptoEconomics](https://github.com/libbitcoin/li
 Such that:
 
 > One who does not accept the axiom of resistance is contemplating an entirely different system than Bitcoin
+
+### Bitcoin's Security Budget As the Cost to Successfully Invalidate the Axiom of Resistance
 
 In [Security Budget pt. 1](https://www.truthcoin.info/blog/security-budget/) and [Security Budget pt. 2](https://www.truthcoin.info/blog/security-budget-ii-mm/) Paul Sztorc details and explains Bitcoin's security budget which a growing movement championing for Drivechains references as a solution for.  [From a reference in Paul's writing](https://medium.com/coinmonks/bitcoin-security-in-one-chart-694ee3ed8c2d) we find out that the cost to attack Bitcoin is directly related to the miner revenue:
 
@@ -36,11 +39,15 @@ One thing to note from Paul’s explanation:
 
 The above illuminates the usefulness of Nash’s concept the ICPI in dialogues on these related subjects.
 
+### Bitcoin's Usefulness Derives From Black Market Transaction's
+
 Extending on the acceptance of the Axiom of Resistance [Voskuil explains the permissionless principle](https://github.com/libbitcoin/libbitcoin-system/wiki/Permissionless-Principle) suggests bitcoin's utility draw from its ability to serve black market transactions:
 
 > Bitcoin is designed to operate without permission from any authority. Its value proposition is entirely based on this property.
 > A market can be divided into permissioned and permissionless from the perspective of the state. For ease of reference the former is often referred to as "white market" and the latter "black market". White market trade, by definition, requires permission, and black market does not.
 > As a simple matter of definition, Bitcoin operations cannot be both white market and permissionless. Any person operating in the white market requires permission to do so. Bitcoin is therefore inherently a black market money.
+
+### The Asymptotic Nature of Tail Emissioned Money
 
 In regard to the security budget debate [Peter Todd makes observations about a hypothetical tail emission for bitcoin’s supply](https://petertodd.org/2022/surprisingly-tail-emission-is-not-inflationary):
 
@@ -50,7 +57,8 @@ In regard to the security budget debate [Peter Todd makes observations about a h
 
 Here we are noting the asymptotic nature of the supply curve tending towards zero.
 
-**On the Nashian Ideal and a Tail Emission Based Money (System)**
+### On the Nashian Ideal and a Tail Emission Based Money (System)
+
 In an earlier writing we have already noted the effects of uncertainty of the relevant money on contract formation and the effects of long term contracts on the well functioning and advancements of a society.  Nash gives the simple observation:
 
 > Consider a society where the money in use is subject to a rapid and unpredictable rate of inflation so that money worth 100 now might be worth from 50 to 10 by a year from now. Who would want to lend money for the term of a year?
