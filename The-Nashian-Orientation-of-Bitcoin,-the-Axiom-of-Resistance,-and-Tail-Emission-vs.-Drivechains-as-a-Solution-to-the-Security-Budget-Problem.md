@@ -115,4 +115,4 @@ If we consider the willingness as related to the increase or decrease in the tyr
 
 Thus it can be said that the security paid for the use of a black market money does adjust in proportion to the need for such security. 
 
-This relates to the concept of a declining security factor where there is a missing consideration of whether or not or how much security is needed or demanded. This suggests, compared to a world of freedom and abundance,  in a world of tyranny Bitcoin is more valuable, but thus more secured.
+This relates to the concept of a declining security factor where there is a missing consideration of whether or not or how much security is needed or demanded. This suggests, compared to a world of freedom and abundance,  in a world of tyranny Bitcoin is more valuable, but thus and therefore more secured.
