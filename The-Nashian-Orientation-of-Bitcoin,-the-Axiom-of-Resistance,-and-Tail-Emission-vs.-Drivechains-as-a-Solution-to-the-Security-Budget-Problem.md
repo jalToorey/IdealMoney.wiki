@@ -111,7 +111,7 @@ The security budget paid and the value of the network are the factors that effec
  
 Here we call attention to the relationship between the demand for a black market money and the willingness of a potential attacker, or state, to pay the cost to invalidate the relevance of the Axiom of the Resistance. 
 
-If we consider the willingness as related to the increase or decrease in the tyrannical nature of a state we implicitly illuminate a relationship between such a state and the citizenry’s demand for a black market money (also really we can think of players, entities, coalitions etc rather than only state vs. citizen framing). 
+If we consider the willingness as related to the increase or decrease in the tyrannical nature of a state we implicitly illuminate a relationship between such a state and the citizenry’s demand for a black market money (also really we can think of players, entities, coalitions etc rather than only state vs. citizen framing-this allows then for state vs. state game theoretic considerations). 
 
 Thus it can be said that the security paid for the use of a black market money does adjust in proportion to the need for such security. 
 
