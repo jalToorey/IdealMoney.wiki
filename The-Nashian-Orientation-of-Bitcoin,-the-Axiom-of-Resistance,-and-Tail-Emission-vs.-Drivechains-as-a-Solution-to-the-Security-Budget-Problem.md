@@ -91,6 +91,9 @@ The Nashian orientation argues that Bitcoin, in its current and previous forms (
 
 In his work he created the concept of an ICPI for the layman to use as a conceptualization tool.  Today we have Bitcoin as a worthy approximation of the theoretical basis to the higher order equilibrium Nash exposes. Intrinsic in other solutions to otherwise unknown problems Nash put forth, it might be the implementation was effectively drawn out of the higher order equilibrium, that Nash somehow foresaw, without that equilibrium being properly formalized (ie only philosophically).
 
+### On the Elasticity of Black Market Transaction Demand
+It should be part of the considerations of the markets willingness and intensity for transaction demand. That the well functioning of a government/state, and freedoms it should foster, should imply less of a need for black-market transactions or the reverse etc.
+
 ### The Nashian Orientation of Bitcoin and Drivechains
 
 Thus proponents of Drivechains are tasked with showing why changing the protocol is a necessary security trade-off compared to preserving the Nashian Idealness of Bitcoin as a basis to a global pricing system, understanding that the problem of the security budget doesn’t force the former to be necessary since at the very least a tail emission added to the system is a possible solution within the realm of the Nashian orientation.
