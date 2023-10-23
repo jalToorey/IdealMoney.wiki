@@ -1,4 +1,4 @@
-## Keynesianism
+### Keynesianism
 
 It is as if what we call an "ideal money" (having ultra-stable value) is the natural alternative concept to that sort of money which is to be expected if "Keynesian" policies and/or influences are operating to influence and guide the central banks and treasuries. 
 
@@ -18,7 +18,7 @@ But, going back at least to Karl Marx, many varieties of orientations expressibl
 
 So "Keynesianism" is effectively a framework through which variously oriented economic experts can seek to promote preferred policies. And to me it seems helpful to compare Keynesianism with fascism of the time of the 20's and 30's of last century. This illustrates the context of "fiat money" where large interested parties, such as big banks, would naturally be wishing to have favorable special consideration through the government branches. 
 
-## Ideal Money and the Motivation of Savings and Thrift 
+### Ideal Money and the Motivation of Savings and Thrift 
 
 I have been talking, at meetings, about my ideas on the topic of Ideal Money for a few years now while the world, by coincidence, has passed through and into some financial/economic crises that have been quite interrelated to the systems or varieties of money that have been recently in use. 
 
@@ -28,7 +28,7 @@ And earlier the “panic of 2008”, which was quite severe and somehow very rem
 
 (So there, somehow, came into being a flood of “sub-prime mortgages” which led to floods of “derivatives” which were, unjustifiably, advertised as being of high “investment grade”). (This economic crisis had a particularly dramatic impact in Iceland through an enterprise there called “Icesave”.) 
 
-## General Considerations and History 
+### General Considerations and History 
 
 The special commodity or medium that we call money has a long and interesting history. And since we are so dependent on our use of it and so much controlled and motivated by the wish to have more of it or not to lose what we have we may become irrational in thinking about it and fail to be able to reason about it as if about a technology, such as radio, to be used more or less efficiently. 
 
@@ -36,7 +36,7 @@ We present the argument that various interests and groups, notably including "Ke
 
 The saying of Gresham's is mostly of interest here because it illustrates the "old" or "classical" concept of "bad money" and this can be contrasted with more recent attitudes which have been very much influenced by the Keynesians and by the results of their influence on government policies since the 30's. 
 
-## Digression on the Philosophy of Money 
+### Digression on the Philosophy of Money 
 
 It seems to be relevant to the politics of state decisions that affect the character of currency systems promoted by states that there are typical popular attitudes in relation to money. Although money itself is merely an artifact of practical usefulness in human societies and/or civilizations, there are some traditional or popular views associating money with sin or immorality or unethical or unjust behavior. And such views can have the effect that an ideal of good money does not seem such a good cause as an ideal of a good public water supply. There is also, for example, the Islamic concept which has the effect of classing as "usury" any lending of money at interest. 
 
@@ -50,7 +50,7 @@ Economics has been called "the dismal science" and it is certainly an area of st
 
 And philosophically viewed, money exists only because humanity does not live under "Garden of Eden" conditions and there are specializations of labor functions. So we are always exchanging, mediated by money transfers, the differing fruits of our varied forms of labor. 
 
-## Welfare Economics 
+### Welfare Economics 
 
 A related topic, which we can't fully consider in a few paragraphs, is that of the efforts to be made by the national state and society in general for dealing with "social equity" and concerns for the general "economic welfare". Here the key viewpoint is methodological, as we see it. HOW should society and the state authorities seek to improve economic welfare generally and what should be done at times of abnormal economic difficulties or "depression"? 
 
@@ -60,7 +60,7 @@ And public works projects allow the wealthy to pay through taxes to provide jobs
 
 If the argument is given, like in a context of partisan political differentiations, that business and economic activity should be “stimulated” in order to reduce the unemployment statistics, then many special interests, within a national economy, may hope to benefit before the unemployed workers (who are stationed lower in the pyramidal structure of a national economy) receive enough benefits so that the statistics of unemployment become moderated. 
 
-## Honesty is the Best Policy 
+### Honesty is the Best Policy 
 
 When I spoke at an economics meeting in Tampa, Florida, in 2001, on the topic of “Ideal Money”. I suggested the use of an “ICPI” index for the definition of the proper value for an “ideal” money. Here ICPI stood for “Industrial Consumption Price Index” (which would be a sort of index which could naturally be calculated from world market prices). 
 
@@ -74,7 +74,7 @@ If an appropriately honest government-like agency is to issue the actual currenc
 
 My natural presumption is that the authorities responsible for national currencies, during this time period (since 1971), have effectively calculated their strategies on a basis of how respectable (from a classical viewpoint parallel to “Gresham’s Law”) they seek to appear to be, in comparison to other national paper fiat monies and in comparison to the US dollar. 
 
-# Some History of Institutions Created to Promote Savings by Individual Savers 
+### Some History of Institutions Created to Promote Savings by Individual Savers 
 
 The first case of a “Postal Savings Bank” was established in the UK in 1861 paying interest at 2.5 %. In the USA a comparable system was established in 1911 but was discontinued in 1966 (although “postal money orders” continue to be available). When visiting Shenzhen in China recently as a tourist, I was surprised to see a “Postal Savings Bank” in existence there. And I later learned that at this time the largest such national system is that in Japan. 
 
@@ -102,7 +102,7 @@ But of course we can note that in those days, although depositors could earn a g
 
 It seems that there have been times, historically, when there would be “good bankers”, like maybe a Rothschild, or a Morgan, or a Giannini, and recently or now, we seem, comparatively, to have been in the era of bank executives who win, as players, if their employer does not fail during their time as employees, and lose, as players, if the bank fails and is absorbed through something like the American FDIC, but then do not really LOSE BIG (with need to pay damages) by having simply the status of employees of a corporation. (In the USA a bank that is not a corporation is very rare; an example of that is Brown Brothers Harriman and Company.) 
 
-## Contracts and Justice 
+### Contracts and Justice 
 
 In Game Theory there is generally the concept of “payoffs”, if the game is not simply a game of win or lose (or win, lose, or draw). The game may be concerned with actions all to be taken like at the same time so that the utility measure for defining the payoffs could be taken to be any practical currency with good divisibility and measurability properties at the relevant instant of time. 
 
@@ -120,7 +120,7 @@ It seems that inflation affecting currencies is GENERALLY or NORMALLY with some 
 
 My recommendation to economists generally and to planners who may influence the economic and business rules operating within or among states is to consider the value of economic and business conditions where it is possible to deal well with longer term contracts. Such contracts, for example, have notably been of use in the past with public works projects. 
 
-## National Money and Provincial Money 
+### National Money and Provincial Money 
 
 If the money used in the central capital areas of a nation is also used in the provinces and if the provinces also have governments and local taxes then the quality of the money ordained by the Sovereign on the national level will affect the conditions for trade and investment, etc. in any province. For example we could think of the UK and of Scotland as the province. If, say, a Scot named Adam Smith has a temporary surplus of earned income over expenses then what can he do with this surplus that is both cautious and wise? 
 
@@ -134,7 +134,7 @@ Thus we can see how the cantons of Switzerland themselves, as economic entities,
 
 In relation to these considerations I suggest that, in general, if the money that must be used by a set of provinces of an aggregative state is of a comparatively higher level of quality then that this circumstance can favor decisions in the provinces in favor of more thrifty options or alternatives. 
 
-## Contractual Reliability as a Pattern of Culture 
+### Contractual Reliability as a Pattern of Culture 
 
 There have often been attempts by various students of history or writers on Economics to link times and places of good economic progress to cultural circumstances that might be imagined to favor, somehow, the good fortune. 
 
@@ -150,7 +150,7 @@ My point is simply that good reliability of the estimates of the future value of
 
 And the general pattern, within a State or a zone of legal customs and rules, becomes effectively a part of the business culture there and we can see that, other things being equal, a more favorable “business culture” should be expected, at least as long as we remain dependent on “private enterprise” and on entrepreneurs, if only on a partial scale, to enhance economic progress and the effective value of the products produced within the State or zone. 
 
-## Investment Banking and the Quality of A Local Currency 
+### Investment Banking and the Quality of A Local Currency 
 
 It can be observed, for example, that the income acquired as wages through the labor of workers working, perhaps, in the “City of London”, in the area of “investment banking” contributes a disproportionate part of the total income coming into the UK as part of the “gross national product” of the UK. Some of these workers may be “quants” who are actually mathematicians working similarly to actuaries. Now the activities of all the banks and financial and related enterprises there in the City or in London naturally interact with the characteristics of the currency used. Of course the London office of J. P. Morgan Chase, for example, may do most of its transactions on other bases than in terms of pounds. But the comparative quality and stability of the pound will naturally affect the attitudes of all the participants in the financial businesses there. 
 
