@@ -6,6 +6,8 @@
 * [Ideal Money Revolutionary Reforms](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-Revolutionary-Reforms)
 * [Ideal Money and the Motivation of Savings and Thrift (Honesty)](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-the-Motivation-of-Savings-and-Thrift-(Honesty))
 * [Ideal Money and Asymptotically Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-Asymptotically-Ideal-Money)
+* [Ideal Money and the Motivation of Savings and Thrift (ultra)
+](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-the-Motivation-of-Savings-and-Thrift-(ultra))
 ## The Nashian Orientation of Bitcoin
 * [Introduction to Ideal Money and the Value Thereof](https://github.com/jalToorey/IdealMoney/wiki/Introduction-to-Ideal-Money-and-the-Value-Thereof)
 * [The ICPI and Bitcoin as an Ideal Money Basis](https://github.com/jalToorey/IdealMoney/wiki/The-ICPI-and-Bitcoin-as-an-Ideal-Money-Basis)
