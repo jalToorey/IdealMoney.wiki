@@ -86,7 +86,7 @@ But when the great tide of inflation flowed in from Washington’s definitive br
 
 Before being effectively terminated, the “S&L’s” in the USA were perhaps comparable to “Icesave” and that comparison suggests also how their investments may have had weaknesses with regard to risk probabilities. So, under extreme variations in the general economic/financial climate, they were not able to survive (although their customers were generally comfortably protected by the FSLIC insurance program). 
 
-Conditions for the Attractiveness of Savings Accounts
+### Conditions for the Attractiveness of Savings Accounts
 
 An individual of the species “homo oeconomicus”, blessed, we presume, with the facility of “rational expectations”, can be imagined in the situation of needing to decide on whether to put money into a “savings account” or perhaps to follow some other strategy with his money, over a period of time. 
 
