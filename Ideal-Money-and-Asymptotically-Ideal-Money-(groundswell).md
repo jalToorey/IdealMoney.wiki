@@ -1,4 +1,4 @@
-                Ideal Money and Asymptotically Ideal Money
+Ideal Money and Asymptotically Ideal Money
       
                               Ideal Money
 
