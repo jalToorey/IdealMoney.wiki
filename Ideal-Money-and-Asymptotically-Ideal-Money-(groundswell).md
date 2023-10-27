@@ -19,8 +19,7 @@ the concept of "utility" is very fundamental and essential. Von Neumann and Morg
                (2): Games without transferable utility
                        (or "NTU" games).
 
-    In the world of practical realities it is money which typically causes 
-the existence of a game of type (1) rather than of type (2); money is the "lubrication" which enables the efficient "transfer of utility". And generally if games can be transformed from type (2) to type (1) there is a gain, on average, to all the players in terms of whatever might be expected to be the outcome.
+    In the world of practical realities it is money which typically causes the existence of a game of type (1) rather than of type (2); money is the "lubrication" which enables the efficient "transfer of utility". And generally if games can be transformed from type (2) to type (1) there is a gain, on average, to all the players in terms of whatever might be expected to be the outcome.
     But this function of money in generally facilitating the transfer of utility would seem to be as well performed by the currency of Thailand as by that of Switzerland. Or the question can be asked "How do 'good money' and 'bad money' differ, if at all, for the valuable function of facilitating utility transfer?". But if we consider contracts having a relatively long time axis then the difference can be seen clearly.
     Consider a society where the money in use is subject to a rapid and unpredictable rate of inflation so that money worth 100 now might be worth from 50 to 10 by a year from now. Who would want to lend money for the term 
 of a year?
