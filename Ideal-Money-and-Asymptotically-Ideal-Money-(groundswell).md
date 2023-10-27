@@ -57,10 +57,8 @@ in the early 30's of the 20th century. Then, more specifically, a "Keynesian" wo
                        The British and the "Euro"
 
     The inhabitants of the UK, having in the past had the best and most dominant of all currencies, as well as the biggest colonial "empire", may 
-feel so much reluctant to accept the "come down" that agreeing to the rule 
-of a (collective) Holy Roman Emperor in Frankfurt would entail that they will decline to accept membership in the euromoney bloc.
-     Technically, it would be possible for them to arrange to have a money 
-of their own that would be of quality not less than that of the "euro". (Presumably this would be the Swiss strategy.)
+feel so much reluctant to accept the "come down" that agreeing to the rule of a (collective) Holy Roman Emperor in Frankfurt would entail that they will decline to accept membership in the euromoney bloc.
+     Technically, it would be possible for them to arrange to have a money of their own that would be of quality not less than that of the "euro". (Presumably this would be the Swiss strategy.)
 
 
                               Ideal Money
