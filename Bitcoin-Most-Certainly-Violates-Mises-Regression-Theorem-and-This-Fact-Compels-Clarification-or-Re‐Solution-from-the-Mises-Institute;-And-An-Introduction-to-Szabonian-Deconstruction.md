@@ -36,7 +36,7 @@ Objects, wrappers, wrapping, interfaces are computer science lingo. We are purpo
 
 An interface here loosely refers to a filter or translator which allows one to usefully view or interact with an idea, object, subject etc. Another useful metaphor for interface is a [skin](https://en.wikipedia.org/wiki/Theme_(computing)#:~:text=In%20video%20games%2C%20the%20term,more%20elaborate%20designs%20and%20costumes.):
 
-> In [video games](https://en.wikipedia.org/wiki/Video_games), the term "skin" is similarly used to refer to an in-game character or cosmetic options for a player's character and other in-game items, which can range from different color schemes, to more elaborate designs and [costumes](https://en.wikipedia.org/wiki/Costume). 
+> In video games, the term "skin" is similarly used to refer to an in-game character or cosmetic options for a player's character and other in-game items, which can range from different color schemes, to more elaborate designs and costumes. 
 
 In Szabo’s [Introduction to Algorithmic Complexity theory](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/kolmogorov.html) he talks about measuring distance in regard to bodies of knowledge:
 
