@@ -110,62 +110,54 @@ The objective exchange value of money is determined in the market where money is
 
 It is our wrapper to suggest that Mises extends the marginal utility theory to point out and eventually re-solve an apparent problem of circularity that arises.  First we present the quote and then we will summarize (thus the general reader can trust our summary to the judgment of the Mises institute as a computational shortcut to traversing the difficult wording of Mises’ work):
 
- …the marginal-utility theory attempts to base the exchange value of goods on the degree of their utility to the individual, the degree of utility of money to the individual quite obviously depends on its exchange value, since money can have utility only if it has exchange value, and the degree of the utility is determined by the level of the exchange value. Money is valued subjectively according to the amount of consumable goods that can be obtained in exchange for it, or according to what other goods have to be given in order to obtain the money needed for making payments. The marginal utility of money to any individual, that is, the marginal utility derivable from the goods that can be obtained with the given quantity of money or that must be surrendered for the required money, presupposes a certain exchange value of the money; so the latter cannot be derived from the former. 
-
+> …the marginal-utility theory attempts to base the exchange value of goods on the degree of their utility to the individual, the degree of utility of money to the individual quite obviously depends on its exchange value, since money can have utility only if it has exchange value, and the degree of the utility is determined by the level of the exchange value. Money is valued subjectively according to the amount of consumable goods that can be obtained in exchange for it, or according to what other goods have to be given in order to obtain the money needed for making payments. The marginal utility of money to any individual, that is, the marginal utility derivable from the goods that can be obtained with the given quantity of money or that must be surrendered for the required money, presupposes a certain exchange value of the money; so the latter cannot be derived from the former. 
 
 Mises is responding to the observation that if:
 
-Money is subject to the same universal laws as other market goods, and
-Our want of money comes from the amount of market goods it buys,
+1.  Money is subject to the same universal laws as other market goods, and
+2. Our want of money comes from the amount of market goods it buys,
 
 But how does money attract our want for it if we don’t know the amount of goods it buys beforehand?
 
 It is Mises Regression Theorem that addresses and re-solve this ‘apparent’ circularity: 
 
-
-Those who have realized the significance of historically transmitted values in the determination of the objective exchange value of money will not find great difficulty in escaping from this apparently circular argument.
+> Those who have realized the significance of historically transmitted values in the determination of the objective exchange value of money will not find great difficulty in escaping from this apparently circular argument.
 
 To do this in his he puts forth the concept of the continuity of prices from the time when a money was a commodity to whenever the time of observation of them is:
 
-
-Once an exchange ratio between money and commodities has been established in the market, it continues to exercise an influence beyond the period during which it is maintained; it provides the basis for the further valuation of money. Thus the past objective exchange value of money has a certain significance for its present and future valuation. The money prices of today are linked with those of yesterday and before, and with those of tomorrow and after.
+> Once an exchange ratio between money and commodities has been established in the market, it continues to exercise an influence beyond the period during which it is maintained; it provides the basis for the further valuation of money. Thus the past objective exchange value of money has a certain significance for its present and future valuation. The money prices of today are linked with those of yesterday and before, and with those of tomorrow and after.
 
 He solidifies the idea that money works on a continuum of prices, necessary to regress the origin of it’s valuation to its nature as an otherwise useful, non-monetary, commodity: 
 
-To demand of a theory of the value of money that it should explain the exchange ratio between money and commodities solely with reference to the monetary function, and without the assistance of the element of historical continuity in the value of money, is to make demands of it that run quite contrary to its nature and its proper task.
+> To demand of a theory of the value of money that it should explain the exchange ratio between money and commodities solely with reference to the monetary function, and without the assistance of the element of historical continuity in the value of money, is to make demands of it that run quite contrary to its nature and its proper task.
 
-
-On the Section of the Theory of Credit Entitled: ’The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money’
+**On the Section of the Theory of Credit Entitled: ’The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money’**
 
 We want to reference a section of Mises but the reference is long so here we present it block quote form:
 
-The Theory of Money and Credit Part Two: The Value of Money > Chapter 8. The Determinants of the Objective Exchange-Value, or Purchasing Power, of Money > I. The Element of Continuity in the Objective Exchange-Value of Money > 2. The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money
+> The Theory of Money and Credit Part Two: The Value of Money > Chapter 8. The Determinants of the Objective Exchange-Value, or Purchasing Power, of Money > I. The Element of Continuity in the Objective Exchange-Value of Money > 2. The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money
 
- In this section Mises writes:
+In this section Mises writes:
 
-
-If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use. This provides both a refutation of those theories which derive the origin of money from a general agreement to impute fictitious value to things intrinsically valueless4 and a confirmation of Menger's hypothesis concerning the origin of the use of money.
+> If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use. This provides both a refutation of those theories which derive the origin of money from a general agreement to impute fictitious value to things intrinsically valueless4 and a confirmation of Menger's hypothesis concerning the origin of the use of money.
 
 Notice the reasoning in parentheses which itself is almost a construction that helps us accurately frame Mises theorem.
 
-
-On The Misean Wrapping of the Lockean Theory of the Intrinsic Value of Money
+**On The Misean Wrapping of the Lockean Theory of the Intrinsic Value of Money**
 
 In that previous quote there is a citation attached that is a reference to Locke:
 
-4. Thus Locke, Some Considerations of the Consequences of the Lowering of Interest and Raising the Value of Money, 2d ed. (London, 1696), p. 31.
+> 4. Thus Locke, Some Considerations of the Consequences of the Lowering of Interest and Raising the Value of Money, 2d ed. (London, 1696), p. 31.
 
 He attaches this citation to the word ‘valueless’ in this sentence of the previous quote:
 
+> This provides both a refutation of those theories which derive the origin of money from a general agreement to impute fictitious value to things intrinsically valueless4 and a confirmation of Menger's hypothesis concerning the origin of the use of money.
 
-This provides both a refutation of those theories which derive the origin of money from a general agreement to impute fictitious value to things intrinsically valueless4 and a confirmation of Menger's hypothesis concerning the origin of the use of money.
-
-Here,we can attempt to make a Szabonian deconstruction of Mises{Locke{money}} that our 3 judges would hopefully approve of.  Although we are probably running into computational limits or in other words we might be worried that Locke will send us on more deconstruction efforts in order to understand his points to our 3 judges satisfaction (and also to Locke’s satisfaction and his schools’ satisfaction etc). 
+Here, we can attempt to make a Szabonian deconstruction of Mises{Locke{money}} that our 3 judges would hopefully approve of.  Although we are probably running into computational limits or in other words we might be worried that Locke will send us on more deconstruction efforts in order to understand his points to our 3 judges satisfaction (and also to Locke’s satisfaction and his schools’ satisfaction etc). 
 
 It seems maybe Mises is referring to this sentiment of Locke’s (we expected to be corrected  by our judges otherwise):
 
-
-....For Mankind, having consented to put an imaginary Value upon Gold and
+> ....For Mankind, having consented to put an imaginary Value upon Gold and
 Silver by reason of their Durableness, Scarcity, and not being very liable to be
 Counterfeited, have made them by general consent the common Pledges,
 whereby Men are assured, in Exchange for them to receive equally valuable
@@ -179,14 +171,13 @@ Commerce is nothing but their quantity.
 
 The experience of this author this essay calls for a deconstruction of Locke’s use of the word ‘quantity’ and here we can take an interesting shortcut by feeling that chatGTP (4 turbo) will satisfy the 5 judges (our 3 and including Locke if he could judge and anyone from his school of thinking or familiar with his work that is sincere etc).  Firstly, of the preceding paragraph chatGTP explains (ie chatGTP{Locke{money}}):
 
-
-…Locke delves into the reason behind the value attributed to gold and silver. He points out that mankind has agreed to assign an "imaginary value" to these metals due to their durability, scarcity, and resistance to counterfeiting. This general consensus has made gold and silver the common pledges in trade, assuring individuals that they can exchange these metals for items of equal value. The intrinsic value of these metals in commerce, according to Locke, is not derived from any inherent quality but solely from their quantity.
+> …Locke delves into the reason behind the value attributed to gold and silver. He points out that mankind has agreed to assign an "imaginary value" to these metals due to their durability, scarcity, and resistance to counterfeiting. This general consensus has made gold and silver the common pledges in trade, assuring individuals that they can exchange these metals for items of equal value. The intrinsic value of these metals in commerce, according to Locke, is not derived from any inherent quality but solely from their quantity.
 
 Then we ask chatGTP, ‘what is the definition of quantity in this sense?’:
 
-…the term "quantity" refers to the physical amount or volume of these metals. When Locke mentions that the intrinsic value of silver and gold used in commerce is nothing but their quantity, he means that the value of these metals as money is determined by how much of them there is, not by any inherent quality or characteristic.
+> …the term "quantity" refers to the physical amount or volume of these metals. When Locke mentions that the intrinsic value of silver and gold used in commerce is nothing but their quantity, he means that the value of these metals as money is determined by how much of them there is, not by any inherent quality or characteristic.
 
-This concept is significant in the history of economic thought. It reflects an early understanding that the value of money, especially in the form of precious metals, is a function of its scarcity and the demand for it, rather than any intrinsic utility or use-value those metals might have.
+> This concept is significant in the history of economic thought. It reflects an early understanding that the value of money, especially in the form of precious metals, is a function of its scarcity and the demand for it, rather than any intrinsic utility or use-value those metals might have.
 
 ChatGPT{Lock{quantityTheoryofMoney}} refers to acknowledging that the amount of the units or medium of a money affects its purchasing power.
 
@@ -194,16 +185,15 @@ From a certain context, or with a certain wrapper, it might make sense to observ
 
 Fortunately for us such a venture is not useful for our inquiry but it further exemplifies our framework and properly invites the Locheans along with the Miseans to make relevant fatal complaints to our inquiry. 
 
-On The Misean Wrapping of Menger and the Origins of Money
+**On The Misean Wrapping of Menger and the Origins of Money**
 
 In the previous quote from Mises he finishes by declaring it to be: 
 
-	…a confirmation of Menger's hypothesis concerning the origin of the use of money
+> …a confirmation of Menger's hypothesis concerning the origin of the use of money
 
 In regard to Mengers Origin of Money and our now apparent need to traverse it we are able take a computation shortcut in the form of a citation from the works:
 
-
-It is not impossible for media of exchange, serving as they do the commonweal in the most emphatic sense of the word, to be instituted also by way of legislation, like other social institutions. But this is neither the only, nor the primary mode in which money has taken its origin. 
+> It is not impossible for media of exchange, serving as they do the commonweal in the most emphatic sense of the word, to be instituted also by way of legislation, like other social institutions. But this is neither the only, nor the primary mode in which money has taken its origin. 
 
 From referencing Menger’s framework it seems that at least the general observer would be easily convinced that the origins of money are not at all confined to arising from its origin as a commodity.  It might be argued too that Menger doesn’t mean to argue, at least from the view of the above quote, that money came from a medium that was first a commodity. 
 
@@ -211,7 +201,7 @@ However, It seems that Mises meant to say that Menger was suggesting that ‘mon
 
 Thus the 3 judges (admittedly we can only really consult Mises as a judge through examining his work) then need to opine on whether this is a fair representation of what Mises implied of Menger and whether not Menger’s argument supports this representation.
 
-Our Wrapped Representation of Mises Regression Theorem Or The Satisfactory Representation of It
+**Our Wrapped Representation of Mises Regression Theorem Or The Satisfactory Representation of It**
 
 The logic behind the theorem is very well and succinctly captured in this paragraph (an assertion statement is to be judged):
 
@@ -221,10 +211,9 @@ Mises feels its self supported that the objective exchange value of money must a
 
 He deduces an object cannot be used as money, unless it already has such a value. It seems fair to say then that Mises believed this framework logically asserts: 
 
-The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money.
+> The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money.
 
-
-Reductio Ad Absurdum and Mises Regression Theorem
+**Reductio Ad Absurdum and Mises Regression Theorem**
 
 It seems then, barring proper contention on the previous observation and deconstructions, we can continue on in our inquiry from a "reductio ad absurdum" framework. If we find Bitcoin to in fact be a money, and that it did not at one time previously have a commodity based market value then Mises’ regression theorem is invalid in the form we are viewing it in (the question of what could be done about this highlights the purpose of building up this exploration).  
 
@@ -246,54 +235,51 @@ In this sense it seems predictable that wisdom will not let youth do such a thin
 
 Then our Reductio Ad Absurdum reduces to showing that Bitcoin had no non-monetary commodity value before it became a money.
 
-When Did Bitcoin Get a Price? (When) Did Bitcoin Become Money?
+**When Did Bitcoin Get a Price? (When) Did Bitcoin Become Money?**
 
 On May 18th 2010 user Laszlo posted an open trade of bitcoin for pizza:
 
+> I'll pay 10,000 bitcoins for a couple of pizzas.. like maybe 2 large ones so I have some left over for the next day.  I like having left over pizza to nibble on later.  You can make the pizza yourself and bring it to my house or order it for me from a delivery place, but what I'm aiming for is getting food delivered in exchange for bitcoins where I don't have to order or prepare it myself, kind of like ordering a 'breakfast platter' at a hotel or something, they just bring you something to eat and you're happy!
 
-I'll pay 10,000 bitcoins for a couple of pizzas.. like maybe 2 large ones so I have some left over for the next day.  I like having left over pizza to nibble on later.  You can make the pizza yourself and bring it to my house or order it for me from a delivery place, but what I'm aiming for is getting food delivered in exchange for bitcoins where I don't have to order or prepare it myself, kind of like ordering a 'breakfast platter' at a hotel or something, they just bring you something to eat and you're happy!
+> I like things like onions, peppers, sausage, mushrooms, tomatoes, pepperoni, etc.. just standard stuff no weird fish topping or anything like that.  I also like regular cheese pizzas which may be cheaper to prepare or otherwise acquire.
 
-I like things like onions, peppers, sausage, mushrooms, tomatoes, pepperoni, etc.. just standard stuff no weird fish topping or anything like that.  I also like regular cheese pizzas which may be cheaper to prepare or otherwise acquire.
+> If you're interested please let me know and we can work out a deal.
 
-If you're interested please let me know and we can work out a deal.
-
-Thanks,
-Laszlo
+> Thanks,
+> Laszlo
 
 There are few things to note.  Firstly the offer is open to bargain with, although, it's certain that Laszlo has some idea in his mind about the value of his bitcoin.  This suggests that there can’t be said to be an established price to bitcoin in any significant sense which would be confirmable by the sentiments from that time and now.  
 
 Going back to our encapsulation of Mises regression theorem we want to observe this in regard to the bolded:
 
+> If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods **(since otherwise individuals would not be in a position to estimate the value of the money)**
 
-If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money)
-
-Laszlo’s famous transaction wasn’t the first Bitcoin transaction in exchange for something of value and it's not for us to reason that this was the moment it became a money (there is no doubt this wouldn’t be perfectly palatable for the general audience, the Mises Institute,nor Mises) but it's hard to agree with the idea that Laslzo, if he didn’t have the exchange value of Bitcoin in this scenario, wasn’t in a position to estimate the value of his money.  He certainly posted the range of his own estimate in a time when there was no real established price for bitcoin.
+Laszlo’s famous transaction wasn’t the first Bitcoin transaction in exchange for something of value and it's not for us to reason that this was the moment it became a money (there is no doubt this wouldn’t be perfectly palatable for the general audience, the Mises Institute, nor Mises) but it's hard to agree with the idea that Laslzo, if he didn’t have the exchange value of Bitcoin in this scenario, wasn’t in a position to estimate the value of his money.  He certainly posted the range of his own estimate in a time when there was no real established price for bitcoin.
 
 How does the general reader feel about the implied assertion by Mises that Laslo wasn’t able to estimate the value of his Bitcoin without a previous valuation for it?  
 
 Furthermore can the general reader be convinced it's otherwise a game of semantics to suggest that when Laszlo paid for his pizzas he wasn’t using bitcoin as a money?
 
-…it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use. 
-
+> …it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use. 
 
 There are many explanations and contentions that the Misesean might reach for but for the general readers sake and for brevity in regard to the dual nature of this essay we shall compress them later into their own section. 
 
-The Charge that The Misean School Must Respond To
+**The Charge that The Misean School Must Respond To**
 
 In order to extend Szabo’s concept of deconstruction and the formalization of the measurement of the value of complexity it is helpful to reduce our inquiry into the effects of the existence of Bitcoin on the assertions of the Misean school of economic thought and specifically with regard to the regression theorem we put forth the following:
 
-Mises put forth a theorem we refer to as Mises regression theorem that says in effect a money medium must have had a previous non-money nature to it.
-A medium considered as money by the Misean definition that exists must necessarily have a non-monetary based origin to its valuation or it breaks the regression theorem. 
-Bitcoin doesn’t have a non-monetary based market value.
-Bitcoin breaks mises regression theorem calling for necessary re-solution (a word we intend to expound on in another essay) from the Misean school of thought.
+1. Mises put forth a theorem we refer to as Mises regression theorem that says in effect a money medium must have had a previous non-money nature to it.
+2. A medium considered as money by the Misean definition that exists must necessarily have a non-monetary based origin to its valuation or it breaks the regression theorem. 
+3. Bitcoin doesn’t have a non-monetary based market value.
+4. Bitcoin breaks mises regression theorem calling for necessary re-solution (a word we intend to expound on in another essay) from the Misean school of thought.
 
-Re-visiting The Propriety of Action
+**Re-visiting The Propriety of Action**
 
 This charge to be defended ignites an interesting experiment to observe as the Misean school struggles to re-solve the apparent discordance that the general reader will no doubt see.  If left unresolved, then the general reader cannot sympathize with the school and its uselessness, as opposed to a general usefulness,  will cause it to fall out of favor and history.
 
 Left undefended Bitcoin will have defeated it.
 
-Szabonian Construction And Ways to Defend the Miseans School Versus the Existence of Bitcoin and the Apparent Discordance with Mises Regression Theorem and Observable Nature.
+**Szabonian Construction And Ways to Defend the Miseans School Versus the Existence of Bitcoin and the Apparent Discordance with Mises Regression Theorem and Observable Nature**
 
 Szabo got the idea of construction/deconstruction we are referring to from objects he wrapped. Our phrase “Szabonian construction” is our wrapper or our interpretation, evolution, and useful application of his ideas in this regard.
 
@@ -301,37 +287,36 @@ The ‘Szabonian’ aspect speaks to how the construction of our inquiry, or how
 
 Szabo gives us an explanation and some ideas for re-solving discordance of objects:
 
-Analyzing the deconstruction methodology of hermeneutics in terms of evolutionary epistimology is enlightening. We see that constructions are vaguely like "mutations", but far more sophisticated -- the constructions are introduced by people attempting to solve a problem, usually either of translation or application. An application is the "end use" of a traditional text, such the judge applying the law to a case, or a preacher writing a sermon based on a verse from Scripture. In construction the judge, in the process of resolving a novel case sets a precedent, and the preacher, in the process of applying a religious doctrine to a novel cotemporary moral problem, thereby change the very doctrine they apply.
+> Analyzing the deconstruction methodology of hermeneutics in terms of evolutionary epistimology is enlightening. We see that constructions are vaguely like "mutations", but far more sophisticated -- the constructions are introduced by people attempting to solve a problem, usually either of translation or application. An application is the "end use" of a traditional text, such the judge applying the law to a case, or a preacher writing a sermon based on a verse from Scripture. In construction the judge, in the process of resolving a novel case sets a precedent, and the preacher, in the process of applying a religious doctrine to a novel cotemporary moral problem, thereby change the very doctrine they apply.
 
-Thus, the Darwinian process of selection between traditions is accompanied by a Lamarckian process of accumulation and distortion of tradition in the process of solving specific problems. We might expect some constructions to advance a political ideology, or to be biased by the sexist or racist psychology of the translator or applicator, as some of Derrida's followers would have it. However, these kinds of constructions can be subsumed under two additional constructions suggested by the evolutionary methodology: synthesis and biomotivation.
+> Thus, the Darwinian process of selection between traditions is accompanied by a Lamarckian process of accumulation and distortion of tradition in the process of solving specific problems. We might expect some constructions to advance a political ideology, or to be biased by the sexist or racist psychology of the translator or applicator, as some of Derrida's followers would have it. However, these kinds of constructions can be subsumed under two additional constructions suggested by the evolutionary methodology: synthesis and biomotivation.
 
-Synthetic construction consists of one or more of:
+> Synthetic construction consists of one or more of:
 
-* the development of a new element that synthesizes traditions
-* the synthesis of texts or parts of texts into new texts
-* new texts which incorporate such syntheses
+> * the development of a new element that synthesizes traditions
+> * the synthesis of texts or parts of texts into new texts
+> * new texts which incorporate such syntheses
 
-Satoshi’s Opinion on The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money
+**Satoshi’s Opinion on The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money**
 
 Obviously Satoshi’s authority and opinion should have no bearing on reason but it's interesting and specific to note that Satoshi did not agree with Mises regression theorem by the interpretation and implication that a money must necessarily have had a non-monetary market value before it became a money:
 
-As a thought experiment, imagine there was a base metal as scarce as gold but with the following properties:
-- boring grey in colour
-- not a good conductor of electricity
-- not particularly strong, but not ductile or easily malleable either
-- not useful for any practical or ornamental purpose
+> As a thought experiment, imagine there was a base metal as scarce as gold but with the following properties:
+> - boring grey in colour
+> - not a good conductor of electricity
+> - not particularly strong, but not ductile or easily malleable either
+> - not useful for any practical or ornamental purpose
 
-and one special, magical property:
-- can be transported over a communications channel
+> and one special, magical property:
+> - can be transported over a communications channel
 
-If it somehow acquired any value at all for whatever reason, then anyone wanting to transfer wealth over a long distance could buy some, transmit it, and have the recipient sell it.
+> If it somehow acquired any value at all for whatever reason, then anyone wanting to transfer wealth over a long distance could buy some, transmit it, and have the recipient sell it.
 
-Maybe it could get an initial value circularly as you've suggested, by people foreseeing its potential usefulness for exchange.  (I would definitely want some)  Maybe collectors, any random reason could spark it.
+> Maybe it could get an initial value circularly as you've suggested, by people foreseeing its potential usefulness for exchange.  (I would definitely want some)  Maybe collectors, any random reason could spark it.
 
-I think the traditional qualifications for money were written with the assumption that there are so many competing objects in the world that are scarce, an object with the automatic bootstrap of intrinsic value will surely win out over those without intrinsic value.  But if there were nothing in the world with intrinsic value that could be used as money, only scarce but no intrinsic value, I think people would still take up something.
+> I think the traditional qualifications for money were written with the assumption that there are so many competing objects in the world that are scarce, an object with the automatic bootstrap of intrinsic value will surely win out over those without intrinsic value.  But if there were nothing in the world with intrinsic value that could be used as money, only scarce but no intrinsic value, I think people would still take up something.
 
-(I'm using the word scarce here to only mean limited potential supply)
-
+> (I'm using the word scarce here to only mean limited potential supply)
 
 Perhaps too judges can take note how under the scrutiny of the leadup arguments of this essay it appear even more so (than to the otherwise average and impartial reader that hadn’t traversed this essay) of Satoshi’s sentiments that Satoshi was in fact PROPERLY speaking to the question and problem of whether or not Bitcoin satisfies or breaks the intention of mises regression theorem explanation.
 
