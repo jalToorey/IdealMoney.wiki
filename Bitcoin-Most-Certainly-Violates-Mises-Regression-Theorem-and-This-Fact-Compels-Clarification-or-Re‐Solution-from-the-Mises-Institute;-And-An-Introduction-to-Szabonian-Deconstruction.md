@@ -1,21 +1,21 @@
 
-Bitcoin and An Existential Question For The Misean School of Economics
+**Bitcoin and An Existential Question For The Misean School of Economics**
 
 Early in Bitcoin’s history, on the forum where the early bootstrapping development and philosophical discussions took place, one of the posters “xc” brought up the concept they referred to as ‘Mises regression theorem’ in a thread they entitled Bitcoin does NOT violate Mises' Regression Theorem. 
 
 “xc” put made the claim: 
 
-The entire purpose of the regression theorem was to help explain an apparent paradox of money: how does money have value as a medium of exchange if it is valued because it serves as a medium of exchange?
+> The entire purpose of the regression theorem was to help explain an apparent paradox of money: how does money have value as a medium of exchange if it is valued because it serves as a medium of exchange?
 
 We say this as ‘made the claim’ not because we mean to scrutinize xc’s claim but because later we want to understand Mises and the regression theorem xc referred to and we mean to understand the concept  in its' ‘steel manned’’ version (as opposed to a weak put together straw man version).. 
 
 This will be the spirit of this essay and the nature of it. This essay has a dual function. We will attempt to explore and validate whether or not bitcoin does or does not in fact violate Mises regression theorem but specifically we will do this through a (fairly short) process of what we refer to as Szabonian deconstruction.
 
-On Frameworks and Szabonian Distance Complexity
+**On Frameworks and Szabonian Distance Complexity**
 
 xc goes on to cite what he feels is a supportive explanation of his (xc’s) interpretation of  Mises via Murray Rothbard, a student of Mises: 
 
-As Rothbard explains in Man, Economy, and State (p 270),
+> As Rothbard explains in Man, Economy, and State (p 270),
 "...a money price at the end of day X is determined by the marginal utilities of money and the good as they existed at the beginning of day X. But the marginal utility of money is based, as we have seen above, on a previously existing array of money prices. Money is demanded and considered useful because of its already existing money prices. Therefore, the price of a good on day X is determined by the marginal utility of the good on day X and the marginal utility of money on day X, which last in turn depends on the prices of goods on day X – 1. The economic analysis of money prices is therefore not circular. If prices today depend on the marginal utility of money today, the latter is dependent on money prices yesterday." [all emphasis added]
 
 xc has bolded the last line and wrote [all emphasis added].
@@ -26,9 +26,7 @@ This provides us useful content for a proper introduction to what we call Szabon
 
 Szabonian deconstruction is our construction or re-framing of something Nick Szabo wrote of:
 
-
-Analyzing the deconstruction methodology of hermeneutics in terms of evolutionary epistimology is enlightening. We see that constructions are vaguely like "mutations", but far more sophisticated -- the constructions are introduced by people attempting to solve a problem, usually either of translation or application. An application is the "end use" of a traditional text, such the judge applying the law to a case, or a preacher writing a sermon based on a verse from Scripture. In construction the judge, in the process of resolving a novel case sets a precedent, and the preacher, in the process of applying a religious doctrine to a novel cotemporary moral problem, thereby change the very doctrine they apply. 
-
+> Analyzing the deconstruction methodology of hermeneutics in terms of evolutionary epistimology is enlightening. We see that constructions are vaguely like "mutations", but far more sophisticated -- the constructions are introduced by people attempting to solve a problem, usually either of translation or application. An application is the "end use" of a traditional text, such the judge applying the law to a case, or a preacher writing a sermon based on a verse from Scripture. In construction the judge, in the process of resolving a novel case sets a precedent, and the preacher, in the process of applying a religious doctrine to a novel cotemporary moral problem, thereby change the very doctrine they apply. 
 
 Our example of xc gives us a good starting point for how we can use language to carefully highlight different ‘lenses’ from which a presenter is meaning to induce their viewership to view and consider something from and the exploration of Bitcoin’s potential violation of Mises regression theorem gives us a very good case study of the usefulness of Szabonian deconstruction. 
 
@@ -36,18 +34,17 @@ Here I think it is also helpful if we refer to each source of explanation as ‘
 
 Objects, wrappers, wrapping, interfaces are computer science lingo. We are purposefully mixing computer science into the lexicon of this essay and purposefully being loose and informal while doing so as part of our inquiry and experiment.
 
-An interface here loosely refers to a filter or translator which allows one to usefully view or interact with an idea, object, subject etc. Another useful metaphor for interface is a skin:
+An interface here loosely refers to a filter or translator which allows one to usefully view or interact with an idea, object, subject etc. Another useful metaphor for interface is a [skin](https://en.wikipedia.org/wiki/Theme_(computing)#:~:text=In%20video%20games%2C%20the%20term,more%20elaborate%20designs%20and%20costumes.):
 
-In [video games](https://en.wikipedia.org/wiki/Video_games), the term "skin" is similarly used to refer to an in-game character or cosmetic options for a player's character and other in-game items, which can range from different color schemes, to more elaborate designs and [costumes](https://en.wikipedia.org/wiki/Costume). 
+> In [video games](https://en.wikipedia.org/wiki/Video_games), the term "skin" is similarly used to refer to an in-game character or cosmetic options for a player's character and other in-game items, which can range from different color schemes, to more elaborate designs and [costumes](https://en.wikipedia.org/wiki/Costume). 
 
-In Szabo’s introduction to complexity theory he talks about measuring distance in regard to bodies of knowledge:
+In Szabo’s [Introduction to Algorithmic Complexity theory](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/kolmogorov.html) he talks about measuring distance in regard to bodies of knowledge:
 
-Distance, as the remoteness of two bodies of knowledge, was first recognized in the field of hermeneutics, the interpretation of traditional texts such as legal codes. To formalize this idea, consider two photographs represented as strings of bits. The Hamming distance is an unsatisfactory measure since a picture and its negative, quite similar to each other and each easily derived from the other, have a maximal Hamming distance. A more satisfactory measure is the information distance of Li and Vitanyi:
+> Distance, as the remoteness of two bodies of knowledge, was first recognized in the field of hermeneutics, the interpretation of traditional texts such as legal codes. To formalize this idea, consider two photographs represented as strings of bits. The Hamming distance is an unsatisfactory measure since a picture and its negative, quite similar to each other and each easily derived from the other, have a maximal Hamming distance. A more satisfactory measure is the information distance of Li and Vitanyi:
 
-E(x,y) = max ( K(y|x),K(x|y) )
+> E(x,y) = max ( K(y|x),K(x|y) )
 
-This distance measure accounts for any kind of similarity between objects. This distance also measures the shortest program that transforms x into y and y into x. The minimal amount of irreversibility required to transform string x into string y is given by
-
+> This distance measure accounts for any kind of similarity between objects. This distance also measures the shortest program that transforms x into y and y into x. The minimal amount of irreversibility required to transform string x into string y is given by
 
 In regard to the Szabo’s measure of complexity through distance we can say that a wrapped object is more complex than the object it wraps and thus there is a measurement of distance implied. We can note this distance only implies order since we have no measurement of it (ie we don’t know how much more complex the wrapper of a wrapped object makes it).  
 
@@ -57,18 +54,17 @@ Conversely if we wrap something in an explanation, we expect, especially if we m
 
 We also don’t need, at this time, to define what is ‘useful’ in this context, but no doubt later in proceeding essays it will be conducive with ‘that which more people use’ etc.
 
-
-Possible Agreeable Lexicon and Symbols
+**Possible Agreeable Lexicon and Symbols**
 
 We mean to present a syntax to help the reader understand and keep track of where we are:
 
-{xc{xc{Rothbard{Mises regression theorem}}}
+> {xc{xc{Rothbard{Mises regression theorem}}}
 
-In the programmers lexicon the { } are often referred to as ‘curly braces’ and in many of my hobby projects I use javascript in which curly braces denote objects.
+(In the programmers lexicon the { } are often referred to as ‘curly braces’ and in many of my hobby projects I use JavaScript in which curly braces denote objects.)
 
 Through Szabonian deconstruction, we unwrap from Mises regression theorem xc’s wrapper, which consists also of xc’s wrapper of Rotharbards wrapper (philosophically it's probably easy to argue we have also already in our inquiry implied our own added wrapper to xc’s view however its not necessary or helpful in this essay to go into such a point or any similar philosophically implied viewpoints in this regard).
 
-On Satisfying the Mises Institutes Judgment of Mises Original Intention
+**On Satisfying the Mises Institutes Judgment of Mises Original Intention**
 
 Although we can claim a perfectly impartial (unwrapped) view we want to understand Mises regression theorem by Mises’ sincere intent of it.  We want Mises, if he were here today, to approve of our application of his idea in regard to our inquiry into whether or not bitcoin violates the principle he explains.  
 
@@ -82,7 +78,7 @@ Of course if the school happened to be nefarious or self-serving (before truth a
 
 Here however truth and justice to reason do not go unguarded, because they have to convince all the impartial observers, the general audience I write to now, that our deconstruction was an unjust construction. 
 
-In Mises Own Words (But Translated Into English (But While He Was Alive and After he Revised))
+**In Mises Own Words (But Translated Into English (But While He Was Alive and After he Revised))**
 
 Obviously we want to refer to Mises' own words however we must note that not only are we traversing the contexts of culture and time but Mises originally wrote the Theory of Money and Credit in German and it was translated into English.  Although Mises was alive made later revisions such that it seems he was able to supervise the translation to the extent that he did.  
 
@@ -90,15 +86,15 @@ In this essay we feel we make a case satisfactory to the general reader and the 
 
 As a side note we can illuminate more wrappers for practice since they have arisen for us as examples:
 
-Theory of Credit but translated from German to English:
+> Theory of Credit but translated from German to English:
 
- englishTranslation{theoryOfCredit}
+>  englishTranslation{theoryOfCredit}
 
-A writing of Mises commenting on the translation of his work: 
+> A writing of Mises commenting on the translation of his work: 
 
-MisesJudgement{englishTranslation{theoryOfCredit}}
+> MisesJudgement{englishTranslation{theoryOfCredit}}
 
-Wrapping Mises Regression Theorem With the Context of ‘the Want of Approval of Concordance and Utility From Our 3 Judges’ As A Shortcut
+**Wrapping Mises Regression Theorem With the Context of ‘the Want of Approval of Concordance and Utility From Our 3 Judges’ As A Shortcut**
 
 We know that we want to satisfy the general reader, Mises, and the Mises Institute with our understanding and application of Mises regression theorem and so we can use their approval as our short-cut. 
 
