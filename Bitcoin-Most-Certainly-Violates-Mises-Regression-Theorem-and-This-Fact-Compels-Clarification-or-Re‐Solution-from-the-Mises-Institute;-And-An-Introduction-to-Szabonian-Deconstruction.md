@@ -1,5 +1,5 @@
 
-**Bitcoin and An Existential Question For The Misean School of Economics**
+***Bitcoin and An Existential Question For The Misean School of Economics***
 
 Early in Bitcoin’s history, on the forum where the early bootstrapping development and philosophical discussions took place, one of the posters “xc” brought up the concept they referred to as ‘Mises regression theorem’ in [a thread they entitled Bitcoin does NOT violate Mises' Regression Theorem](https://bitcointalk.org/index.php?topic=583.msg11405#msg11405). 
 
@@ -11,7 +11,7 @@ We say this as ‘made the claim’ not because we mean to scrutinize xc’s cla
 
 This will be the spirit of this essay and the nature of it. This essay has a dual function. We will attempt to explore and validate whether or not bitcoin does or does not in fact violate Mises regression theorem but specifically we will do this through a (fairly short) process of what we refer to as Szabonian deconstruction.
 
-**On Frameworks and Szabonian Distance Complexity**
+***On Frameworks and Szabonian Distance Complexity***
 
 xc goes on to cite what he feels is a supportive explanation of his (xc’s) interpretation of  Mises via Murray Rothbard, a student of Mises: 
 
@@ -54,7 +54,7 @@ Conversely if we wrap something in an explanation, we expect, especially if we m
 
 We also don’t need, at this time, to define what is ‘useful’ in this context, but no doubt later in proceeding essays it will be conducive with ‘that which more people use’ etc.
 
-**Possible Agreeable Lexicon and Symbols**
+***Possible Agreeable Lexicon and Symbols***
 
 We mean to present a syntax to help the reader understand and keep track of where we are:
 
@@ -64,7 +64,7 @@ We mean to present a syntax to help the reader understand and keep track of wher
 
 Through Szabonian deconstruction, we unwrap from Mises regression theorem xc’s wrapper, which consists also of xc’s wrapper of Rotharbards wrapper (philosophically it's probably easy to argue we have also already in our inquiry implied our own added wrapper to xc’s view however its not necessary or helpful in this essay to go into such a point or any similar philosophically implied viewpoints in this regard).
 
-**On Satisfying the Mises Institutes Judgment of Mises Original Intention**
+***On Satisfying the Mises Institutes Judgment of Mises Original Intention***
 
 Although we can claim a perfectly impartial (unwrapped) view we want to understand Mises regression theorem by Mises’ sincere intent of it.  We want Mises, if he were here today, to approve of our application of his idea in regard to our inquiry into whether or not bitcoin violates the principle he explains.  
 
@@ -78,7 +78,7 @@ Of course if the school happened to be nefarious or self-serving (before truth a
 
 Here however truth and justice to reason do not go unguarded, because they have to convince all the impartial observers, the general audience I write to now, that our deconstruction was an unjust construction. 
 
-**In Mises Own Words (But Translated Into English (But While He Was Alive and After he Revised))**
+***In Mises Own Words (But Translated Into English (But While He Was Alive and After he Revised))***
 
 Obviously we want to refer to Mises' own words however we must note that not only are we traversing the contexts of culture and time but Mises originally wrote the Theory of Money and Credit in German and it was translated into English.  Although Mises was alive made later revisions such that it seems he was able to supervise the translation to the extent that he did.  
 
@@ -94,7 +94,7 @@ As a side note we can illuminate more wrappers for practice since they have aris
 
 > MisesJudgement{englishTranslation{theoryOfCredit}}
 
-**Wrapping Mises Regression Theorem With the Context of ‘the Want of Approval of Concordance and Utility From Our 3 Judges’ As A Shortcut**
+***Wrapping Mises Regression Theorem With the Context of ‘the Want of Approval of Concordance and Utility From Our 3 Judges’ As A Shortcut***
 
 We know that we want to satisfy the general reader, Mises, and the Mises Institute with our understanding and application of Mises regression theorem and so we can use their approval as our short-cut. 
 
@@ -131,7 +131,7 @@ He solidifies the idea that money works on a continuum of prices, necessary to r
 
 > To demand of a theory of the value of money that it should explain the exchange ratio between money and commodities solely with reference to the monetary function, and without the assistance of the element of historical continuity in the value of money, is to make demands of it that run quite contrary to its nature and its proper task.
 
-**On the Section of the Theory of Credit Entitled: ’The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money’**
+***On the Section of the Theory of Credit Entitled: ’The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money’***
 
 We want to reference a section of Mises but the reference is long so here we present it block quote form:
 
@@ -143,7 +143,7 @@ In this section Mises writes:
 
 Notice the reasoning in parentheses which itself is almost a construction that helps us accurately frame Mises theorem.
 
-**On The Misean Wrapping of the Lockean Theory of the Intrinsic Value of Money**
+***On The Misean Wrapping of the Lockean Theory of the Intrinsic Value of Money***
 
 In that previous quote there is a citation attached that is a reference to Locke:
 
