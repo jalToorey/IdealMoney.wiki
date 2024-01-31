@@ -1,5 +1,5 @@
 
-***Bitcoin and An Existential Question For The Misean School of Economics***
+### Bitcoin and An Existential Question For The Misean School of Economics
 
 Early in Bitcoin’s history, on the forum where the early bootstrapping development and philosophical discussions took place, one of the posters “xc” brought up the concept they referred to as ‘Mises regression theorem’ in [a thread they entitled Bitcoin does NOT violate Mises' Regression Theorem](https://bitcointalk.org/index.php?topic=583.msg11405#msg11405). 
 
@@ -11,7 +11,7 @@ We say this as ‘made the claim’ not because we mean to scrutinize xc’s cla
 
 This will be the spirit of this essay and the nature of it. This essay has a dual function. We will attempt to explore and validate whether or not bitcoin does or does not in fact violate Mises regression theorem but specifically we will do this through a (fairly short) process of what we refer to as Szabonian deconstruction.
 
-***On Frameworks and Szabonian Distance Complexity***
+### On Frameworks and Szabonian Distance Complexity
 
 xc goes on to cite what he feels is a supportive explanation of his (xc’s) interpretation of  Mises via Murray Rothbard, a student of Mises: 
 
@@ -54,7 +54,7 @@ Conversely if we wrap something in an explanation, we expect, especially if we m
 
 We also don’t need, at this time, to define what is ‘useful’ in this context, but no doubt later in proceeding essays it will be conducive with ‘that which more people use’ etc.
 
-***Possible Agreeable Lexicon and Symbols***
+### Possible Agreeable Lexicon and Symbols
 
 We mean to present a syntax to help the reader understand and keep track of where we are:
 
@@ -64,7 +64,7 @@ We mean to present a syntax to help the reader understand and keep track of wher
 
 Through Szabonian deconstruction, we unwrap from Mises regression theorem xc’s wrapper, which consists also of xc’s wrapper of Rotharbards wrapper (philosophically it's probably easy to argue we have also already in our inquiry implied our own added wrapper to xc’s view however its not necessary or helpful in this essay to go into such a point or any similar philosophically implied viewpoints in this regard).
 
-***On Satisfying the Mises Institutes Judgment of Mises Original Intention***
+### On Satisfying the Mises Institutes Judgment of Mises Original Intention
 
 Although we can claim a perfectly impartial (unwrapped) view we want to understand Mises regression theorem by Mises’ sincere intent of it.  We want Mises, if he were here today, to approve of our application of his idea in regard to our inquiry into whether or not bitcoin violates the principle he explains.  
 
@@ -78,7 +78,7 @@ Of course if the school happened to be nefarious or self-serving (before truth a
 
 Here however truth and justice to reason do not go unguarded, because they have to convince all the impartial observers, the general audience I write to now, that our deconstruction was an unjust construction. 
 
-***In Mises Own Words (But Translated Into English (But While He Was Alive and After he Revised))***
+### In Mises Own Words (But Translated Into English (But While He Was Alive and After he Revised))
 
 Obviously we want to refer to Mises' own words however we must note that not only are we traversing the contexts of culture and time but Mises originally wrote the Theory of Money and Credit in German and it was translated into English.  Although Mises was alive made later revisions such that it seems he was able to supervise the translation to the extent that he did.  
 
@@ -94,7 +94,7 @@ As a side note we can illuminate more wrappers for practice since they have aris
 
 > MisesJudgement{englishTranslation{theoryOfCredit}}
 
-***Wrapping Mises Regression Theorem With the Context of ‘the Want of Approval of Concordance and Utility From Our 3 Judges’ As A Shortcut***
+### Wrapping Mises Regression Theorem With the Context of ‘the Want of Approval of Concordance and Utility From Our 3 Judges’ As A Shortcut
 
 We know that we want to satisfy the general reader, Mises, and the Mises Institute with our understanding and application of Mises regression theorem and so we can use their approval as our short-cut. 
 
@@ -131,7 +131,7 @@ He solidifies the idea that money works on a continuum of prices, necessary to r
 
 > To demand of a theory of the value of money that it should explain the exchange ratio between money and commodities solely with reference to the monetary function, and without the assistance of the element of historical continuity in the value of money, is to make demands of it that run quite contrary to its nature and its proper task.
 
-***On the Section of the Theory of Credit Entitled: ’The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money’***
+### On the Section of the Theory of Credit Entitled: ’The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money’
 
 We want to reference a section of Mises but the reference is long so here we present it block quote form:
 
@@ -143,7 +143,7 @@ In this section Mises writes:
 
 Notice the reasoning in parentheses which itself is almost a construction that helps us accurately frame Mises theorem.
 
-***On The Misean Wrapping of the Lockean Theory of the Intrinsic Value of Money***
+### On The Misean Wrapping of the Lockean Theory of the Intrinsic Value of Money
 
 In that previous quote there is a citation attached that is a reference to Locke:
 
@@ -185,7 +185,7 @@ From a certain context, or with a certain wrapper, it might make sense to observ
 
 Fortunately for us such a venture is not useful for our inquiry but it further exemplifies our framework and properly invites the Locheans along with the Miseans to make relevant fatal complaints to our inquiry. 
 
-**On The Misean Wrapping of Menger and the Origins of Money**
+### On The Misean Wrapping of Menger and the Origins of Money
 
 In the previous quote from Mises he finishes by declaring it to be: 
 
@@ -201,7 +201,7 @@ However, It seems that Mises meant to say that Menger was suggesting that ‘mon
 
 Thus the 3 judges (admittedly we can only really consult Mises as a judge through examining his work) then need to opine on whether this is a fair representation of what Mises implied of Menger and whether not Menger’s argument supports this representation.
 
-**Our Wrapped Representation of Mises Regression Theorem Or The Satisfactory Representation of It**
+### Our Wrapped Representation of Mises Regression Theorem Or The Satisfactory Representation of It
 
 The logic behind the theorem is very well and succinctly captured in this paragraph (an assertion statement is to be judged):
 
@@ -213,7 +213,7 @@ He deduces an object cannot be used as money, unless it already has such a value
 
 > The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money.
 
-**Reductio Ad Absurdum and Mises Regression Theorem**
+### Reductio Ad Absurdum and Mises Regression Theorem
 
 It seems then, barring proper contention on the previous observation and deconstructions, we can continue on in our inquiry from a "reductio ad absurdum" framework. If we find Bitcoin to in fact be a money, and that it did not at one time previously have a commodity based market value then Mises’ regression theorem is invalid in the form we are viewing it in (the question of what could be done about this highlights the purpose of building up this exploration).  
 
@@ -235,7 +235,7 @@ In this sense it seems predictable that wisdom will not let youth do such a thin
 
 Then our Reductio Ad Absurdum reduces to showing that Bitcoin had no non-monetary commodity value before it became a money.
 
-**When Did Bitcoin Get a Price? (When) Did Bitcoin Become Money?**
+### When Did Bitcoin Get a Price? (When) Did Bitcoin Become Money?
 
 On May 18th 2010 user Laszlo posted an open trade of bitcoin for pizza:
 
@@ -264,7 +264,7 @@ Furthermore can the general reader be convinced it's otherwise a game of semanti
 
 There are many explanations and contentions that the Misesean might reach for but for the general readers sake and for brevity in regard to the dual nature of this essay we shall compress them later into their own section. 
 
-**The Charge that The Misean School Must Respond To**
+### The Charge That The Misean School Must Respond To
 
 In order to extend Szabo’s concept of deconstruction and the formalization of the measurement of the value of complexity it is helpful to reduce our inquiry into the effects of the existence of Bitcoin on the assertions of the Misean school of economic thought and specifically with regard to the regression theorem we put forth the following:
 
@@ -273,13 +273,13 @@ In order to extend Szabo’s concept of deconstruction and the formalization of 
 3. Bitcoin doesn’t have a non-monetary based market value.
 4. Bitcoin breaks mises regression theorem calling for necessary re-solution (a word we intend to expound on in another essay) from the Misean school of thought.
 
-**Re-visiting The Propriety of Action**
+### Re-visiting The Propriety of Action
 
 This charge to be defended ignites an interesting experiment to observe as the Misean school struggles to re-solve the apparent discordance that the general reader will no doubt see.  If left unresolved, then the general reader cannot sympathize with the school and its uselessness, as opposed to a general usefulness,  will cause it to fall out of favor and history.
 
 Left undefended Bitcoin will have defeated it.
 
-**Szabonian Construction And Ways to Defend the Miseans School Versus the Existence of Bitcoin and the Apparent Discordance with Mises Regression Theorem and Observable Nature**
+### Szabonian Construction And Ways to Defend the Miseans School Versus the Existence of Bitcoin and the Apparent Discordance with Mises Regression Theorem and Observable Nature
 
 Szabo got the idea of construction/deconstruction we are referring to from objects he wrapped. Our phrase “Szabonian construction” is our wrapper or our interpretation, evolution, and useful application of his ideas in this regard.
 
@@ -297,7 +297,7 @@ Szabo gives us an explanation and some ideas for re-solving discordance of objec
 > * the synthesis of texts or parts of texts into new texts
 > * new texts which incorporate such syntheses
 
-**Satoshi’s Opinion on The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money**
+### Satoshi’s Opinion on The Necessity for a Value Independent of the Monetary Function before an Object can serve as Money
 
 Obviously Satoshi’s authority and opinion should have no bearing on reason but it's interesting and specific to note that Satoshi did not agree with Mises regression theorem by the interpretation and implication that a money must necessarily have had a non-monetary market value before it became a money:
 
@@ -322,7 +322,7 @@ Perhaps too judges can take note how under the scrutiny of the leadup arguments 
 
 He gave a very good and clear answer that he believes a medium with no non-monetary usefulness can become money, and at least by the way he explains (ie as a szabonian collectible).
 
-**Previous Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem**
+### Previous Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
 Now we can begin to use our wrapper framework to compress previous inquiries into whether or not Bitcoin violates Mises Regression theorem and judge whether or not they are valid and useful wrappers.
 
@@ -346,7 +346,7 @@ What a strange re-solution to admit there is the issue and then to solve it by s
 
 Nonetheless we see an attempt to resolve the apparent violation.
 
-**Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem**
+### Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
 Daniel Krawisz, mentioned by Tucker, addressed this inquiry and also made observations on the others that Tucker mentioned.  Krawisz frames the regression theorem in a familiar way:
 
@@ -369,7 +369,7 @@ Since Krawisz begins the essay by declaring ‘Bitcoin is not and never has been
 
 Although he doesn’t really re-solve the regression theorem he shortcuts us from having to look at Surda and Graf. 
 
-**Deconstructing Laura Davidson’s Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem**
+### Deconstructing Laura Davidson’s Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
 Laura Davidson gives us her wrapper to a familiar explanation of the issue in the abstract of her writing “Bitcoin, the Regression Theorem, and the Emergence of a New Medium of Exchange”:
 
@@ -417,7 +417,7 @@ Davidson continues:
 
 But these criticisms of Mises were misplaced, because they were founded on a misinterpretation of the regression theorem. That theorem does not contend that a new or subsequent money must arise out of a state of barter. Nor does it attempt to explain why new monies that have not arisen from barter replace existing ones. It merely implies that in order for the new money to be used in economic calculation, there must be an existing price system in place upon which the new money can be superimposed, which was clearly the case with the Rentenmark.
 
-**The Conclusion of Our Dual Purpose Essay**
+### The Conclusion of Our Dual Purpose Essay
 
 It is for the general audience and the Mises institute to decide whether or not Davidson has made a proper deconstruction or rather has wrapped Mises original intention of the regression theorem in her own interface. 
 
@@ -444,7 +444,7 @@ That is to say, that by Szabo’s account which we have not explained here, we s
 
 In fact, the Austrian school is in complete disarray because of it.  Ask them.
  
-**A Concluding Note On Praxeology the Foundation of the Misean School**
+### A Concluding Note On Praxeology the Foundation of the Misean School
 
 Mises Theory of Human Action explains that his school of thought is an extension of praxeology which he defines here:
 
