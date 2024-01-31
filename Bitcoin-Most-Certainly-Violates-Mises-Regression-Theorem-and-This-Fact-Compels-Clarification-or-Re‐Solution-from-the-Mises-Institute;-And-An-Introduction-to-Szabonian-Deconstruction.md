@@ -7,7 +7,7 @@ Early in Bitcoin’s history, on the forum where the early bootstrapping develop
 
 > The entire purpose of the regression theorem was to help explain an apparent paradox of money: how does money have value as a medium of exchange if it is valued because it serves as a medium of exchange?
 
-We say this as ‘made the claim’ not because we mean to scrutinize xc’s claim but because later we want to understand Mises and the regression theorem xc referred to and we mean to understand the concept  in its' ‘steel manned’’ version (as opposed to a weak put together straw man version).. 
+We say this as ‘made the claim’ not because we mean to scrutinize xc’s claim but because later we want to understand Mises and the regression theorem xc referred to and we mean to understand the concept  in its' ‘steel manned’’ version (as opposed to a weak put together straw man version).
 
 This will be the spirit of this essay and the nature of it. This essay has a dual function. We will attempt to explore and validate whether or not bitcoin does or does not in fact violate Mises regression theorem but specifically we will do this through a (fairly short) process of what we refer to as Szabonian deconstruction.
 
@@ -16,7 +16,7 @@ This will be the spirit of this essay and the nature of it. This essay has a dua
 xc goes on to cite what he feels is a supportive explanation of his (xc’s) interpretation of  Mises via Murray Rothbard, a student of Mises: 
 
 > As Rothbard explains in Man, Economy, and State (p 270),
-"...a money price at the end of day X is determined by the marginal utilities of money and the good as they existed at the beginning of day X. But the marginal utility of money is based, as we have seen above, on a previously existing array of money prices. Money is demanded and considered useful because of its already existing money prices. Therefore, the price of a good on day X is determined by the marginal utility of the good on day X and the marginal utility of money on day X, which last in turn depends on the prices of goods on day X – 1. The economic analysis of money prices is therefore not circular. If prices today depend on the marginal utility of money today, the latter is dependent on money prices yesterday." [all emphasis added]
+"...a money price at the end of day X is determined by the marginal utilities of money and the good as they existed at the beginning of day X. But the marginal utility of money is based, as we have seen above, on a previously existing array of money prices. Money is demanded and considered useful because of its already existing money prices. Therefore, the price of a good on day X is determined by the marginal utility of the good on day X and the marginal utility of money on day X, which last in turn depends on the prices of goods on day X – 1. **The economic analysis of money prices is therefore not circular. If prices today depend on the marginal utility of money today, the latter is dependent on money prices yesterday." [all emphasis added]**
 
 xc has bolded the last line and wrote [all emphasis added].
 
