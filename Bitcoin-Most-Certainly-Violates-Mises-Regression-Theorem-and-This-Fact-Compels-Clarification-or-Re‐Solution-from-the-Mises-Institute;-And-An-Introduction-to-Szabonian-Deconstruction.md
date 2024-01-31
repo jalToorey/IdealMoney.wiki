@@ -1,7 +1,7 @@
 
 **Bitcoin and An Existential Question For The Misean School of Economics**
 
-Early in Bitcoin’s history, on the forum where the early bootstrapping development and philosophical discussions took place, one of the posters “xc” brought up the concept they referred to as ‘Mises regression theorem’ in a thread they entitled Bitcoin does NOT violate Mises' Regression Theorem. 
+Early in Bitcoin’s history, on the forum where the early bootstrapping development and philosophical discussions took place, one of the posters “xc” brought up the concept they referred to as ‘Mises regression theorem’ in [a thread they entitled Bitcoin does NOT violate Mises' Regression Theorem](https://bitcointalk.org/index.php?topic=583.msg11405#msg11405). 
 
 “xc” put made the claim: 
 
