@@ -256,11 +256,12 @@ Going back to our encapsulation of Mises regression theorem we want to observe t
 
 Laszlo’s famous transaction wasn’t the first Bitcoin transaction in exchange for something of value and it's not for us to reason that this was the moment it became a money (there is no doubt this wouldn’t be perfectly palatable for the general audience, the Mises Institute, nor Mises) but it's hard to agree with the idea that Laslzo, if he didn’t have the exchange value of Bitcoin in this scenario, wasn’t in a position to estimate the value of his money.  He certainly posted the range of his own estimate in a time when there was no real established price for bitcoin.
 
-How does the general reader feel about the implied assertion by Mises that Laslo wasn’t able to estimate the value of his Bitcoin without a previous valuation for it?  
 
-Furthermore can the general reader be convinced it's otherwise a game of semantics to suggest that when Laszlo paid for his pizzas he wasn’t using bitcoin as a money?
+How does the general reader feel about the implied assertion by Mises that Laslo wasn’t able to estimate the value of his Bitcoin without a previous valuation for it?  How does that resolve with Mises stating:
 
 > …it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use. 
+
+Furthermore can the general reader be convinced it's otherwise a game of semantics to suggest that when Laszlo paid for his pizzas he wasn’t using bitcoin as a money?
 
 There are many explanations and contentions that the Misesean might reach for but for the general readers sake and for brevity in regard to the dual nature of this essay we shall compress them later into their own section. 
 
