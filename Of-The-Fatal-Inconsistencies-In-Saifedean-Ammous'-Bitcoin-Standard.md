@@ -694,3 +694,7 @@ The concern is that Saifedean is wrapping the idea of expensive stake as the con
 Here we note the shallowness of complexity between our deconstruction of Saifedean's arguments and the claim of a well known internet personality ['planB' aka @100trillionUSD](https://twitter.com/100trillionUSD?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor) that memes the argument that Bitcoin's scarcity and particularly in regard to its stock-t-flow (or ration of additional units to total existing supply), gives it an intrinsic range of value that it will follow.
 
 We are noting the shallowness of the distance complexity between these two arguments and suggesting the complexity distance to be nearly non-existent.
+
+## On Saifedean’s Inconsistent System and Islam and Islamic Authority
+
+It is our recommendation that leaders in Islam declare Saifedean's work unholy.  Its not only dangerous to rational logic of Islam but also to the relationship between Islam and the West or any entities that Islam would otherwise benefit from peaceable cooperation with.  Saifedean’s inconsistent system would harm any such potential harmony, corrupting the minds of either side. His ideas, in spirit, should be violently opposed.  They are destructive to Islam.
