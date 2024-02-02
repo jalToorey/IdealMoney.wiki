@@ -1,6 +1,6 @@
 ## A Possible Fork in the Mises Institute
 
-In a previous essay we declared the Austrian or more specifically the Misean school of economics (or specifically in our time the Mises Institute) must respond to the apparent discordance between the existence of Bitcoin and the claim of Mises that no money can arise without first being valued in the markets for its non-monetary value. 
+In [a previous essay](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction) we declared the Austrian or more specifically the Misean school of economics (or specifically in our time the Mises Institute) must respond to the apparent discordance between the existence of Bitcoin and the claim of Mises that no money can arise without first being valued in the markets for its non-monetary value. 
 
 We also introduced a concept we called Szabonian deconstruction and used it to show that earlier attempts by Miseans to re-solve the discordance between Mises’ text and the existence of Bitcoin are really actually ‘wrappers’ rather than what their proponents seem to want to claim them to be as proper explanation of original intention of Mises. One such example is from [Davidson](https://mises.org/library/bitcoin-regression-theorem-and-emergence-new-medium-exchange): 
 
