@@ -116,7 +116,7 @@ In his book Saifedean invokes a historic example:
 
 >The Yap Island chiefs who refused O'Keefe's cheap Rai stones understood what most modern economists fail to grasp: a money that is easy to produce is no money at all, and easy money does not make a society richer; on the contrary, it makes it poorer by placing all its hard-earned wealth for sale in exchange for something easy to produce.
 
-Consider this anthropologist [Jo Walton’s abstract and complaint from this essay entitled, “Bitcoin and stone money: Anglophone use of Yapese economic cultures, 1910-2020”](http://financeandsociety.ed.ac.uk/ojs-images/financeandsociety/FS_Walton_EarlyView.pdf):
+Consider this anthropologist Jo Walton’s abstract and complaint from this essay entitled, [“Bitcoin and stone money: Anglophone use of Yapese economic cultures, 1910-2020”](http://financeandsociety.ed.ac.uk/ojs-images/financeandsociety/FS_Walton_EarlyView.pdf):
 
 >Recently parallels have been drawn between Bitcoin and Yapese stone money. This article focuses on Fitzpatrick and McKeon’s (2019) exploration of similarities and differences. The analogy between Bitcoin and Yapese stone money is based on proposed commonalities that are inaccurate, ill-defined, and/or trivial. However, this does not signal a need to refine the comparison, but rather a need to reconsider the rationale for attempting it in the first place. Recent attempts to redefine Yapese stone money using terminology from the field of cryptocurrency reproduces a longer textual history in which writers from the Global North have misrepresented Yap for pedagogic or polemic convenience. Examples include works by William Furness III, John Maynard Keynes, Milton Friedman, and influential macroeconomics textbooks, such as N. Gregory Mankiw’s Macroeconomics. This history features frequent colonialist tropes of Yap as well as the erasure of histories of colonial violence and power. More caution should be exercised in the study and pedagogic use of Yapese economic cultures, and greater effort should be made to center Yapese voices, acknowledge colonial contexts, and reflect positionality and uncertainty.
 
@@ -127,6 +127,9 @@ Walton means to deconstruct:
 We assert that Waltons would agree that their deconstruction shows that Saifedean’s argument isn’t in accord with anthropology.  Not only is his argument not supported by the economic school of thought he cites, because it functions on the axiom that his type of argument is not validly supported in their line of reasoning, and furthermore that the wrapper he puts on his historical observations make them invalid from an anthropological standpoint.
 
 The careful and clever reader, especially of the Misean kind, would notice here we have effectively provide an example that would be satisfactory to Mises as to WHY one cannot support praxeological based arguments with empirical observations, and bonus points for understanding that (by the system of praxeology’s own rules) it doesn't matter if the anthropologist arguments are valid or not.
+
+Note Saifedean's citation for the Rai Stones example:
+> 1The story of O’Keefe inspired the writing of a novel named His Majesty O’Keefe by Laurence Klingman and Gerald Green in 1952, which was made into a Hollywood blockbuster by the same name starring Burt Lancaster in 1954.
 
 ## Possible Saifedeanian Constructions to Save Face
 
@@ -168,7 +171,7 @@ Does Saifedean dare say ‘Sure these aren’t supporting points to my argument,
 
 After wasting so much time expounding on the supporting historical evidence to his argument we feel one could just listen carefully and a bit longer to hear him add, ‘Besides after all, in fact, they do lend support anyways.’. 
 
-Saifeadean leaves the Mises system behind.
+Saifedean leaves the Mises system behind.
 
 ## On the Saifdeanian Construct of the Nature and Causes of the Wealth of Nations
 
@@ -221,7 +224,7 @@ Such a circumstance seems easy to relate metaphorically to historical times wher
 
 ## On Correlation Versus Causation of Good or Bad Money Standards and Times of War Versus Economic Prosperity
 
-Saifeadian continues to compare the history of the economic circumstances of the world with the money standard of the time:
+Saifedean continues to compare the history of the economic circumstances of the world with the money standard of the time:
 
 > With the majority of the world on one sound monetary unit, there was never a period that witnessed as much capital accumulation, global trade, restraint on government, and transformation of living standards worldwide. Not only were the economies of the west far freer back then, the societies themselves were far freer.
 
@@ -297,7 +300,7 @@ Because Keynesian economics is the school of thought that argues for the use and
 
 If Keynesianism was held or observed as a natural ‘truth’ the Saifedeanian system would be inconsistent like we suggested it could be before-noting a decline in a civilization's money standard might only be a measure of the civilization's decline not the cause of it.
 
-Keynes' proposal for the new economy being decided at Bretton Woods was effectively [the bancor, a global supranational currency unit scarcely supplied by a cooperative body of nations](https://en.wikipedia.org/wiki/Bancor):
+Keynes' proposal for the new economy being decided at Bretton Woods was effectively [the bancor](https://en.wikipedia.org/wiki/Bancor), a global supranational currency unit scarcely supplied by a cooperative body of nations:
 
 > The bancor was a supranational currency that John Maynard Keynes and E. F. Schumacher[1] conceptualised in the years 1940–1942 and which the United Kingdom proposed to introduce after World War II. The name was inspired by the French banque or ('bank gold').[2] This newly created supranational currency would then be used in international trade as a unit of account within a multilateral clearing system—the International Clearing Union—which would also need to be founded.
 
@@ -646,7 +649,7 @@ Szabo notes the weaknesses Bitcoin has that Saifedean means to deny:
 
 ## On Saifedeanian Consistency and Peripheral Bitcoin Networks
 
-Remember that in Saifeadean’s system:
+Remember that in Saifedean’s system:
 
 >A theoretically ideal money would be one whose supply is fixed, meaning nobody could produce more of it.
 
@@ -664,7 +667,7 @@ As silly as the actions are, we think it might be worthwhile to study the decons
 
 ## Saifedean And the Criminalization of Keynes
 
-Now that we understand how to deconstruct Saifedean’s system consider the following excerpt from a youtube talk he gives:
+Now that we understand how to deconstruct Saifedean’s system consider the following excerpt from [a youtube talk](https://www.youtube.com/watch?v=Y7r8u02MhGQ) he gives:
 
 > I think if you're familiar with um academic economics and I say this this often essentially what goes on at universities and most economics think tanks is just excuses for money printing it's just here's a bunch of money and come up with more stupid Keyes and ideas for why we need to print more money and of course a lot of people benefit from all of that money Printing and it costs peanuts to get a university professor at some whore house like Harvard or Yale or Princeton to come up with excuses for why yeah we need to print a bunch of money in order to make things better whatever it is and it's the same thing with all of this geopolitics all these think tanks all this foreign policy people think there's actual scholarship there people think those people are anything respectable in fact they're just prostitutes there is no Rhyme or Reason behind any of this garbage that is manufactured as intellectual ideas you know all of these people that you mentioned all of these think tanks I mean there is no logic behind any of it there's no there's nothing that is intellectually defensible it is all built it's a giant edifice that's built on Keynesian bullshit idea that the more we spend the better off we are the more we spend on weapons the better off we are and if we spend money on Wars then it's not a bad thing because yeah sure you know a lot of innocent people are going to die but that's just what happens when you're the strongest country in the world don't you want to be the strongest country in the world if we don't do it others will do it to us and so therefore we need to keep printing money and we need to keep killing people we need to keep doing this and of course as you said it's chump change for the in military-industrial complex but it is enormous amounts of money for the war of ideas it's very easy you know with with with Boeing and Ron and locked Martin's chump change you can shape all of the discourse in all of America's whouse universities all of America's whore house think tanks all of America's whore house media it's very easy journalists are very cheap kinds of prostitutes as are University professors as are all of these despicable pieces of shit in all of these think tanks that are coming up with all of these excuses for why we need to go and kill all of these foreigners none of that makes any sense and there's absolutely no logic to it and it's all in my opinion I keep coming back to this it all rests on Keynesian foundations it all rests on the idea that printing money is Costless and Military spend is good this is the military keynesianism is really a very very yeah it's a very dangerous idea and it is something that is taught at universities and it is absolutely criminal
 
