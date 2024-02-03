@@ -58,4 +58,4 @@ Although it's not necessary for us, we feel it might be interesting for Miseans 
 
 ## On The Wrapping of Voskuil of a Deconstruction of Mises
 
-Our argument doesn't rely on whether or not Mises explained how non-valued commodities first get their value.  We feel it was probably the purpose of explaining human action, nevertheless, we now defer to archaeology and anthropology.
+Our argument doesn't rely on whether or not Mises explained how non-valued commodities first get their value.  We feel it was probably the purpose of explaining human action, nevertheless, we now defer any further explanation of the orgin of money to archaeology and anthropology.
