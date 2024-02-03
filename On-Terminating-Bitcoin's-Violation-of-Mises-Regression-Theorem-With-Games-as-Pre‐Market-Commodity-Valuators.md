@@ -34,7 +34,7 @@ We leave it  to the Miseans to defend whether or not the Austrian school explain
 
 Here we are thinking about Satoshi Nakamoto’s reply to the question of whether or not Bitcoin violates Mises regression Theorem:
 
-Maybe it could get an initial value circularly as you've suggested, by people foreseeing its potential usefulness for exchange.  (I would definitely want some)  Maybe collectors, any random reason could spark it.
+> Maybe it could get an initial value circularly as you've suggested, by people foreseeing its potential usefulness for exchange.  (I would definitely want some)  Maybe collectors, any random reason could spark it.
 
 From our view it seems possible and likely that pre-market commodities were ordered not by the saleability but by their game-worthy ness.  
 
