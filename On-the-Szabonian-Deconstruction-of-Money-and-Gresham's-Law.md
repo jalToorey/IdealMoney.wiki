@@ -1,4 +1,4 @@
-On the Re-Solution of a Xeno Paradox of Money
+## On the Re-Solution of a Zeno Paradox of Money
 
 The possibility that money arose from something intra-kin still needs further deconstruction of our understanding of the word money in the context we might mean to use it. It’s quite obvious there is complexity distance between the concept of money today and of any time when money could have somehow have said to have originated. 
 
