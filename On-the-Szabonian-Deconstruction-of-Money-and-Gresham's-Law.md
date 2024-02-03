@@ -6,8 +6,7 @@ There is money now however, this is undoubtable, and there must have been a time
 
 But to the civilized human today that explanation breeds calculus considerations that we attribute Newton to memeing into our common frameworks.  It begs the question of how money originated in the time that it did and in the way that it did.  
 
-Rather than, to give an extreme counter example, asking what market, in what city, and what civilization, and what day was money created would be to obviously frame money as something it is not (and then look for an origin for it that couldn’t possibly be found.). 
-
+Rather than, to give an extreme counter example, asking what market, in what city, and what civilization, and what day was money created, as this would be to obviously frame money as something it is not (and then look for an origin for it that couldn’t possibly be found.). 
 
 ## Games as Pre-Market Money Valuators
 
@@ -15,13 +14,15 @@ We have some ideas about games and their evolution as proto-markets.
 
 ##  On The Wrapping and Deconstruction of Money
 
-Over the history philosophers on the concept of money have wrapped it with there understand of if:
+Over the history philosophers on the concept of money have wrapped it with their understanding of it:
 
 > historyOfPhilosopher{money}
 
 We want to explore the concept of what money is by considering what it wraps:
 
 > money{?}
+
+The above represents, the orgins of money but with more carefule consideration than looking for empirical based confirmations of a pre-defined framwork for it. 
 
 Here we can see that different philosophers may have used the term money to wrap different concepts.   It is the ‘Szabonian’ part of our deconstruction that points to the ‘useful’ framework for it.  We aren’t at this time showing how we decided the useful framework. As a computational shortcut we simply present it.
 
