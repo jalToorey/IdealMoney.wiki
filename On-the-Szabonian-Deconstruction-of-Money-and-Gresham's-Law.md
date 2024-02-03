@@ -172,3 +172,4 @@ Machaivellian thinking thus includes a type of thinking which considers strategy
 
 At the same time as deconstructing the wrapper of ‘badness’ that authority has historically beset on machiavellian type thinking and discourse we want to alleviate taboos and basterdization of discourse on the nature and future Bitcoin in relation to the existing global economy from the same type of stigma. Specifically, we want to inquire into the idea of using Bitcoin as a global capacitor while existing major legacy currencies are then and thus free to float against it in moral harmony.
 
+This is, for example, religious taboo to the Saifdeanian system, the Bitcoin Maximalist, the Austrian School in general, etc.
