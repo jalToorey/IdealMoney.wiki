@@ -55,3 +55,7 @@ It wouldn’t be hard to argue games are fundamental to our social evolution. Ou
 ## On Games as a Pre-Money Non-Monetary Usefulness For Bitcoin
 
 Although it's not necessary for us, we feel it might be interesting for Miseans to revisit the history of Bitcoin and games it facilitated and with respect to similar observations of money of the past (ie Satoshi Dice).
+
+## On The Wrapping of Voskuil of a Deconstruction of Mises
+
+Our argument doesn't rely on whether or not Mises explained how non-valued commodities first get their value.  We feel it was probably the purpose of explaining human action, nevertheless, we now defer to archaeology and anthropology.
