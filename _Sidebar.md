@@ -17,11 +17,11 @@
 * [The Nashian Orientation of Bitcoin: A Theory of Bitcoin and Money](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
 * [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
 ## Ideal Poker
-[Ideal Poker](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Poker)
+* [Ideal Poker](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Poker)
 ## Bip
-[A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
+* [A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
 ## Nashian Orientation vs. Drivechains
-[The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
+* [The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
 ## Other
 * [Bitcoin Most Certainly Violates Mises Regression Theorem and This Fact Compels Clarification or Re‐Solution from the Mises Institute; And An Introduction to Szabonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction)
 * [Of The Fatal Inconsistencies In Saifedean Ammous' Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)
