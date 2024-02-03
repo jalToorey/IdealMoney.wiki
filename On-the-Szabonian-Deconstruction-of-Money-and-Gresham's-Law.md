@@ -1,6 +1,8 @@
+On the Re-Solution of a Xeno Paradox of Money
+
 The possibility that money arose from something intra-kin still needs further deconstruction of our understanding of the word money in the context we might mean to use it. It’s quite obvious there is complexity distance between the concept of money today and of any time when money could have somehow have said to have originated. 
 
-There is money now however, this is undoubtable, there must have been a time we feel in which there was no money.  Recurse these down, and therefore there must have been a time in history when money originated. 
+There is money now however, this is undoubtable, and there must have been a time we feel in which there was no money.  Recurse these down, and therefore there must have been a time in history when money originated. 
 
 But to the civilized human today that explanation breeds calculus considerations that we attribute Newton to memeing into our common frameworks.  It begs the question of how money originated in the time that it did and in the way that it did.  
 
