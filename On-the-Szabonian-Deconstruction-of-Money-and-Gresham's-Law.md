@@ -12,7 +12,7 @@ Rather than, to give an extreme counter example, asking what market, in what cit
 
 We have some ideas about games and their evolution as proto-markets. 
 
-##  On The Wrapping and Deconstruction of Money
+## On The Wrapping and Deconstruction of Money
 
 Over the history philosophers on the concept of money have wrapped it with their understanding of it:
 
@@ -22,19 +22,19 @@ We want to explore the concept of what money is by considering what it wraps:
 
 > money{?}
 
-The above represents, the orgins of money but with more carefule consideration than looking for empirical based confirmations of a pre-defined framwork for it. 
+The above represents the origins of money but with more careful consideration than looking for empirical based confirmations of a predefined framework for it. 
 
 Here we can see that different philosophers may have used the term money to wrap different concepts.   It is the ‘Szabonian’ part of our deconstruction that points to the ‘useful’ framework for it.  We aren’t at this time showing how we decided the useful framework. As a computational shortcut we simply present it.
 
-##  On Culturally Significant Otherwise Seemingly Valueles Objects
+## On Culturally Significant But Otherwise Seemingly Valueless Objects
 
-Anthropologist Jo Walton’s advises on the problematic habit of analogizing historically anthropological NARRATIVES with guesses on the origin of money (ie by Saifedean Ammous):
+[Anthropologist Jo Walton’s advises](http://financeandsociety.ed.ac.uk/ojs-images/financeandsociety/FS_Walton_EarlyView.pdf) on the problematic habit of analogizing historical anthropological NARRATIVES with guesses on the origin of money (ie by Saifedean Ammous):
 
 >Although the analogy is intriguing, it nonetheless depends on opportunistic misrepresentations of Yapese economic cultures. None of the analogy’s major specific points holds up to scrutiny. Each is either ill-defined, unconvincing, and/or trivial. This leads me to urge greater caution in the study and pedagogic use of Yapese economic cultures. Until the pattern of opportunistic conjecture about stone money is much more widely recognized and redressed, I suggest, efforts at linking blockchain and stone money are likely to merely perpetuate it. Rather than attempting to rehabilitate such analogies, it would be better for the time being to avoid them altogether.
 
-Here we want to consider the ‘thing that money wraps’ and to us we consider the concept of installing cultural value into objects-cultural wrapping.
+Here we want to consider the ‘thing that money wraps’ the concept of instiling cultural value into objects-ie cultural wrapping.
 
-We arne’t meaning to introduce a complex term, not really a construction of anthropology, but rather offer this consideration as a deconstruction of money ie an answer to what money wraps.
+We don’t mean to introduce a complex term, not really a construction of anthropology, but rather offer this consideration as a deconstruction of money ie an answer to what money wraps.
 
 That is to say we mean to take Walton’s advice, and not frame or inquiry to help us prove a present day analogue of money.  If we think of a more general concept of how interesting it is that cultures put value into things that sometimes don’t even seem to otherwise have value to humans, but without restricting the inquiry to things we need that prove our monetary theorems, The suggestion here is that if we look back in time with a framework concordant to Walton’s field.  This reduces the complexity distance, a Szabonian quality of the framing.
 
