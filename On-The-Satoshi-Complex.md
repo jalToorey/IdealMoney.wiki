@@ -1,0 +1,1 @@
+Because of the nature of bitcoin, and not just because 'governments are evil' and Satoshi must hide from them (such is a libertarian view that this works doesn't speak to or from)
