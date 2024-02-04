@@ -52,10 +52,14 @@ It extends Szabo slightly to suggest that proto-money could quite easily have co
 
 It wouldn’t be hard to argue games are fundamental to our social evolution. Our early work [‘theWealthofChips’](https://thewealthofchips.wordpress.com/) is a superficial dive into the subject.  Nonetheless, it’s not for this essay to show but rather to give as a praxeological explanation as to how objects with no subjective value might become ordered by value (but far more than just by an individual's acute and present moment preferences) before they are brought to a market.
 
+## On the Archeological Test of our Theory
+
+The suggestion in times when something like shells arose to be a money they weren't necessarily ordered by scarcity (which is somewhat an absurdity) but chosen by game rules and customs not explainable by scarcity properties or other monetary properties.
+
 ## On Games as a Pre-Money Non-Monetary Usefulness For Bitcoin
 
 Although it's not necessary for us, we feel it might be interesting for Miseans to revisit the history of Bitcoin and games it facilitated and with respect to similar observations of money of the past (ie Satoshi Dice).
 
 ## On The Wrapping of Voskuil of a Deconstruction of Mises
 
-Our argument doesn't rely on whether or not Mises explained how non-valued commodities first get their value.  We feel it was probably the purpose of explaining human action, nevertheless, we now defer any further explanation of the orgin of money to archaeology and anthropology.
+Our argument doesn't rely on whether or not Mises explained how non-valued commodities first get their value.  We feel it was probably the purpose of explaining human action, nevertheless, we now defer any further explanation of the origin of money to archaeology and anthropology.
