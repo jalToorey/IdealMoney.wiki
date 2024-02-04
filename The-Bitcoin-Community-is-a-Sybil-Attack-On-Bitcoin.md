@@ -13,13 +13,13 @@ Satoshi is said to have defended Bitcoin computationally from sybil attack by cr
 
 While the internet creates incredible usefulness by transforming many objects into useful digital renditions (such as mail that can be sent instantly) it also allows for a near costless creation of identities.  Hashcash turns the cost of verifying these identities into a cost of creation charged to the creator.
 
-However socially, online at least, the landscape is such that protecting against sybil attack is nearly impossible especially since the attacker's personalities, if undiscovered, at the very least appear to act as one army.  The unsuspected general public isn’t even induced to coalesce even if they could.
+However socially, online at least, the landscape is such that protecting against sybil attack is nearly impossible especially since the attacker's personalities, if undiscovered, at the very least appear to act as one army-the unsuspecting general public isn’t even induced to coalesce even if they could.
 
-Satoshi’s only real game theoretical defense to this possibly could be to create Bitcoin in its best form and make it as unchangeable as possible.
+Satoshi’s only real game theoretical defense to this possibly could be to create Bitcoin in its best form he could conceive and make it as unchangeable as possible.
 
 ## On The Game Theoretical Solution of Using Evolvability to Solve the Problem of Social Sybil Attack
 
-We argue that only a sybil attacker would argue that Satoshi didn’t intend Bitcoin to be secure against a social sybil attack. And the technical details of Bitcoin can’t and don’t protect it from such an attack vector. We argue it must be that if Bitcoin was to be secure in this way it must be secure from being evolved. 
+We argue that only a sybil attacker would argue that Satoshi didn’t intend Bitcoin to be secure against a social sybil attack. And the technical details of Bitcoin can’t and don’t protect it from such an attack vector. We argue it must be that if Bitcoin was to be secure it must be secured from being evolved. 
 
 We argue [Satoshi understood this](https://satoshi.nakamotoinstitute.org/posts/bitcointalk/126/#selection-33.0-33.229):
 
