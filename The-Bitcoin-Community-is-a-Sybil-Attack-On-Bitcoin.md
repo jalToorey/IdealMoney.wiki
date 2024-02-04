@@ -4,14 +4,14 @@ Consider the concept of a [sybil attack](https://en.wikipedia.org/wiki/Sybil_att
 
 > A Sybil attack is a type of attack on a computer [network service](https://en.wikipedia.org/wiki/Network_service) in which an attacker subverts the service's reputation system by creating a large number of [pseudonymous](https://en.wikipedia.org/wiki/Pseudonymity) identities and uses them to gain a disproportionately large influence. It is named after the subject of the book [Sybil](https://en.wikipedia.org/wiki/Sybil_(Schreiber_book)), a case study of a woman diagnosed with [dissociative identity disorder](https://en.wikipedia.org/wiki/Dissociative_identity_disorder).[[1]](https://en.wikipedia.org/wiki/Sybil_attack#cite_note-1) 
 
-Satoshi is said to have defended Bitcoin computationally from sybil attack by created a 1 vote 1 cpu system wrapping a concept called [Hash Cash by Adam Back](https://en.wikipedia.org/wiki/Hashcash#:~:text=Hashcash%20is%20a%20proof%2Dof,denial%2Dof%2Dservice%20attacks.):
+Satoshi is said to have defended Bitcoin computationally from sybil attack by creating a 1 vote 1 CPU system wrapping a concept called [Hash Cash by Adam Back](https://en.wikipedia.org/wiki/Hashcash#:~:text=Hashcash%20is%20a%20proof%2Dof,denial%2Dof%2Dservice%20attacks.):
 
 > Hashcash is a proof-of-work system used to limit email spam and denial-of-service attacks. Hashcash was proposed in 1997 by Adam Back[1] and described more formally in Back's 2002 paper "Hashcash - A Denial of Service Counter-Measure"
 
 
 ## On Bitcoin’s Defense Versus a Socially Lead Sybil Attack
 
-While the internet creates incredible usefulness by transforming many objects into useful digital renditions (such as mail that can be sent instantly) it also allows for a near costless creation of identities.  Hashcash turns the cost of creating these identities onto the onus of the creator.
+While the internet creates incredible usefulness by transforming many objects into useful digital renditions (such as mail that can be sent instantly) it also allows for a near costless creation of identities.  Hashcash turns the cost of verifying these identities into a cost of creation now paid by the creator.
 
 However socially, online at least, the landscape is such that protecting against sybil attack is nearly impossible especially since the attackers personalities, if undiscovered, at the very least appear to act as one army.  The unsuspected general public isn’t even induced to coalesce even if they could.
 
