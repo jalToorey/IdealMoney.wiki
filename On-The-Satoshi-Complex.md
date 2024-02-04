@@ -18,7 +18,7 @@ Paradoxically, Bitcoin couldn't exist if it was designed with vision and foresig
 
 ## On John Nash’s Quest for Ideal Money
 
-It is the curious nature of John Nash’s works Ideal Money that we want to point out has a complexity distance from Nick Szabo and from Satoshi of zero.  We extend Nash’s work to show the value of Bitcoin as a global money standard and savings device that all existing major currencies can, should, and will peg their value to.
+It is the curious nature of John Nash’s works Ideal Money that we want to point out has a complexity distance from Nick Szabo and from Satoshi of near zero.  We extend Nash’s work to show the value of Bitcoin as a global money standard and savings device that all existing major currencies can, should, and will peg their value to.
 
 Nash wasn’t at all looking to describe what kind of design an ideal money would have but instead he described a setup concordant with the  existing major global currencies adopting bitcoin as a capacitor or gold like standard.
 
