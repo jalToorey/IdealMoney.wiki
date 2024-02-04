@@ -34,39 +34,53 @@ Here we can see that different philosophers may have used the term money to wrap
 
 Here we want to consider the ‘thing that money wraps’ the concept of instiling cultural value into objects-ie cultural wrapping.
 
-We don’t mean to introduce a complex term, not really a construction of anthropology, but rather offer this consideration as a deconstruction of money ie an answer to what money wraps.
+We don’t mean to introduce a complex term.  This is not meant to be a construction of anthropology, but rather we offer this consideration as a deconstruction of money ie an answer to what money wraps.
 
-That is to say we mean to take Walton’s advice, and not frame or inquiry to help us prove a present day analogue of money.  If we think of a more general concept of how interesting it is that cultures put value into things that sometimes don’t even seem to otherwise have value to humans, but without restricting the inquiry to things we need that prove our monetary theorems, The suggestion here is that if we look back in time with a framework concordant to Walton’s field.  This reduces the complexity distance, a Szabonian quality of the framing.
+That is to say we mean to take Walton’s advice, and not frame our inquiry with the bias of trying to prove a present day analogue of money. 
+
+Rather, if we think of a more general concept of how interesting it is that cultures put value into things that sometimes don’t even seem to otherwise have value to humans, but without restricting the inquiry to things we need that prove our monetary theorems, the suggestion here is that we look with a framework concordant to Walton’s field.  
+
+This reduces the complexity distance, near to zero, a Szabonian quality of the framing.
 
 ## On Culturally Significant Otherwise Seemingly Valueles Objects As Capacitors
 
-To reduce the complexity with other fields such as our representation of electricity we find it probably useful to consider objects that gain the strange endowment of cultural based value as capacitors.
+To reduce the complexity distance with other fields such as our representation of electricity we find it probably useful to consider objects that gain the strange endowment of cultural based value-as capacitors:
 
-Then it's suggested that our inability to inquire into the history of money, as a wrapped capacitor, would preclude us from understanding the nature of it and the origins of it (for a better understanding of this we suggest a thorough read of Nick Szabo’s entire works and especially Shelling Out, probably take some time to philosophize, and then come back to Shelling Out etc.
+> capacitors{storesOfValue}
 
-## On Institutions as the Evolutionary Result of the Customs of Games
+Then it's suggested that our inability to inquire into the history of money, as a wrapped capacitor, would preclude us from understanding the nature of it and the origins of it (for a better understanding of this we suggest a thorough read of [Nick Szabo’s entire works](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/index.html) and especially [Shelling Out: The Origins of Money](https://nakamotoinstitute.org/shelling-out/), probably take some time to philosophize about the related subjects, and then go back to Shelling Out etc.
 
-Our framework considers institutions as wrappers of markets which are wrappers of games. This is not an anthropological claim but a suggestion of how these things might be best represented as we explore their nature and origins. 
+## On Institutions as the Evolutionary Result of the Customs of Created From the Evolution of Games
 
-And to the contrary of making an astrological based claim that might be exhaustively invalid to the anthropologist we feel our view will be welcomed and received as refreshing (SZABONIAN deconstruction).
+Our framework considers institutions as wrappers of markets which are wrappers of games:
 
-## On Wrapper Capacitors As a Form of Early Money
+> institutions{markets{proto-markets{games}}}
 
-If it can somehow be agree from an anthropological stance that it does make sense that we wrap objects with cultural significance and that gives them value in an economically meaningful sense (hardly needs to be defined) we can consider if money might have arisen by wrapping capacitors of this value. 
+ This is not an anthropological claim but a suggestion of how these things might be best represented as we explore their nature and origins. 
 
-From a metaphorical standpoint, to explain what ‘wrapping’ means in this context, we can thing of storage silos full of rice, in a society with no money, and no markets. 
+To the contrary of making an anthropological based claim that might be exhaustively invalid to the anthropologist we feel our view will be welcomed and received as refreshing (SZABONIAN deconstruction ie because its useful).
 
-With money and markets solved, the problems of economics are already well fleshed out.  That humans create stockpiles of whatever they used to survive on a cooperative level is fully founded.  The issue is why and how money arose, and also and when and how markets arose, and what relationship two have in their respective inquiries.  
+## On Wrapping Capacitors As a Form of Early Money
+
+If it can somehow be agreed from an anthropological stance that it does make sense that we wrap objects with cultural significance and that gives them value in an economically meaningful sense (economically meaningful sense  hardly needs to be defined here) we can consider if money might have arisen by wrapping capacitors of this type of value. 
+
+From a metaphorical standpoint, to explain what ‘wrapping’ means in this context, we can think of storage silos full of rice, in a society with no money, and no markets. 
+
+With money and markets existing, the problems of economics are already well fleshed out.  That humans create stockpiles of whatever they used to survive on a cooperative level is fully founded.  The issue is why and how money arose, and also when and how markets arose, and what relationship each of the two have in their respective inquiries.  
 
 Metaphorically at least, to birth money by wrapping a silo of grain, is to create a credit system using numbers based on the rice stored. 
 
-With our wrapping framework, the arguments and complaints of the anthropologist aren’t that this is an incorrect wrapping, but rather about the complexity distance.
+With our wrapping framework, the arguments and complaints of the anthropologist aren’t that this is an incorrect wrapping, but rather about the complexity distance (when and how it happened etc.).
 
-“Sure your order is correct but you have compressed the truth down in a way that renders the complexity distance immeasurable”.  They would complain.  
+“Sure your order is correct but you have compressed the truth down in a way that renders the complexity distance immeasurable”.  They would complain if they used our framework and lexicon.  
 
-## Transformers as Wrappres of Themselves
+## Transformers as Wrappers of Themselves
 
-In electrical theory there are transformers that used to step up and step down voltage.  Transformers are often themselves made up of multiple transformers.  We consider that one of the concepts humans have been reaching to explain is the concept of wrapping money in order to evolve it to serve a new order or new evolution of civilization as money:
+In electrical theory there are transformers that used to step up and step down voltage.  Transformers are often themselves made up of multiples of transformers:
+
+transformer{transfomer}
+
+We consider that one of the concepts humans have been reaching to explain is the concept of wrapping money in order to evolve it to serve a new order or new evolution of civilization as money:
 
 > money{money}
 
@@ -74,13 +88,13 @@ Then in our syntax we show a special property of the useful concept of money.
 
 ## On the Regression of the Theorem of Money as a Wrapper of Money
 
-If we were to inquire into the history of money but ‘unwrapping’: 
+However, if we were to inquire into the history of money by ‘unwrapping’ the following: 
 
 > money{money}
 
-We might be fooled into instantly thinking it infinitely regresses but of course through our understanding of the (Szabonian construction) of wrapping money to evolve money we are simply stating that there is a complete loss of continuity of information in this regard. 
+We might be fooled into instantly thinking it infinitely regresses but of course through our understanding of the Szabonian construction of 'wrapping money to evolve money' we are simply stating that there is a complete loss of continuity of information in this regard. 
 
-Once money evolves to wrap itself, you can’t necessarily deconstruct it using logic to its capacitant origin. 
+Once money evolves to wrap itself, you can’t necessarily deconstruct the  (capacitant) origin of it. 
 
 In this sense the value in the money is inducted.
 
@@ -90,7 +104,7 @@ This gives us a better framework for both anthropological inquiries and economic
 
 And this concept can be extended to money as well.  That one culture’s money could extend or wrap another's capacitor or their money.  Or perhaps find capacitance by wrapping other culture’s money etc. 
 
-Here the anthropologist's complaint would not doubt be the truth is more complex, we mean to offer this framework and lexicon as having low distance complexity with economics and other fields. 
+Here the anthropologist's complaint would no doubt be the truth is more complex, we simply mean to offer this framework and lexicon as having low distance complexity with economics and other fields. 
 
 ## On the Wrapping of Gresham’s Law and the Szabonian Deconstruction of It
 
@@ -100,38 +114,38 @@ Consider [Gresham’s Law](https://en.wikipedia.org/wiki/Gresham's_law) as a wra
 
 > The law was named in 1857 by economist Henry Dunning Macleod after Sir Thomas Gresham (1519–1579), an English financier during the Tudor dynasty.[3] Gresham had urged Queen Elizabeth to restore confidence in then-debased English currency. The concept was thoroughly defined in Renaissance Europe by Nicolaus Copernicus and known centuries earlier in classical Antiquity, the Middle East and China.
 
-(from the same wiki page) George Selgin says of Gresham’s Law:
+From the same wiki page George Selgin says of Gresham’s Law:
 
 > As for Gresham himself, he observed "that good and bad coin cannot circulate together" in a letter written to Queen Elizabeth on the occasion of her accession in 1558. The statement was part of Gresham's explanation for the "unexampled state of badness" that England's coinage had been left in following the "Great Debasements" of Henry VIII and [Edward VI](https://en.wikipedia.org/wiki/Edward_VI_of_England), which reduced the metallic value of English silver coins to a small fraction of what it had been at the time of Henry VII. Owing to these debasements, Gresham observed to the Queen, that "all your fine gold was convayed out of this your realm".[[21]](https://en.wikipedia.org/wiki/Gresham's_law#cite_note-eh.net-21)
 But these are wrappers because they are not the letter from Gresham.
 
 ## On Gresham’s Law and Wrapping Money as Capacitance
 
-Imagine a state that needs to release some of its capacitance in order to stave off economic hardship.  In that case the ‘fine gold’ left the realm would simply be an observation of this technology working in great order.  
+We can imagine a state (that wraps a population of citizenry) that needs to release some of its capacitance in order to stave off economic hardship.  In that case that "the ‘fine gold’ left the realm" would simply be an observation of this technology working in great order.  
 
-Then to call one money bad and the other money good would be to wrap them in constructions.  
+Then to call one money bad and the other money good would be to wrap them in a construction.  
 
-Then to extend these constructions, as law, would probably be to extend Szabonian valueless arguments.
+To extend this construction as natural law would probably be to extend Szabonian valueless arguments.
 
-How does the construction meme if its not valuable? 
+But, how does the construction meme if its not valuable? 
 
-Because its useful, for example, for the libertarian that needs devalued money to be bad because the libertarian thinks from the individual framework, and the cooperative devolution is a Hobbiesian deference in times of strife in which a society admit (to Smith’s synopsis of Hobbes (TOMS)):
+Because its useful, for example, for the libertarian that needs devalued money to be bad because the libertarian thinks from the individual framework, and the cooperative devaluation is a Hobbiesian deference in times of strife in which a society admits to Smith’s synopsis of Hobbes (TOMS):
 
 > …that a state of nature is a state of war; and that antecedent to the institution of civil government there could be no safe or peaceable society among men. To preserve society, therefore, according to him, was to support civil government…
 
-And in this instance it is man at war with all aspects of nature, not just himself.  But even with himself the libertarian view can’t ever be popular when one’s city is under besiegement. The libertarian or ‘anti-keynesian’ and other comparable complexity distance shallow frameworks need error handling for the reality of war…then the morality is such that the defender of the non-violent framework is simply a defender of a conquer. 
+And in this instance it is man at war with all aspects of nature, not just himself.  But even with himself the libertarian view can’t ever be popular when one’s city is under besiegement. The libertarian or ‘anti-keynesian’ and other comparable complexity distance shallow frameworks need error handling for the reality of war-since their arguments don't let even moral conquerees to economically defend versus a conqueror with devaluation of their capacitance.
 
-From experience we know that ‘war wouldn’t happen’ is certainly part of the axioms and tenants but it doesn’t salvage inconsistency if we still need to ask how to defend ourselves if not collectively with our savings (and what sane individual would argue against such a thing?).
+From experience we know that ‘war wouldn’t happen if money was good’ is certainly part of the axioms and tenants of such systems but it doesn’t salvage the inconsistency if we still need to ask how to defend ourselves if not collectively with our savings (and what sane individual would argue against such a thing?).
 
-But from these frameworks the wrapping of Gresham’s wrapping of money, that devalued money is intrinsically bad and its counterpart intrinsically good, is a useful (but nefariously misleading )computational shortcut.
+But from these frameworks the wrapping of Gresham’s wrapping of money, that devalued money is intrinsically bad and its counterpart intrinsically good, is a useful (but nefariously misleading and valueless) computational shortcut.
 
 ## A New Framework For Understanding Bitcoin And its Ability to Port Stability to Other Monies
 
-And now it might be surprising to the reader but by deconstructing Gresham’s law and the understanding the nature of the deconstruction of money (that it wraps itself), )we have fleshed out a useful framework to understand how monies of today could warp Bitcoin and induct the usefulness of its capacitance.
+And now it might be surprising to the reader but by deconstructing Gresham’s law and the understanding the nature of the deconstruction of money (that it wraps itself), we have fleshed out a useful framework to understand how monies of today could wrap Bitcoin and induct the usefulness of its capacitance.
 
-Examples of Historical Wrapping of Money in Order to Induct It’s Capacitance
+## Examples of Historical Wrapping of Money in Order to Induct It’s Capacitance
 
-George Selgin gives us an example of this concept which he refers to as the creating of a [‘synthetic’ commodity money](https://www.cato.org/sites/cato.org/files/articles/synthetic-commodity-money.pdf).  Synthetic commodity money, in this case, functions like a commodity money from a praxeological view and effectively ports the storage value of the base money it wraps:
+George Selgin gives us an example of this concept which he refers to as the creating of a [‘synthetic’ commodity money](https://www.cato.org/sites/cato.org/files/articles/synthetic-commodity-money.pdf). Synthetic commodity money, in this case, functions like a commodity money from a praxeological view (praxeological, meaning we can make some logical extrapolations and expect them to be useful) and in this instance effectively ports the storage value of the base money it wraps:
 
 > While no government has ever deliberately established a synthetic commodity money, and though it is not even clear what steps would be required to officially establish such a money — that is, what steps a government might take in order to truly deprive itself of the means for authorizing new forms of money — synthetic commodity money is not just a hypothetical possibility. One recent, unplanned instance of such money was the so-called Iraqi Swiss dinar.
 
@@ -139,15 +153,15 @@ George Selgin gives us an example of this concept which he refers to as the crea
 
 > By 1998 the Saddam-Swiss dinar exchange rate had risen to 100:1, where it hovered for several years before rising to as much as 300:1 in the course of the 2003 invasion. Eventually the Coalition Provisional Authority, in its effort to stabilize Iraq’s official currency, pegged it to the Swiss dinar at a rate of 150:1, while eventually providing for renewed production of official notes using the original Swiss plates, with their denominations modified to correspond to those of the former Saddam dinars. The new dinars were also distinguished from the old (synthetic commodity) Swiss dinars in being printed in a different color (King 2004, pp. 7ff.).
 
-We feel it's an ideological argument not separate from the actual battlefield combat of the conflict as to whether not the Saddam dinars being relieved of their role as a stable base currency is a good or bad thing making it a good or bad money.
+We feel it's an ideological argument not separate from the actual battlefield combat of the conflict as to whether not the Saddam dinars, being relieved of their role as a stable base currency, is a good or bad thing making it a good or bad money.
 
-Nonetheless its numismatically supported view that money from one society or economy can serve as a stable currency for another economy. So that the porting economy can use the capacitance of the stable currency for their savings and be free to use the currency they control as they see fit.
+Nonetheless its therefore a numismatically supported view that money from one society or economy can serve as a stable currency for another economy. So that the porting economy can use the capacitance of the stable currency for their savings and be free to use the currency they control as they see fit.
 
-## On Extending on Gresham's Law as an Attempt to Preserve Consistency of an Inconsistent Argument
+## On Extending Gresham's Law as an Attempt to Preserve Consistency of an Inconsistent Argument
 
-This is a further deconstruction as to what is good or bad money as well as the origin and nature of it.  That we might wrap it differently in response to different economic times would obviously then inspire us from new economic times to look back on it differently.  And furthermore in new economic times we would be, in attempts to preserve our own consistency, if not careful, compelled to wrap the good or badness of money in seemingly useful but actually valueless ways.
+This is a further deconstruction as to what is good or bad money as well as the origin and nature of it.  That we might wrap it differently in response to different economic times would obviously then inspire us from new economic times to look back on it differently (and perhaps negatively on previously useful wrappings etc.).  And furthermore in new economic times we would be, in attempts to preserve our own consistency, if not careful, compelled to wrap the good or badness of money in seemingly useful but actually valueless ways.
 
-## On Extending on Thier's Law As an Attempt to Preserve Consistency of an Inconsistent Argument 
+## On Extending Thier's Law As an Attempt to Preserve Consistency of an Inconsistent Argument 
 
 As a corollary to Gresham’s law , or rather a construction in order to preserve the consistency of it in the face of naturally observed phenomenon Thier’s law was coined (from the same wiki page): 
 
@@ -155,9 +169,9 @@ As a corollary to Gresham’s law , or rather a construction in order to preserv
 
 > Adam Fergusson and Costantino Bresciani-Turroni (in his book Le vicende del marco tedesco, published in 1931) pointed out that, during the great inflation in the Weimar Republic in 1923,[dubious – discuss] as the official money became so worthless that virtually nobody would take it, people simply stopped accepting the currency in exchange for goods. That was particularly serious because farmers began to hoard food. Accordingly, any currency backed by any sort of value became a circulating medium of exchange.[23] In 2009, hyperinflation in Zimbabwe began to show similar characteristics.
 
-Those examples show that in the absence of effective legal tender laws, Gresham's Law works in reverse.
+> Those examples show that in the absence of effective legal tender laws, Gresham's Law works in reverse.
 
-Mundell is credited with the wrapping of the two with a disambiguating extension thus attempting to re-solve the two scenarios with a synthetic construction (again same wiki page as Gresham's Law):
+Mundell is credited with wrapping those two laws with an allegedly disambiguating extension thus attempting to re-solve the two scenarios with a synthetic construction (again same wiki page as Gresham's Law) by adding Gresham's law holds, 'if they exchange for the same price':
 
 > Nobel Prize winner Robert Mundell believes that Gresham's Law could be more accurately rendered, taking care of the reverse, if it were expressed as: "Bad money drives out good if they exchange for the same price."[25]
 
