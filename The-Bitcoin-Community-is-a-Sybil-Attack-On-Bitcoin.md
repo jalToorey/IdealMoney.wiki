@@ -27,7 +27,7 @@ We argue [Satoshi understood this](https://satoshi.nakamotoinstitute.org/posts/b
 
 ## On the Non-Existent Distance Complexity Between Thermodynamically Inconsistent Bitcoin Proposals and Arguments
 
-Bitcoin, like anything, must adhere to the limits of thermodynamics.  The question is where to set the limits.  Nick Szabo believes that where Satoshi set them is the brilliance of the system and the crux of its security and ability to trade computational efficiency for social scalability: 
+Bitcoin, like anything, must adhere to the limits of thermodynamics.  The question is where to set the limits.  In [Money, blockchains, and social scalability](https://unenumerated.blogspot.com/2017/02/money-blockchains-and-social-scalability.html) Nick Szabo argues that where Satoshi set them is the brilliance of the system and the crux of its security and ability to trade computational efficiency for social scalability: 
 
 > The secret to Bitcoin’s success is certainly not its computational efficiency or its scalability in the consumption of resources.  Specialized Bitcoin hardware is designed by highly paid experts to perform only one particular function – to repetitively solve a very specific and intentionally very expensive kind of computational puzzle. That puzzle is called a proof-of-work, because the sole output of the computation is just a proof that the computer did a costly computation. Bitcoin’s puzzle-solving hardware probably consumes in total over 500 megawatts of electricity.  And that is not the only feature of Bitcoin that strikes an engineer or businessman who is focused on minimizing resource costs as highly quixotic. Rather than reduce its protocol messages to be as few as possible, each Bitcoin-running computer sprays the Internet with a redundantly large number of “inventory vector” packets to make very sure that all messages get accurately through to as many other Bitcoin computers as possible.  As a result, the Bitcoin blockchain cannot process as many transactions per second as a traditional payment network such as PayPal or Visa. Bitcoin offends the sensibilities of resource-conscious and performance-measure-maximizing engineers and businessmen alike.
 
@@ -35,7 +35,7 @@ Bitcoin, like anything, must adhere to the limits of thermodynamics.  The questi
 
 We present Szabo’s argument, and allege it to be concordant to ours, that Bitcoin’s great value proposition for the world lies not at all in evolving it to be a money by the definition of the properties of idealness that arguments such as the libertarian, the austrian, the Saifedeanian systems etc. would purport.
 
-Thus we see all attempts to render the thermodynamic setup of Bitcoin’s design as part of a greater sybil attack on its ability to capacitize and secure the wealth of the global economy (thus allowing the major currencies to float under their own respective moral order). And all attempts to render and explain it as money that replaces those currencies as an attempt to break its thermodynamic limitations.
+Thus we see all attempts to render the thermodynamic setup of Bitcoin’s design as part of a greater sybil attack on its ability to capacitize and secure the wealth of the global economy (thus allowing the major currencies to float under their own respective moral and sovereign order). And all attempts to render and explain it as money that replaces those currencies as an attempt to break its thermodynamic limitations.
 
 ## On the Nature of a Social Sybil Attack
 
