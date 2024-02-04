@@ -42,3 +42,11 @@ Thus we see all attempts to render the thermodynamic setup of Bitcoin’s design
 The simple defense to a social sybil attack is to assume that all of the loud meming voices and meming are products of and themselves sybil attacks. Thus all of the main narratives and hero’s are understood to be a part of the attack on Bitcoin’s thermodynamic setup.
 
 Bitcoin isn’t perfect, however, to design it to be a preconceived notion of money, is to not consider its thermodynamics limitations. Thus to pitch it and describe to people as such is also to be equally as careless.
+
+## On Memeing to Meatspace as a Counter to the Problem of Social Sybil Attack
+
+As an analogue to Satosh’s 1 CPU 1 vote solution we should consider ‘usefulness’ in regard to ‘that which memes’ as being that which memes to those in MEATSPACE (ie the real world to real humans).  This addresses the problem of sybil attack which only makes it SEEMS as though an idea is useful. 
+
+Ideas that meme in meatspace are useful even though they don’t appear to be.  Ideas that meme on the internet not are probably not useful but rather are constructed to appear are though they are.
+
+Szabo teaches this, we revist it.
