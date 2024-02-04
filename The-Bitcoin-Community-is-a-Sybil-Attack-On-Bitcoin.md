@@ -11,9 +11,9 @@ Satoshi is said to have defended Bitcoin computationally from sybil attack by cr
 
 ## On Bitcoin’s Defense Versus a Socially Lead Sybil Attack
 
-While the internet creates incredible usefulness by transforming many objects into useful digital renditions (such as mail that can be sent instantly) it also allows for a near costless creation of identities.  Hashcash turns the cost of verifying these identities into a cost of creation now paid by the creator.
+While the internet creates incredible usefulness by transforming many objects into useful digital renditions (such as mail that can be sent instantly) it also allows for a near costless creation of identities.  Hashcash turns the cost of verifying these identities into a cost of creation charged to the creator.
 
-However socially, online at least, the landscape is such that protecting against sybil attack is nearly impossible especially since the attackers personalities, if undiscovered, at the very least appear to act as one army.  The unsuspected general public isn’t even induced to coalesce even if they could.
+However socially, online at least, the landscape is such that protecting against sybil attack is nearly impossible especially since the attacker's personalities, if undiscovered, at the very least appear to act as one army.  The unsuspected general public isn’t even induced to coalesce even if they could.
 
 Satoshi’s only real game theoretical defense to this possibly could be to create Bitcoin in its best form and make it as unchangeable as possible.
 
@@ -50,3 +50,46 @@ As an analogue to Satosh’s 1 CPU 1 vote solution we should consider ‘usefuln
 Ideas that meme in meatspace are useful even though they don’t appear to be.  Ideas that meme on the internet not are probably not useful but rather are constructed to appear are though they are.
 
 Szabo teaches this, we revist it.
+
+## On Hidden Shallowness of Distance Complexity and the Effects of Observations of Coalitions
+
+If an argument from a sybil attacker is seen as multiple arguments with distance complexity even the Sybil attack would be like a well supported argument from multiple groups.  Here the distance complexity would be forged, like a fake Rai Stone, and with some added construction as the complexity icing-on-the-cake so to speak.
+
+Really beyond the Sybil attack such arguments with shallow complexity distance boil down to a coalition of thieves that have no respect for the thermodynamic limitations Nick Szabo and Satoshi explain and would themselves steal from each other given any chance to not get caught.
+
+Many such persons, but not so many, are in fact quite bound from being able to collect their bounties they stole because the thermodynamic limits that extend to the transactional limitations of the system preclude them from being able to do anything meaningful with their Bitcoin’s without at the very least creating an immutable paper trail.
+
+## On the Shallow Complexity Between Libertarians and Criminals That Tout Highly Evolved Bitcoin Transactional Capacity
+
+A libertarian faction arose in opposition to attempts to directly increase the blocksize of Bitcoin in order to increase the transaction limits. As this OBVIOUSLY (this essay isn’t part of the sybil attack) breaks the thermodynamics of the system the libertarian faction of the opposition argued ‘Bitcoin could be scaled on layers’.
+
+But of course the libertarian voice of Bitcoin, is simply a few early adopters that dramatically don’t want to pay capital gains.  They too, have made their bounty, and rational-self interest and linear nature of the utility of money suggests that it is in their greatest desire to want to exchange their volatile asset for one that is socially stabilized.
+
+They of course need the general public to believe otherwise, because then they don’t have the self-fulfilling prophecy argument in which they can pass on their perceived capacitance through.
+
+So the libertarians and the criminals are together part of the Sybil attack that has no concern for Bitcoin’s thermodynamic limitations.
+
+## On Saifedeanians As A Sybil Attack and Saifedean’s Lack of Concern for Bitcoin’s Thermodynamic Properties
+
+Bitcoin is not the most saleable good nor should we necessarily expect it to be.  Our fiat money is by the very definition of it. In Saifedean’s system this is blasphemy because it exposes his system as being inconsistent.  He makes the things associated with swear words in his system.  This is because he doesn’t get to take unsuspecting people's money if they begin to consider these things.
+
+“The way out of strife…” he will tell you, “is to hate your money, and give it to me, in exchange for my conversion of you to my religion”.   All other economic theories he will tell you are blasphemy.  Anthropology must be blasphemy then too.  As each of them explain how his theories are wrong.
+
+## Bitcoin as the Global Capacitor That Allows Our Global Currencies to Free Float Morally
+
+In Saifedean’s system the fiat system forever and always is imploding into an infinite death of value and this is why you must give him your terrible fiat. Not in exchange for the good Bitcoin but for the knowledge to understand that your fiat is terrible and not to understand it any other way. 
+
+This precludes bitcoin’s use of a global capacitor as the design principles are wholly different from the base layer perspective.
+
+None of this matters to Saifedean as long as his audience believes that Bitcoin can replace fiat (and so they should quickly give their fiat to him so he can teach them more about how to do so and think this way).
+
+Saifedean joins the shallow sybil attack that Bitcoin can be a global capacitor AND a universal money that replaces fiat but through evolution of layers.
+
+Our works explores the value of Bitcoin as a global capacitor understanding that it can’t also serve the role of a universal currency for every person's individual transactions as its thermodynamic limitations don’t allow it to serve as such.
+
+This is something we argue that was understood by Nick Szabo, Hal Finney, et all of those involved in the works cited and surrounding the Genesis of Bitcoin and that also that John Nash at least implicitly understood this as we will outline and explain by extending Hal Finney and Nick Szabo’s work via synthesis with John Nash’s work’s Ideal Money.
+
+We wrap Bitcoin in Ideal Money via Szabo, Finney, and Selgin, among others:
+
+> jal{nash{szabo{finney{selgin{bitcoin}}}
+
