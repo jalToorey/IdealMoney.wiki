@@ -35,11 +35,11 @@ Bitcoin, like anything, must adhere to the limits of thermodynamics.  The questi
 
 We present Szabo’s argument, and allege it to be concordant to ours, that Bitcoin’s great value proposition for the world lies not at all in evolving it to be a money by the definition of the properties of idealness that arguments such as the libertarian, the austrian, the Saifedeanian systems etc. would purport.
 
-Thus we see all attempts to render the thermodynamic setup of Bitcoin’s design as part of a greater sybil attack on its ability to capacitize and secure the wealth of the global economy (thus allowing the major currencies to float under their own respective moral and sovereign order). And all attempts to render and explain it as money that replaces those currencies as an attempt to break its thermodynamic limitations.
+Thus we see all attempts to render the thermodynamic setup of Bitcoin’s design as part of a greater sybil attack on its ability to capacitize and secure the wealth of the global economy (thus allowing the major currencies to float under their own respective moral and sovereign order) and all attempts to render and explain it as money that replaces those currencies as attempts to break its thermodynamic limitations.
 
 ## On the Nature of a Social Sybil Attack
 
-The simple defense to a social sybil attack is to assume that all of the loud meming voices and meming are products of and themselves sybil attacks. Thus all of the main narratives and hero’s are understood to be a part of the attack on Bitcoin’s thermodynamic setup.
+The simple defense to a social sybil attack is to assume that all of the loud meming voices and memes are products of and themselves sybil attacks. Thus all of the main narratives and heroes are understood to be a part of the attack on Bitcoin’s thermodynamic setup.
 
 Bitcoin isn’t perfect, however, to design it to be a preconceived notion of money, is to not consider its thermodynamics limitations. Thus to pitch it and describe to people as such is also to be equally as careless.
 
