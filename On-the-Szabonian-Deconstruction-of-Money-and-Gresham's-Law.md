@@ -177,16 +177,16 @@ Mundell is credited with wrapping those two laws with an allegedly disambiguatin
 
 ## On the Re-Synthetic Deconstruction of Gresham’s Law
 
-From our view it’s not necessarily to re-sovle Gresham’s law with Thier’s law because the notion of good or bad money he wrapped the concept of money of his time with was only useful in particular for his letter to the Queen.  To Gresham’s framework we declare:
+From our view it’s not necessary to re-sovle Gresham’s law with Thier’s law because the notion of good or bad money he wrapped the concept of money of his time with was only useful in particular for his letter to the Queen.  To Gresham’s framework we declare:
 
-‘We are not the Queen, we are people;  We should see money how we see it fit, not how the Queen sees it fit.’
+‘We are not the Queen, we are the people;  We should see money how we see it fit, not how the Queen sees it fit.’
 
 ## On the Re-Synthetic Deconstruction of Machiavelli 
 
-Machiavellian type thinking would generally refer to a type of devious or nefarious type thinking.  As a computational shortcut we invite the general reader to consider the usefulness of thinking from an opponent's view and on the level one’s opponent is thinking.  Machiavelli wrote of a more total strategy set that included a primitive unformalized iterative process of gaming out scenarios.  Later Nash formalized the end result of this type of thinking which we wrap and call the “nash equilibrium’.  
+Machiavellian type thinking is generally refered to as a type of devious or nefarious type thinking.  As a computational shortcut we invite the general reader to consider the usefulness of thinking from an opponent's view and on the level one’s opponent is thinking.  Machiavelli wrote of a more total strategy set that included a primitive unformalized iterative process of gaming out scenarios.  Later John Nash formalized the end result of this type of thinking which we wrap and call the “nash equilibrium’.  
 
 Machaivellian thinking thus includes a type of thinking which considers strategy options that the church and leading authority of his time had wrapped as being ‘bad’.  
 
-At the same time as deconstructing the wrapper of ‘badness’ that authority has historically beset on machiavellian type thinking and discourse we want to alleviate taboos and basterdization of discourse on the nature and future Bitcoin in relation to the existing global economy from the same type of stigma. Specifically, we want to inquire into the idea of using Bitcoin as a global capacitor while existing major legacy currencies are then and thus free to float against it in moral harmony.
+At the same time as deconstructing the wrapper of ‘badness’ in which such authority has historically beset on machiavellian type thinking and discourse we want to alleviate taboos and basterdization of discourse on the nature and future Bitcoin in relation to the existing global economy from the same type of stigmatization. Specifically, we want to inquire into the idea of using Bitcoin as a global capacitor while existing major legacy currencies are then and thus free to float against it in moral harmony.
 
 This is, for example, religious taboo to the Saifdeanian system, the Bitcoin Maximalist, the Austrian School in general, etc.
