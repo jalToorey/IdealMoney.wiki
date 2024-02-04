@@ -93,7 +93,7 @@ We wrap Bitcoin in Ideal Money via Szabo, Finney, and Selgin, among others:
 
 > jal{nash{szabo{finney{selgin{bitcoin}}}
 
-On the Truth of Truthcoin and the Shallowness of Complexity Distance From the Mt Gox Thieves
+## On the Truth of Truthcoin and the Shallowness of Complexity Distance From the Mt Gox Thieves
 
 Below is [a video of an interview with Paul Storcz](https://twitter.com/Sovereign_Matt/status/1717455222279188973) where tries to explain how the concept of 'the thermodynamic limitations of Bitcoin being such that it can only be used for capacitance rather than an everyday coffee money' is psychological corruption.  The passage is long so we mean to end this essay with it.  Notice he wraps Roger Ver’s argument showing there is zero complexity distance between each of their views.  The legal metaphor is notable since one’s axioms would certainly affects one’s perspective of law and its relationship to the problem of Bitcoin’s optimal design:
 
