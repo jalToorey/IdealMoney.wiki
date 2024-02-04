@@ -22,11 +22,11 @@ Lastly Voskuil notes of Satoshi of which we agree and he cites Satoshi’s respo
 
 > It can clearly be observed that Satoshi intended to create a money, for its first use as money.
 
-## On Pre-Market Commodities
+## On Pre-Market Commodities and Voskuil's Regression Problem
 
 Voskuil also makes a point about the idea of a commodity in which humans have not yet given it a value.
 
-The theorem fails to terminate its regression by not explaining how a person comes to value something for its original utility.
+> The theorem fails to terminate its regression by not explaining how a person comes to value something for its original utility.
 
 We leave it  to the Miseans to defend whether or not the Austrian school explains how an object comes to have value in the first place, before a human might know how it is useful.  But we now open the dialogue about the concept of pre-markets.
 
