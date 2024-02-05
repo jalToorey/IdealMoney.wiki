@@ -29,3 +29,4 @@
 * [On the Szabonian Deconstruction of Money and Gresham's Law](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Deconstruction-of-Money-and-Gresham's-Law)
 * [The Bitcoin Community is a Sybil Attack On Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin)
 * [On The Satoshi Complex](https://github.com/jalToorey/IdealMoney/wiki/On-The-Satoshi-Complex)
+* [On Cantillon and the Szabonian Deconstruction of the Cantillon Effect](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect)
