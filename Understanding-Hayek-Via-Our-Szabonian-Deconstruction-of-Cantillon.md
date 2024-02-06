@@ -190,7 +190,7 @@ But we shouldn’t confuse the folly of central authority with the usefulness of
 
 ## On a Trustworthy Accounting System as Replacement for a Centralized Credit Authority
 
-Consider then that the central credit authority, as an agreed upon accounting system by the merchants, is instead now some form of a primitive blockchain (we can use this metaphor whereas as past philosophers would have troubles convincing the readers to invoke it in thought experiment) with a commonly understood language for it, such that the merchants have no worry of the workings of the accounting.
+Consider then that the central credit authority, as an agreed upon accounting system by the merchants, is instead now some form of a primitive blockchain (we can use this metaphor whereas past philosophers wouldn't have access to it) with a commonly understood language for it, such that the merchants have no worry of the workings of the accounting.
 
 In this scenario the merchants interact with the accounting system and they can freely discuss their trades in the forum with no language barriers between themselves nor the system.  They only have to bring their goods to the marketplace now, rather than a centralized credit bureau,  the block-chain accounting is automatic and perfectly secure (perhaps our scribes are benevolent and highly trained ninja martial artists with eyes everywhere), and thus the new accounting system reduces the cost to barter again by another Metcalfe potential factor.
 
@@ -198,11 +198,10 @@ In this scenario the merchants interact with the accounting system and they can 
 
 Improvement in language for the system thus affects the transactions of all the merchants and reduces their cost accordingly. We can then further see the effects of efficiency on the accounting system used.  
 
-We could consider they same observation with respect to the humans and the languages the use to interact with the system and the scribes etc.
-
+We could consider the same observation with respect to the humans and the languages the use to interact with the system and the scribes etc.
 
 ## On the Benefit of Centralized Accounting Solution That Isn’t an Authority
-Consider Hayek's complaint about the problem of using aggregation statistics to solve the problem of analyzing the aggregate knowledge of each individuals particular circumstances of time and place.
+Consider Hayek's complaint about the problem of using aggregated statistics to solve the problem of analyzing the knowledge of each individuals particular circumstances of time and place.
 
 > This is, perhaps, also the point where I should briefly mention the fact that the sort of knowledge with which I have been concerned is knowledge of the kind which by its nature cannot enter into statistics and therefore cannot be conveyed to any central authority in statistical form. The statistics which such a central authority would have to use would have to be arrived at precisely by abstracting from minor differences between the things, by lumping together, as resources of one kind, items which differ as regards location, quality, and other particulars, in a way which may be very significant for the specific decision.
 
@@ -215,7 +214,7 @@ However, in our inquiry we have only craftily avoided the difficulty that preclu
 > The problem is thus in no way solved if we can show that all the facts,
 if they were known to a single mind (as we hypothetically assume them to be given to the observing economist), would uniquely determine the solution; instead we must show how a solution is produced by the interactions of people each of whom possesses only partial knowledge. To assume all the knowledge to be given to a single mind in the same manner in which we assume it to be given to us as the explaining economists is to assume the problem away and to disregard everything that is important and significant in the real world.
 
-In reality the census needed for such information would not only be unfathomably large but there would be the continually iterative need to update it as frequently perhaps as a trade is made:
+In reality the census needed for such information would not only be unfathomably large but there would be the continual iterative need to update it as frequently perhaps as a trade is made:
 
 >  Of course, if detailed economic plans could be laid down for fairly long periods in advance and then closely adhered to, so that no further economic decisions of importance would be required, the task of drawing up a comprehensive plan governing all economic activity would be much less formidable.
  
@@ -242,31 +241,31 @@ Consider what Hayek might say about the ‘centralization’ of the knowledge in
 
 With the scribes in our framework benevolently guarding the nature and implementation of the generally agreed upon unit of account the merchants can then bring the simplified price information home with them to their farms.  
 
-However as Hayek previously explained the information necessary to analyze is continuous and ever changing, to keep current with the markets the merchants have to continually bring information back to the farm and the countryside and then back to the city-they long for a continual feed of information however Cantillon’s time there was no such telecommunications.
+However as Hayek previously explained the information necessary to analyze is continuous and ever changing, to keep current with the markets the merchants have to continually bring information back to the farm and the countryside and then back to the city-they long for a continual feed of information however in Cantillon’s time there was no such telecommunications.
 
 ## On The Cantillon Framework With Respect to the Effects of Money Between the Central City and the Surrounding Farms it's Central Market Serves.
 
 Here is where our Cantillon framework is useful.
 
-Remember the equilibrium Cantillon referred to initially and the relationship of prices between the countryside and the city, the prices are sometimes general higher in the city Cantillon explains, but because of the nature of the flow of the money: 
+Recall earlier in this essay the equilibrium Cantillon referred to initially and the relationship of prices between the countryside and the city, the prices are sometimes generally higher in the city Cantillon explains, but because of the nature of the flow of the money: 
 
 > Circulation always consists of the large sums the farmer receives from Further reflection on the circulation of money the sale of his products that are broken up for sale at the retail level, and then collected again to make large payments. This money may be considered as constituting the circulation between the city and the countryside, irrespective of whether some of it leaves the city or remains entirely there. All of the circulation is carried out between the state’s inhabitants, and all of them are fed and maintained in every respect through the land’s produce and the raw materials of the countryside. For example, it is true that the wool drawn from the countryside, when made into cloth in the city, is worth four times more than its previous value. But this increase in value, which is the price of the city’s workers and manufacturers, is exchanged again for the countryside’s produce, which serves to maintain these workers. 
 
-Money that flows in this framework equilibrates the prices, which means that it ports the price system to the countryside.  THEREFORE the introduction of money has a Metcalfe potential efficiency factor in that it spreads the price system across the area it serves.
+Money that flows in this framework equilibrates the prices, which means that it ports the price system to the countryside.  THEREFORE the introduction of money has a Metcalfe potential efficiency factor in that it spreads the price system across the area it serves (if you don't believe me ask an economist!).
 
-That Cantillon's observations allowed us to extend the prices throughout the countryside vie the money...the reader should pause here to understand how Cantillon helped us do this. It is the crux of the insight in this essay.
+That Cantillon's observations allowed us to extend the prices throughout the countryside vie the money...the reader should pause here to understand how Cantillon helped us do this. It is the crux of the insight in this essay!
 
 ## On the Metcalfe Potential Effects of Lightspeed Information Networks on the Problem of Gathering Supply Demand Statistics Into a Central Body
 
-We can consider, if the merchants didn’t have a pricing system to bring back to their farms with them, the simultaneity of information needed to be exchanged in order to ‘manually’ establish the benefits of it.    
+If the merchants didn’t have a pricing system to bring back to their farms with them, we can consider the simultaneity of information needed to be exchanged in order to ‘manually’ establish the benefits of it.    
 
-Simultaneity of information is necessary remember, because everyone’s decision depends very much on others' decisions (and more so the more complex and interconnected the market is). In Lieu of prices this would be the equivalent.
+Simultaneity of information is necessary remember, because everyone’s decision depends very much on others' decisions (and more so the more complex and interconnected the market is)-in lieu of prices this would be the equivalent.
 
 Thus the countryside recurses down to the market, which recurses down to the scribes, which recurses to the accounting and the prices, and then to MONEY, and then the analogue can spread to the macro again, BECAUSE of our Cantillion observation on how money extends the price system to the countryside, via the money that establish prices across the land.
 
-And then if we didn’t have those prices, if the merchants needed to communicate their market information in a decentralized fashion, we can understand that as the cost factors and speed of the dispersal and exchange of that information lower to zero the Metcalfe potential factor would be AS IF there was the establishment of general prices across the land.
+If we didn’t have those prices, if the merchants needed to communicate their market information in a decentralized fashion, we can understand that as the cost factors and speed of the dispersal and exchange of that information lower to zero the Metcalfe potential factor would be AS IF there was the establishment of general prices across the land.
 
-Costless instant transfer of information perhaps defies thermodynamics however we can make the comparison nonetheless.
+(A note to return to in another essay: costless instant transfer of information perhaps defies thermodynamics however we can make the comparison nonetheless.)
 
 ## Understanding the Price System and Hayek's Thesis In the Use of Knowledge in Society
 
@@ -274,7 +273,7 @@ Hayek says of the price system it facilitates the division of labor:
 
 > The price system is just one of those formations which man has learned to use (though he is still very far from having learned to make the best use of it) after he had stumbled upon it without understanding it. Through it not only a division of labor but also a coördinated utilization of resources based on an equally divided knowledge has become possible.
 
-And this because it has embedded in it all the simultaneous information we could otherwise hope to store in a single authority:
+And this because it has embedded in it all the simultaneous information we could otherwise hope to store in a single central agency:
 
  > that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
 
