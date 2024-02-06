@@ -272,11 +272,11 @@ Costless instant transfer of information perhaps defies thermodynamics however w
 
 Hayek says of the price system it facilitates the division of labor:
 
-The price system is just one of those formations which man has learned to use (though he is still very far from having learned to make the best use of it) after he had stumbled upon it without understanding it. Through it not only a division of labor but also a coördinated utilization of resources based on an equally divided knowledge has become possible.
+> The price system is just one of those formations which man has learned to use (though he is still very far from having learned to make the best use of it) after he had stumbled upon it without understanding it. Through it not only a division of labor but also a coördinated utilization of resources based on an equally divided knowledge has become possible.
 
 And this because it has embed in it all the simultaneous information we could otherwise hope to store in a single authority:
 
- that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
+ > that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
 
 
 
