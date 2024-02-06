@@ -256,7 +256,7 @@ Money that flows in this framework equilibrates the prices, which means that it 
 
 That Cantillon's observations allowed us to extend the prices throughout the countryside vie the money...the reader should pause here to understand how Cantillon helped us do this. It is the crux of the insight in this essay.
 
-## On the MetcalfePotential Effects of Lightspeed Information Networks on the Problem of Gathering Supply Demand Statistics Into a Central Body
+## On the Metcalfe Potential Effects of Lightspeed Information Networks on the Problem of Gathering Supply Demand Statistics Into a Central Body
 
 We can consider, if the merchants didn’t have a pricing system to bring back to their farms with them, the simultaneity of information needed to be exchanged in order to ‘manually’ establish the benefits of it.    
 
