@@ -281,3 +281,6 @@ And this because it has embedded in it all the simultaneous information we could
 
 Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in an countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
 
+## The Szabonian Deconstruction of Hayek
+
+This deconstruction relieves Hayek of the notion that the problem of the organization of knowledge in society is one of protect the economy from the moral corruption or intellectual folly of a central authority but rather the problem of lack of simultaneous communication over continuous iterations or the problem of instantaneous knowledge over a field.
