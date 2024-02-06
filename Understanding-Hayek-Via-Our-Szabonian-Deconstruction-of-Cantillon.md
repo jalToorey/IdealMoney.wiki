@@ -283,4 +283,4 @@ Because of our Cantillon framework, we can understand Hayek's thesis that prices
 
 ## The Szabonian Deconstruction of Hayek
 
-This deconstruction relieves Hayek of the notion that the problem of the organization of knowledge in society is one of protect the economy from the moral corruption or intellectual folly of a central authority but rather the problem of lack of simultaneous communication over continuous iterations or the problem of instantaneous knowledge over a field.
+This deconstruction relieves Hayek of the notion that the problem of the organization of knowledge in society is one of protecting the economy from the moral corruption or intellectual folly of a central authority but rather the problem of lack of simultaneous communication over continuous iterations or the problem of instantaneous knowledge over a field.
