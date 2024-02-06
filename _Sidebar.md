@@ -31,3 +31,4 @@
 * [On The Satoshi Complex](https://github.com/jalToorey/IdealMoney/wiki/On-The-Satoshi-Complex)
 * [On Cantillon and the Szabonian Deconstruction of the Cantillon Effect](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect)
 * [Understanding Hayek Via Our Szabonian Deconstruction of Cantillon](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon)
+* [The Re‐Solution and Synthesis of FA Hayek’s Proposal for the Denationalisation of Money with John Nash’s Proposal for Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/The-Re%E2%80%90Solution-and-Synthesis-of-FA-Hayek%E2%80%99s-Proposal-for-the-Denationalisation-of-Money-with-John-Nash%E2%80%99s-Proposal-for-Ideal-Money)
