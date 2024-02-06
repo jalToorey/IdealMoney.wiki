@@ -278,6 +278,7 @@ And this because it has embedded in it all the simultaneous information we could
 
  > that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
 
+## Prices as a Centralization Solution to the Problem of The Need for Simultaneous Information In a Non-Broadcast Network
 
-
+Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in an countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
 
