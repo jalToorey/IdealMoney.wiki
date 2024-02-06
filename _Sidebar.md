@@ -30,3 +30,4 @@
 * [The Bitcoin Community is a Sybil Attack On Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin)
 * [On The Satoshi Complex](https://github.com/jalToorey/IdealMoney/wiki/On-The-Satoshi-Complex)
 * [On Cantillon and the Szabonian Deconstruction of the Cantillon Effect](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect)
+* [Understanding Hayek Via Our Szabonian Deconstruction of Cantillon](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon)
