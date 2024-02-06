@@ -186,7 +186,7 @@ Hayek questions whether or not the planning should be done by a central authorit
 > The answer to this question is closely connected with that other question which arises here, that of who is to do the planning. It is about this question that all the dispute about “economic planning” centers. This is not a dispute about whether planning is to be done or not. It is a dispute as to whether planning is to be done centrally, by one authority for the whole economic system, or is to be divided among many individuals.
 
 
-But we shouldn’t confuse the folly of central authority with the centralization of information into a general (centralized) pricing system.  
+But we shouldn’t confuse the folly of central authority with the usefulness of the centralization of information into a general (centralized) pricing system.  
 
 ## On a Trustworthy Accounting System as Replacement for a Centralized Credit Authority
 
