@@ -14,11 +14,11 @@ In his [Essay On Economic Theory](https://mises.org/library/essay-economic-theor
 
 >  Circulation always consists of the large sums the farmer receives from Further reflection on the circulation of money the sale of his products that are broken up for sale at the retail level, and then collected again to make large payments. This money may be considered as constituting the circulation between the city and the countryside, irrespective of whether some of it leaves the city or remains entirely there. All of the circulation is carried out between the state’s inhabitants, and all of them are fed and maintained in every respect through the land’s produce and the raw materials of the countryside. For example, it is true that the wool drawn from the countryside, when made into cloth in the city, is worth four times more than its previous value. But this increase in value, which is the price of the city’s workers and manufacturers, is exchanged again for the countryside’s produce, which serves to maintain these workers. 
 
-This is the useful framework we want to borrow. What Cantillon continues to explain is what he sees as the natural the accumulation of money in the city (in comparison to the country) because of the nature of the centralization of trade (market) and taxes (the country people must pay to the city/capital for the land they tend):
+This is the useful framework we want to borrow. What Cantillon continues to explain is what he sees as the natural accumulation of money in the city (in comparison to the country) because of the nature of the centralization of trade (market) and taxes (ie the country people must pay taxes to the city/capital for the land they tend):
 
 > The city always furnishes many commodities to the countryside, and the landlords who live there must always receive about one-third of the land’s produce. Thus the countryside owes more than half of the land’s produce to the city. If all of the landlords lived in the city, this debt would always be greater than a half. But, as some of the less important landlords live in the countryside, I presume that the balance, or the debt, which continually returns from the countryside to the city, is equal to one-half of the land’s produce] and that this balance is paid for in the city by half of the countryside’s produce, which is brought there and whose sale price is used to pay this debt. But all of a state or kingdom’s countryside owes a constant balance to the capital, as much for the rent paid to the great landlords who live there as for the state or Crown’s taxes, most of which are spent in the capital. All the provincial cities also owe the capital a constant balance, either for the state’s property or consumption taxes, or for the different commodities drawn from the capital. It also happens that some individuals and landlords who live in provincial cities spend part of their time in the capital either for their pleasure, or to await the verdict of their cases in final [judicial] appeal, or because they send their children there to acquire a fashionable education. Consequently, all of these expenditures that are made in the capital are drawn from the provincial cities. It may therefore be said that all of the state’s countryside and cities regularly owe an annual balance or a debt to the capital. But, as all of this is paid in money, it is certain that the provinces must always owe considerable sums to the capital, because the commodities and merchandise that the provinces send to the capital are sold there.
 
-The phenomenon he means to explain is in regard to the effects of this as well as the cost of transport on the prices. That money is more abundant in the city paradoxically raises the price of things Cantillon explains.  The cost of transport makes goods produced in the country comparatively more expensive if brought to the city and yet 'infinitely cheaper' in the country if they can’t be brought to the city.
+The phenomenon Cantillon means to explain is in regard to the effects of this flow of money as well as the effects of the cost of transport on the prices. That money is more abundant in the city paradoxically raises the price of things Cantillon explains.  The cost of transport makes goods produced in the country comparatively more expensive if brought to the city and yet 'infinitely cheaper' in the country if they can’t be brought to the city.
 
  Notice the country/town framework bubbles up to province/capital:
 
@@ -54,7 +54,7 @@ Hayek makes an assertion which we want to explore, which is that a centralized a
 
 ## On the Role of Price On the Collection And Dispersal of Knowledge
 
-Hayek explains that its prices that allows us to aggregate and utilize the otherwise dispersed and uncollectable knowledge:
+Hayek explains that it is prices that allows us to aggregate and utilize the otherwise dispersed and uncollectable knowledge:
 
 > Fundamentally, in a system in which the knowledge of the relevant facts is dispersed among many people, prices can act to coördinate the separate actions of different people in the same way as subjective values help the individual to coördinate the parts of his plan. It is worth contemplating for a moment a very simple and commonplace instance of the action of the price system to see what precisely it accomplishes
 
@@ -95,9 +95,9 @@ Thus we can consider the idea of producers of commodities at some distance of co
 ## On The Comparability of The Centralization of Countryside Nodes To a Market
 We can start to see the issue.  If the economy was a distribution of individual producers of commodities from their respective node locations, how would the producers, as merchants of their own goods, expect to bargain between other producers, if for example it were a day's ride on a horse just to pass a message?
 
-Thus if the merchants, representing goods from their respective countryside nodes, coalesced at one node, they could each save the cost to bargain with each and every node they mean to bargain with.
+Thus if the merchants, representing goods from their respective countryside nodes, coalesced at one node, they could each save the cost of travel to bargain with each and every node they mean to travel to bargain with.
 
-If trades with previous nodes effect decisions with subsequent nodes then the efficiency effect is even more so (since this information will all be available without extra travel at the central meeting place where the trades take place then).
+Moreover, if trades with previous nodes effect decisions with subsequent nodes then the efficiency effect is even more so (since this information will all be available without extra travel at the central meeting place where the trades take place then).
 
 This savings is part of the dramatic result Szabo formalizes here:
 
@@ -118,13 +118,13 @@ Nonetheless the  centralized trade center reduces the cost to travel dramaticall
 
 > a single fax machine is useless, but the value of every fax machine increases with the total number of fax machines in the network, because the total number of people with whom each user may send and receive documents increases.[4] Likewise, in social networks, the greater the number of users with the service, the more valuable the service becomes to the community.
 
-However as fax machines grew into popular use are we to expect that the value of the network grew enormously on the addition of every new person connecting to the network?
+However, consider as fax machines grew into popular use are we to expect that the value of the network grew so enormously on the addition of every new person connecting to the network?
 
-Szabo notes in his formalization redundancies perhaps this is what he refers to:
+Szabo notes in his formalization redundancies perhaps the aforementioned are what he refers to here:
 
 >  A reduction in transportation costs in a trade network by a factor of two increases the potential value of that network by a factor of sixteen. While a power of exactly 4.0 will usually be too high, due to redundancies, this does show how the cost of transportation can have a radical nonlinear impact on the value of the trade networks it enables.
 
-In our example of a distribution of farms throughout a countryside, at a time of no market, however, we can see that a general reduction in transportation costs, such as an upgrade from horses to engined vehicles, would generally benefit all of the farms.
+In our example of a distribution of farms throughout a countryside, at a time of no market, however, we can see that a general reduction in transportation costs, such as an upgrade from horses to engined vehicles, would generally benefit ALL of the farms.
 
 In such a scenario considerations of Metcalfe’s law applies in full force.
 
@@ -144,7 +144,7 @@ In [Shelling Out](https://nakamotoinstitute.org/shelling-out/) Nick Szabo explai
 
 Consider a time where there was no writing. A centralized barter forum, in the middle of a marketplace, in the middle of a countryside would have removed another round of costs of a factor of Metcalfe potential, the costs of walking around to barter and the time to barter shop to shop (and sometimes perhaps to walk back to tend to one’s own shop etc), however, there would be the problem of bringing the complexity of information back to one’s own shop in instances of iterative bargaining processes.
 
-How does one track and transport all of the complex data involved and store it over time etc.?
+How does one track and transport all of the complex market data observed and store it over time etc.?
 
 ## On the Effects of Bargaining with Different Language Sets With Respect to Their Metcalfe Potential Cost
 
@@ -173,7 +173,7 @@ The centralized credit service that stores their goods and records what they hav
 
 We sell units of our own goods, and the centralized credit institution records our sales and purchases but the accounting tallies each good etc.
 
-In this scenario there is the recording the transactions among the barterers network (scribes of granaries etc.) and yet we can see then that a further change from accounting the goods by their own account versus a single common good would reduce the costs by another order of Metcalfe’s potential (as if going from pictures and symbols of everything to tally sticks although paradoxically this only truly fits in metaphor as tallying could be used for each good regardless).
+In this scenario there is the recording of the transactions among the barterers (scribes of granaries etc.) and yet we can see then that still a further change from accounting the goods each by their own account versus a single common good would reduce the costs by another order of Metcalfe’s potential (as if going from pictures and symbols of everything to tally sticks although paradoxically this is not what we have said).
 
 (Our mental work here is minimal since we aren’t trying to prove or predict an archaeologically valid timeline of markets, money, and prices etc. rather to understand the efficiency upgrades are potentially factors for the network)
 
@@ -186,7 +186,7 @@ Hayek questions whether or not the planning should be done by a central authorit
 > The answer to this question is closely connected with that other question which arises here, that of who is to do the planning. It is about this question that all the dispute about “economic planning” centers. This is not a dispute about whether planning is to be done or not. It is a dispute as to whether planning is to be done centrally, by one authority for the whole economic system, or is to be divided among many individuals.
 
 
-But we shouldn’t confuse the folly of central authority with the centralization of information into a centralized aka general pricing system.  
+But we shouldn’t confuse the folly of central authority with the centralization of information into a general (centralized) pricing system.  
 
 ## On a Trustworthy Accounting System as Replacement for a Centralized Credit Authority
 
