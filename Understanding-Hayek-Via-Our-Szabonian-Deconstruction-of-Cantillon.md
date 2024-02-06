@@ -130,7 +130,7 @@ But now imagine, all men then coalesce in the center of that market and begin to
 
 By saving on the costs of having to walk around the marketplace and back to one’s market stand the farmers or the merchants representing their respective farmers save another round, from another framework, of Szabo’s formalization.  
 
-In Shelling Out Nick Szabo explains how metcalfe’s law effectively shows the scaling problem of bargaining:
+In Shelling Out Nick Szabo explains how Metcalfe’s law effectively shows the scaling problem of bargaining:
 
 > A related problem is that, as engineers would say, barter "doesn't scale". Barter works well at small volumes but becomes increasingly costly at large volumes, until it becomes too costly to be worth the effort. If there are n goods and services to be traded, a barter market requires n^2 prices. Five products would require twenty-five prices, which is not too bad, but 500 products would require 250,000 prices, which is far beyond what is practical for one person to keep track of. 
 
@@ -138,7 +138,7 @@ Consider a time where there was no writing. A centralized barter forum, in the m
 
 ## On the Effects of Bargaining with Different Language Sets With Respect to Their Metcalfe Potential Cost
 
-If the merchants that come centralized barter forum, in the middle of a marketplace, in the middle of a countryside, for example, don’t speak the same language you will again lowered the cost by a factor of metcalfe’s potential but again face a comparable situation in the cost of translating the bargaining process.
+If the merchants that come centralized barter forum, in the middle of a marketplace, in the middle of a countryside, for example, don’t speak the same language you will again lowered the cost by a factor of Metcalfe’s potential but again face a comparable situation in the cost of translating the bargaining process.
 
 ##On the Recursive and General Theory of Metcalfe’s Potential Cost Factor
 
@@ -161,7 +161,7 @@ The centralized credit service that stores their goods and records what they hav
 
 We sell units of our own goods, and the centralized credit institution records our sales and purchases but only represents each good etc.
 
-In this scenario then is still the problem of recording the transactions among the barterers network (scribes of granaries etc.) and yet we can see then that a further change from accounting the goods by their own account versus a single common good would reduce the costs by another order of metcalfe’s potential (imagine going from pictures and symbols of everything to tally sticks).
+In this scenario then is still the problem of recording the transactions among the barterers network (scribes of granaries etc.) and yet we can see then that a further change from accounting the goods by their own account versus a single common good would reduce the costs by another order of Metcalfe’s potential (imagine going from pictures and symbols of everything to tally sticks).
 
 (Our mental work here is minimal since we aren’t trying to prove or predict an archaeologically valid timeline of markets, money, and prices etc. rather to understand the efficiency upgrades are potentially factors for the network)
 
@@ -178,7 +178,7 @@ But we shouldn’t confuse the folly of central authority with the centralizatio
 
 Consider then that the central credit authority, as an agreed upon accounting system by the merchants, is instead now some form of a primitive blockchain with commonly understood language for it, such that the merchants have no worry of the workings of the accounting system that manages the system.
 
-In this scenario the merchants interact with the accounting system and they can freely discuss their trades in the forum with no language barriers between themselves nor the system.  They only have to bring their goods to the marketplace now, rather than a centralized credit bureau,  the block-chain accounting is automatic and perfectly secure (perhaps our scribes are benevolent and highly trained ninja martial artists with eyes everywhere), and thus the new accounting system reduces the cost to barter again by another metcalf potential factor.
+In this scenario the merchants interact with the accounting system and they can freely discuss their trades in the forum with no language barriers between themselves nor the system.  They only have to bring their goods to the marketplace now, rather than a centralized credit bureau,  the block-chain accounting is automatic and perfectly secure (perhaps our scribes are benevolent and highly trained ninja martial artists with eyes everywhere), and thus the new accounting system reduces the cost to barter again by another Metcalfe potential factor.
 
 
 ## On the Benefit of Centralized Accounting Solution That Isn’t an Authority
@@ -190,7 +190,10 @@ In our framework, in thought experiment at least, we have brought all of the kno
 
 The centralization of knowledge in this sense is Hayek’s goal.
 
-However, in this sense we have only craftily avoided the difficulty that precludes the centralized authority solution that Hayek explains wouldn’t otherwise be able to collect this data.
+However, in this sense we have only craftily avoided the difficulty that precludes the centralized authority solution that Hayek explains wouldn’t otherwise be able to collect this data: 
+
+> The problem is thus in no way solved if we can show that all the facts,
+if they were known to a single mind (as we hypothetically assume them to be given to the observing economist), would uniquely determine the solution; instead we must show how a solution is produced by the interactions of people each of whom possesses only partial knowledge. To assume all the knowledge to be given to a single mind in the same manner in which we assume it to be given to us as the explaining economists is to assume the problem away and to disregard everything that is important and significant in the real world.
 
 In reality the census needed for such information would not only be unfathomably large but there would be the continually iterative need to update it as frequently perhaps as a trade is made:
 
@@ -199,7 +202,7 @@ In reality the census needed for such information would not only be unfathomably
 >  It is, perhaps, worth stressing that economic problems arise always and only in consequence of change. So long as things continue as before, or at least as they were expected to, there arise no new problems requiring a decision, no need to form a new plan. 
 In our framework we can imagine the merchants needing to send back supply and demand information to their farms and the continual cost and time involved.  
 
-We can see then,, it's not the morality of the central authority Hayek is concerned about here, but rather the inability to actually bring the complexity of information together continuously and in real time.
+We can see then, it's not the morality of the central authority Hayek is concerned about here, but rather the inability to actually bring the complexity of information together continuously and in real time.
 
 We feel this is a critical Szabonian deconstruction of Hayek. That the problem of central-planning here is the inability of an institution to aggregate this data rather than its tendency to corrupt it (which could be a different argument elsewhere).  Those that reference Hayek’s concern for a central-planner with regard to the moral nature, fallibility, and corruptibility, of the authority of the central-planner etc. not only wrap his work with degradation but miss the important point he means to make entirely.
 
@@ -209,11 +212,9 @@ Improvement in language for the system thus affects the transactions of all the 
 
 We could consider the same observation with respect to the humans and the languages the use to interact with the system and the scribes etc.
 
-## On the Metcalf Potential of The Standardization of General Units of Account With Regard to the Accounting Efficiency
+## On the MetcalfePotential of The Standardization of General Units of Account With Regard to the Accounting Efficiency
 
-If the merchants can somehow agree on some common unit of account for which all goods can be priced in, the scribes benefit by another factor of metcalf potential from the simplification in their pricing and calculations since as Szabo notes, ‘With money, there are only n prices.”.
-
-  
+If the merchants can somehow agree on some common unit of account for which all goods can be priced in, the scribes benefit by another factor of Metcalfe potential from the simplification in their pricing and calculations since as Szabo notes, ‘With money, there are only n prices.”.
 
 Consider what Hayek might say about the ‘centralization’ of the knowledge into such a system:
 
@@ -221,7 +222,7 @@ Consider what Hayek might say about the ‘centralization’ of the knowledge in
 
 > The mere fact that there is one price for any commodity—or rather that local prices are connected in a manner determined by the cost of transport, etc.—brings about the solution which (it is just conceptually possible) might have been arrived at by one single mind possessing all the information which is in fact dispersed among all the people involved in the process.
 
-## On the Metcalf Potential of The Standardization of General Units of Account With Regard to the Creation of Money
+## On the MetcalfePotential of The Standardization of General Units of Account With Regard to the Creation of Money
 
 With the scribes in our framework benevolently guarding the general agreed upon unit of account the merchants can then bring the simplified price information home with them to their farms.  
 
@@ -229,12 +230,23 @@ However as Hayek notes they still would long for a continual feed.  In Cantillon
 
 ## The Cantillon Framework With Respect to the Effects of Money Between the Central City and the Surrounding Farms its Central Market Serves.
 
-Remember the equilibrium Cantilon referred to initially and the relationship of prices between the countryside and the city, the prices are sometimes general higher in the side cantillon explains, because of the nature of the flow of the money: 
+Remember the equilibrium Cantilon referred to initially and the relationship of prices between the countryside and the city, the prices are sometimes general higher in the city cantillon explains, but because of the nature of the flow of the money: 
 
 > Circulation always consists of the large sums the farmer receives from Further reflection on the circulation of money the sale of his products that are broken up for sale at the retail level, and then collected again to make large payments. This money may be considered as constituting the circulation between the city and the countryside, irrespective of whether some of it leaves the city or remains entirely there. All of the circulation is carried out between the state’s inhabitants, and all of them are fed and maintained in every respect through the land’s produce and the raw materials of the countryside. For example, it is true that the wool drawn from the countryside, when made into cloth in the city, is worth four times more than its previous value. But this increase in value, which is the price of the city’s workers and manufacturers, is exchanged again for the countryside’s produce, which serves to maintain these workers. 
 
-Money that flows in this framework equilibrates the prices, which means that it ports the price system to the countryside.  So the introduction of money has a metcalfe potential efficiency factor in that it spreads the price system across the area it serves.
+Money that flows in this framework equilibrates the prices, which means that it ports the price system to the countryside.  So the introduction of money has a Metcalfe potential efficiency factor in that it spreads the price system across the area it serves.
 
+## On the MetcalfePotential Effects of Lightspeed Information Networks on the Problem of Gathering Supply Demand Statistics Into a Central Body
+
+We can consider, if the merchants didn’t have a pricing system to bring back to their farms with them, the simultaneity of information needed to be exchanged in order to ‘manually’ establish the benefits of it.    
+
+Simultaneity of information is necessary remember, because everyone’s decision depends very much on others' decisions (and more so the more complex and interconnected the market is). In Lieu of prices this would be the equivalent.
+
+Thus the countryside recurses down to the market, which recurses down to the scribes, which recurses to the accounting and the prices, and then to money, and then the analogue can spread to the macro again and the whole countryside via the money that establish prices across the land.
+
+And then if we didn’t have those prices, if the merchants needed to communicate their market information in a decentralized fashion, as the cost factors and speed of the dispersal and exchange of that information lowered to zero the Metcalfe potential factor would be AS IF there was the establishment of general prices across the land.
+
+Costless instant transfer of information perhaps defies thermodynamics however we can make the comparison nonetheless.
 
 
 
