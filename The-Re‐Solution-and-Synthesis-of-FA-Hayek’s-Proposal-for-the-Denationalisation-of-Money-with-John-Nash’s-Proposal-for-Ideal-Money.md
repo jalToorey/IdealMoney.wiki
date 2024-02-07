@@ -181,4 +181,39 @@ And so there was.
 
 In the context, that is relevant to Hayek’s argument.
 
+## On The  Modification of the Ducat as a Szabonian Construction
+
+We want to be able to say some constructions are useful and some aren’t.  We need the language to do so and we want some metric.  But even without a metric we can still have the language and make claims of either sincerity or nefariousness. 
+
+Transparency is part of this. 
+
+We point this out also because our construction is curiously not much of an addition. It perfectly fits in Hayek’s proposal such that the reader hardly has to stretch further than his explanation. 
+
+And in a sense the nature of the existence of the usefulness of it comes from the liveness of Hayek’s framework.  He hadn’t yet removed himself from it.  
+
+Thus there is a curious nature in the naturalness of this construction, that since we have bitcoin as the great assertor the most mystical part of his argument, that competing currencies should be an axiom, allows us to pull out from the ducat the part of it’s design that Hayek only intend to use to assert,imply, and illuminate his axiom with.
+
+Put more simply, there is a reduction in complexity when we add this construction (perhaps because it could rather be framed as deconstructing something Hayek constructed), yet it is a construction.
+
+We point this out for increased transparency but also because the simplicity of our observation should not let the clevernever of it go unnoticed.  
+
+It's the cusp and implementation of the cumulative history of the greatest economics philosophers of mankind and because of their observations of the historical and natural evidence they have drawn as a civilization thus far. 
+
+It's a simple observation that Hayek didn’t have at his disposal because his ducat needed to play a dual role: one to express the monetary nature and policy of privately issued currency, and the other to continually imply to the reader the implications of the axiom of competitive currencies.
+
+## jal{ducat}
+
+We also use a computational shortcut as our evolution.  The ducat was missing something like this:
+
+> ducat+
+> ducat
+> ducat-
+
+The Bitcoin and Bitcoin Maximalist looking to prove or show where bitcoin fits into Hayek’s argument will be forever lost at this point without first bidding for magnanimity and sincerity. But for the sincere readers of those systems and other sincere readers that aren’t so well versed in the concepts we can loosely wrap as ‘free-banking’ (because those well versed in free banking don’t need this nuance highlighted), the nuance that our ducat syntax highlights, we will explain, expresses a nature of the ducat this critical to understand to understand Hayek’s proposal.
+
+And so again we will say that anyone well versed in free-banking will find what we highlight as being controversial.  And that these free banking experts will almost certainly be well versed in Hayek, and will find our intention and explanation with regard to the ducat absolutely pleasing and concordant with their view of Hayek’s work.
+
+I know of know better judge other than perhaps Szabo and Selgin et al (Selgin could list a group) how I claim would give the same support of what I have done here (aside from the non-fatal corrections necessarily to which I can hardly be blamed for and welcome)
+
+
 
