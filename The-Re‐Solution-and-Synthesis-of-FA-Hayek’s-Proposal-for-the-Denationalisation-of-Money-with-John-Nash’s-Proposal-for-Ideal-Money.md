@@ -144,3 +144,41 @@ Notice again, against the maximalist prophecy it is not the construction of a ne
 
  What is now urgently required is not the construction of a new system but the prompt removal of all the legal obstacles which have for two thousand years blocked the way for an evolution which is bound to throw up beneficial results which we cannot now foresee.
 
+ 
+## On the Szabonian Deconstruction of shit{!bitcoin{hayek}}
+
+It is our next pleasant and easy to enter into observation that as we traverse Hayek without tools, we will remove from him the nefarious constructions as applied by the shit{!bitcoin} systems.
+
+All along the way, stop after stop, we will show how discordant a view of wrapping the axiom of competing currencies with hyperbitcoinization is with Hayek’s proposal.  
+
+Obviously the Bitcoin Maximalist with claims ours is the nefarious construction hoping the complexity distance of their argument, since its based on traversing Hayek to prove it inconsistent, such that their sincere agents won’t be aware of the inconsistency. 
+
+However, since ours is a PROPER read of Hayek, we fully expect all non-maximalist systems to fully support our disambiguation or more specifically all reputable Hayekians.  The claim here is not subjective, it's simple, our observations will be uncontroversial expect but for with the bitcoin maximalist who I dare say will not answer to a single point of inconsistency this essay points out in their wrapping of Hayek.
+
+Their arguments are therefore now immediately made inconsistent, and they will now need to resolve this inconsistency with a new axiom:
+
+shit{jalsEssay{maximalistsHijackedHayek}}
+
+## Thus Satoshi Bestowed Us with Hayek’s Axiom of Competing Currencies
+
+The Maximalists then hid the fact that Satoshi really provides us with empirical grounds to consider the relevance and significance of Hayek’s proposal. 
+
+The Bitcion Maximalist will cry to us not to do this.  They will say it wasn’t Hayek’s intention.  Bitcoin changes things.  They will say Hayek didn’t have Bitcoin to consider else he would adopt the axiom of bitcoin monopoly over competing currencies.
+
+But then turing machines let us validate the truth of that.
+
+In the Bitcoin Maximalist system no doubt we are threatening to walk to the edge of the earth. They claim we will fall off if we dare do so. However Hayek is explicit about the purpose of his scheme:
+
+> The purpose of this scheme is to impose upon existing monetary and financial agencies a very much needed discipline by making it impossible for any of them, or for any length of time, to issue a kind of money substantially less reliable and useful than the money of any other
+
+At the behest of the cries of the Maximalist that claim Hayek would rather, if he knew of bitcoin, get rid of governments ability to print money or government altogether, we claim that is a nefarious construction which wraps Satoshi’s work.
+
+Nonetheless we can understand, and easily enter into, that the proper and most useful framework to understand and apply Hayek’s work to today’s present time circumstance are to consider it such that it was Satoshi that declared:
+
+> From here on out let there be competing currencies
+
+And so there was.
+
+In the context, that is relevant to Hayek’s argument.
+
+
