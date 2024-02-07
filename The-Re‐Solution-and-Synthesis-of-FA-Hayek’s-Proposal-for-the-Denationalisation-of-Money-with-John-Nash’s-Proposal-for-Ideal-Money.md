@@ -77,6 +77,8 @@ In Objective Versus Intersubjective Truth Szabo casually gives us a very powerfu
 
 > What are the proper methods for critiquing traditions related to interpersonal behavior? The methods of the humanities include at their core methods for examining the subjective source(s) and interpreters of a tradition. Here, most arguments center around subjects, the authorities who are sources, transmitters, and/or interpreters of a tradition. Arguments may also revolve around the "subjects" referenced in the traditional texts: as heroic figures, strategic players, and so on. An interesting book on game theory, _Negotiation Games_, by Steven Brams, reinterprets several Torah/Old Testament stories as games between the characters in the stories. God becomes just one of several strategic players, albeit often with some tricks up His sleeve
 
+It might seem like caution is needing here to not further the notion that Satoshi was an infallible deity.  But rather here to personify the implication of bitcoin as being tenants commanded by Satoshi’s as if Satoshi’s godly to this world is both no doubt inline with the prime humans involved in its inception and implementation but should be a welcomed analogy in a mature civilization.
+
 ## Hayek and the Axiom of Competing Currencies
 
 And here is our first easter egg.  Our first patternization of otherwise random and complexly distant to traverse information. We call attention to another of Hayek’s theoretical notions he uses for his inquiry with this audience:
@@ -215,5 +217,68 @@ And so again we will say that anyone well versed in free-banking will find what 
 
 I know of know better judge other than perhaps Szabo and Selgin et al (Selgin could list a group) how I claim would give the same support of what I have done here (aside from the non-fatal corrections necessarily to which I can hardly be blamed for and welcome)
 
+## On the Nature of the Ducat in Regard to the Axiom of Competition
+
+
+Hayek notes its, ‘... an extraordinary truth that competing currencies have [26] until quite recently never been seriously examined.’ 
+
+In the the footnote he is more explicate:
+
+>There is no answer in the available literature to the question why a government monopoly of the provision of money is universally regarded as indispensable, or whether the belief is simply derived from the unexplained postulate that there must be within any given territory one single kind of money in circulation-which, so long as only gold and silver were seriously considered as possible kinds of money, might have appeared a definite convenience. Nor can we find an answer to the question ofwhat would happen ifthat monopoly were abolished and the provision of money were thrown open to the competition of private concerns supplying different currencies. 
+
+Notice, in contrast to the bitcoin or gold maximalist view, Hayek explains its a mistake and habit to attribute the idea of competing currencies to the idea that everyone gets to issue but the same currency:
+
+> Most people seem to imagine that any proposal for private agencies to be allowed to issue money means that they should be allowed to issue the same money as anybody else (in token money this would, of course, simply amount to forgery) rather than different kinds of money clearly distinguishable by different denominations among which the public could choose freely.
+
+In a sybil attacked social sphere its impossible to get this nuance through, but its by no means acceptable to suggest Hayek’s argument applies to one currency monopolizing the rest in any shape or form.  It is based on the competition of the currencies that Hayek means to show us something.  If there is no such competition, he isn’t able to reach his conclusion.
+
+For this the ducat played the role of the pestering notion that government monopoly rules don’t apply.
+
+
+## On the Axiom of Survival of Fittest in Regard to Currencies and Hayek’s Argument
+
+It is only because of the axiom of competition, or rather that there exists such competition, that all currencies in Hayek’s inquiry are subject to the market valuations based on their underlying supply and demand variables.
+
+In economics in order to say this correctly it depends on the context and the times.  For the general reader it's simple that he needs to be able to say ‘good currencies will have customers and bad currencies will have none’ and this before he has yet defined what a good or bad currencies or money is.
+
+
+## On the Nature of the Market Pressures On the Currencies They Valuate
+
+
+Again Satoshi bestowed this on us with the invention of bitcoin as if he said:
+
+> Let it be that good currencies will survive and bad currencies will not
+
+Of the competition of currencies, which Satoshi bestowed, Hayek says of the implicate nature of them, the issuers will have control of their market value based on how they control the supply of their currencies, and the market will compel them to strive for constant the most approximately constant purchasing power:
+
+> It seems to me to be fairly certain that: 
+(a) a money generally expected to preserve its purchasing power approximately constant would be in continuous demand so long as the people were free to use it
+
+>  (b) with such a continuing demand depending on success in keeping the value of the currency constant one could trust the issuing hanks to make every effort to achieve this better than would any monopolist who runs no risk by depreciating his money
+
+> (c) the issuing institution could achieve this result by regulating the quantity of its issue
+
+> (d) such a regulation of the quantity of each currency would constitute the best of all practicable methods of regulating the quantity of media of exchange for all possible purposes. 
+
+This is again only because of the axiom of competition in which expresses as Satoshi having bestowed (perhaps there aren’t many or multiple competing currencies where private ventures can control their respective issuance but if we believe bitcoin is immortal then so is the claim that governments no longer have a monopoly on issuance somewhere between those truths we find religious metaphor helpful): 
+
+> Clearly a number of competing issuers of different currencies would have to compete in the quality of the currencies they offered for loan or sale.
+
+
+## On the Nature of Ducat+ and Ducat- Versus Ducat
+
+Thus the ducat, as one such competing currency, doesn’t quite work like bitcoin and again our distinction here is wholly conducive to Hayekian’s interpretation of Hayek’s work here.   In fact they should find it quite re-reviving.  
+
+That is to say the ducat has a demand and a supply ratio that changes and cant be controlled by the issuer.  In this case in fact the issuer is Hayek, as in his arguments it is the currency HE issues, as if he is a new competing private currency issuer in his argument.
+
+And so in a way its as if he was so intent on arguing for the importance of the most properly managed ducat, he forget to signify to the reader, to help them enter into and understand his inquiry, that the ducat if not properly managed would have a supply to demand ratio where it is either oversupplied:
+
+> ducat+
+
+Or undersupplied 
+
+>ducat-
+
+And then of course Hayek’s ducat is simply the ducat (or should it be specially represented such as hayek{ducat} or ducatH etc)
 
 
