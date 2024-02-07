@@ -1,3 +1,5 @@
+#  Re-Visiting Our Cantillon Extension of Hayek
+
 In our last essay we did a Szabonian deconstruction on Hayek using a framework we borrowed the same from Cantillon. Here, we revisit that conclusion, where Hayek explains that the complexity of the data necessary to optimally distribute commodities of society and the necessity of somehow organizing it into a single brain:
 
 > …that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
