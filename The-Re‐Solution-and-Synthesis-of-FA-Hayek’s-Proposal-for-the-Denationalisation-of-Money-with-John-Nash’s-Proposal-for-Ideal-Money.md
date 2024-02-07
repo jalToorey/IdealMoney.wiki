@@ -66,4 +66,4 @@ However we will feel Hayek was slightly lost in his own metaphor here and will o
 
 And lastly we will bring with us a framework from John Nash’s proposal Ideal Money and find a very curious and valuable synthesis with zero complexity distance between Nash’s proposal and Hayek’s proposal when traversed together.  This works two-fold to give us a framework (a Nash Equilibrium literally) to traverse Hayek and also to help align our understanding of Hayek to then understand Nash’s proposal. 
 
-Therefore it COULD seem like a TREMENDOUS amount of effort is needed to verify the usefulness of reading this essay and to traverse it to harness that usefulness.  Humorously we should note there is no proper way to measure such a thing. Nevertheless we should offer no apologies.-this essay and its insights in their proper form.
+Therefore it COULD seem like a TREMENDOUS amount of effort is needed to verify the usefulness of reading this essay and to traverse it to harness that usefulness.  Humorously we should note there is no proper way to measure such a thing. Nevertheless we should offer no apologies-this essay and its insights are in their proper form.
