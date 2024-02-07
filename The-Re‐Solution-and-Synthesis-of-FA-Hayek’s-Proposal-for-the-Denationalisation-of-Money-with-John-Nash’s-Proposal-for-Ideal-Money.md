@@ -34,7 +34,7 @@ Prices then, are a strange phenomenon, as if we compressed all of our continuous
 
 Although this might SEEM complex at first introduction, however,  we feel this is an accurate representation of Hayek that he would approve of. Furthermore we make a point, in the essay, he is not warning against the folly of relying on the morality, infallibility, and corruptibility, of central authority. 
 
-Hayek’s thesis was that the collection of this sort of data of this sort of arrangement requires special consideration, that in his case and example it is impossible to use census to aggregate and analyze the statistical data involvde in optimally managing resources, and that this generalizes to:
+Hayek’s thesis was that the collection of this sort of data of this sort of arrangement requires special consideration, that in his case and example it is impossible to use census to aggregate and analyze the statistical data involved in optimally managing resources, and that this generalizes to:
 
 >   the problem of lack of simultaneous communication over continuous iterations (aka the computer science arrangement of the Byzantine Generals Problem) Or the problem of instantaneous knowledge over a field.
 
@@ -69,3 +69,29 @@ However we will feel Hayek was slightly lost in his own metaphor here and will o
 And lastly we will bring with us a framework from John Nash’s proposal Ideal Money and find a very curious and valuable synthesis with zero complexity distance between Nash’s proposal and Hayek’s proposal when traversed together.  This works two-fold to give us a framework (a Nash Equilibrium literally) to traverse Hayek and also to help align our understanding of Hayek to then understand Nash’s proposal. 
 
 Therefore it COULD seem like a TREMENDOUS amount of effort is needed to verify the usefulness of reading this essay and to traverse it to harness that usefulness.  Humorously we should note there is no proper way to measure such a thing. Nevertheless we should offer no apologies-this essay and its insights are in their proper form.
+
+## On Metaphors As Computational Short-Cuts
+
+In Objective Versus Intersubjective Truth Szabo casually gives us a very powerful tool in which we will utilize for our inquiry. This technique or application is very in the spirit of the structure or our inquiries in our previous essays. In this case it is the use of metaphor and more specifically even religious metaphor to traverse a subject of complex social interaction:
+
+
+> What are the proper methods for critiquing traditions related to interpersonal behavior? The methods of the humanities include at their core methods for examining the subjective source(s) and interpreters of a tradition. Here, most arguments center around subjects, the authorities who are sources, transmitters, and/or interpreters of a tradition. Arguments may also revolve around the "subjects" referenced in the traditional texts: as heroic figures, strategic players, and so on. An interesting book on game theory, _Negotiation Games_, by Steven Brams, reinterprets several Torah/Old Testament stories as games between the characters in the stories. God becomes just one of several strategic players, albeit often with some tricks up His sleeve
+
+## Hayek and the Axiom of Competing Currencies
+
+And here is our first easter egg.  Our first patternization of otherwise random and complexly distant to traverse information. We call attention to another of Hayek’s theoretical notions he uses for his inquiry with this audience:
+
+> I shall assume for the rest of this discussion that it will be possible to establish a number of institutions in various parts of the world which are free to issue notes in competition and similarly to carry cheque accounts in their individual denominations. 
+
+In Hayek’s argument it MUST be that governments do not have a monopoly supply on money.  It is only then that the rest of his argument follows. The reasons for this are IN his following argument which we will traverse and explain.
+
+On the one hand we NEED those reasons in order to properly assess if maybe today or some day Hayek’s axiom is conducive to nature (and then and thus his arguments could  be said to be immediately relevant)
+
+However, nevertheless, we can at least especially in today’s time with the existence of Bitcoin, understand loosely what Hayek is pointing to.
+
+Our computational shortcut, and tool we will take with us is that since Bitcoin makes it implicit that Hayrke’s axiom stands, its reasonable to represent in Hayek’s argument, that Satoshi, as a God to Our realms has thus said:
+
+> Let it be done. 
+
+And so this is how we will narrate parts of Hayek in order to highlight which parts of his argument apply today that didn’t apply before Bitcoin existed.  The reader will find it not only apply to the visual style of thinking but the wrapping of Satoshi as a God will help the causal non-economist enter into Hayek’s argument. 
+We will see using the metaphor of Satoshi as a God and already having him establish the tenant of competing currencies reduces the complexity for the casual reader of today dramatically.
