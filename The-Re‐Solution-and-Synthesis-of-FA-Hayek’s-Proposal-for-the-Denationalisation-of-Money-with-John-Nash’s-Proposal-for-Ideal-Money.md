@@ -95,3 +95,52 @@ Our computational shortcut, and tool we will take with us is that since Bitcoin 
 
 And so this is how we will narrate parts of Hayek in order to highlight which parts of his argument apply today that didn’t apply before Bitcoin existed.  The reader will find it not only apply to the visual style of thinking but the wrapping of Satoshi as a God will help the causal non-economist enter into Hayek’s argument. 
 We will see using the metaphor of Satoshi as a God and already having him establish the tenant of competing currencies reduces the complexity for the casual reader of today dramatically.
+
+## On the Disillusionment, and the Szabonian Representation, of a Bitcoin Maximalist
+
+We have already had a release of energy and have hardly begun any Szabonian deconstruction.  In Hayek’s argument, there is always the possibility to establish new currencies, and thus although perhaps it hasn’t been argued yet there might be still only one currency that survives the competition, we are going to show that in Hayek’s argument the purpose for his axiom of competing currency is for the ends that there competition provides. 
+
+We are going to suggest that without multiple competing currencies the significant ends which Hayek is after can’t be achieved.  In fact Hayek quickly dispel such a myth:
+
+> The main advantage of the proposed scheme, in other words, is that it would prevent governments from 'protecting' the currencies they issue against the harmful consequences of their own pleasures, and therefore prevent them from further employing these harmful tools. They would become unable to conceal the depreciation of the money they issue, to prevent an outflow of money, capital, and other resources as a result of making their home use unfavourable, or to control prices-all measures which would, of course,. tend to destroy the Common Market. 
+
+Explicitly his proposal he explain satisfy these requirement BETTER than what Bitcoin would:
+
+> The scheme would indeed seem to satisfy all the requirements of a common market better than a common currency without the need to establish a new international agency or to confer new powers on a supra-national authority.
+
+And thus he explains, not that the intention of the scheme is to force government money out of favor, but rather to put it into a conform or die, survival of the fittest setting. Then whether or not a government let go of the tendency to corrupt the natural equilibrium of its supply would simply determine if people used it or not:
+
+> The scheme would, to all intents and purposes, amount to a displacement of the national circulations only if the national monetary authorities misbehaved
+
+here we have shown a Szabonian deconstruction of the Bitcoin Maximalist view of Hayek:
+
+bitcoinMaximalist{hayekDenationalizationOfMoney}
+
+## On the Deconstruction of the Axiom of Competing Currencies and the Monopoly over Them
+
+Then we can see that there has been a nefarious construction on Hayek’s work and we assume, because of Szabonian deconstruction, that this construction exists to cover up an inconsistency.  This assumption help us frame what it probably looks like:
+
+‘Bitcoin will monopolize in a world of the Axiom of Competing Currencies’
+
+Then if pointed out the inconsistency we should expect the response:
+
+‘All other coins are shit’
+
+
+And so we bring along with us our next pleasant and easy to enter into metaphor-the Bitcoin Maximalist. And here we have a nice way to represent them in our formal language, and quite different than traditional in the history of bitcoin thus far: 
+
+shit{!bitcoin}
+
+Here a bitcoin maximalist is anyone that thinks shit wraps anything that’s not bitcoin. And we will bring this archetype of perspective or thought system as we traverse Hayek and test its complexity, test whether or not the views are conducive. 
+
+And in fact we will see that they quite obviously aren’t and in fact Hayek warns against the dangers of what would be a Bitcoin only world. Not only do we quite seriously mean to accurately point out the truth of this.  But we are serious about the significance of it-as serious as Hayek ends his essay:
+
+
+>There is thus an immense educational task ahead before we can hope to free ourselves from the gravest threat to social peace and continued prosperity inherent in existing monetary institutions.
+
+>It will be necessary that the problem and the urgent need of reform come to be widely understood. The issue is not one which, as may at first appear to the layman, concerns a minor technicality of the financial system 'which he has never quite understood. It refers to the one way in which we may still hope to stop the continuous progress of all government towards totalitarianism which already appears to many acute observers as inevitable. I wish I could advise that we proceed slowly. But the time may be short.
+
+Notice again, against the maximalist prophecy it is not the construction of a new system (rather the effects introduction of the axiom of competing currencies):
+
+ What is now urgently required is not the construction of a new system but the prompt removal of all the legal obstacles which have for two thousand years blocked the way for an evolution which is bound to throw up beneficial results which we cannot now foresee.
+
