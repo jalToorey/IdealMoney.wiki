@@ -622,6 +622,21 @@ Saifedean’s lies become problematic when you put Nash’s proposal side by sid
 
 It’s impossible to cite one and call the other ridiculous and have a consistent thought system.
 
+And in case anyone is worried that he might turn a 180 and say he was wrong and now agrees with Nash and the REAL Hayek (rather than the twisted version Saifedean paints) they can be reminded that his entire system has wrapped the ACTUAL arguments of Nash and Hayek as the concepts of ‘shit’ and told everyone the argument they share is blasphemous.  
+
+And that we remind the reader that he profits from selling the idea he is the high priest of this order of knowledge, of how to give your shit money (cause you don’t want shit money) to him in exchange for this special knowledge,  and that at first chance he probably goes straight to the bank for fiat loans. He will say ‘Yes but they are ‘shit’ loans that I use to buy bitcoin. And his followers will be left wondering why he functions like a central bank he says are whorehouses. 
+
+There is scarce a quote in Hayek’s book, nor Saifedean’s, nor Nash’s work, that doesn’t scream Saifedean is a snake oil salesman.
+
+## Hayek On Tuckers Construction of Mises On Mises Regression Theorem
+
+In an early essay we deconstruct some attempts to re-solve the inconsistency the existence of Bitcoin indeed posed to Mises regression theorem argument. Although we thoroughly deconstructed all attempts, we can also mention that Hayek absolutely does not agree with Tucker’s assertion that Bitcoin doesn't violate the theorem because, as Tucker puts it, ‘Bitcoin is both a payment system and a money.’
+  
+That a ‘payment system’ could be the use-to re-solve the inconsistency is clearly not satisfactory to Hayek:
+
+>  This definition was established by Carl Menger [43], whose work also ought to have finally disposed of the medieval conception that money, or the value of money, was a creation of the state. Vissering [61], p. 9, reports that in early times the Chinese expressed their notions of money by a term meaning literally 'current merchandise'. The now more widely used expression that money is the most liquid asset comes, of course (as Carlile [8] pointed out as early as 190I), to the same thing. To serve as a widely accepted medium of exchange is the only function which an object must perform to qualify as money, though a generally accepted medium of exchange will generally acquire also the further functions of unit of account, store of value, standard of deferred payment, etc. The definition of money as 'means of payment' is, however, purely circular, since this concept presupposed debts incurred in terms ofmoney. Cf. L. v. Mises [45], pp. 34 if.
+
+
 
 
 
