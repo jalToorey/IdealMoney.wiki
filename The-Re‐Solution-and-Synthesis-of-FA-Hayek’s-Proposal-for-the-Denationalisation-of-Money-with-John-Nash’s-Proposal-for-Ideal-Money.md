@@ -669,6 +669,22 @@ We put the question earlier, does Saifedean not understand what he’s done?  An
 
 However, it's obviously identifiable worse than that, he has a very clear proof-of-work track record of craftily concocting this argument. It’s not possible without saying that he has no proper expertise in his field and that he didn’t know the nefarious nature of his actions.
 
+Not to mention how suspicious it is that he has a very dense argument with zero distance complexity with a profile known as ‘planB’.  It seems highly likely that planB is Saifedean's planB and a few other inflationists trying to capitalize on the ignorance of others.
+
+Those that served as beacon’s for these two accounts and their arguments should be thus scrutinized.
+
+## Bitcoin in Place of Ducat’s With “privacy” Baked Into the Base Layer
+
+With Satoshi already declaring the axiom of competing currencies and Hayek’s clearly stated intention of the need for the existence of multiple currencies (and not at all an argument that they will coalesce into one we can ask about the concept of different types of money that could arise as layers that could arise on ducat money in a Hayekian landscape.  
+
+This is an analogue that ports well to Bitcoin.  Notice that privacy on the base layer creates problem of forgery:
+
+> Clearly not all banks would wish to issue, or probably could issue, a currency of their own. Those that did not would have no choice but to accept deposits and grant credits in terms of some other currency, and would prefer to do so in the best currency available. Nor would the original issuer wish altogether to prevent this, although he might dislike the issue of notes more than the mere running of accounts subject to cheque in terms of his currency. Notes issued by a secondary issuer would, of course, have to show clearly that they were not the original ducats issued by the bank that owned that trade mark, but merely claims for ducats, since otherwise they would simply be a forgery.
+
+The Bitcoin maximalist, that is really an inflationist, will tell you that the evil banks will take your money if there isn’t privacy.  Really its criminals, tax evaders, and those that would exploit privacy to benefit from their own induced inflationary schemes, that means to tell you that its the government that will take your money.
+
+They will trade you any scam they can for your government ‘shit’ money which they are obsessed with and can never get enough of.
+
 
 
 
