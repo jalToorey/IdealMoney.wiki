@@ -1,12 +1,12 @@
 #  Re-Visiting Our Cantillon Extension of Hayek
 
-In our last essay we did a Szabonian deconstruction on Hayek using a framework we borrowed the same from Cantillon. Here, we revisit that conclusion, where Hayek explains that the complexity of the data necessary to optimally distribute commodities of society and the necessity of somehow organizing it into a single brain:
+In [our last essay](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon) we did a Szabonian deconstruction on Hayek using a framework we borrowed the same from Cantillon. Here, we revisit that conclusion, where Hayek explains that the complexity of the data necessary to optimally distribute commodities of society and the necessity of somehow organizing it into a single brain:
 
 > …that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
 
 This suggestion is confusing to some that think that Hayek might be against ANYTHING centralized. Rather, in the inquiry in the Use of Knowledge in Society Hayek responds to the notion that it is not possible to gather all of the information into a single bureau because of the spatial and changing nature of the data.
 
-In our previous essay we used Cantillon’s metaphor of a landscape involving farms and a central market.  As we traversed the different aspects of this landscape we noticed that recursive nature of the inquiry.  The central market itself had shops, thus its network topography, considering the merchants of those shops had to walk to bargain with other merchants perhaps at their shops, is similar to as if there was no market and farmers had to travel  roads to farms to make trades.
+In our previous essay we used Cantillon’s metaphor of a landscape involving farms and a central market.  As we traversed the different aspects of this landscape we noticed that recursive nature of the inquiry considering the central market itself had shops, and the merchants of those shops had to walk to bargain with other merchants (perhaps at their shops), as similar to, as if there was no central marketplace for the countryside, and farmers had to travel  roads to farms to make trades.
 
 With help from Szabo, we showed  reductions in transport cost on any of these levels, map nicely to a factor of Metcalfe’s law.
 
@@ -14,47 +14,53 @@ One such simple example is reducing the cost of travel.  Szabo gives an example:
 
 > Decreasing the costs of getting to port from field or mine by a factor of two increased the number of fields and mines accessible by a factor of four, and increased the number of possible ways to divide labor, and thus the value, by an even greater factor via Metcalfe's law. 
 
-In our Cantillon framework we noted the same factor efficiency gain if the farms could have a central market node rather than having to all travel to each farm, perhaps multiple times a week etc.
+In our Cantillon framework we noted the same factor efficiency gain if the farms could have a central market node rather than having to all travel to each farm, perhaps multiple times a week etc. (thus our market example which has a equatable but smaller framing of the countryside framework).
 
-Szabo explains ‘prices’ imply their own factor of Metcalfe efficiency gain:
-
+We then referenced Szabo again to note the upgrade to having ‘prices’ also maps perfectly to a factor of Metcalfe efficiency gain:
 
 > A related problem is that, as engineers would say, barter "doesn't scale". Barter works well at small volumes but becomes increasingly costly at large volumes, until it becomes too costly to be worth the effort. If there are n goods and services to be traded, a barter market requires n^2 prices. Five products would require twenty-five prices, which is not too bad, but 500 products would require 250,000 prices, which is far beyond what is practical for one person to keep track of. With money, there are only n prices – 500 products, 500 prices. 
-And then came our trick to which the unsuspecting reader couldn’t be prepared to put into proper context (thus the reason for this essay.). The trick is available because we aren’t trying to prove the nature of the origins and evolution of money.  So our thought experiment isn’t bound to such arguments. 
+> 
+And then came our trick to which the unsuspecting reader couldn’t be prepared to put into proper context (thus the reason for this essay which picks this up where the last essay only introduced this clever 'trick'). The trick that is only available because we aren’t trying to prove the nature nor the origins and evolution of money-thus our thought experiment isn’t bound to the rationality or validity of such arguments. 
 
-This allowed us to conceive of the (metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH (prices without considering HOW that happened as we don’t care for our inquiry!.
+In fact we mean leave the archeologically to the archeologist and the  Anthropology to the Anthropologist (unlike Saifedean as we have shown).
 
-This allowed us to make a clever synthesis of Cantillon and Hayek by noting that Cantillon’s framework that allowed him to explain the nature of the flow of money and its effects on prices between the country and the capital, also,  incidentally gives us a basis to suggest that money can port the market prices throughout the countryside.
+This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH (prices without considering HOW that happened as we don’t care for our inquiry!.
+
+That we don't mean to provide an argument for the nature and origin of money frees us to make a clever synthesis of Cantillon and Hayek by noting that it was Cantillon’s FRAMEWORK that allowed him to explain the nature of the flow of money and its effects on prices between the country and the capital, that ALSO and INCIDENTALLY gives us a basis to suggest that money can port the market prices throughout the countryside.
 
 We then consider a countryside with a city capital, now having money and thus prices everywhere, as another factor of favorable gain in Metcalfe potential and notice how such a metaphor re-compares with our earlier notion of a marketplace with prices and a distributed network of merchants with shops (each merchant representing a farm from the countryside).
 
-Prices then, are a strange phenomenon, as if we compressed all of our continuous knowledge so locally that the signal of it somehow then spread across the entire field (albeit because of money on our instance).
+Prices then, are a strange phenomenon, as if we compressed all of our continuous knowledge so locally that the signal of it somehow then spread across the entire field (albeit because of money on our instance):
 
 > Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in an countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
 
-Although this might SEEM complex at first introduction, however,  we feel this is an accurate representation of Hayek that he would approve of. Furthermore we make a point, in the essay, he is not warning against the folly of relying on the morality, infallibility, and corruptibility, of central authority. 
+This might SEEM complex at first introduction, however,  we feel this is an accurate representation of Hayek that he would approve of. Furthermore we make the point in  our past essay he is not warning against the folly of relying on the morality, infallibility, and corruptibility, of central authority. 
 
-Hayek’s thesis was that the collection of this sort of data of this sort of arrangement requires special consideration, that in his case and example it is impossible to use census to aggregate and analyze the statistical data involved in optimally managing resources, and that this generalizes to:
+Instead, Hayek’s thesis was that the collection of this sort of data of this sort of arrangement requires special consideration, that in his case and example it is impossible to use census to aggregate and analyze the statistical data involved in optimally managing resources, and that this generalizes to:
 
 >   the problem of lack of simultaneous communication over continuous iterations (aka the computer science arrangement of the Byzantine Generals Problem) Or the problem of instantaneous knowledge over a field.
 
 This essay will expand on these observations.  But in a curious way.
 
-## Our Tools For Traversing Hayek’s Denationalization of Money
+## On the Re-Sythesis of the Monetary History and Theory of Mankind Until Now
 
 The insights we are about to expose are immense.  They are to release an immense amount of energy as this will be a very important discovery we enter into.  
 
-For this, this writing is not superficial.  It is not a quick read. Thus, to help the ease reader’s efforts in traversing a proper understanding of money as taught by the great monetary theorists of our time Hayek and Nash (who we will invoke) the design of this essay is compartmentalized such that there are many smaller satisfying observations along the way.
+For this, this writing and the one it leads to are not superficial.  They are not quick and effortless reads. Thus, to help the ease reader’s efforts in traversing a proper understanding of money as taught by the great monetary theorists of our time Hayek and Nash (who we will invoke) the design of these essays are such that they compartmentalized to reveal many smaller satisfying observations along the way.
 
-It will be lengthy as we are about to traverse much of Hayek’s Denationalization of Money. However we over the reader have no sympathy.   To re-synthesize the observations of all of the past history of economics philosophers of mankind’s, to find some unbiased generalization of their theories, to which empirical observations have never in the history of man never run in discordance to (ie a theory that nature hasn’t broken), would be a massive endeavor.
+It will be lengthy as we are about to traverse much of Hayek’s Denationalization of Money. However we offer the reader have no sympathy.   To re-synthesize the observations of all of the past history of economics philosophers of mankind, to find some unbiased generalization of their theories, to which empirical observations have never in the history of man ever run in discordance to (ie a theory that nature hasn’t broken), SHOULD be a massive endeavor of enormous energy.
 
-Thankfully we have Haye’s work as a computational shortcut. 
+Thankfully we have Hayek’s work as a computational shortcut. 
 
-Hayek, it seems, has inadvertently, we will show, given us the complete narrative to understand how humanity might actionable solve the greatest problem it faces and the greatest problem at this time it has the ability to solve.  A problem Hayek will outline for us.
+## Bitcoin as Our First Tool For Traversing Hayek’s Denationalization of Money
+
+Hayek, it seems, has inadvertently, we will show, given us the complete narrative to understand how humanity might actionably solve the greatest problem it faces and the greatest problem at this time it has the ability to solve.  A problem Hayek will outline for us.
 
 But Hayek didn’t have the vantage point we have today. So he had to use theoretical notions and sometimes give examples of how those theoretical notions might look and come about in the natural world.
 
-That Bitcoin exists would change the nature and framing of Hayek’s argument.  Bitcoiners will argue that it replaces the needs for much of the argument. We will take bitcoin with us as we traverse Hayek to test this claim.  And we will do it in a clever way.
+That Bitcoin exists would change the nature and framing of Hayek’s argument and special interest Bitcoiners having been arguing that it replaces the needs for much of his argument (and citing Hayek to boot!). We will take bitcoin with us as we traverse Hayek to test this claim.  And we will do it in a clever way.
+
+## The Ducat as Hayek's Theoretical Device an Our Clever and Helpful Evolution of It
 
 One of Hayek’s notions, one that has some relevance and similarity to Bitcoin in the usefulness of Hayek’s essay, is the ‘ducat’.
 
