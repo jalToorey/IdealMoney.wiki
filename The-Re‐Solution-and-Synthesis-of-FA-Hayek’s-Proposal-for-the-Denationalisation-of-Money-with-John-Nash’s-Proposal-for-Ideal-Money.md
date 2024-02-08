@@ -319,3 +319,90 @@ What is important to understand, is that it doesn’t matter that Friedman’s m
 
 > A stable price level and a high and stable level of employment do not require or permit the total quantity of money to be kept constant or to change at a constant rate. It demands something similar yet still significantly different, namely that the quantity of money (or rather the aggregate value of all the most liquid assets) be kept such that people will not reduce or increase their outlay for the purpose of adapting their balances to their altered liquidity preferences. Keeping the quantity of money constant does not assure that the money stream will remain constant, and in order to make the volume of the money stream behave in a desired manner the supply of  money must possess considerable elasticity.
 
+
+What Hayek has says flies in the face of an Hyperbitcoinizatioon argument that means to assert and axiom of monopoly as wrapping the axiom of competing currencies.  It also perfectly states that a money with a fixed supply does not attend to the problem his proposal means to address:
+
+> As regards Professor Friedman's proposal of a legal limit on the rate at which a monopolistic issuer of money was to be allowed to increase the quantity in circulation, I can only say that I would not like to see what would happen if under such a provision it ever became known that the amount of cash in circulation was approaching the upper limit and that therefore a need for increased liquidity could not be met.
+
+The outcome of such a scenario, Hayek footnotes, is the action of the call I fear of the neo-marxist.  The call for panic:
+
+> 1 To such a situation the classic account of Walter Bagehot [3, penultimate paragraph] would apply: 'In a sensitive state of the English money market the near approach to the legal limit of reserve would be a sure incentive to panic.
+
+## On the Ducat Rating of Bitcoin
+
+To help us further distinguish between the quantity theory view of Hayek’s work (which is a misrepresentation of it) and the subjective value theory of money view (or what we could also call the freebanking view) we can understand that allow bitcoin has no targeted management of its supply to the demand for it if the purchasing power continued to rise, given that it has a finite supply, its loosely agreeable to suggest that bitcoin is a ducat+ money:
+
+> ducat-
+
+Although it seems like a negative connotation it simply means that we expect that finite supply, especially as it increases in general comparative exchange value, continuously exceeds the demand for it.
+
+Although the nature of economics and money is far too complex and nuanced to really state this firmly, its easy to understand then why the insertion of bitcoin for ducat is a nefarious construction.  
+
+It removes the ducat of targeted supply/demand mechanism which is exactly and only what causes Hayek’s argument to allow the currency to compete.
+In fact Hayek states emphatically:
+
+> No authority can beforehand ascertain, and only the market can discover, the 'optimal quantity of money'.
+
+And so we can see again that the bitcoinMaximalist and the saifdeanian’s who all mostly only exist as a sybil attack have perverted both Hayek and Satoshi’s intent, knowing they have since until now wrapping his argument as if it is their own, and worse, wrapped it with Satoshis as if it was his own.  
+
+So in our inquiry, at the complaint of Hayek to Satoshi about Satoshi’s followers, Satoshi agrees and commands:
+
+> bitcoin is not the optimal supply of money nor is the scare supply of it in the face of increasing demand the optimal supply of it
+
+And so it rang through all the land.
+
+## On Hayek’s Optimal Money Policy As a Central Banker to the Ducat
+
+Central banking of Hayek’s time was not so well developed as today nor was the public so used to it. We feel if Hayek were to give his arguments today he would recognize the value of upgrading his observations to a central-banking sphere.  We will do this sometimes in this essay, this approach is again quite familiar from our previous essays.
+
+This would double as the opportunity to better apply his observations to a moral international view of the existing major currencies of today and also to help the readers of today visual better what he means to convey. 
+
+For this, and regard to the ducat, consider Hayek as the manager of his own currency supply that decides and enacts monetary policy on it freely (as opposed to bitcoin in which not even Satoshi can enact changes in monetary policy):
+
+> I would announce at the same time my intention to regulate the quantity of the ducats so as to keep their (precisely defined) purchasing power as nearly as possible constant. I would also explain to the public that I was fully aware I could hope to keep these ducats in circulation only if I fulfilled the expectation that their real value would be kept approximately constant. And I would announce that I proposed from time to time to state the precise commodity equivalent in terms of which I intended to keep the value of the ducat constant, but that I reserved the right, after announcement, to alter the composition of the commodity standard as [46] experience and the revealed preferences of the public suggested.
+
+
+What Hayek is saying in our ducat language is that he will do everything he can to keep the ducat ratio at ducatH.  That is to say if the ducat ratio of the bank of Hayek is in short supply as far as the public is concerned ducat- he will print more.  If the reverse is true (ducat+) then he will take measures to buy back his issued units.
+
+Thus we can see a very prominent distinction between the type of money that facilitates Hayek’’ argument and bitcoin.  A scenario where we ASSUME ducatH is exactly the assumption that removes mechanism for Hayeks proposal. 
+
+That is to say the assumption of ducatH, or that a currency is perfectly well managed in regard to it supply to demand, and that the currency has no managed of this ratio is the assumption of the quantity theory of money (this statement might need slight alteration by the Hayaken theorists).
+
+## Cantillon And the Quantity Theory of Money
+
+Another interesting easter egg for those that have taken the time to understand our Szabonian deconstruction of Cantillon and our use of it for the understanding of Hayek’s Use of Knowledge.
+
+We claimed the exact same mistake that those that cite the cantillon effect (and including swan bitcoin that somehow defines it on wiki for the human race) to think of Cantillons argument in terms of central banked money is Hayek’s complaint of Bitcoin and Gold Maximalists here.
+
+In Cantilon’s framework central banking hadn’t developed for him to make the complaint of it that others do. And that in his framework the quantity theory of money was still the prevailing view was the premise for the argument he made, which is essentially GIVEN the quantity theory of money isn’t it strange that a sudden increase in the supply of gold doesn’t also result in uniform increases the prices of the economic it invades.
+
+The entire argument is to show that even with a ducatH money, even with just a pure gold money and the belief that gold coin has its own commodity based value, there can be a general phenomena  that would be as IF the money was either ducat- or ducat+
+
+For the casual reader and the sincere bitcoiner and goldbug this should help resolve the confusion that those that misrepresent the cantillon effect spread.
+
+## On the Mathematics Behind the Re-Solution of the Quantity Theory and Subjective Value of Money
+
+Imagine units of gold have their own value bestowed and maintained by god.  This is what the quantity theory of value does.  Thus in this economic system of thought if you double the gold you don’t decrease the prices by half, you increase the wealth of everyone by double!
+
+But from today’s perspective or the subjective value theory of money thats absurd.  Instead if you double the money people get twice as poor!
+
+‘But their wages double!’ Cantilon will tell you! And the economic action increases by double
+
+This must be the messed up world of the quantity theory of money Hayek complains about!
+
+But we can assure the reader Hayek is wholly able to enter into Cantillons observations.  They simply assume the gold was added to the economy at now expense to the value of it.
+
+That the supply of gold increased but for whatever reason we assume that god controls the value of it from going down because of the added units.
+
+Silly you think, well that's the contention of the quantity theory of money.  But from some economic inquiries and viewpoints it's a perfectly useful and rational assumption.
+
+Bitcoin in fact is one such example that because of circumstances we don’t expect new units to lower its purchasing power. 
+
+Hayek for his argument conversely needs the concept of the subjective valuation of monies.  He has no mechanism without it. 
+
+For cantillon he made the argument that an increase in the supply of gold money has a not uniform effect on the prices of the economy. Although it's a very important point, critical to Hayek’s argument even, it does not show that a commodity money based economy is free from the concept of inflation nor the lag, nor the not uniform distribution of it. 
+
+In this the concept of the EFFECTS of the change of the supply and demand curve rations of a money are the same for either theory.  
+
+This is thus where they synthesize and re-solve. (I’m tired and I have to check I said this right)
+
