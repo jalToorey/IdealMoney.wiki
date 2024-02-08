@@ -151,3 +151,11 @@ Then to re-synthesis, and begging the formalization of Hayek we simply suggest t
 
 There is no reason for rigorous math.  Nor should the math implied involve, at least at the outset, any deep or complex topologic math.
 
+## On the Ducat Nature of Our Existing Centrally Banked Currencies
+
+We can understand this field of equilibrium is implicit in Hayek’s argument:
+> The scheme would, to all intents and purposes, amount to a displacement of the national circulations only if the national monetary authorities misbehaved
+
+From this framing, the Nash equilibrium maps perfectly to Hayek’s proposal:
+
+> The purpose of this scheme is to impose upon existing monetary and financial agencies a very much needed discipline by making it impossible for any of them, or for any length of time, to issue a kind of money substantially less reliable and useful than the money of any other
