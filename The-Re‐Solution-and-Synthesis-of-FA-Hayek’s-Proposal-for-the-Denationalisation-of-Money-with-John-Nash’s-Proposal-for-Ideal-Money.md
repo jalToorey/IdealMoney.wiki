@@ -548,6 +548,81 @@ Therefore we have shown that an argument that Bitcoin can should and will cause 
 Here we have deconstructed the nefarious intention of Daniel Krawisz
 
 > Hyperbitcoinization will probably be a confusing time for everyone, like a second adolescence
+>
+> 
+It is rather his adolescent dream that everyone be so confused.  Let us undo the damage he has done.
+
+And so we complain to Satoshi that his followers are inflationists in disguise and he commands: 
+
+> Bitcoin shall protect the world from inflationists and the harm they mean to cause.
+
+## Of Saifedean the Denationalization of Hayek
+
+Remember in Saifedean’s system that cites and claims to extend hayek Saifedean declared:
+
+> A theoretically ideal money would be one whose supply is fixed, meaning nobody could produce more of it.
+
+ This is in direct contrast to Hayek’s work and argument.  It's in perfect contrast to the idea of the most embarrassing development being a rapid growth of demand that’s satiated by the creation of a new and its new money:
+
+> The most embarrassing development might be a rapid growth of demand beyond the limits a private institution likes to handle. But we can be fairly sure that, in the event of such success, new competition would soon relieve a bank of this anxiety.
+
+Saifedean is playing by the rules of the quantity theory of money.  That's how he’s tricking his audience. And he certainly know’s hes doing this, it's how he’s convincing people to give them their wealth. 
+
+Consider how he would twist this statement by Hayek to make it seems like Hayek isn’t reference to Saifedean
+
+>  The inflationists would protest because in the end only very 'hard' money would remain.
+
+Saifedean will tell you that its BITCOIN that is the hard money, and that it will be the only money that will remain.  
+
+But the truth is that Hayek is saying that only ducatH stable money will remain.  He’s not saying only 1 currency will remain.  That's a horrible perversion of Hayek’s arguments that lead us on the terrible road he warns us of.  
+
+Only ducatH money will remain.  And so whether it is private banks from free-banking, bitcoin, alt-crypto currencies, national and international currencies and any other currencies as they all fit under Satoshi protection of the axiom of competing currencies. 
+
+And all of those currencies that were survived only because they had ducatH stability, because of all them had trustworthy issuers that properly managed the supply demand ratio of their issuances would be called HARD money by Hayek’s account and by all Hayekians, all Miseans, all those from the Austrian schools of economic philosophy, and all Saifedeanians and secretly Saifedean.
+
+And thus now we understand Hayek is pointing to Saifedean and the Maximalist and all of the coins they call shit are what Hayek says will become hard money and hear him say of them:
+
+>  The inflationists would protest because in the end only very 'hard' money would remain.
+
+And somehow we are supposed to believe that Saifedean respects and is studied in Hayek and economics and yet his response to use about the problem with framing bitcoin from a quantity theory perspective we found early would be:
+
+>  What matters in money is its purchasing power, not its quantity, and as such, any quantity of money is enough to fulfil the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
+
+How is Saifedean able to straight-face says he is extended and citing Hayek when Hayek most perfectly disagree completely: 
+
+> It may be that, with free competition between different kinds of money, gold coins might at first prove to be the most popular. But this very fact, the increasing demand for gold, would probably lead to such a rise (and perhaps also violent fluctua- [130] tions) of the price of gold that, though it might still be widely used for hoarding, it would soon cease to be convenient as the unit for business transactions and accounting. There should certainly be the same freedom for its use, but I should not expect this to lead to its victory over other forms of privately issued money, the demand for which rested on its quantity being successfully regulated so as to keep its purchasing power constant.
+
+To bury point and Saifedean further:
+
+> The very same fact which at present makes gold more trusted than government-controlled paper money, namely that its total quantity cannot be manipulated at will in the service of political aims, would in the long run rnake it appear inferior to token money used by competing institutions whose business rested on successfully so regulating the quantity of their issues as to keep the value of the units approximately constant
+
+And this is where in history he earned his reference to the snake-Snaikedean.  And he doesn’t care. He’s mad with power. He tells people he cares about Gaza but he knows his economic philosophy hurts the world by Hayek’s account.
+
+## The Re-Solution of the DucatH and Nash’s Conceptual ICPI and Saifedean’s Willingness to Convince Unsuspecting People to Learn to Give Him Their Savings
+
+Saifedean, when confronted with his inconsistencies, once said of John Nash’s proposal Ideal Money:
+
+> Exactly. It's just another centrally planned currency, based on ridiculous price stability index measurements. And he's extremely naive to imagine it can be done internationally apolitically. It's far closer to an international CBDC than bitcoin.
+
+However, consider Nash said of Hayek that there works were similar:
+
+> Subsequent to that time, after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).)
+
+The truth can’t be more the opposite.  Consider the value proposition of Hayek’s ducatH and how its means to be tied to continuously re-selected basket of commodity and then later simply commodity prices:
+
+> Constant but not fixed value 
+
+> It might be expedient that the issuing institution should from the outset announce precisely the collection of commodities in terms of which it would aim to keep the value of the 'ducat'  constant. But it would be neither necessary nor desirable that it tie itself legally to a particular standard. Experience of the response of the public to competing offers would gradually show which combination of commodities constituted the most desired standard at any time and place. Changes in the importance of the commodities, the volume in which they were traded, and the relative stability or sensitivity of their prices (especially the degree to which they were determined competitively or not) might suggest alterations to make the currency more popular. On the whole I would expect that, for reasons to be explained later (Section XIII), a collection of raw material prices, such as has been suggested as the basis of a commodity reserve standard,l would seem most appropriate, both from the point of view of the issuing bank and from that of the effects of the stability of the economic process as a whole.
+
+Of course we have already explained that the ducat was a metaphorical device to aid Hayek and his readers in their inquiry.  Should we then say that Hayek is as ridiculous as Saifedean claim that Nash is consider Saifedean reference to Nash is of the same metaphorical device:
+
+> The concept I developed of "Ideal Money" became, in my view of it, sufficiently advanced when I conceived of a practical basis for a standardization of the comparison of the value of a currency with an appropriate standard or ideal. And the key to that was the idea of an ICPI or (international) "Industrial Consumption Price Index". 
+
+Saifedean’s lies become problematic when you put Nash’s proposal side by side with Hayek’s because, as it is our final argument of his works, that their proposals have zero complexity difference between them.  It’s as if they are the same author, writing about the same subject, and from the same vantage point.
+
+It’s impossible to cite one and call the other ridiculous and have a consistent thought system.
+
+
 
 
 
