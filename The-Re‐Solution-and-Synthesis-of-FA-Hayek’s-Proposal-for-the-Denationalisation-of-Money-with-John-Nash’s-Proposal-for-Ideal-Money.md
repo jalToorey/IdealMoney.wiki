@@ -636,6 +636,38 @@ That a ‘payment system’ could be the use-to re-solve the inconsistency is cl
 
 >  This definition was established by Carl Menger [43], whose work also ought to have finally disposed of the medieval conception that money, or the value of money, was a creation of the state. Vissering [61], p. 9, reports that in early times the Chinese expressed their notions of money by a term meaning literally 'current merchandise'. The now more widely used expression that money is the most liquid asset comes, of course (as Carlile [8] pointed out as early as 190I), to the same thing. To serve as a widely accepted medium of exchange is the only function which an object must perform to qualify as money, though a generally accepted medium of exchange will generally acquire also the further functions of unit of account, store of value, standard of deferred payment, etc. The definition of money as 'means of payment' is, however, purely circular, since this concept presupposed debts incurred in terms ofmoney. Cf. L. v. Mises [45], pp. 34 if.
 
+## On Saifedean as the Priest of the Great Inflationists
+
+
+It will come as a shock to the few sincere bitcoiners that exist (compared to the sybil attack of apparently different but only with shallow distance complexity) that Saifedean the Hyperbitoinization supporters are themselves inflationists in disguise by Hayek’s definition.  
+
+These wolves in sheeps clothing beg for the day of global mass hyperinflation, or some of them call for the slow onset of it, a slow death to the otherwise competing (ducat because central banked currencies have the property of ducat management) currencies..
+
+Saifedean will say ‘we hate inflation’.  As his disguise.  And then he will teach you to adore it.
+
+And he will tell you that Jal is the twister of truth, but ALL OF THE HAYEKIANS AND AUSTRIANS WILL BACK UP JAL. Because they will lose their reputations in the new world if they lie.
+
+## On Saifedean and Other Nefarious Systems that Trick Their Audience Into Confusing The Quantity Theory of Money With the Subjective Theory of Value
+
+Consider this paragraph again and Hayek’s example of the need to increase the money supply
+:
+> As regards Professor Friedman's proposal of a legal limit on the rate at which a monopolistic issuer of money was to be allowed to increase the quantity in circulation, I can only say that I would not like to see what would happen if under such a provision it ever became known that the amount of cash in circulation was approaching the upper limit and that therefore a need for increased liquidity could not be met.
+
+How does a bitcoin only world serve this problem?  
+
+Saifedean will trick you and tell you that Hayek calls for sound and hard money, and that the benefits of getting rich outweigh the problems of a finitely supplied currency.  
+
+It seems only for Saifedean there would be no problems if only you would give him your shit money to learn the truth or learn the truth to give him your shit money.
+
+But furthermore listen to Saifedean explain, based on citing Hayek, how money works:
+
+
+> What matters in money is its purchasing power, not its quantity, and as such, any quantity of money is enough to fulfill the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
+
+It is VERY clear in Hayek’s argument that multiple elastically supplied currencies are critical. Shouldn’t it seem odd that after citing Hayek as the general inspiration that at EVERY turn Saifedean seems to have craftily RE-EXPLAINED Hayek in a way that is EXACTLY the opposite and puts Saifedean in the advisory position to the framework?
+We put the question earlier, does Saifedean not understand what he’s done?  And we say again if not a professor of economics, then of what?  Certainly not of logic.
+
+However, it's obviously identifiable worse than that, he has a very clear proof-of-work track record of craftily concocting this argument. It’s not possible without saying that he has no proper expertise in his field and that he didn’t know the nefarious nature of his actions.
 
 
 
