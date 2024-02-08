@@ -158,4 +158,17 @@ We can understand this field of equilibrium is implicit in Hayek’s argument:
 
 From this framing, the Nash equilibrium maps perfectly to Hayek’s proposal:
 
-> The purpose of this scheme is to impose upon existing monetary and financial agencies a very much needed discipline by making it impossible for any of them, or for any length of time, to issue a kind of money substantially less reliable and useful than the money of any other
+> The purpose of this scheme is to impose upon existing monetary and financial agencies a very much needed discipline by making it impossible for any of them, or for any length of time, to issue a kind of money substantially less reliable and useful than the money of any other.
+>
+> ## On the Cantillon Framework of Central Banking and The Ducat as a Measure of Idealness
+
+Our Cantillon framework and thus previous removal of the nefarious wikipedia framing of ‘the cantillon effect’ (that we note swan Bitcoin is at least partially responsible for) allows us to then represent the ducat deviation from the equilibrium field a as comparison to the Hayekian concept idealness.
+
+Cantillon considered the landscape of a countryside with farms and markets, cities and farms, provinces and capitals etc.  
+
+We can think of the same of a landscape of central banks, even though its blasphemy to Saifedean’s system, and how if their currencies were forced onto a stage of competition like Hayek imagines, that they themselves we have ducat ratings.  
+
+They would otherwise over serve or under serve the population that uses them.  
+
+This is a framework that every central banker and every academic in the field can easily and wholly enter into. 
+
