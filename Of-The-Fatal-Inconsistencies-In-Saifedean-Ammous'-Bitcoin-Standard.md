@@ -79,7 +79,7 @@ Saifedean claims to be of the Austrian school of thought, and references Mises o
 By examining the history of the tools and materials that have been employed in the role of money throughout history, we are able to discern the characteristics that make for good money and the ones that make for bad money. Only with this background in place can we then move on to understand how Bitcoin functions and what its role as a monetary medium is.
 
 
-Resolving Saifedean Construction of Praxeology With The Apparent Discordance of His Construction with Praxeology With the Addition of the Axiom of Consistency
+## Resolving Saifedean Construction of Praxeology With The Apparent Discordance of His Construction with Praxeology With the Addition of the Axiom of Consistency
 
 We can sympathize with the unsuspecting Saifedean student, who doesn't themselves understand or know of Mises or Praxeology, and what Mises explains as the basis and nature of it.  They might have felt that every historical example is quite obviously supportive of the reason that Saifedean extends. 
 
