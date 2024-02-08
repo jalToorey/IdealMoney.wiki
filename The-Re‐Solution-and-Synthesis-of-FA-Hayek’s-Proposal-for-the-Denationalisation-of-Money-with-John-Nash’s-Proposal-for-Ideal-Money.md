@@ -500,4 +500,32 @@ It become custom to say “I would go with Nash here” or “I would play toget
 
 In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept all along the way in our arguments drawing out wisdom from this as the balancing anchor of our framework.
 
+## Machiavellian Studies of Money
+Nash often references Machiavelli as an early game theorist and offers some computationally short insight. In Machiavelli’s time perhaps, as viewed from ours, it was common for the church to assert and enforce that a certain style of thinking and content was blasphemous. 
+
+This implies the general public would only consider part of their available strategy sets of responses whereas Machiavelli was using the full set of considerations-he was thinking from an otherwise forbidden perspective.  
+
+Nash formalized this type of thinking such that it is reasonable to use Machiavelli as an example of the math he put forth to represent his equilibrium insight (my reference to this claim is Nash btw)).
+
+Our simple observation here is that while the bitcoin and gold maximalists would have people believe that it is the “Keynesians” and the “fiat money printers” that are too fear.  These are actually just constructions meant to hide the fact that these people meant to enact the very fate that Hayek means to save us from.
+
+To bring Machiavelli with us then, we ask of Satoshi, tell your people let us consider how:
+
+> Central Banks will exist to compete with bitcoin
+
+And So Satoshi commanded to his people:  
+
+>  You will let them consider how central banks will exist to compete with bitcoin
+
+## On the Machiavelli View or the Szabonian Deconstruction or Our Construction of Maximalists as Inflationists In Disguise as Free-Banking Proponents
+
+Consider a different view of the maximalist, or the proponent of bitcoin that means to wrap Hayek in the example monopoly of competition of competition currencies. A view in which up until now criminals and tax evaders alike have been sybil attacking the internet with implicit collusion.
+
+Consider the archetype of economic philosopher Hayek points to-the inflationist:
+
+>. . . Another curious source of opposition, at least once they had discovered that the effects of 'free banking' would be exactly the opposite of those they expected, would be all the numerous cranks who had advocated 'free banking' from inflationist motives.! Once the public had an alternative, it would become impossible to induce it to hold cheap money, and the desire to get rid of currency that threatened to depreciate would indeed rapidly turn it into a dwindling money. The inflationists would protest because in the end only very 'hard' money would remain. Money is the one thing competition would not make cheap, because its attractiveness rests on it preserving its 'dearness'.
+
+Notice how maximalists have nefariously disguised their arguments as exactly what they are not. “We hate inflation they say” and so badly that they beg for a global hyperinflation of all central bank currencies to non-existence:
+
+>Inflation{!inflation}
 
