@@ -281,4 +281,41 @@ Or undersupplied
 
 And then of course Hayek’s ducat is simply the ducat (or should it be specially represented such as hayek{ducat} or ducatH etc)
 
+For this in a way we could have fooled the reader by saying ducat is a German word such that we need to explain it better.  In this sense as we use it we will evolve it as if we understand the translation better.
+
+## On the Re-Solution of the Quantity theory of Money and the Demand Theory of Money
+
+The Hayekians already know what I have done here.  From the chapter THE USELESSNESS OF THE QUANTITY THEORY FOR OUR PURPOSES Hayek explains something that rings to the want of Bitcoin Maximalists and Gold Maximalists to explain this theory as tho it meant to create a monopoly for the best currency:
+
+>The usual assumptions of monetary theory, that there is only one kind of currency, the money, and that there is no sharp distinction between full money and mere money substitutes, thus disappear. So does the applicability of what is called the quantity theory of the value of money-even as a rough approximation to a theoretically more satisfactory explanation of the determination of the value of money, which is all that it can ever be. 
+
+This requires no efforts whatsoever to convince the Hayekian or the free-banking proponent that trying to fit bitcoin as the ducat is trying to force the quantity theory of money where Hayeks is adamant it doesn’t belong.  He describes such that:
+
+> '... from a practical point of view, it would be one of the worst things which could befall us if the general public should ever again cease to believe in the elementary propositions of the quantity theory'
+
+That a bitcoin maximalist is so ignorant and self-conceited they would twist the arguments of a great and important philosopher is one thing.  But the sincere reader should find it disturbing to know they are in fact encouraging what Hayek suggests is the worst thing possible.
+
+It’s damaging to peoples lives.
+
+## On bitcoin{ducat}
+
+To understand our ducat notation (not to be confused with our wrapper{x} notation) we consider what it means to think that bitcoin wrapping ducat makes sense and why it doesn’t. 
+
+In the demand theory of money there is both the supply of it and the demand for it, thus we can say there is too much or too little, but in relation to the demand for the population it serves to hold it. 
+
+Bitcoin certainly has these things.  But what it doesn’t have is the management of it.  
+
+Let's be clear, there is some determination of it, since the mechanism that Satoshi embedded in it effectively forces the honesty of its forecasted supply. However there is no such mechanism that means to target the management of the ratio of supply to demand.
+
+To bitcoin maximalists that misrepresent Hayek this is part of bitcoin’s holy nature.  They will claim Hayek supports the argument that an unmanaged currency is the best currency. 
+
+Hayek never made that argument, in fact he was expressly against it when he addressed Friendmans argument, which Hayek felt was quantify theory based, and summarizes by Friedman as: 
+
+> The stock of money [should be] increased at a fixed rate year-in and year-out without any variation in the rate of increase to meet cyclical needs.
+
+What is important to understand, is that it doesn’t matter that Friedman’s money is not finite, that its like bitcoin with an infinite tail.  The issue Hayek take’s is that there is no management of its ‘ducat ratio’:
+
+> My fundamental objection to the adequacy of the pure quantity theory of money is that, even with a single currency in circulation within a territory, there is, strictly speaking, no such thing as the quantity of money, and that any attempt to delimit certain groups of the media of exchange expressed in terms of a single unit as if they were homogeneous or perfect substitutes is misleading even for the usual situation. This objection becomes of decisive importance, of course, when we contemplate different concurrent currencies.
+
+> A stable price level and a high and stable level of employment do not require or permit the total quantity of money to be kept constant or to change at a constant rate. It demands something similar yet still significantly different, namely that the quantity of money (or rather the aggregate value of all the most liquid assets) be kept such that people will not reduce or increase their outlay for the purpose of adapting their balances to their altered liquidity preferences. Keeping the quantity of money constant does not assure that the money stream will remain constant, and in order to make the volume of the money stream behave in a desired manner the supply of  money must possess considerable elasticity.
 
