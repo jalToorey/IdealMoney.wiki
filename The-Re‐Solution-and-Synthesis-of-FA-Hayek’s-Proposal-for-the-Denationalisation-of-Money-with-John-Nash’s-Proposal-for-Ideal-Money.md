@@ -529,3 +529,25 @@ Notice how maximalists have nefariously disguised their arguments as exactly wha
 
 >Inflation{!inflation}
 
+It’s a necessary pain to suffer through, they will say.  Neo-marxists (a construction on Marx we apologize for)!
+
+Notice rather how Hayek references the gold standard as a check on inflationist theory:
+
+> Even during relatively stable periods the regular necessity for central banks to accommodate the financial 'needs' of government by keeping interest rates low has been a constant embarrassment: it has interfered with the banks' efforts to secure stability and has given their policies an inflationist bias that was usually checked only belatedly by the mechanism of the gold standard.
+
+Saifedean’s slithering smile lights up.  How is it that the inflationists were checked by the gold standard?  Because inflationary money is shit and gold is good, sound, and hard money Saifedean will say. It has all the properties of good money. Just ask Hayek he will say because that’s who his argument cites.
+
+But HOW?
+
+Because in the gold standard  that Hayek is referring to gold equilibrates the ducat ratio
+
+Saifedean isn’t smiling now.  Because we have reduced the distance of complexity for the important readers.  The sincere one’s.
+
+Therefore we have shown that an argument that Bitcoin can should and will cause a ‘hyperbitcoinization’ event is actually the most extreme inflationist argument one could have.  That by Hayek’s framework and any responsible understanding of economics, a global hyperinflation event could only signal an  armageddon level event
+
+Here we have deconstructed the nefarious intention of Daniel Krawisz
+
+> Hyperbitcoinization will probably be a confusing time for everyone, like a second adolescence
+
+
+
