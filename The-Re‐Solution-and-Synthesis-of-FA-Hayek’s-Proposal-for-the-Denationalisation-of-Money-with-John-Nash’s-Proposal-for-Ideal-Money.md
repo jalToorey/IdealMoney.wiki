@@ -124,3 +124,30 @@ Thus if central-banking functions and considerations are blasphemy we can’t pr
 
 Therefore we bring with us the framework of central-banking.
 
+## On the Apparent Lack of Complexity Distance Between Hayek’s Proposal and John Nash’s Proposal Ideal Money
+
+We noted the two inconsistencies in Saifedean’s wapping of Nash as a “ridiculous” theorist when Saifedean said of Nash’s proposal:
+
+> It's just another centrally planned currency, based on ridiculous price stability index measurements. And he's extremely naive to imagine it can be done internationally apolitically. It's far closer to an international CBDC than Bitcoin.
+
+We showed, something Nash himself alluded to, Hayek and Nash’s proposal’s are improbably similar:
+
+> The concept I developed of "Ideal Money" became, in my view of it, sufficiently advanced when I conceived of a practical basis for a standardization of the comparison of the value of a currency with an appropriate standard or ideal.
+
+
+## On the Grand Nash Equilibrium 
+
+The Nash equilibrium is a formal game theory concept very often misapplied to phenomena that don’t properly fit within the confines of its axioms. We announced we are going to knowingly misapply it in this way in order to still draw out a special insight.
+
+We claim Nash would approve of the use of this as a reasonable application of it.
+
+We derived from Nash’s Equilibrium proof the corollary that if we can render Hayek’s problem down to that of a game we can prove it to be solvable (by the mathematics of game theory).
+
+## On the Field Equilibrium of a DucatH Dominant Currency Space
+
+Another burst of energy releases now when we consider a landscape of competing currencies each with their own ducat rating that falls somewhere on the range of ducat- to ducat+.
+
+Then to re-synthesis, and begging the formalization of Hayek we simply suggest that there is Nash Equilibrium such that if all currency providers did in fact manage to provide ducatH stable currencies no issuer would be able to change their issuance strategy and gain.
+
+There is no reason for rigorous math.  Nor should the math implied involve, at least at the outset, any deep or complex topologic math.
+
