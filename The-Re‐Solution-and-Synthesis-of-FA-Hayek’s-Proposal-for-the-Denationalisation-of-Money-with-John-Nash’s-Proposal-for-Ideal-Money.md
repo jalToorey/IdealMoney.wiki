@@ -445,5 +445,59 @@ Thus again we call upon Satoshi, “Reign your subjects in Satoshi’.  And so S
 
 > Central Banks will exist to compete with bitcoin
 
-And so it was that central banks existed, and they competed with bitcoin
+And so it was that central banks existed, and they competed with bitcoin.
+
+## On the Re-Solution of Hayek and Nash Via Our Cantillon Framework
+
+We are also going to now bring Nash with us.  
+
+However, this means something special that only perhaps the general poker player population of the world would most readily enter into. 
+
+First we have to understand what is called ‘the nash equilibrium’ and specifically a particular nature of it.  We can use paper, rock, scissors (Rochambeau) to illustrate what we need to take with us, that is “nash’.  
+
+Consider what strategy you would choose if you face versus an ai (since chatGTP is the relevant example to use) that would throw only rock as a choice.  
+
+It’s easy to know how to pick paper.
+
+Then consider the ai will pick rock two times out of 3 and paper once. 
+
+We don’t know the exact outputs but if they choose rock more than paper then we can win in the long run with scissors.
+
+Now consider what strategy you would choose if you face versus an ai (since chatGTP is the relevant example to use) that would throw as a choice a random pick of either rock, paper, scissors.
+
+We are left indifferent.  There is no strategy that can exploit the ai. We can throw whatever we want and not have the power to patternize the air in a way to win in the long term.
+
+The ai’s strategy here happens to be the nash’ equilibrium of paper rocks scissors, but only because if we also into into the same strategy, we are then and thus locked such that neither us nor the ai, in continuous and infinitely iterative amount of sessions, can gain upon the other by changing strategies. 
+
+ It’s a very limited observation in the requirement for its application and it is very often applied where it shouldn’t be. 
+
+The natural and most proper application is simply to suggest that between two rational self interest agents, that is in the game theoretical sense that they don’t have, beyond immediately specified utility functions, ability to foresee the consequence of present actions to future decisions and interactions of and with their opponents, there is no ability without exogeneity for the players to change their strategies once they are each locked a nash equilibrium strategy set.
+
+For bitcoin, for example, the game theoretical assumption of rational-self interest,  was relevant to bitcoin because cooperation doesn’t scale.  On that account at the bounds of scalability you need a system to axiomize on individual interest. 
+
+That someone might complain that the mining for example has been cartelized, is only an expression of the idea that its cartelized by individuals and their rational self interest.
+
+As for the Nash Equilibrium which at least loosely requires the concept of players with rational self-interest what we understand with the paper, rocks, scissors NE, is that it illuminates the concept of what would be TOO much OR TOO little of one choice. 
+
+
+That is to say if one of the players chooses to throw more than ⅓ at random of either of rock,paper, scissors, the then deviate from the Nash Equilibrium and thus open themselves up for our ability to deviate to exploit them
+
+HOW we will exploit them comes from the counter to their DEVIATION from the Nash Equilibrium.
+
+If we say, ‘Our opponent throws too much rock’ how much is too much?  It is a measure from the Nash Equilibrium. Too much rock in paper rock scissors then is how much more or less rock than ⅓ at random.
+
+What Nash showed was special about this strategy with this special property of having no ability to gain from the deviation between opponents locked in it is that it applies to all finite games with finite players.  
+
+Why it’s special is homework for the reader but we are going to use it nefariously with Nash’s implicit permission, where it’s not supposed to apply.  That is to say the shockingly corollary to Nash’s observation that all such games have Nash Equilibrium is simply that if you can render a problem down to that of a game of this sort, you have thus rendered it solvable.  You can see the complaint and the folly we are about to make.  We are going to pre-define our Nash Equilibrium and then as we follow Hayek we are going to render the problem he expressed down to a game. Once we have perfectly done that we are going to say the Nash Equilibrium thus applies.
+
+This would otherwise be the grossest application of the Nash Equilibrium one could imagine. It is quite the opposite of how to apply it as it is a formal game theory concept and very well defined with mathematical syntax etc.
+
+However we aren’t trying to make claims in the realm of game theory.  We simply feel that this will help our framework for not only traversing Hayek but extending his work to understand Bitcoin through the Nashian orientation of it.
+
+When the poker players make a play is perhaps too loose, with too weak of hands, or too tight with only good hands and not enough bluff hands, or whether they feel they played perfectly they will declare then this all in relation to the nash equilibrium of there game. 
+
+It become custom to say “I would go with Nash here” or “I would play together than Nash here”
+
+In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept all along the way in our arguments drawing out wisdom from this as the balancing anchor of our framework.
+
 
