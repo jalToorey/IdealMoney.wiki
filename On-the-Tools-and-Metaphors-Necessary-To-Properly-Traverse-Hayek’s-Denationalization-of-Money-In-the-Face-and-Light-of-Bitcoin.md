@@ -311,9 +311,7 @@ The Hayekians already know what I have done here.  From the chapter THE USELESSN
 
 >The usual assumptions of monetary theory, that there is only one kind of currency, the money, and that there is no sharp distinction between full money and mere money substitutes, thus disappear. So does the applicability of what is called the quantity theory of the value of money-even as a rough approximation to a theoretically more satisfactory explanation of the determination of the value of money, which is all that it can ever be. 
 
-This requires no efforts whatsoever to convince the Hayekian or the free-banking proponent that trying to fit Bitcoin as the ducat is trying to force the quantity theory of money where Hayek is adamant it doesn’t belong. Something he's warned against since:
-
-> '... from a practical point of view, it would be one of the worst things which could befall us if the general public should ever again cease to believe in the elementary propositions of the quantity theory'
+This requires no efforts whatsoever to convince the Hayekian or the free-banking proponent that trying to fit Bitcoin as the ducat is trying to force the quantity theory of money where Hayek is adamant it doesn’t belong. 
 
 That a Bitcoin maximalist is so ignorant and self-conceited they would twist the arguments of a great and important philosopher is one thing.  But the sincere reader should find it disturbing to know that these people are in fact encouraging what Hayek suggests is the very worst advice possible for our economy.
 
@@ -714,7 +712,7 @@ Not to mention how suspicious it is that he has a very dense argument with zero 
 
 Those that served as beacon’s for these two accounts and their arguments should be thus scrutinized.
 
-## Bitcoin in Place of Ducats With “privacy” Baked Into the Base Layer
+## Bitcoin in Place of Ducats With “Privacy” Baked Into the Base Layer
 
 With Satoshi already declaring the axiom of competing currencies and Hayek’s clearly stated intention of the need for the existence of multiple currencies (and not at all an argument that they will coalesce into one we can ask about the concept of different types of money that could arise as layers that could arise on ducat money in a Hayekian landscape.  
 
