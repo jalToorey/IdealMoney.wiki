@@ -429,7 +429,7 @@ Hayek for his argument conversely needs the concept of the subjective valuation 
 
 In this the concept of the EFFECTS of the change of the supply and demand curve ratios of a money are the same for either theory. Or in other words they are part of a bigger generalization  (I don’t feel this is something that hasn’t been said probably many times by main monetary philosopher)
 
-This is thus where the the quanity and demand theories synthesize and re-solve.
+This is thus where the the quantity and demand theories synthesize and re-solve.
 
 ## On Hayek and the Government's Role in Our Inquiry
 
