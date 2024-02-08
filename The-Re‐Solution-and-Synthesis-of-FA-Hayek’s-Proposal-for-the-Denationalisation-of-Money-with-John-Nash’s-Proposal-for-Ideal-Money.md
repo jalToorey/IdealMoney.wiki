@@ -406,3 +406,44 @@ In this the concept of the EFFECTS of the change of the supply and demand curve 
 
 This is thus where they synthesize and re-solve. (I’m tired and I have to check I said this right)
 
+
+## On Hayek and the Government's Role in Our Inquiry
+
+It is a mischaracterisation and nefarious construction of the maximalists view that Hayek meant to prevent government from participating in the currency competition: 
+
+>  I feel I ought to tell the reader at the outset that in the field of money I do not want to prohibit government from doing anything except preventing others from doing things they might do better.
+
+This is a Szabonian deconstruction as the insertion of governments, who’s currencies clearly have ducat ratios, and ducat management, have the ability to enact Hayek’s ducat policies shows the minimalists argument inconsistent with their claims that Hayek argued for or preferred a fatal result for our central banking system and to replace it with something new: 
+
+> What is now urgently required is not the construction of a new system but the prompt removal of all the legal obstacles which have for two thousand years blocked the way for an evolution which is bound to throw up beneficial results which we cannot now foresee.
+
+Thus in our toolbox we will also take with us also the question of what is the optimal Hayakian policy (ducatH?) for central banks in a setting where the axiom of competing currencies applies. Thus we will take with us the question of what the optimal management for CBDC’s and traditionally central banked currencies in this setting might be as well.
+
+We bring along with us then central banking as a whole in our inquiry into Hayek’s work.  Something that is blasphemous to the maximalists and Saifedean Ammouns.  This is our clue we are about to expose these snakes.
+
+But if we are sincere and serious and we care that there is something interesting or valuable to observe about the re-solution of central banking and Hayek’s work then we will plod on.
+
+## On the Szabonian Deconstruction of Satoshi’s Intention for Bitcoin
+
+And now another pleasant and easy to enter into surprise.  Consider the root problem bitcoin is meant ot address as per Satoshi’s introduction of it:
+
+> The root problem with conventional currency is all the trust that's required to make it work. The central bank must be trusted not to debase the currency, but the history of fiat currencies is full of breaches of that trust.
+
+Then its an added construction, a hidden, ignorant, and nefarious construction, that does NOT agree with Hayek’s work to assert that Satoshi meant, especially as an extension of Hayek’s work, to have Bitcoin take out central banking.  
+
+To the contrary, but the simple observation of the actual words, and what we argue his intention, Satoshi realized the thermodynamic limitations of Bitcoin did not preclude it from serving to organize the central-banking economy into a Hayekian landscape.
+
+Although we have jumped into the concept of a ‘Hayekian landscape’ that we haven’t quite defined, the reader should find it natural, if they reader our essay on cantillon where were traverse a cantillon framework that was simply the metaphor of a country side of farms surrounding a city.
+
+Our comparable Hayakain framework then is simply where the axiom of currency competition applies in consideration and we simply mean to suggest that central banks certainly implicitly exist in this consideration and Hayek certainly mean them to:
+
+> The scheme would, to all intents and purposes, amount to a displacement of the national circulations only if the national monetary authorities misbehaved
+
+> Even then they could still ward off a complete displacement of the national currency by rapidly changing their ways.
+
+Thus again we call upon Satoshi, “Reign your subjects in Satoshi’.  And so Satoshi said:
+
+> Central Banks will exist to compete with bitcoin
+
+And so it was that central banks existed, and they competed with bitcoin
+
