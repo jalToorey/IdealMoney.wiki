@@ -433,39 +433,39 @@ This is thus where the the quantity and demand theories synthesize and re-solve.
 
 ## On Hayek and the Government's Role in Our Inquiry
 
-It is a mischaracterisation and nefarious construction of the maximalists view that Hayek meant to prevent government from participating in the currency competition: 
+It is a mischaracterization and nefarious construction of the maximalists view that Hayek meant to prevent government from participating in the currency competition: 
 
 >  I feel I ought to tell the reader at the outset that in the field of money I do not want to prohibit government from doing anything except preventing others from doing things they might do better.
 
-This is a Szabonian deconstruction as the insertion of governments, who’s currencies clearly have ducat ratios, and ducat management, have the ability to enact Hayek’s ducat policies shows the minimalists argument inconsistent with their claims that Hayek argued for or preferred a fatal result for our central banking system and to replace it with something new: 
+Ours is a SZABONIAN deconstruction as the insertion of governments, who’s currencies clearly have ducat ratios, and ducat management, have the ability to enact Hayek’s ducat policies shows the minimalists argument inconsistent with their claims that Hayek argued for or preferred a fatal result for our central banking system and to replace it with something new: 
 
 > What is now urgently required is not the construction of a new system but the prompt removal of all the legal obstacles which have for two thousand years blocked the way for an evolution which is bound to throw up beneficial results which we cannot now foresee.
 
-Thus in our toolbox we will also take with us also the question of what is the optimal Hayakian policy (ducatH?) for central banks in a setting where the axiom of competing currencies applies. Thus we will take with us the question of what the optimal management for CBDC’s and traditionally central banked currencies in this setting might be as well.
+Thus in our toolbox we will also take with us also the question of what is the optimal Hayekian policy (ducatH?) for central banks in a setting where the axiom of competing currencies applies. Thus we will take with us the question of what the optimal management for CBDC’s and traditionally central banked currencies in this setting might be as well.
 
-We bring along with us then central banking as a whole in our inquiry into Hayek’s work.  Something that is blasphemous to the maximalists and Saifedean Ammouns.  This is our clue we are about to expose these snakes.
+We bring along with us then central banking as a whole in our inquiry into Hayek’s work.  Something that is blasphemous to the maximalists and Saifedean Ammous.  This is our clue we are about to expose these snakes.
 
 But if we are sincere and serious and we care that there is something interesting or valuable to observe about the re-solution of central banking and Hayek’s work then we will plod on.
 
 ## On the Szabonian Deconstruction of Satoshi’s Intention for Bitcoin
 
-And now another pleasant and easy to enter into surprise.  Consider the root problem Bitcoin is meant ot address as per Satoshi’s introduction of it:
+And now another pleasant and easy to enter into surprise.  Consider the root problem Bitcoin is meant to address as per Satoshi’s introduction of it:
 
 > The root problem with conventional currency is all the trust that's required to make it work. The central bank must be trusted not to debase the currency, but the history of fiat currencies is full of breaches of that trust.
 
-Then its an added construction, a hidden, ignorant, and nefarious construction, that does NOT agree with Hayek’s work to assert that Satoshi meant, especially as an extension of Hayek’s work, to have Bitcoin take out central banking.  
+Then it's an added construction, a hidden, ignorant, and nefarious construction, that does NOT agree with Hayek’s work to assert that Satoshi meant, especially as an extension of Hayek’s work, to have Bitcoin end central banking.  
 
-To the contrary, but the simple observation of the actual words, and what we argue his intention, Satoshi realized the thermodynamic limitations of Bitcoin did not preclude it from serving to organize the central-banking economy into a Hayekian landscape.
+To the contrary, but the simple observation of the actual words, and what we argue was his actual intention, Satoshi realized the thermodynamic limitations of Bitcoin did not preclude it from serving to organize the central-banking economy into a Hayekian landscape.
 
-Although we have jumped into the concept of a ‘Hayekian landscape’ that we haven’t quite defined, the reader should find it natural, if they reader our essay on cantillon where were traverse a cantillon framework that was simply the metaphor of a country side of farms surrounding a city.
+Although we have jumped into the concept of a ‘Hayekian landscape’ that we haven’t quite defined, the read should find it natural, if they reader our essay on Cantillon where were traverse a Cantillon framework that was simply the metaphor of a country side of farms surrounding a city.
 
-Our comparable Hayakain framework then is simply where the axiom of currency competition applies in consideration and we simply mean to suggest that central banks certainly implicitly exist in this consideration and Hayek certainly mean them to:
+Our comparable Hayekian framework then is simply where the axiom of currency competition applies in consideration and we simply mean to suggest that central banks certainly implicitly exist in this consideration and Hayek certainly mean them to:
 
 > The scheme would, to all intents and purposes, amount to a displacement of the national circulations only if the national monetary authorities misbehaved
 
 > Even then they could still ward off a complete displacement of the national currency by rapidly changing their ways.
 
-Thus again we call upon Satoshi, “Reign your subjects in Satoshi’.  And so Satoshi said:
+Thus again we call upon Satoshi to say, “Reign your subjects in Satoshi’.  And so Satoshi said:
 
 > Central Banks will exist to compete with Bitcoin
 
@@ -479,67 +479,54 @@ However, this means something special that only perhaps the general poker player
 
 First we have to understand what is called ‘the nash equilibrium’ and specifically a particular nature of it.  We can use paper, rock, scissors (Rochambeau) to illustrate what we need to take with us, that is “nash’.  
 
-Consider what strategy you would choose if you face versus an ai (since chatGTP is the relevant example to use) that would throw only rock as a choice.  
+Consider what strategy you would choose versus an ai (since chatGTP is the relevant example to use) that would throw only rock as a choice.  
 
-It’s easy to know how to pick paper.
+It’s easy to know to pick paper.
 
-Then consider the ai will pick rock two times out of 3 and paper once. 
+Then consider the AI will pick rock 2 times out of 3 and paper 1 time in general.
 
-We don’t know the exact outputs but if they choose rock more than paper then we can win in the long run with scissors.
+We don’t know the exact outputs but if it chooses rock more than paper then we can win in the long run with scissors.
 
-Now consider what strategy you would choose if you face versus an ai (since chatGTP is the relevant example to use) that would throw as a choice a random pick of either rock, paper, scissors.
+Now consider what strategy you would choose if you face versus an AI that would throw as a choice a RANDOM pick of either rock, paper, scissors.
 
-We are left indifferent.  There is no strategy that can exploit the ai. We can throw whatever we want and not have the power to patternize the air in a way to win in the long term.
+We are left indifferent and there is no strategy that can exploit the AI. We can throw whatever we want and not have the power to respond to the AI in a way to win in the long term.
 
-The ai’s strategy here happens to be the nash’ equilibrium of paper rocks scissors, but only because if we also into into the same strategy, we are then and thus locked such that neither us nor the ai, in continuous and infinitely iterative amount of sessions, can gain upon the other by changing strategies. 
+The AI’s strategy here happens to be the nash equilibrium of paper rock scissors, but only because if we also enter into the same strategy, we are then and thus locked such that neither us nor the AI, in a continuous and infinitely iterative amount of sessions, can gain upon the other by changing strategies. 
 
  It’s a very limited observation in the requirement for its application and it is very often applied where it shouldn’t be. 
 
-The natural and most proper application is simply to suggest that between two rational self interest agents, that is in the game theoretical sense that they don’t have, beyond immediately specified utility functions, ability to foresee the consequence of present actions to future decisions and interactions of and with their opponents, there is no ability without exogeneity for the players to change their strategies once they are each locked a nash equilibrium strategy set.
+The natural and most proper application is simply to suggest that between two rational self interested agents (that is in the game theoretical sense that they don’t have, beyond immediately specified utility functions, ability to foresee the consequence of present actions to future decisions and interactions of and with their opponents) there is no ability without exogeneity for the players to change their strategies once they are each entered into a corresponding nash equilibrium strategy set.
 
-For Bitcoin, for example, the game theoretical assumption of rational-self interest,  was relevant to Bitcoin because cooperation doesn’t scale.  On that account at the bounds of scalability you need a system to axiomize on individual interest. 
+For Bitcoin, for example, the game theoretical assumption of rational-self interest,  was relevant to Bitcoin because cooperation doesn’t scale.  On that account at the bounds of scalability you need to axiomize the system on individual self-interest.
 
 That someone might complain that the mining for example has been cartelized, is only an expression of the idea that its cartelized by individuals and their rational self interest.
 
 As for the Nash Equilibrium which at least loosely requires the concept of players with rational self-interest what we understand with the paper, rocks, scissors NE, is that it illuminates the concept of what would be TOO much OR TOO little of one choice. 
 
 
-That is to say if one of the players chooses to throw more than ⅓ at random of either of rock,paper, scissors, the then deviate from the Nash Equilibrium and thus open themselves up for our ability to deviate to exploit them
+That is to say if the AI chooses to throw more than ⅓ at random of either of rock, paper, scissors, they then deviate from the Nash Equilibrium and thus open themselves up for our ability to deviate to exploit them.
 
-HOW we will exploit them comes from the counter to their DEVIATION from the Nash Equilibrium.
+HOW we will exploit them COMES from the counter to their DEVIATION from the Nash Equilibrium.
 
-If we say, ‘Our opponent throws too much rock’ how much is too much?  It is a measure from the Nash Equilibrium. Too much rock in paper rock scissors then is how much more or less rock than ⅓ at random.
+If we say, ‘Our opponent throws TOO much rock’ how much is too much?  We are saying it is a measure FROM the Nash Equilibrium. Too much rock in paper, rock, scissors, then is too much more than ⅓ at random.
 
-What Nash showed was special about this strategy with this special property of having no ability to gain from the deviation between opponents locked in it is that it applies to all finite games with finite players.  
+What Nash showed was special about this strategy (with this special property of having no ability to gain from the deviation between opponents locked in it) is that it applies to all non-cooperative finite games with finite players.  
 
-Why it’s special is homework for the reader but we are going to use it nefariously with Nash’s implicit permission, where it’s not supposed to apply.  That is to say the shockingly corollary to Nash’s observation that all such games have Nash Equilibrium is simply that if you can render a problem down to that of a game of this sort, you have thus rendered it solvable.  You can see the complaint and the folly we are about to make.  We are going to pre-define our Nash Equilibrium and then as we follow Hayek we are going to render the problem he expressed down to a game. Once we have perfectly done that we are going to say the Nash Equilibrium thus applies.
+Why it’s special is homework for the reader but we are going to use it nefariously with Nash’s implicit permission-where it’s not supposed to apply.  That is to say the shocking corollary to Nash’s observation that all such games have Nash Equilibrium is simply:
+
+ > that if you can render a problem down to that of a game of this sort, you have thus rendered it solvable. 
+ 
+  You can see the complaint and the folly we are about to make.  We are going to pre-define our Nash Equilibrium and then as we follow Hayek we are going to render the problem he expressed down to a game. Once we have perfectly done that we are going to say the Nash Equilibrium thus applies.
 
 This would otherwise be the grossest application of the Nash Equilibrium one could imagine. It is quite the opposite of how to apply it as it is a formal game theory concept and very well defined with mathematical syntax etc.
 
-However we aren’t trying to make claims in the realm of game theory.  We simply feel that this will help our framework for not only traversing Hayek but extending his work to understand Bitcoin through the Nashian orientation of it.
+However, we aren’t trying to make claims in the realm of game theory.  We simply feel that this will help our framework for not only traversing Hayek but extending his work to understand Bitcoin through the Nashian orientation of it.
 
-When the poker players make a play is perhaps too loose, with too weak of hands, or too tight with only good hands and not enough bluff hands, or whether they feel they played perfectly they will declare then this all in relation to the nash equilibrium of there game. 
+When the poker players make a play it is perhaps too loose, with too weak of hands, or too tight with only good hands and not enough bluff hands, or whether they feel they played perfectly they will declare this all in relation to the nash equilibrium of their game. 
 
-It become custom to say “I would go with Nash here” or “I would play together than Nash here”
+It is such a normal custom between players to relate their play to the Nash Equilibrium they will say, “I would go with Nash here” or “I would play together than Nash here”.  Some of them no doubt without really knowing who Nash is.
 
-In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept all along the way in our arguments drawing out wisdom from this as the balancing anchor of our framework.
-
-
-
-
-
-Bring centtral bankers. And cbdc strategist.
-
-
-** introduce ducats as the device
--Ducats as a measurement of supply to stated
--caveat that we may be mutating hayek, not sure, but its ok if we state
--language for ducats that don't meet their demand. ducat+?
-
-That we caution that hayeks argument support either way depending on what is the cause government or nature to move the money to central author or private.
-
-We don’t have time to explain so we suggest that nature is the cause of it, and that it cannot otherwise be moved by whim.
-
+In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept and also all along the way in our arguments draw out wisdom from this Equilibrium as the balancing anchor of our framework.
 
 ## Machiavellian Studies of Money
 Nash often references Machiavelli as an early game theorist and offers some computationally short insight. In Machiavelli’s time perhaps, as viewed from ours, it was common for the church to assert and enforce that a certain style of thinking and content was blasphemous. 
