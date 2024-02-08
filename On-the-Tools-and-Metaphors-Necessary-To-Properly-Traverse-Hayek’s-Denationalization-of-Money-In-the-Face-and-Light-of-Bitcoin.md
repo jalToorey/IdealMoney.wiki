@@ -529,15 +529,17 @@ It is such a normal custom between players to relate their play to the Nash Equi
 In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept and also all along the way in our arguments draw out wisdom from this Equilibrium as the balancing anchor of our framework.
 
 ## Machiavellian Studies of Money
-Nash often references Machiavelli as an early game theorist and offers some computationally short insight. In Machiavelli’s time perhaps, as viewed from ours, it was common for the church to assert and enforce that a certain style of thinking and content was blasphemous. 
+Nash often references Machiavelli as an early game theorist which offers some computationally short insights. 
+
+In Machiavelli’s time perhaps, as viewed from ours, it was common for the church to assert and enforce that a certain style of thinking and content was blasphemous. 
 
 This implies the general public would only consider part of their available strategy sets of responses whereas Machiavelli was using the full set of considerations-he was thinking from an otherwise forbidden perspective.  
 
-Nash formalized this type of thinking such that it is reasonable to use Machiavelli as an example of the math he put forth to represent his equilibrium insight (my reference to this claim is Nash btw)).
+Nash formalized this type of thinking such that it is reasonable to use Machiavelli as an example of the math he put forth to represent his equilibrium insight (citation Nash).
 
-Our simple observation here is that while the Bitcoin and gold maximalists would have people believe that it is the “Keynesians” and the “fiat money printers” that are too fear.  These are actually just constructions meant to hide the fact that these people meant to enact the very fate that Hayek means to save us from.
+Our simple observation here is that while the Bitcoin and gold maximalists would have people believe that it is the “Keynesians” and the “fiat money printers” that are to fear.  These are actually just constructions meant to hide the fact that these people meant to enact the very fate that Hayek means to save us from.
 
-To bring Machiavelli with us then, we ask of Satoshi, tell your people let us consider how:
+To bring Machiavelli with us then, we ask of Satoshi, tell your people let us consider the forbidden considerations as to how:
 
 > Central Banks will exist to compete with Bitcoin
 
@@ -547,41 +549,49 @@ And So Satoshi commanded to his people:
 
 ## On the Machiavelli View or the Szabonian Deconstruction or Our Construction of Maximalists as Inflationists In Disguise as Free-Banking Proponents
 
-Consider a different view of the maximalist, or the proponent of Bitcoin that means to wrap Hayek in the example monopoly of competition of competition currencies. A view in which up until now criminals and tax evaders alike have been sybil attacking the internet with implicit collusion.
+Consider a different view of the maximalist, or the proponent of Bitcoin that means to wrap Hayek in the  monopoly of competition of competing currencies. 
 
-Consider the archetype of economic philosopher Hayek points to-the inflationist:
+A view in which up until now criminals and tax evaders alike have been sybil attacking the internet with implicit collusion.
+
+Now consider the archetype of economic philosopher Hayek points to-the inflationist:
 
 >. . . Another curious source of opposition, at least once they had discovered that the effects of 'free banking' would be exactly the opposite of those they expected, would be all the numerous cranks who had advocated 'free banking' from inflationist motives.! Once the public had an alternative, it would become impossible to induce it to hold cheap money, and the desire to get rid of currency that threatened to depreciate would indeed rapidly turn it into a dwindling money. The inflationists would protest because in the end only very 'hard' money would remain. Money is the one thing competition would not make cheap, because its attractiveness rests on it preserving its 'dearness'.
 
 Notice how maximalists have nefariously disguised their arguments as exactly what they are not. “We hate inflation they say” and so badly that they beg for a global hyperinflation of all central bank currencies to non-existence:
 
->Inflation{!inflation}
+>inflation{!inflation}
 
-It’s a necessary pain to suffer through, they will say.  Neo-marxists (a construction on Marx we apologize for)!
+'It’s a necessary pain to suffer through', they will say.  Neo-marxists (a construction on Marx we apologize for)!
 
-Notice rather how Hayek references the gold standard as a check on inflationist theory:
+Notice rather how Hayek references the gold standard as a CHECK on inflationist theory:
 
 > Even during relatively stable periods the regular necessity for central banks to accommodate the financial 'needs' of government by keeping interest rates low has been a constant embarrassment: it has interfered with the banks' efforts to secure stability and has given their policies an inflationist bias that was usually checked only belatedly by the mechanism of the gold standard.
 
-Saifedean’s slithering smile lights up.  How is it that the inflationists were checked by the gold standard?  Because inflationary money is shit and gold is good, sound, and hard money Saifedean will say. It has all the properties of good money. Just ask Hayek he will say because that’s who his argument cites.
+Saifedean’s slithering smile lights up. He thinks the readers are fooled.  But wait...  
 
-But HOW?
+How is it that the inflationists were checked by the gold standard?  
 
-Because in the gold standard, the gold standard Hayek is referring, to gold equilibrates the ducat ratio
+Because inflationary money is shit and gold is good, sound, and hard money Saifedean will say. It has all the properties of good money. Just ask Hayek Saifedean will say because that’s who Saifedean's argument cites.
+
+But HOW? How does the gold standard check the inflationist?
+
+Because in the gold standard, the gold standard Hayek is referring, to gold equilibrates the ducat ratio!
 
 Saifedean isn’t smiling now.  Because we have reduced the distance of complexity for the important readers.  The sincere one’s.
 
-Therefore we have shown that an argument that Bitcoin can, should, and will cause a ‘hyperBitcoinization’ event is actually the most extreme inflationist argument one could have.  That by Hayek’s framework and any responsible understanding of economics, a global hyperinflation event could only signal an  armageddon level event
+Therefore we have shown that an argument that Bitcoin can, should, and will cause a ‘hyperBitcoinization’ event is actually THE MOST EXTREME inflationist argument one could have.  That by Hayek’s framework and any responsible understanding of economics, a global hyperinflation event could only signal an  armageddon level event.
 
-Here then we have deconstructed the nefarious intention of Daniel Krawisz
+Here then we have deconstructed the nefarious intention of Daniel Krawisz:
 
 > HyperBitcoinization will probably be a confusing time for everyone, like a second adolescence
 
-It is rather his adolescent dream that everyone be so confused.  Let us undo the damage he has done.
+It is rather his soggy adolescent dream that everyone be so confused.  Let us undo the damage he has done.
 
 And so we complain to Satoshi that his followers are inflationists in disguise and he commands: 
 
 > Bitcoin shall protect the world from inflationists and the harm they mean to cause.
+
+And so Bitcoin protected the world from inflation.
 
 ## Of Saifedean the Denationalization of Hayek
 
@@ -601,21 +611,21 @@ Consider how he would twist this statement by Hayek to make it seems like Hayek 
 
 Saifedean will tell you that its BITCOIN that is the hard money, and that it will be the only money that will remain.  
 
-But the truth is that Hayek is saying that only ducatH stable money will remain.  He’s not saying only 1 currency will remain.  That's a horrible perversion of Hayek’s arguments that lead us on the terrible road he warns us of.  
+But the truth is that Hayek is saying that only ducatH stable money will remain.  He’s not saying only 1 currency will remain.  That would be a horrible perversion of Hayek’s arguments that leads on the terrible road he warns us of.  
 
-Only ducatH money will remain.  And so whether it is private banks from free-banking, Bitcoin, alt-crypto currencies, national and international currencies and any other currencies as they all fit under Satoshi protection of the axiom of competing currencies. 
+Only ducatH money will remain.  And so whether it is private banks from free-banking, Bitcoin, alt-crypto currencies, national and international currencies and any other currencies as they all fit under Satoshi's protection of the axiom of competing currencies. 
 
 And all of those currencies that were survived only because they had ducatH stability, because of all them had trustworthy issuers that properly managed the supply demand ratio of their issuances would be called HARD money by Hayek’s account and by all Hayekians, all Miseans, all those from the Austrian schools of economic philosophy, and all Saifedeanians and secretly Saifedean.
 
-And thus now we understand Hayek is pointing to Saifedean and the Maximalist and all of the coins they call shit are what Hayek says will become hard money and hear him say of them:
+And thus now we understand Hayek is pointing to Saifedean and the Maximalist as inflationists and that all of the coins they call shit are what Hayek says will become hard money and so we hear him say of them:
 
 >  The inflationists would protest because in the end only very 'hard' money would remain.
 
-And somehow we are supposed to believe that Saifedean respects and is studied in Hayek and economics and yet his response to use about the problem with framing Bitcoin from a quantity theory perspective we found early would be:
+And somehow we are supposed to believe that Saifedean respects and is studied in Hayek and economics and yet his response to us about the problem with framing Bitcoin from a quantity theory perspective we found early would be (from his book):
 
 >  What matters in money is its purchasing power, not its quantity, and as such, any quantity of money is enough to fulfil the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
 
-How is Saifedean able to straight-face says he is extended and citing Hayek when Hayek most perfectly disagree completely: 
+How is Saifedean able to straight-face says he is extending and citing Hayek when Hayek most perfectly disagrees completely: 
 
 > It may be that, with free competition between different kinds of money, gold coins might at first prove to be the most popular. But this very fact, the increasing demand for gold, would probably lead to such a rise (and perhaps also violent fluctua- [130] tions) of the price of gold that, though it might still be widely used for hoarding, it would soon cease to be convenient as the unit for business transactions and accounting. There should certainly be the same freedom for its use, but I should not expect this to lead to its victory over other forms of privately issued money, the demand for which rested on its quantity being successfully regulated so as to keep its purchasing power constant.
 
@@ -625,17 +635,19 @@ To bury point and Saifedean further:
 
 And this is where in history he earned his reference to the snake-Snaikedean.  And he doesn’t care. He’s mad with power. He tells people he cares about Gaza but he knows his economic philosophy hurts the world by Hayek’s account.
 
+He deserves the Gazian that others unjustly suffer but rather he eats expensive steaks and tells his followers its holy to do so.
+
 ## The Re-Solution of the DucatH and Nash’s Conceptual ICPI and Saifedean’s Willingness to Convince Unsuspecting People to Learn to Give Him Their Savings
 
 Saifedean, when confronted with his inconsistencies, once said of John Nash’s proposal Ideal Money:
 
 > Exactly. It's just another centrally planned currency, based on ridiculous price stability index measurements. And he's extremely naive to imagine it can be done internationally apolitically. It's far closer to an international CBDC than Bitcoin.
 
-However, consider Nash said of Hayek that there works were similar:
+However, consider Nash said of Hayek that their works were 'apparently quite parallel':
 
 > Subsequent to that time, after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).)
 
-The truth can’t be more the opposite.  Consider the value proposition of Hayek’s ducatH and how its means to be tied to continuously re-selected basket of commodity and then later simply commodity prices:
+The truth can’t be more the opposite of Saifedean's accusations.  Consider the value proposition of Hayek’s ducatH and how its means to be tied to a continuously re-selected basket of commodity and then later simply commodity prices:
 
 > Constant but not fixed value 
 
@@ -643,39 +655,37 @@ The truth can’t be more the opposite.  Consider the value proposition of Hayek
 
 >  This will cease to seem shocking when we remember that this is precisely what practically all central banks have been doing for nearly half a century-their notes were of course redeemable in precisely nothing.
 
-
-Of course we have already explained that the ducat was a metaphorical device to aid Hayek and his readers in their inquiry.  Should we then say that Hayek is as ridiculous as Saifedean claim that Nash is consider Saifedean reference to Nash is of the same metaphorical device:
+Of course we have already explained that the ducat was a metaphorical device to aid Hayek and his readers in their inquiry.  Should we then say that Hayek is as ridiculous as Saifedean claims that Nash is considering Saifedean's reference to Nash is of the same metaphorical device Hayek employes:
 
 > The concept I developed of "Ideal Money" became, in my view of it, sufficiently advanced when I conceived of a practical basis for a standardization of the comparison of the value of a currency with an appropriate standard or ideal. And the key to that was the idea of an ICPI or (international) "Industrial Consumption Price Index". 
 
-Saifedean’s lies become problematic when you put Nash’s proposal side by side with Hayek’s because, as it is our final argument of his works, that their proposals have zero complexity difference between them.  It’s as if they are the same author, writing about the same subject, and from the same vantage point.
+Saifedean’s lies become problematic when you put Nash’s proposal side by side with Hayek’s because, as it is our ultimate argument of his works, that their proposals have zero complexity difference between them.  It’s as if they are the same author, writing about the same subject, and from the same vantage point.
 
 It’s impossible to cite one and call the other ridiculous and have a consistent thought system.
 
-And in case anyone is worried that he might turn a 180 and say he was wrong and now agrees with Nash and the REAL Hayek (rather than the twisted version Saifedean paints) they can be reminded that his entire system has wrapped the ACTUAL arguments of Nash and Hayek as the concepts of ‘shit’ and told everyone the argument they share is blasphemous.  
+And in case anyone is worried that Saifedean might turn a 180 and say he was wrong and now agrees with Nash and the REAL Hayek (rather than the twisted version Saifedean paints over it) they can be reminded that Saifedean’s entire system has wrapped the ACTUAL arguments of Nash and Hayek as the concepts of ‘shit’ and he told everyone the argument Nash and Hayek share is rediculous and blasphemous.  
 
-And that we remind the reader that he profits from selling the idea he is the high priest of this order of knowledge, of how to give your shit money (cause you don’t want shit money) to him in exchange for this special knowledge,  and that at first chance he probably goes straight to the bank for fiat loans. He will say ‘Yes but they are ‘shit’ loans that I use to buy Bitcoin. And his followers will be left wondering why he functions like a central bank he says are whorehouses. 
+We remind the reader that Saifedean’s profits from selling the idea he is the high priest of this order of knowledge, of how to give your shit money (cause you don’t want shit money) to him in exchange for this special knowledge,  and that at first chance he probably goes straight to the bank for fiat loans. He will say ‘Yes but they are ‘shit’ loans that I use to buy Bitcoin. And his followers will be left wondering why Saifedean functions like the central bank he says are whorehouses. 
 
 There is scarce a quote in Hayek’s book, nor Saifedean’s, nor Nash’s work, that doesn’t scream Saifedean is a snake oil salesman.
 
-## Hayek On Tuckers Construction of Mises On Mises Regression Theorem
+## Hayek On Jeffery Tuckers Construction of Mises On Mises Regression Theorem
 
-In an early essay we deconstruct some attempts to re-solve the inconsistency the existence of Bitcoin indeed posed to Mises regression theorem argument. Although we thoroughly deconstructed all attempts, we can also mention that Hayek absolutely does not agree with Tucker’s assertion that Bitcoin doesn't violate the theorem because, as Tucker puts it, ‘Bitcoin is both a payment system and a money.’
+In [an earlier essay](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction) we deconstruct some attempts to re-solve the inconsistency the existence of Bitcoin indeed posed to Mises regression theorem argument. Although we thoroughly deconstructed our attempts, we can also mention that Hayek absolutely does not agree with [Tucker’s assertion](https://freethepeople.org/bitcoin-and-misess-regression-theorem-2/) that Bitcoin doesn't violate the theorem because, as Tucker puts it, ‘Bitcoin is both a payment system and a money.’
   
-That a ‘payment system’ could be the use-to re-solve the inconsistency is clearly not satisfactory to Hayek:
+That a ‘payment system’ could be the use-case to re-solve the inconsistency is clearly not satisfactory to Hayek:
 
 >  This definition was established by Carl Menger [43], whose work also ought to have finally disposed of the medieval conception that money, or the value of money, was a creation of the state. Vissering [61], p. 9, reports that in early times the Chinese expressed their notions of money by a term meaning literally 'current merchandise'. The now more widely used expression that money is the most liquid asset comes, of course (as Carlile [8] pointed out as early as 190I), to the same thing. To serve as a widely accepted medium of exchange is the only function which an object must perform to qualify as money, though a generally accepted medium of exchange will generally acquire also the further functions of unit of account, store of value, standard of deferred payment, etc. The definition of money as 'means of payment' is, however, purely circular, since this concept presupposed debts incurred in terms ofmoney. Cf. L. v. Mises [45], pp. 34 if.
 
 ## On Saifedean as the Priest of the Great Inflationists
 
+It will come as a shock only at first to the few sincere Bitcoiners that exist (compared to the sybil attack of apparently different but only with shallow distance complexity) that Saifedeanian's and hyperbitcoinization supporters are themselves inflationists in disguise by Hayek’s definition.  
 
-It will come as a shock to the few sincere Bitcoiners that exist (compared to the sybil attack of apparently different but only with shallow distance complexity) that Saifedean the Hyperbitoinization supporters are themselves inflationists in disguise by Hayek’s definition.  
+These wolves in sheep's clothing beg for the day of global mass hyperinflation, or some of them call for the slow onset of it, a slow death to the otherwise competing (ducat, because central banked currencies have the property of ducat management) currencies.
 
-These wolves in sheeps clothing beg for the day of global mass hyperinflation, or some of them call for the slow onset of it, a slow death to the otherwise competing (ducat because central banked currencies have the property of ducat management) currencies..
+Saifedean will say ‘we hate inflation’.  As his disguise.  And then he will teach you to adore inflation.
 
-Saifedean will say ‘we hate inflation’.  As his disguise.  And then he will teach you to adore it.
-
-And he will tell you that Jal is the twister of truth, but ALL OF THE HAYEKIANS AND AUSTRIANS WILL BACK UP JAL. Because they will lose their reputations in the new world if they lie.
+He will tell you that Jal is the twister of truth, but ALL OF THE HAYEKIANS AND AUSTRIANS WILL BACK UP JAL. Because they will lose their reputations in the new world if they lie.
 
 ## On Saifedean and Other Nefarious Systems that Trick Their Audience Into Confusing The Quantity Theory of Money With the Subjective Theory of Value
 
@@ -694,16 +704,17 @@ But furthermore listen to Saifedean explain, based on citing Hayek, how money wo
 
 > What matters in money is its purchasing power, not its quantity, and as such, any quantity of money is enough to fulfill the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
 
-It is VERY clear in Hayek’s argument that multiple elastically supplied currencies are critical. Shouldn’t it seem odd that after citing Hayek as the general inspiration that at EVERY turn Saifedean seems to have craftily RE-EXPLAINED Hayek in a way that is EXACTLY the opposite and puts Saifedean in the advisory position to the framework?
+It is VERY clear in Hayek’s argument that multiple elastically supplied currencies are critical. Shouldn’t it seem odd that after citing Hayek as general inspiration that at EVERY turn Saifedean seems to have craftily RE-EXPLAINED Hayek in a way that is EXACTLY the opposite to the original argument and puts Saifedean in the advisory position to the framework?
+
 We put the question earlier, does Saifedean not understand what he’s done?  And we say again if not a professor of economics, then of what?  Certainly not of logic.
 
-However, it's obviously identifiable worse than that, he has a very clear proof-of-work track record of craftily concocting this argument. It’s not possible without saying that he has no proper expertise in his field and that he didn’t know the nefarious nature of his actions.
+However, it's obviously identifiably worse than that, he has a very clear proof-of-work track record of craftily concocting this argument. It’s not possible to say he didn't know the nefarious nature of what he's done without saying that he has no proper expertise in his field.
 
-Not to mention how suspicious it is that he has a very dense argument with zero distance complexity with a profile known as ‘planB’.  It seems highly likely that planB is Saifedean's planB and a few other inflationists trying to capitalize on the ignorance of others.
+Not to mention how suspicious it is that he has a very dense argument with zero distance complexity from the argument of a profile known as ‘planB’.  It seems highly likely that planB is Saifedean's planB and a few other inflationists trying to capitalize on the ignorance of others.
 
 Those that served as beacon’s for these two accounts and their arguments should be thus scrutinized.
 
-## Bitcoin in Place of Ducat’s With “privacy” Baked Into the Base Layer
+## Bitcoin in Place of Ducats With “privacy” Baked Into the Base Layer
 
 With Satoshi already declaring the axiom of competing currencies and Hayek’s clearly stated intention of the need for the existence of multiple currencies (and not at all an argument that they will coalesce into one we can ask about the concept of different types of money that could arise as layers that could arise on ducat money in a Hayekian landscape.  
 
