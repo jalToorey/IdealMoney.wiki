@@ -95,9 +95,8 @@ Inflationists, revel on the idea of hyperinflation of the global economy,  it is
 
 > Money is the one thing competition would not make cheap, because its attractiveness rests on it preserving its 'dearness'.
 
-
-## On Bitcoin Maximalism as a Sybil Cartel of Thieves Tax Evaders Inflationists and Saifedean
-We noted that the maximalist citation of Friedman to wrap Bitcoin as an example of the ideal currency is a framework that Hayek would never enter into:
+## On Bitcoin Maximalism as a Natural Sybil Cartel of Thieves Tax Evaders Inflationists and Saifedean
+We noted [that the maximalist citation of Friedman](https://en.wikipedia.org/wiki/Friedman_rule) to wrap Bitcoin as an example of the ideal currency is a framework that Hayek would never enter into:
 
 > As regards Professor Friedman's proposal of a legal limit on the rate at which a monopolistic issuer of money was to be allowed to increase the quantity in circulation, I can only say that I would not like to see what would happen if under such a provision it ever became known that the amount of cash in circulation was approaching the upper limit and that therefore a need for increased liquidity could not be met.
 
@@ -109,15 +108,15 @@ The ENTIRE purpose of the introduction of the concept of ducat money is to show 
 
 > A stable price level and a high and stable level of employment do not require or permit the total quantity of money to be kept constant or to change at a constant rate. It demands something similar yet still significantly different, namely that the quantity of money (or rather the aggregate value of all the most liquid assets) be kept such that people will not reduce or increase their outlay for the purpose of adapting their balances to their altered liquidity preferences. Keeping the quantity of money constant does not assure that the money stream will remain constant, and in order to make the volume of the money stream behave in a desired manner the supply of money must possess considerable elasticity.
 
-## On the Comparability of Central Banking and the Bank of Hayek
+## On the Comparability of Central Banking and the Bank of Hayek as a Node In a Network of Similar Banks
 
-As we bring along Saifedean, the Bitcoin maximalists as Inflationists who misrepresent Hayek’s argument for their own twisted gain, in order to show the truth of their lies, we better be able to understand the Bank of Hayek and his example of his ducat money.: 
+As we bring along Saifedean and the Bitcoin Maximalists as Inflationists who misrepresent Hayek’s argument for their own twisted gain, in order to show the truth of their lies, we are better be able to understand the Bank of Hayek and his example of ducat money: 
 
 > And I would announce that I proposed from time to time to state the precise commodity equivalent in terms of which I intended to keep the value of the ducat constant, but that I reserved the right, after announcement, to alter the composition of the commodity standard as experience and the revealed preferences of the public suggested.
 
 It’s as if from the land of Hayek, he is the manager of the central bank and he has declared the monetary policy of his land. The only point we mean to convey saying this is that there is ‘tinkerer’ with the ducat. Bitcoin doesn’t have a ‘tinkerer’.  There is no manager.
 
-Obviously then to the bitcoin Maximalist and Saifedean it must be the holy property of bitcoin that it needs no manager even though Hayek says the ideal money does.
+Obviously then to the bitcoin Maximalist and Saifedean it must be the holy property of bitcoin that it needs no manager-even though Hayek says ideal money does.
 
 The management, in the face of competition, is necessary grounds for the following:
 
@@ -131,7 +130,7 @@ The management, in the face of competition, is necessary grounds for the followi
 
 ## On the Machiavellian Perspective as a Game Theory Device
 
-Thus Saifedean and the Maximalist perspective that wraps central banking considerations as blasphemous preclude our ability to properly apply Hayek’s work.
+Thus Saifedean and the Maximalist perspective of Inflationism that wraps central banking considerations as blasphemous precludes our ability to properly apply Hayek’s work.
 
 The Machivellian perspective of considering blasphemous views thus allows us to bring with us the framework of central-banking.
 
