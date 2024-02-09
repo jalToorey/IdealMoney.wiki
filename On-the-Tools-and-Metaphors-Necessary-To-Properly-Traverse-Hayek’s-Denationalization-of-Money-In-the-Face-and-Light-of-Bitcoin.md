@@ -543,7 +543,7 @@ To bring Machiavelli with us then, we ask of Satoshi, tell your people let us co
 
 And So Satoshi commanded to his people:  
 
->  You will let them consider how central banks will exist to compete with Bitcoin
+>  Everyone shall consider how central banks will exist to compete with Bitcoin
 
 ## On the Machiavelli View or the Szabonian Deconstruction or Our Construction of Maximalists as Inflationists In Disguise as Free-Banking Proponents
 

@@ -172,3 +172,39 @@ They would otherwise over serve or under serve the population that uses them.
 
 This is a framework that every central banker and every academic in the field can easily and wholly enter into. 
 
+
+
+Thus we take with us the Cantillon framework of central banking:
+
+cantillon{central-banking}
+
+Which is wholly opposite and different than the implicit framing from the commonly referred to Cantillon effect:
+
+cantillonEffect{cantillon}
+
+
+## On the Resurrection of Satoshi the Benevolent Extension of Human Wisdom
+
+> An interesting book on game theory, Negotiation Games, by Steven Brams, reinterprets several Torah/Old Testament stories as games between the characters in the stories.~ 
+Szabo Objective Versus Inter-subjective Truth 
+
+We also metaphorized Satoshi using a Szabonian construction of a Szabonian construction. This allowed us to make reference to implicit statements that we feel are not only baked into its design, and the intentions of its design (for the parts of its design that can thermodynamically handle intentions) but also implicit statements we feel the people most primarily responsible for the implementation of ‘an optimally protocol for byzantine consensus’ would each enter into.  
+
+Rather than further the damaging superstition that Satoshi infallible bestowed on society the end of elastically supplied money we have purposefully metaphorized the religious connotations the Satoshi complex inspires. 
+
+The construction of Satoshi as a metaphorical deity thus useful in its own right for the wisdom we can draw out of it, and useful as satire as a reminded that bitcoin is the culmination of struggles of the history of humans and economics philosophers trying to understand those struggles as much as it ever could possibly thought be be either the creation of one man, or of an alien to this world. 
+
+And so here are Satoshi’s tenants we bring with us, not constructed as nefarious additions to the intent of any of Satoshi, Hayek, Szabo, etc., and constructed against the consistency of Hayek’s arguments, and not constructed to prove any argument that doesn’t rest on the natural truth of bitcoin’s existence:
+
+> Let there be no government monopoly on the issuance of currencies.
+
+> From here on out let there FOREVER be MANY competing currencies
+> 
+> Let it be that good currencies will survive and bad currencies will not
+> 
+> Bitcoin is not the Hayekian optimal supply of money, nor is any inelastically supplied money in the face of an increasing demand for it.
+> 
+> Central Banks will exist to compete with Bitcoin
+> Everyone shall consider how central banks will exist to compete with Bitcoin
+> 
+> Bitcoin shall protect the world from inflationists and the harm they mean to cause.
