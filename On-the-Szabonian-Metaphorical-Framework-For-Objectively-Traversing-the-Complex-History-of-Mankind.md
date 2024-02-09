@@ -162,7 +162,7 @@ Of this observation Nash wrote:
 
 ## Szabo on Randomness and It’s Relevance to Szabonian Deconstruction
 
-Szabo explains of the relevant points of absolute compression and true randomness:
+[Szabo explains](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/perfect_compression.html) of the relevant points of absolute compression and true randomness:
 
 > Empirically, it seems likely that generating truly random numbers is much more practical than absolute compression. If one has access to certain well-observed physical phenomena, one can make highly confident, if still mathematically unproven, assumptions of "true randomness", but said phenomena don't help with absolute compression.
 
