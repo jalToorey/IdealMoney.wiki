@@ -1,3 +1,5 @@
+Thought Systems As Inputs For Turing Machines: Our Tool For Framing Metaphors Of Intersubjective Truths or Complex Traditions Related to Interpersonal Behavior
+
 In our last essay we outlined a tool for traversing intersubjective truths or complex  traditions related to interpersonal behavior.  Borrowing the concept from Nick Szabo we call it Szabonian deconstruction. 
 
 It is Szabonian in that:
