@@ -1,3 +1,5 @@
-And so it was Nash that Said:
+And So Nash Said:
 
-> The light will shine on all of the currencies
+> What I have to suggest is not appropriate for the world empire context.
+
+And then light shone on ALL the currencies.
