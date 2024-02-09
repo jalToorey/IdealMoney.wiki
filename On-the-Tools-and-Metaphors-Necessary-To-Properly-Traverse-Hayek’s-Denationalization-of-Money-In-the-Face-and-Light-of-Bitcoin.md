@@ -373,7 +373,7 @@ And so we can see again that the BitcoinMaximalist and the Saifdeanian’s who a
 
 So of our inquiry, because of a complaint from Hayek to Satoshi about Satoshi’s followers to which Satoshi agrees, he commands:
 
-> Bitcoin is not the optimal supply of money, nor is the inelastic supply of it in the face of increasing demand
+> Bitcoin is not the Hayekian optimal supply of money, nor is any inelastically supplied money in the face of an increasing demand for it.
 
 And so it rang through all the land.
 
