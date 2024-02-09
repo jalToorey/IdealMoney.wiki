@@ -120,9 +120,11 @@ The management, in the face of competition, is necessary grounds for the followi
 
 > (d) such a regulation of the quantity of each currency would constitute the best of all practicable methods of regulating the quantity of media of exchange for all possible purposes.
 
-Thus if central-banking functions and considerations are blasphemy we can’t properly traverse Hayek
+## On the Machiavellian Perspective as a Game Theory Device
 
-Therefore we bring with us the framework of central-banking.
+Thus Saifedean and the Maximalist perspective that wraps central banking considerations as blasphemous preclude our ability to properly apply Hayek’s work.
+
+The Machivellian perspective of considering blasphemous views thus allows us to bring with us the framework of central-banking.
 
 ## On the Apparent Lack of Complexity Distance Between Hayek’s Proposal and John Nash’s Proposal Ideal Money
 
