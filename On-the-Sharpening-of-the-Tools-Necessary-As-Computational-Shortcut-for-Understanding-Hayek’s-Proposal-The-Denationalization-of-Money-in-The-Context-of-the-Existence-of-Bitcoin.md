@@ -136,7 +136,7 @@ The Machivellian perspective of considering blasphemous views thus allows us to 
 
 ## On the Apparent Lack of Complexity Distance Between Hayek’s Proposal and John Nash’s Proposal Ideal Money
 
-We noted the two inconsistencies in Saifedean’s wapping of Nash as a “ridiculous” theorist when Saifedean said of Nash’s proposal:
+We noted the two inconsistencies in Saifedean’s wapping of Nash (as a “ridiculous” theorist) when Saifedean said of Nash’s proposal:
 
 > It's just another centrally planned currency, based on ridiculous price stability index measurements. And he's extremely naive to imagine it can be done internationally apolitically. It's far closer to an international CBDC than Bitcoin.
 
@@ -144,6 +144,17 @@ We showed, something Nash himself alluded to, Hayek and Nash’s proposal’s ar
 
 > The concept I developed of "Ideal Money" became, in my view of it, sufficiently advanced when I conceived of a practical basis for a standardization of the comparison of the value of a currency with an appropriate standard or ideal.
 
+Saifedean can't see they are similar and doesn't understand the 'ridiculous price stability index measurements', the ICPI, is the crux of the observation required to enter into the Nashian orientation of Bitcoin which is identical in this sense to the Hayekian orientation which uses the concept of the ducat in a not coincidentally comparable way.
+
+That Saifedean asserts:
+
+> nash{!hayek}
+
+And we show:
+
+> nash{hayek}
+
+We take with us.
 
 ## On the Grand Nash Equilibrium 
 
@@ -151,15 +162,17 @@ The Nash equilibrium is a formal game theory concept very often misapplied to ph
 
 We claim Nash would approve of the use of this as a reasonable application of it.
 
-We derived from Nash’s Equilibrium proof the corollary that if we can render Hayek’s problem down to that of a game we can prove it to be solvable (by the mathematics of game theory).
+And then we derived from Nash’s Equilibrium proof the corollary that if we can render Hayek’s problem down to that of a game we can prove it to be solvable (albeit perhaps only by the mathematics and confines of game theory).
 
 ## On the Field Equilibrium of a DucatH Dominant Currency Space
 
 Another burst of energy releases now when we consider a landscape of competing currencies each with their own ducat rating that falls somewhere on the range of ducat- to ducat+.
 
-Then to re-synthesis, and begging the formalization of Hayek we simply suggest that there is Nash Equilibrium such that if all currency providers did in fact manage to provide ducatH stable currencies no issuer would be able to change their issuance strategy and gain.
+Then to re-synthesis, and begging the formalization of Hayek we simply suggest that there is a Nash Equilibrium such that if all currency providers did in fact manage to provide ducatH stable currencies no issuer would be able to change their issuance strategy and gain.
 
-There is no reason for rigorous math.  Nor should the math implied involve, at least at the outset, any deep or complex topologic math.
+This metaphor should be so easy to enter into that there is no need to produce the rigorous math to suggest it to be formalizable.  
+
+Nor should the math implied be thought of, at least at the outset, as being deep or complex topological math.
 
 ## On the Ducat Nature of Our Existing Centrally Banked Currencies
 
@@ -169,10 +182,12 @@ We can understand this field of equilibrium is implicit in Hayek’s argument:
 From this framing, the Nash equilibrium maps perfectly to Hayek’s proposal:
 
 > The purpose of this scheme is to impose upon existing monetary and financial agencies a very much needed discipline by making it impossible for any of them, or for any length of time, to issue a kind of money substantially less reliable and useful than the money of any other.
->
-> ## On the Cantillon Framework of Central Banking and The Ducat as a Measure of Idealness
 
-Our Cantillon framework and thus previous removal of the nefarious wikipedia framing of ‘the cantillon effect’ (that we note swan Bitcoin is at least partially responsible for) allows us to then represent the ducat deviation from the equilibrium field a as comparison to the Hayekian concept idealness.
+Thus we take with us that central banks, as issuers of money with managed supplies, are issuers of ducat +/- money. 
+
+ ## On the Cantillon Framework of Central Banking and The Ducat as a Measure of Idealness
+
+Our Cantillon framework and thus previous removal of the nefarious wikipedia framing of ‘the Cantillon effect’ (that we note swan Bitcoin is at least partially responsible for) allows us to then represent the ducat deviation from the equilibrium field a as comparison to the Hayekian concept idealness.
 
 Cantillon considered the landscape of a countryside with farms and markets, cities and farms, provinces and capitals etc.  
 
