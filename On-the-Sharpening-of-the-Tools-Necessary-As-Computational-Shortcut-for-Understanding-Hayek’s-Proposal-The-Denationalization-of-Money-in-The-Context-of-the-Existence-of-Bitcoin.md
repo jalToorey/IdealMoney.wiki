@@ -185,19 +185,17 @@ From this framing, the Nash equilibrium maps perfectly to Hayek’s proposal:
 
 Thus we take with us that central banks, as issuers of money with managed supplies, are issuers of ducat +/- money. 
 
- ## On the Cantillon Framework of Central Banking and The Ducat as a Measure of Idealness
+ ## On the Cantillon Framework of Central Banking and The DucatH as a Measure of Idealness
 
-Our Cantillon framework and thus previous removal of the nefarious wikipedia framing of ‘the Cantillon effect’ (that we note swan Bitcoin is at least partially responsible for) allows us to then represent the ducat deviation from the equilibrium field a as comparison to the Hayekian concept idealness.
+Our Cantillon framework, and thus [previous removal of the nefarious wikipedia framing of ‘the Cantillon effect’](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect) (that we note swan Bitcoin is at least partially responsible for), allows us to then represent the ducat deviation from the equilibrium field a as comparison to the Hayekian concept of idealness.
 
 Cantillon considered the landscape of a countryside with farms and markets, cities and farms, provinces and capitals etc.  
 
-We can think of the same of a landscape of central banks, even though its blasphemy to Saifedean’s system, and how if their currencies were forced onto a stage of competition like Hayek imagines, that they themselves we have ducat ratings.  
+We can think of the same of a landscape of central banks ( even though its blasphemy to Saifedean’s system) and how if their currencies were forced onto a stage of competition like Hayek imagines, that they themselves we have ducat ratings.  
 
-They would otherwise over serve or under serve the population that uses them.  
+They would otherwise over-serve or under-serve the population that uses them.  
 
-This is a framework that every central banker and every academic in the field can easily and wholly enter into. 
-
-
+This is a framework that every central banker and every academic in the world can easily and wholly enter into. 
 
 Thus we take with us the Cantillon framework of central banking:
 
@@ -213,13 +211,17 @@ cantillonEffect{cantillon}
 > An interesting book on game theory, Negotiation Games, by Steven Brams, reinterprets several Torah/Old Testament stories as games between the characters in the stories.~ 
 Szabo Objective Versus Inter-subjective Truth 
 
-We also metaphorized Satoshi using a Szabonian construction of a Szabonian construction. This allowed us to make reference to implicit statements that we feel are not only baked into its design, and the intentions of its design (for the parts of its design that can thermodynamically handle intentions) but also implicit statements we feel the people most primarily responsible for the implementation of ‘an optimally protocol for byzantine consensus’ would each enter into.  
+We also metaphorized Satoshi using a Szabonian construction of a Szabonian construction. This allowed us to make reference to implicit statements that we feel are not only baked into its design, and the intentions of its design (for the parts of it that can thermodynamically handle intentions) but also implicit statements we feel the people most primarily responsible for the implementation of [AN OPTIMAL PROBABILISTIC PROTOCOL FOR SYNCHRONOUS BYZANTINE AGREEMENT](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/An%20Optimal%20Probabilistic%20Algorithm%20for%20Byzantine%20Agreement.pdf) would each enter into.  
 
-Rather than further the damaging superstition that Satoshi infallible bestowed on society the end of elastically supplied money we have purposefully metaphorized the religious connotations the Satoshi complex inspires. 
+Rather than further the damaging superstition that Satoshi infallibly bestowed on society the end of elastically supplied money we have purposefully metaphorized the religious connotations [the Satoshi Complex](https://github.com/jalToorey/IdealMoney/wiki/On-The-Satoshi-Complex) inspires. 
 
-The construction of Satoshi as a metaphorical deity thus useful in its own right for the wisdom we can draw out of it, and useful as satire as a reminded that bitcoin is the culmination of struggles of the history of humans and economics philosophers trying to understand those struggles as much as it ever could possibly thought be be either the creation of one man, or of an alien to this world. 
+The construction of Satoshi as a metaphorical deity is thus useful in its own right for the wisdom we can draw out of it.
 
-And so here are Satoshi’s tenants we bring with us, not constructed as nefarious additions to the intent of any of Satoshi, Hayek, Szabo, etc., and constructed against the consistency of Hayek’s arguments, and not constructed to prove any argument that doesn’t rest on the natural truth of bitcoin’s existence:
+This is also useful as satire (but not cynical satire) as a reminder that Bitcoin exists from the efforts and mind from one human only as much as also the culmination of the struggles of the history of humans and the totality of the efforts of mankind's economic philosopher's considerations of those struggles-or as much as an alien deity like figure to this world if we consider [Szabo's framework for intersubjective truths](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html):
+
+> Gods are objectively imaginary, but serve as a very useful metaphor for the theory of the intersubjective I have outlined. 
+
+And so here are Satoshi’s tenants, we drew in our previous essay, that we bring with us, that are not constructed as nefarious additions to the intent either of Satoshi, Hayek, Szabo, etc., and not constructed against the consistency of Hayek’s arguments, and not constructed to prove any argument that doesn’t rest on the natural truth of bitcoin’s existence:
 
 > Let there be no government monopoly on the issuance of currencies.
 
@@ -233,3 +235,19 @@ And so here are Satoshi’s tenants we bring with us, not constructed as nefario
 > Everyone shall consider how central banks will exist to compete with Bitcoin
 > 
 > Bitcoin shall protect the world from inflationists and the harm they mean to cause.
+
+## A New Light
+And so Satoshi Said:
+> The world shall have Ideal Money by Hayek's account of it, which is Nash's account of it
+
+And so when we traverse Hayek's proposal, we will bring the Nashian orientation of Bitcoin with us, by Jal's account of it (not by those that have built forged constructions of it), and so we can synthesize the two proposals, and show they are in fact effectively the same:
+
+> I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).)
+
+Rather they are the except that Nash makes a special extension of Hayek.
+
+That as we traverse Hayek we will lay the grounds to extend the Hayekian framework to explain the insight that is in Nash's proposal. We will arrange our understanding of Hayek, in order to arrange Nash's proposal like this:
+
+nash{Hayek}
+
+This will signify a dramatic reduction in complexity distance for an untold amount of readers.
