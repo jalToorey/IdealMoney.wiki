@@ -152,6 +152,14 @@ This was an exclamation of how he expected to find that reality worked.
 
 Nash famously went to Einstein about a theory on light-it was said Einstein gave him some books to read.
 
+## On Nash and Unbreakable Encryption
+
+We noted in [a previous essay](https://steemit.com/bitcoin/@jokerpravis/a-special-conjecture-unbreakable-encryption-john-nash-s-letter-to-the-nsa) that Nash wrote to the NSA of his unbreakable encryption conjecture idea. 
+
+Of this observation Nash wrote:
+
+> Since the US presumably does not want other nations to use ciphers we cannot expect to break, this general principle should probably be studied but kept secret.
+
 ## Szabo on Randomness and It’s Relevance to Szabonian Deconstruction
 
 Szabo explains of the relevant points of absolute compression and true randomness:
