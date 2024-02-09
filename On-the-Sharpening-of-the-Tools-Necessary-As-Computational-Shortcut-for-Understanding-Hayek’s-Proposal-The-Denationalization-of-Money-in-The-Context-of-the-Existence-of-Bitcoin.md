@@ -1,26 +1,34 @@
-In our previous essay we gathered some tools that will allow us to both understand Hayek better from our present day perspective and also to alleviate unsuspected filters that various groups have narrated over top of Hayek’s work, specifically the Denationalization of Money.
+## That Bitcoin Exists
+
+In our [previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-the-Tools-and-Metaphors-Necessary-To-Properly-Traverse-Hayek%E2%80%99s-Denationalization-of-Money-In-the-Face-and-Light-of-Bitcoin) we gathered some tools that will allow us to both understand Hayek better from our present day perspective and also to alleviate unsuspected filters that various groups have narrated over top of Hayek’s work the Denationalization of Money.
 
 Our first tool is that Bitcoin exists.  
 
 This changes the necessary framing that Hayek could have relied on to help his readers enter into his argument and to bring them along throughout it. 
 
-The special point about this is that the metaphorical device Hayek constructed, called the ducat, was left then only PARTIALLY necessary for Hayek’s argument. 
+The special point about this is that the metaphorical device Hayek constructed, called the ducat, is thus now only PARTIALLY necessary for Hayek’s argument. 
 
-This frees the ducat from its dual role, allowing us to make a modification of it, altering its perceived nature to the reader and ultimately simplifying the argument for the present day time.
+This frees the ducat from one part of its implicit dual role, allowing us to make a modification of it, altering its perceived nature to the reader and ultimately simplifying the argument for the present day time.
 
 We also noted that Hayek unintentionally wrote himself into a role that is awkward for the reader of the present day to enter into-the issuer of currency.  
 
-## Hayek’s Two Implicit Axioms
+The observation that bitcoin changes the necessary nature of the ducat, later allows us to re-frame Hayek's role into a present day framework that is much more natural for the present day reader.
 
-Hayek’s argument implies and thus requires two premises.  The first being that there is no government monopoly, only money creation.  And he is specifica about this being about different brands of money rather than having the rights to issue the same money:
+## The Birth of the Bank of Hayek as The Representation and Enforcement of Hayek’s Two Implicit Axioms
+
+Hayek’s argument implies and thus requires two premises.  The first being that there is no government monopoly on money creation.  
+
+He is specific about this being about different brands of money rather than having the rights to issue the same money:
 
 > Most people seem to imagine that any proposal for private agencies to be allowed to issue money means that they should be allowed to issue the same money as anybody else (in token money this would, of course, simply amount to forgery) rather than different kinds of money clearly distinguishable by different denominations among which the public could choose freely.
 
 The second, which is derivable from the first, is that there should be competing currencies such that the properly managed one’s will out-survive the lesser well managed ones.
 
-Therefore, he needed a metaphor that captured these axioms.  
+Hayek, therefore, needed a metaphor that captured these axioms.  
 
-Thus by writing himself into the script as a private banker of his own private bank (we can call Bank of Hayek) that issues it’s own private currency he could both impose to the reader’s implicit framework that government doesn’t have a monopoly issuance of money and he could also thus explain the concept of what is a ‘well-managed currency’ by explaining how he himself would manage it.
+Thus by writing himself into the script as a private banker of his own private bank (we can call the Bank of Hayek) that issues it’s own private currency (he called the ducat) he could both impose to the reader’s implicit framework that government doesn’t have a monopoly issuance of money and he could also thus explain the concept of what is a ‘well-managed currency’ by explaining how he himself would manage it.
+
+We take with us then the concept of the Bank of Hayek which implies that ducat monies have supply managers.
 
 ## Bitcoin Versus the Ducat
 
@@ -38,28 +46,26 @@ Hayek is very clear about the problem with Bitcoin only world where money one mo
 
 > A stable price level and a high and stable level of employment do not require or permit the total quantity of money to be kept constant or to change at a constant rate. It demands something similar yet still significantly different, namely that the quantity of money (or rather the aggregate value of all the most liquid assets) be kept such that people will not reduce or increase their outlay for the purpose of adapting their balances to their altered liquidity preferences. Keeping the quantity of money constant does not assure that the money stream will remain constant, and in order to make the volume of the money stream behave in a desired manner the supply of money must possess considerable elasticity.
 
-
-
 ## On the Necessary Supply Management Properties of the Ducat that Bitcoin Doesn’t Have
 
 > The private Swiss 'ducat'
 
 > Since readers will probably at once ask how such issues can come to be generally accepted as money, the best way to begin is probably to describe how I would proceed if I were in charge of, say, one of the major Swissjoint stock banks. 
 
-Because of the present day circumstances of bitcoin and an insight we had we upgraded the ducat to initial in it the concept of a ‘range’ from - to +.  We claim this is perfectly inline with Hayek’s original intentions and he approves of it in the context of his time and ours. 
+Because of the present day circumstances of bitcoin and an insight we had we upgraded the ducat to instil in it the concept of a ‘range’ by add - and + signs.  We claim this is perfectly inline with Hayek’s original intentions and he would approve of it in the context of his time and ours. 
 
 This helps the reader conceive that the ducat as a type of money that is managed to have a supply that can be either too much (ducat+) or too little (ducat-) but in relation to the demand for it (and at the perfect balance we considered maybe calling it ducatH for Hayek’s intention of a perfectly balanced money). 
 
-The intention of the constancy of this ratio is to manage the Bank of Hayek ducat such that it will have an asymptotically stable purchasing power in a competing market of currencies (it’s critical that there are multiple and not just one currency!):
+The intention of the constancy of this ratio is to manage the Bank of Hayek ducat such that it will have an asymptotically stable purchasing power in a competing market of currencies (remember it’s critical that there are multiple and not just one currency!):
 
 > I would announce at the same time my intention to regulate the quantity of the ducats so as to keep their (precisely defined) purchasing power as nearly as possible constant.
 
-It is on Hayek’s intention then, not just ours, that we bring with us, that we highlight and keep in mind, that the metaphorical device Hayek’s uses in his argument the  ‘ducat’   has the concept of supply management.  
+It is on Hayek’s intention then, not just ours, that we bring with us, that we highlight and keep in mind, that the metaphorical device Hayek uses in his argument, the ‘ducat’, has the concept of supply management.  
 
-Bitcoin is the opposite of this concept.  No one, not even its creator, can manage its supply.  That we have bitcoin to point to as exactly what the ducat is NOT is helpful.
+Bitcoin is the opposite of this.  No one, not even its creator, can manage its supply.  That we have bitcoin to point to as exactly what the ducat is NOT is helpful.
 
 ## On Saifedean’s Wrapping of Hayek To Sell Lies About Hayek
-We noted that Hayek’s concerns about the misapplication of the quantity theory of money are unfortunately found in prominent bitcoin’s arguments most notably including Saifedean Ammous’ The Bitcoin Standard.  In it Saifedean crafts a very sneaky and snakey argument that acts AS IF it doesn’t rely on the axioms of the quantity theory money (ignoring the subjective theory of money that Hayek’s argument relies on).
+We noted that Hayek’s concerns about the misapplication of the quantity theory of money are unfortunately found in prominent Bitcoin’s celebrity and thought leader's arguments most notably including Saifedean Ammous’ The Bitcoin Standard.  In it Saifedean crafts a very sneaky and snakey argument that acts AS IF it doesn’t rely on the limited framework of the quantity theory money (ignoring the subjective theory of money that Hayek’s argument relies on).
 
 In this sentence he starts off as if saying “What matters is Hayek’s subjective theory of value, not the quantity theory of value….
 
@@ -67,24 +73,27 @@ In this sentence he starts off as if saying “What matters is Hayek’s subject
 
 But he goes onto to misapply the principle in a way that Hayek would immediately recognize as a wolf in sheep's clothing:
 
->  and as such, any quantity of money is enough to fulfil the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
+>  ...and as such, any quantity of money is enough to fulfil the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
 
-It’s necessary then as we traverse Hayek’s work we bring Saifedean’s arguments along in order to dispel them and lift the damage they have done.
+It’s necessary then as we traverse Hayek’s work we bring Saifedean’s arguments along in order to dispel them and lift the damage they have done.  We bring along then the fact that Saifedean has nefariously warpped Hayek:
+
+> saifedean{Hayek}
 
 ## Inflationists and the Hardness of the Ducat
 
-Our ducat syntax thus allows us to state that centrally banked money, or privately issued money, that has a properly managed supply/demand ratio, a ducatH money, is hard money in this accusation of Hayek’s:
+Our ducat syntax thus allows us to state that either centrally banked money, or a  privately issued money, that has a properly managed supply/demand ratio, ie a ducatH money, is hard money in this accusation of Hayek’s (doubling the usefulness of the H but we aren't partial to this syntax for longer than useful for):
 
 > The inflationists would protest because in the end only very 'hard' money would remain. 
 
-It is Saifedean then and anyone that argues that bitcoin can, should, and will, inflate or hyperinflate the existing central banked currencies that are the inflationsist Hayeks warns us about.
+We see it is Saifedean then and anyone that argues that bitcoin can, should, and will, inflate or hyperinflate the existing central banked currencies that are the inflationsist Hayeks warns us about.
 
-They worry any money that has ducatH hardness will remain in competition with theirs. 
+Yes we dare point out into the abyss, against the Saifedeanian laws of blasphemy, that Hayek was so against the global (hyper-)inflation of the major national currencies that he professed against it rather than for it!
 
-Inflationists, revel on the idea of hyperinflation of the global economy,  it is their goal to remove the competitive ground in the Hayekian landscape that guards the qualities of all the monies that serve us:
+It is Saifedean and the maximalist who are inflationists and worry any money that has ducatH hardness (ie well managed central banks) will remain in competition with theirs (bitcoin). 
+
+Inflationists, revel on the idea of hyperinflation of the global economy,  it is their goal to remove the competitive ground of the Hayekian landscape that guards the quality of all the monies that serve us:
 
 > Money is the one thing competition would not make cheap, because its attractiveness rests on it preserving its 'dearness'.
-
 
 
 ## On Bitcoin Maximalism as a Sybil Cartel of Thieves Tax Evaders Inflationists and Saifedean
