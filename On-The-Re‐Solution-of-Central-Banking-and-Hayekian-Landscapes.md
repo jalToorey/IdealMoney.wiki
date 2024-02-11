@@ -96,15 +96,13 @@ If the money used in the central capital areas of a nation is also used in the p
 However, there is an apparent impasse in regard to the comparison of banks of the commercial type that exist in central banks and the types of banks that exist in the thought experiments (and history accounts) of the free-banking or private banking kind.  
 
 It is as if the commercial banks in the central-banking world function on the axiom that their base currency has quantity theory of money assumptions (that for all intents and purposes the local banks can treat their national currency as if like gold) in contrast to the private banking thought experiment in which the private banks specifically tend to the concept that NO such 
-currencies have this principle intrinsically.
+currencies have this principle intrinsically (they must rather convince the markets to demand them in respect to their issuance in a private banking field!).
 
 ## On the Satoshi View of The Limitations of the Impossibility Trilemma
 
-We showed in our previous essay that Satoshi wasn’t restricted by the Tilemma as he wasn’t an actual nation with an economy to govern and so on the plain of currency exchange prices’ Bitcoin’s capital flowed freely, its exchange prices were managed, and Satoshi was able to establish a monetary order.
-
+We showed [in our previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems) that Satoshi wasn’t restricted by the Trilemma as he wasn’t an actual nation with an economy to govern and so on the plain of currency exchange prices’ Bitcoin’s capital flowed freely, its exchange prices were managed, and Satoshi was able to establish a monetary order.
 
 ## On Nations That Rely On Trilemma Strategies With Strict Currency Controls
-
 
 As a corollary, nations with Trilemma strategies that rely on the strict capital controls might find a new invader to their culture which only needs to have an established exchange price (tool{cantillon}) with the besieged culture’s currency.
 
@@ -125,9 +123,9 @@ We want to consider here the missing axiom Nash highlights is in a sense the hid
 > The missing axiom is simply an accepted axiom that the money being put into circulation by the central authorities should be so handled as to maintain, over long terms of time, a stable value.
 
 ## On Embedding a Hayekian Field Into an Existing Central Banking Framework
-We want to consider how we would introduce the field of private banking in which banks are Axiomized to treat all other currencies with comparative relation and caution rather than being intrinsically gold versus a field in which the framework is such that there existing hierarchies of currencies that fall under a handful of major currencies.
+We want to consider how we would introduce the field of private banking in which banks are axiomized to treat all other currencies with comparative relation and caution (rather than as being intrinsically valueable such as gold can be easily thought of) versus a field in which the framework is such that there existing hierarchies of currencies that fall under a handful of major currencies.
 
-In the latter the commercial banks are axiomed on the belief that their national or major sponsor works on the quantity theory money basis as if it is gold.  
+In the latter the commercial banks are axiomized on the belief that their national or major sponsor works on the quantity theory money basis as if it is gold.  
 
 The central bank itself provides the money basis, functioning on an international view, and has its own considerations to this regard.
 
@@ -145,7 +143,7 @@ What central banking are now in the position to do because of Bitcoin’s implic
 
 ## On the Self Interested Nature of Central Banks
 
-Notice again the Triffin dilemma:
+Notice again [the Triffin dilemma](https://en.wikipedia.org/wiki/Triffin_dilemma):
 
 > The Triffin dilemma or Triffin paradox is the conflict of economic interests that arises between short-term domestic and long-term international objectives for countries whose currencies serve as global reserve currencies. 
 
@@ -157,7 +155,7 @@ How does the organization of a set of private banks under a clearing house diffe
 
 From an international Hayekian consideration of the organization and optimization of the major currency supplies with respect to the inter-relational stability of their prices, their internal organization is irre-levant.
 
- It’s another incredible release of energy, the re-solution of private and commercial banking.
+Another incredible release of energy-the re-solution of private and commercial banking!
 
 ## On a New Signal For DucatH Measurement
 
@@ -177,7 +175,7 @@ This also extend and maps Nash’s observations in the same way as Hayek’s:
 
 > But here is where I see the importance of honesty, as if like the honesty of a well-regarded classical European monarch or emperor
 
-This also maps with zero complexity distance with Satoshi’s introduction to Bitcoin when he describes the root of the problem with conventional currency:
+This also maps with zero complexity distance with [Satoshi’s introduction to Bitcoin](https://p2pfoundation.ning.com/forum/topics/bitcoin-open-source) when he describes the root of the problem with conventional currency:
 
 > The root problem with conventional currency is all the trust that's required to make it work. The central bank must be trusted not to debase the currency, but the history of fiat currencies is full of breaches of that trust. Banks must be trusted to hold our money and transfer it electronically, but they lend it out in waves of credit bubbles with barely a fraction in reserve.
 
@@ -203,7 +201,7 @@ It is as if these Hayekian prices allowed Satoshi, who knows all of the inner wo
 
 ## On the Mapping of the Satoshian Landscape As a Factor of Metcalfe Efficiency Improvements in the Global Economy
 
-Let Hayek paint the Satoshi landscape of the interactions of major currency prices with Bitcoin:
+Observe Hayek paint the SATOSHIAN landscape of the interactions of major currency prices with Bitcoin:
 
 > It is more than a metaphor to describe the price system as a kind of machinery for registering change, or a system of telecommunications which enables individual producers to watch merely the movement of a few pointers, as an engineer might watch the hands of a few dials, in order to adjust their activities to changes of which they may never know more than is reflected in the price movement.
 
@@ -213,12 +211,16 @@ Once again our framing of the new plain of currency pricing, the efficiency of e
 
 ## On the Re-Solution Of Free-banking and Central-banking And the Re-Cursive Inner Workings of Each
 
-Simply put it's as if we didn’t realize a simple solution to the world's problems is to add an indifferent issued ducatH. 
+Simply put it's as if we didn’t realize a simple solution to the world's problems is to add an indifferent-to-political-pressure issued ducatH. 
 
-Remember to it’s NOT about being a finitely supplied money as the supply schedule is only PART of the problem, and ever realizing the demand side is the side that needs to be deconstructed is brilliant in and of itself (this is another dig at maximalists would only know of the ‘brilliance’ of a finite supply which by ALL accounts of the work they cite is invalid an ideal money).
+Remember too, it’s NOT about being a finitely supplied money as the supply schedule is only PART of the problem. And even realizing the demand side is the side that needs to be deconstructed is brilliant in and of itself (this is another dig at maximalists who only know of what Saifedean teaches them is the ‘brilliance’ of a finite supply [which by ALL accounts of the work they he cite's is invalid an ideal money](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
 
 Bitcoin fits as a ducatH money because its demand side self-regulates to match its pre-determined supply schedule.  This satisfies the properties of a ducatH, Hayek states as having a supply governing to match its demand, by tending to the demand so it matches the supply.
 
+## On the Re-Solution of Landscapes
+
 From a ducatH perspective of central-banked monies they are free to simply target the exchange price of other perfectly managed ducat monies and so they can just peg their exchange price to Bitcoin.
 
-From a local domestic and cultural perspective of each of the different major civilizations around the world this is a very complex statement.  But from a Satoshi or Hayekian view the inner workings of these cultures have been rendered complexity negligible. 
+From a local domestic and cultural perspective of each of the different major civilizations around the world this is a very complex statement.  
+
+But from a Satoshi or Hayekian view the inner workings of these cultures are thus rendered complexity negligible...in the longer term monies that are exchange stable with Bitcoin will be ducatH regardless of their inner workings
