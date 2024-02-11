@@ -161,6 +161,12 @@ In Bitcoin there are different evolutions of digital money attempts that are oft
 
 ## The Liberty Reserve Gang
 
+[One such venture](https://en.wikipedia.org/wiki/Liberty_Reserve) was  Liberty Reserve:
+
+> "In May 2013, Liberty Reserve was shut down by United States federal prosecutors under the Patriot Act after an investigation by authorities across 17 countries."
+
+[The indictment](https://cyberwar.nl/d/Liberty-Reserve-et-al.-Indictment_OCR'd.pdf) listed the following names:
+
 > LIBERTY RESERVE S.A.
 ARTHUR BUDOVSKY, a/k/a "Arthur Belanchuk," a/k/a "Eric Paltz,"
 VLADIMIR KATS, a/k/a "Ragnar,"
@@ -171,7 +177,7 @@ MARK MARMILEV, a/k/a "Marko," a/k/a "Mark Halls,"
 MAXIM CHUKHAREV
 
 
-Liberty Reserve was one such venture.  It didn’t have trustworthy protocols. It was the opposite.  It was a shell for money laundering and criminal actively around the world including, ‘Cyprus, Russia, Hong Kong, China, Morocco, Spain, Greece, and among other places...
+  It didn’t have trustworthy protocols. It was the opposite.  It was a shell for money laundering and criminal actively around the world including, ‘Cyprus, Russia, Hong Kong, China, Morocco, Spain, Greece, and among other places...
 
  ...Australia:
 
@@ -393,8 +399,57 @@ This leads to an obvious question as to how [Tucker coincidentally described the
 
 We find it improbable to reason to and we offer Hayek as our evidence.  How is Hayek evidence?  
 
-He shows were reason leads:
+He shows where reason leads:
 
 > This definition was established by Carl Menger [43], whose work also ought to have finally disposed of the medieval conception that money, or the value of money, was a creation of the state. Vissering [61], p. 9, reports that in early times the Chinese expressed their notions of money by a term meaning literally 'current merchandise'. The now more widely used expression that money is the most liquid asset comes, of course (as Carlile [8] pointed out as early as 190I), to the same thing. To serve as a widely accepted medium of exchange is the only function which an object must perform to qualify as money, though a generally accepted medium of exchange will generally acquire also the further functions of unit of account, store of value, standard of deferred payment, etc. The definition of money as 'means of payment' is, however, purely circular, since this concept presupposed debts incurred in terms ofmoney. Cf. L. v. Mises [45], pp. 34 if.
 
-Why does it matter that reasonable philosophy doens't lead Tucker's conclusion?  Becaues its HIGHLY improbable his 'ship' accidently was blown by the winds of randomness to find a constructed truth coincedently that served the Ricardian order.
+Why does it matter that reasonable philosophy doesn't lead to Tucker's conclusion?  Because it's HIGHLY improbable his 'ship' accidently was blown by the winds of randomness to find a constructed truth consequently that served the Ricardian order. 
+
+## On Hermeneutic Observations Of A SuperNova Griggorian Event
+
+Consider Hayek on the nature of a price system:
+
+> Fundamentally, in a system in which the knowledge of the relevant facts is dispersed among many people, prices can act to coördinate the separate actions of different people in the same way as subjective values help the individual to coördinate the parts of his plan.~Hayek, On The Use of Knowledge
+
+We have a tool to this regard to crafted from  synthesizing [our deconstruction of Cantilon](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect) with [our observations from On The Use of Knowledge](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon):
+
+> Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in an countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
+
+Conisder a scenario where the economic order reversed, this tool, or our explanation of the Cantilon unfolding of a mesh of prices over a network, the special qualities of the simultaneous signal would also reverse (some measure of a reduction of factor of metcalfe potential ensues).
+
+Such an event would be the reversal of the phenomenon Hayek describes the price signal implies:
+
+> The mere fact that there is one price for any commodity—or rather that local prices are connected in a manner determined by the cost of transport, etc.—brings about the solution which (it is just conceptually possible) might have been arrived at by one single mind possessing all the information which is in fact dispersed among all the people involved in the process.
+
+And remember that the problem in the first place was to SPECIALLY coordinate the previously dispersed knowledge that is now again dispersed:
+
+> There is beyond question a body of very important but unorganized knowledge which cannot possibly be called scientific in the sense of knowledge of general rules: the knowledge of the particular circumstances of time and place.
+
+We mean to coordinate the otherwise uncoordinated knowledge of each individual's unique perspective, when the coordination, transfer, and exchange of the information is infinitely reflexive (we each need to know the others decision before we make our own!).  Put another way, we need ‘simultaneous’ broadcast but without reliable broadcast channels (aka unreliable communication):
+
+> It is rather a problem of how to secure the best use of resources known to any of the members of society, for ends whose relative importance only these individuals know. Or, to put it briefly, it is a problem of the utilization of knowledge which is not given to anyone in its totality.
+
+And so when the Giggorian Order fails the price system that collapsed, the ‘simultaneous’ that no longer existed, left the otherwise perfectly coordinated rationally self-interested criminals and thieves without the coordinated signal that allowed them to cooperate with  non-cooperative morals.
+
+Now they rely on traditional methods of coordination as if they each no longer can reliably communicate (for a variety of complex reasons but this should be obvious as, for example, the sub groups of the organization themselves would probably largely be organized by language etc).
+
+We have thus hermeneutically re-interpreted the story of Babel as the loss of prices due to Giggorian pride
+
+## On Giggorian Privacy
+With regard to this special offering for Liberty Reserve customers we can consider then the trickery of it:
+
+>> In addition, for an additional "privacy fee" of 75 cents per transaction, a user could hide his own LIBERTY RESERVE account number when transferring funds, effectively making the transfer completely untraceable, even within LIBERTY RESERVE's already opaque system
+
+Not only are transactions as linkable as Bitcoin, not only are linked transactions in the hands of the world's most professional money launderers and crooks, but you PAY to FEEL more secure about it.
+
+No doubt someone thought this was the termination of Mises regression theoreum (we noted Tucker did at least). 
+
+Mises they would say, “Just can’t Machiavellian think”.
+
+## On the Ark of the Covenants
+
+And so there is a search for a holy grail protocol upgrade that can release the Griggordian Knot. And a presupposed religious belief in its existence.
+
+But who believes it exists, who wants to believe, and who wants who to believe?
+
+
