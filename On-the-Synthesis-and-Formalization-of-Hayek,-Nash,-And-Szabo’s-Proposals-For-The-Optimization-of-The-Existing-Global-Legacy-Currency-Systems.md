@@ -396,7 +396,7 @@ And so in the long run, it did.
 
 ## On Asymptotically Ideal Money as the Implementation of Dead-Reckoning As a Solution to the Demand Side Management of Hayek’s DucatH
 
-Thus it is quite natural to say that if we consider that which is ideal, to be a money that has a perfectly schedule supply to its demand, or a perfectly throttled demand to its supply schedule, then our formalization of Szabo’s observation and arrangement into a process control solution asymptotically approximates our stated idea (for readers that are confused and can code, try to code this up and you will only get one foot in before you realize it’s obvious).
+Thus it is quite natural to say that if we consider 'that which is ideal money', to be Hayek's ideal of a money that has a perfectly scheduled supply to its demand, which we correlated to governing the demand with respect to a preannounced supply schedule, which then formalizes to Szabo’s bitgold observation and arrangement, that we satisfied with a simple process control solution which asymptotically approximates our stated ideal (for readers that are confused and can code, try to code this up and you will only get one foot in before you realize it’s obvious).
 
 And thus we have shown the re-solution and re-synthesis of Hayek’s proposal, with Szabo’s bitgold proposal, and Nash’s Ideal Money and shown each of the three of them to have zero distance complexity between them. 
 
