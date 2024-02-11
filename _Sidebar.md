@@ -39,6 +39,6 @@
 * [On the Synthesis and Formalization of Hayek, Nash, And Szabo’s Proposals For The Optimization of The Existing Global Legacy Currency Systems](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems)
 * [On The Re‐Solution of Central Banking and Hayekian Landscapes
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
-
+* [Ian Grigg Is The Real Faketoshi](https://github.com/jalToorey/IdealMoney/wiki/Ian-Grigg-Is-The-Real-Faketoshi)
 
 <!-- * [The Re‐Solution and Synthesis of FA Hayek’s Proposal for the Denationalisation of Money with John Nash’s Proposal for Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/The-Re%E2%80%90Solution-and-Synthesis-of-FA-Hayek%E2%80%99s-Proposal-for-the-Denationalisation-of-Money-with-John-Nash%E2%80%99s-Proposal-for-Ideal-Money) -->

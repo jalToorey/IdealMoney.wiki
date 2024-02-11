@@ -1,4 +1,4 @@
-In the previous essay we used the tools we had gathered along the way to show:
+In [a previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems) we used the tools we had gathered along the way to show:
 
 > Thus it is quite natural to say that if we consider ‘that which is ideal money’, to be Hayek's ideal of a money that has a perfectly scheduled supply to its demand, which we correlated to governing the demand with respect to a preannounced supply schedule, which then formalizes to Szabo’s bitgold observation and arrangement
 
