@@ -344,7 +344,6 @@ Earlier in works we can't find reference to we showed a battle between two force
 Consider what Wang says about the relationship between The Fed and shadow-banking in a section called 'How the Fed Bails Out the Shadow Banks:
 
 > The Fed only transacts with the primary dealers, but, through the primary dealer  system, it is able to indirectly reach deeply into the dark corners of the financial system.  This is because the primary dealers have relationships with virtually all the major financial institutions in the world.  Fed policy is transmitted through these relationships.  
-
 ## On the Shadow Effects of Ricardian Shadow Banking
 
 For the astute reader this means leading up to the global financial crisis and especially to COVID, the USD had an untraceable jamming signal growing on it. 
@@ -381,6 +380,21 @@ It begs the question of what the exit scams could be? And the complexity of orde
 
 ## On the Comparability of Mt. Gox And Full Tilt Poker
 
-We-revisit an observation we made many years ago that showed the same "Modus operandi" between the cause of the Full Tilt poker failure and the Mt. Gox failure (in the case of Mt Gox the FBI had closed the off ramps via the payment processors).
+We-revisit an observation we made many years ago that showed the same "modus Modus operandi" between the cause of the Full Tilt poker failure and the Mt. Gox failure.
 
 It was also confirmed by Kim Nilsson that at the time Roger Ver confirmed Mt. Gox was solvent it in fact had already lost its Bitcoin's.
+
+
+## Re-Visiting the Complexity Distance Between Jeffery Tuckers Misses Termination and the Origins of Ricardian Banking
+
+This leads to an obvious question as to how [Tucker coincidentally described the birth of the value of bitcoin the 'Ricardian' Bankers perspectives](https://freethepeople.org/bitcoin-and-misess-regression-theorem-2/):
+
+> As time has passed—and I read the work of Konrad Graf, Peter Surda, and Daniel Krawisz—finally the resolution came. I will cut to the chase and reveal it: Bitcoin is both a payment system and a money. The payment system is the source of value, while the accounting unit merely expresses that value in terms of price. The unity of money and payment is its most unusual feature, and the one that most commentators have had trouble wrapping their heads around.
+
+We find it improbable to reason to and we offer Hayek as our evidence.  How is Hayek evidence?  
+
+He shows were reason leads:
+
+> This definition was established by Carl Menger [43], whose work also ought to have finally disposed of the medieval conception that money, or the value of money, was a creation of the state. Vissering [61], p. 9, reports that in early times the Chinese expressed their notions of money by a term meaning literally 'current merchandise'. The now more widely used expression that money is the most liquid asset comes, of course (as Carlile [8] pointed out as early as 190I), to the same thing. To serve as a widely accepted medium of exchange is the only function which an object must perform to qualify as money, though a generally accepted medium of exchange will generally acquire also the further functions of unit of account, store of value, standard of deferred payment, etc. The definition of money as 'means of payment' is, however, purely circular, since this concept presupposed debts incurred in terms ofmoney. Cf. L. v. Mises [45], pp. 34 if.
+
+Why does it matter that reasonable philosophy doens't lead Tucker's conclusion?  Becaues its HIGHLY improbable his 'ship' accidently was blown by the winds of randomness to find a constructed truth coincedently that served the Ricardian order.
