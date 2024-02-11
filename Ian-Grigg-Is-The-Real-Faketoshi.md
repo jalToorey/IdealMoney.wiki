@@ -345,7 +345,7 @@ Consider what Wang says about the relationship between The Fed and shadow-bankin
 
 > The Fed only transacts with the primary dealers, but, through the primary dealer  system, it is able to indirectly reach deeply into the dark corners of the financial system.  This is because the primary dealers have relationships with virtually all the major financial institutions in the world.  Fed policy is transmitted through these relationships.  
 
-## On the Shadow Effects of Riccardian Shadow Banking
+## On the Shadow Effects of Ricardian Shadow Banking
 
 For the astute reader this means leading up to the global financial crisis and especially to COVID, the USD had an untraceable jamming signal growing on it. 
 
@@ -353,11 +353,11 @@ When China shut down the economy and sent us into deflation the Riccardian banki
 
 Thus it shook this discorance from the fed signal and cut the shadow banking off from it support compressing the economy and price system into a black-hole.
 
-## On the Black Hole Residue of the Riccardian Implosion
+## On the Black Hole Residue of the Ricardian Implosion
 
 The resulting artifact, we will stop here in philosophizing, but it has paradoxes associated.
 
-## Consider the Role of Clearing Houses In a Selginian Lanscape of Private (Shadow) Banking
+## Consider the Role of ClearingHouses In a Selginian Landscape of Private (Shadow) Banking
 
 Along with our metaphor tools we bring along Selgin's Ruritania a central banking free realm of Private Banking assumptions:
 
@@ -367,20 +367,20 @@ Notice the fourth stage:
 
 > Our story involves four stages: First, the warehousing or bailment of idle commodity money; second, the transition of money custodians from bailees to investors of deposited funds (and the corresponding change in the function of banks from bailment to intermediation); third, the development of assignable and negotiable instruments of credit (inside money); and fourth, the development of arrangements for the routine exchange (clearing) of inside monies of rival banks.
 
-Here were are thinking about the lack of limitations of multiple Ricardian banks arising suggesting the natural arising of a higer order of clearing function:
+Here were are thinking about the lack of limitations of multiple Ricardian banks arising suggesting the natural arising of a higher order of clearing function:
 
 > Suppose Ruritania has three banks, A, B, and C. A has $20,000 of B’s notes, B has $20,000 of C’s notes, and C has $10,000 of A’s notes. 24 If they settle their obligations bilaterally, they need to have $20,000 to $40,000 of commodity-money reserves on hand among them, depending on the chronological sequence of their exchange. On the other hand, if they settle their balances multilaterally, they need only $10,000 of reserves among them: A’s net balance to B and C combined is +$10,000; B’s net balance to A and C combined is $0; and C’s net balance to A and B combined is -$10,000. Hence all three balances can be settled by a transfer of $10,000 from C to A. Apart from reducing reserve needs, multilateral clearing also allows savings in operating costs by allowing all debts to be settled in one place rather than in numerous, scattered places.
 
-## On Machievellian Studies of Ricardian Shadow-Banking
+## On Machiavellian Studies of Ricardian Shadow-Banking
 
-In Ruritania, there is a lack of a single controller of the currencies issued (but still could be a most powerful issuer etc.) and so the natural order is a tendency towards the idealization of the network, Or that the network will have inter-relationsal ducat stability.  
+In Ruritania, there is a lack of a single controller of the currencies issued (but still could be a most powerful issuer etc.) and so the natural order is a tendency towards the idealization of the network, Or that the network will have inter-relational ducat stability.  
 
-Each of the participating Ricadian Shadow Banks would be forced into this equilbrium.  Although good for the customers of the system.
+Each of the participating Ricardian Shadow Banks would be forced into this equilibrium.  Although good for the customers of the system.
 
-It begs the questions of what the exits scams could be? And the complexity of order of exit among theives and criminals involved.
+It begs the question of what the exit scams could be? And the complexity of order of exit among thieves and criminals involved.
 
 ## On the Comparability of Mt. Gox And Full Tilt Poker
 
-We-revist an observation we made many years ago that showed the same "modus operandus" between the cause of the Full Tilt poker failure and the Mt. Gox failure.
+We-revisit an observation we made many years ago that showed the same "modus Modus operandi" between the cause of the Full Tilt poker failure and the Mt. Gox failure.
 
-It was also confimed Kim Nilsson that at the time Roger Ver confirmed Mt. Gox was solvent it in fact had already lost its Bitcoin's.
+It was also confirmed by Kim Nilsson that at the time Roger Ver confirmed Mt. Gox was solvent it in fact had already lost its Bitcoin's.
