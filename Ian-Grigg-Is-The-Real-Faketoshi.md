@@ -381,6 +381,6 @@ It begs the question of what the exit scams could be? And the complexity of orde
 
 ## On the Comparability of Mt. Gox And Full Tilt Poker
 
-We-revisit an observation we made many years ago that showed the same "modus Modus operandi" between the cause of the Full Tilt poker failure and the Mt. Gox failure.
+We-revisit an observation we made many years ago that showed the same "modus Modus operandi" between the cause of the Full Tilt poker failure and the Mt. Gox failure (in the case of Mt Gox the FBI had closed the off ramps via the payment processors).
 
 It was also confirmed by Kim Nilsson that at the time Roger Ver confirmed Mt. Gox was solvent it in fact had already lost its Bitcoin's.
