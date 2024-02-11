@@ -21,25 +21,25 @@ This convent drawn out in this form allowed us to declare:
 
 > They are thus as if from the same but somehow unique perspective.
 
-And from Szabo’s framework of deconstruction,  we make the conclusion, that the apparent coincidental parallels between the three arguments can be simultaneously so shallow from complexity consideration and standpoint both vertical (philosophizing inter-temporally) and horizontally (philosophizing inter-culturally), suggests it's implausible that there is no significant connection between the three.
+From [Szabo’s framework of deconstruction](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html), we make the conclusion, that the apparent coincidental parallels between the three arguments is simultaneously so shallow from complexity consideration and standpoint both vertical (philosophizing inter-temporally) and horizontally (philosophizing inter-culturally), it's implausible that there is no significant connection between the three.
 
 ## On the Re-Solution of Mises and Hayek
 
-In order to have shown this we need to delicately tease out the source arguments of Hayek, Mises, and Cantillon.  We did traverse newer arguments and systems that use the former as their sources.  We found nefarious contrasts all over the place that can’t properly map back to the source material they refer to. 
+In order to have shown this we needed to delicately tease out the source arguments of Hayek, Mises, and Cantillon.  We did this by also traversing newer arguments and systems that use the former as their sources peeling through responses to inconsistencies.  We found multiple instances of nefarious efforts all over the place that can’t properly map back to the source material they refer to. 
 
-We didn’t point it out along the way but we also traversed and re-solved any apparent and significant discrepancies between Mises and Hayek (which originate approximately at the point of the consideration of the termination of mises regression theorem) or at least began the framework with which to re-solve them.  This isn’t an observation that originates in our work, its well explained by Selgin and we may re-visit it at another time.  
+We didn’t point it out along the way but we also thus traversed and re-solved any apparent and significant discrepancies between Mises and Hayek (which originate approximately at the point of the consideration of the termination of Mises regression theorem) or at least began the framework with which to re-solve them.  This isn’t an observation that originates in our work, its well explained by Selgin and we may re-visit it at another time.  
 
-In many instances the nefarious arguments are added complexity that a culture of people couldn’t be expected to traverse.  Although this seems intuitive from a biological and game theoretical model standpoint it's not necessary to traverse at this time.
+In many instances the nefarious arguments are added complexity that a culture of people couldn’t be expected to traverse (although this seems intuitive from a biological and game theoretical model standpoint it's not necessary to traverse such subjects at this time).
 
-One of the implicit tools we used to combat that is the mixture of the constructive of the greater, unbiased objective truth, of a source material mixed with the nefarious framing of a computational shortcut. 
+One of the implicit tools we used to combat the adding of complexity as a barrier to cover truth is the mixture of the construction of the unbiased objective truth of the source material mixed with the nefarious framing of a computational shortcut. 
 
 In other words we pulled out the source for the truth we needed in a way only complexly satisfactory enough to bring the causal reader along but also to satisfy the expert in the field and then we ‘wrapped’ our discovery as a ‘tool’:
 
-Tool{insight}
+> tool{insight}
 
 ## On How to Quell A Social Sybil Attack
 
-If we have been sincere and accurate in our efforts, what we have done is flip the onus of traversing complexity on the casual observer.  On the theoretically sincere voter that wants to verify whether of not Saifedean’s wrapping of Mises and Hayek is nefarious and invalid or if our deconstruction is.  
+If we have been sincere and accurate in our efforts, what we have done is flip the onus of traversing complexity on the casual observer.  On the theoretically sincere voter that wants to [verify whether of not Saifedean’s wrapping of Mises](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) and Hayek is nefarious and invalid or if our deconstruction is.  
 
 It’s an obvious face that the vast majority cannot and will not traverse any of these works.
 
@@ -59,41 +59,39 @@ This is an observation that is formulated to map well to Hayek’s work:
 
 > The mere fact that there is one price for any commodity—or rather that local prices are connected in a manner determined by the cost of transport, etc.—brings about the solution which (it is just conceptually possible) might have been arrived at by one single mind possessing all the information which is in fact dispersed among all the people involved in the process.
 
-
-
-##On a Metaphorical Level And The Language To Describe Our Formalization of Ideal Money
+## On a Metaphorical Level And The Language To Describe Our Formalization of Ideal Money
 
 We recall Hayek’s outline of the problem to solve when considering construction ‘a rational economic order?’
 
 >  It is rather a problem of how to secure the best use of resources known to any of the members of society, for ends whose relative importance only these individuals know. Or, to put it briefly, it is a problem of the utilization of knowledge which is not given to anyone in its totality.
 
-We can think of this problem as an invalid construct from Hayek’s view. It is invalid in that it structures the problem in a way that breaks axioms Hayek wants to consider not breaking, but allows us a useful demonstration (in his system he would thus never forbid us from using the construction as a device):
+Let us however think of this problem as an construction from Hayek’s view-but from an invalid view. It is invalid in that it structures the problem in a way that breaks axioms Hayek wants to consider not breaking, but allows us a useful demonstration (in his system he would thus never forbid us from using the construction as a device!)...
 
-We want to ask how we optimally distribute the resources of the world.  And so we ask how do we coordinate relations among the Nations?
+ We want to ask how we optimally distribute the resources of the world.  And so we ask how do we coordinate relations among the Nations?
 
-Hayek’s considerations are of a “Hayekian” landscape that he paints as follows:
+These are considerations are of a “Hayekian” landscape that he paints as follows:
 
 > I shall assume for the rest of this discussion that it will be possible to establish a number of institutions in various parts of the world which are free to issue notes incompetition and similarly to carry cheque accounts in their individual denominations. I shall call these institutions simply 'banks', or 'issue banks' when necessary to distinguish them from other banks that do not choose to issue notes. I shall further assume that the name or denomination a bank chooses for its issue will be protected like a brand name or trade mark against unauthorised use, and that there will be the same protection against forgery as against that of any other document. These banks will then be vying for the use of their issue by the public by making them as convenient to use as possible.
 
 ## On the Re-solution Of Private Banks and Commercial Banks
 
 There is the ability to make observations of an economic and culture kind in regard to the horizontal type of the vertical type
-This kind of observation of parallels is well capture in Nash’s observations and sentiments here:
+This kind of observation of recursive parallels is well captured in Nash’s observations and sentiments here:
 
-National Money and Provincial Money
+> National Money and Provincial Money
 If the money used in the central capital areas of a nation is also used in the provinces and if the provinces also have governments and local taxes then the quality of the money ordained by the Sovereign on the national level will affect the conditions for trade and investment, etc. in any province. For example we could think of the UK and of Scotland as the province. If, say, a Scot named Adam Smith has a temporary surplus of earned income over expenses then what can he do with this surplus that is both cautious and wise?
 
-Mr. Smith must logically have some concern over the conjectural probabilities regarding the value of the currency he would use (which we can presume to have the same value per unit as that used in London).
+> Mr. Smith must logically have some concern over the conjectural probabilities regarding the value of the currency he would use (which we can presume to have the same value per unit as that used in London).
 
-In Switzerland the analogous provinces are the “cantons”. And these cantons typically may have a cantonal bank which is, in a sense, comparable to an office of a postal savings system. But each cantonal bank is under local control and administration.
+> In Switzerland the analogous provinces are the “cantons”. And these cantons typically may have a cantonal bank which is, in a sense, comparable to an office of a postal savings system. But each cantonal bank is under local control and administration.
 
-A depositor in such a provincial bank MIGHT be able to save a little money with a modest level of efficiency, but ONLY if the characteristics of the money standard which is used to define his/her account are favorable.
+> A depositor in such a provincial bank MIGHT be able to save a little money with a modest level of efficiency, but ONLY if the characteristics of the money standard which is used to define his/her account are favorable.
 
-Thus we can see how the cantons of Switzerland themselves, as economic entities, have an interest in the qualities of the exchange medium that is provided by the Sovereign (Confederation). And similarly in Edinburgh there is the possibility of locally founded concerns about the pound.
+> Thus we can see how the cantons of Switzerland themselves, as economic entities, have an interest in the qualities of the exchange medium that is provided by the Sovereign (Confederation). And similarly in Edinburgh there is the possibility of locally founded concerns about the pound.
 
-In relation to these considerations I suggest that, in general, if the money that must be used by a set of provinces of an aggregative state is of a comparatively higher level of quality then that this circumstance can favor decisions in the provinces in favor of more thrifty options or alternatives.
+> In relation to these considerations I suggest that, in general, if the money that must be used by a set of provinces of an aggregative state is of a comparatively higher level of quality then that this circumstance can favor decisions in the provinces in favor of more thrifty options or alternatives.
 
-##On the Apparent Horizontal Complexity Distance Between Commercial Banks In A Central Banking Framework Versus A Private Bank In a Private Banking Network
+## On the Apparent Horizontal Complexity Distance Between Commercial Banks In A Central Banking Framework Versus A Private Bank In a Private Banking Network
 
 However, there is an apparent impasse in regard to the comparison of banks of the commercial type that exist in central banks and the types of banks that exist in the thought experiments (and history accounts) of the free-banking or private banking kind.  
 
