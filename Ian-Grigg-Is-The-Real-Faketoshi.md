@@ -328,3 +328,35 @@ The problem is clear.  The Ricardian inducted value, of the inside money, is ine
 ## On the Nature of Law and Precedent
 
 The history and nature of law shows how sometimes a ruling in one area can have unintended consequences in another.  One can think of the strategy ramifications on a global scale where there could be forking opportunities available.
+
+## On Shadowbanking as an Extension of Central Banking 101
+
+Joseph Wang gives us a primer on shadow banking, central banking, and private banking, in his book Central Banking 101:
+
+> The basic business model of a shadow bank is to use shorter-term loans to invest in longer-dated assets.  This mismatch creates an opportunity for profit as longer-term interest rates are usually higher than shorter-interest rates.  The shadow bank may also be earning a risk premium by investing in riskier assets.  This bank-like business model also makes shadow banks vulnerable to bank runs when their investors refuse to renew their loans.  Without access to the Fed as lender of last resort, shadow banks may have to sell assets to meet investor withdrawals.  During a panic, they would have to s assets at large discounts, potentially incurring large losses.  The 2008 Financial Crisis and the 2020 COVID-19 panic were largely due to runs of the the shadow banking system.
+
+And so we have discovered that shadow banking system.
+
+# On Fed Bail-outs, Shadow Banking, Interest Rate Signals
+
+Earlier in works we can't find reference to we showed a battle between two forces in the crypto-sphere we called red and blue.  We showed that 'tether' gives the blue side the advantage because they can control the honesty of the markets prices signals (they can add noise to the signal if they want, or not, like encrypting the signal).
+
+Consider what Wang says about the relationship between The Fed and shadow-banking in a section called 'How the Fed Bails Out the Shadow Banks:
+
+> The Fed only transacts with the primary dealers, but, through the primary dealer  system, it is able to indirectly reach deeply into the dark corners of the financial system.  This is because the primary dealers have relationships with virtually all the major financial institutions in the world.  Fed policy is transmitted through these relationships.  
+
+## On the Shadow Effects of Riccardian Shadow Banking
+
+For the astute reader this means leading up to the global financial crisis and especially to COVID, the USD had an untraceable jamming signal growing on it. 
+
+When China shut down the economy and sent us into deflation the Riccardian banking system couldn't handle the reversal.
+
+Thus it shook this discorance from the fed signal and cut the shadow banking off from it support compressing the economy and price system into a black-hole.
+
+## On the Black Hole Residue of the Riccardian Implosion
+
+The resulting artifact, we will stop here in philosophizing, but it has paradoxes associated.
+
+
+
+
