@@ -22,6 +22,8 @@ In this sense from Chomsky’s view as a society we are hardly approaching compl
 
 We have a loose idea in this regard which surprisingly extends from our insights that synthesize Nash and Hayek’s proposals and so we structured our linter in experiment to this idea. In short we see that when there is the concept of traversing hierarchies of order in order to find the bearing point or perspective to initiate solving a problem which can be implemented in tandem with an external parse such that there could be many different types of design possibilities.
 
+The simple observation we don't have time to explain is that we evolved to social represent merge with order, and then compartmentalized it inwardly (think tool{cantillon} and the compression of prices) and THEN developed language internally.  The trick is that we don't realize how advance we could be without really having external language.
+
 ## On Signals
 
 Our observations on the shadow banking system that arose from the Gregorian order suggest that the USD was struggling to find its proper and accurate sovereign order at some point just before 2009 global mortgage crisis.  That the Liberty Reserve existed in a network of banks around the world, and that they had already been charged and re-boostraped, causes us to wonder when or if the shadow banking empire actually was stopped.
@@ -115,6 +117,8 @@ If our understanding of light, even through leading experiment, had inaccuracies
 
 This issue could be equally as complex if it had relational effects to our understanding of for example gravity.
 
+And then there could be resulting externalities such as our understating of the magnetic cycles of the Earth.
+
 ## On the Search For Other Life By Looking Advanced Technology
 
 Wei dai has interesting consideration this regard:
@@ -123,7 +127,7 @@ http://www.weidai.com/black-holes.txt
 
 Here we are thinking about how an obvious (perhaps super primitive) step of advancement for a civilization is marked by Ideal Money and whether or not ideal money is a technology that could be bestowed or rather only achieved that can be finally reached through economic advancement of a planet where the complexity of intelligent design would otherwise preclude useful intervention.
 
-##Final thought on Putin’s Speech
+## Final thought on Putin’s Speech
 
 Putin seemed to have a point but it was almost as if he was speaking from a Hermeneutical point of view.  He said that they were confused that Boris Johnson had backed out of the Minsk agreements.  And they seemed to think there was an unknown third party. 
 

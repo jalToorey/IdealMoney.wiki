@@ -100,3 +100,9 @@ It has a wrapper and object and curly braces etc.
 This tool explains how our linter syntax works for Szabonian Deconstruction related work:
 
 https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax
+
+## whoIsTheRichestManInTheWorld
+
+The Richest Man in the world is a concept you can consult.  You aren’t interested in the actual person but rather the counterbalance of what that person would be in comparison to the rest of the humans.
+
+And then we also want to consider, with respect to yin/yang there could be TWO such persons in complementary discordance with each other, and known or unknown to each other etc.
