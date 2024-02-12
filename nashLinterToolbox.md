@@ -8,7 +8,7 @@ This includes using them in tandem or evolving them etc.
 
 Consider all of the following:
 
-## errors
+## nashLinterErrors
 
 Throw all undecidable, unhaltable, unanswerable, undeterminable queries etc. you can't otherwise seem to find a bearing to or for here:
 
@@ -99,7 +99,7 @@ It has a wrapper and object and curly braces etc.
  
 This tool explains how our linter syntax works for Szabonian Deconstruction related work:
 
-https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax
+https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax
 
 ## whoIsTheRichestManInTheWorld
 
