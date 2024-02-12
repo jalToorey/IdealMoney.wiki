@@ -80,3 +80,15 @@ https://github.com/jalToorey/IdealMoney/wiki/On-the-Sharpening-of-the-Tools-Nece
 
 This tool helps negotiate perspectives of complex inter-subjective truths of a object or culture:
 https://github.com/jalToorey/IdealMoney/wiki/Thought-Systems-As-Inputs-For-Turing-Machines%E2%80%90Our-Tool-For-Framing-Metaphors-Of-Intersubjective-Truths
+
+## linterSyntaxer
+
+Our linter syntax looks like this:
+
+wrapper{object}
+
+It has a wrapper and object and curly braces etc.
+ 
+This tool explains how our linter syntax works for Szabonian Deconstruction related work:
+
+https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax
