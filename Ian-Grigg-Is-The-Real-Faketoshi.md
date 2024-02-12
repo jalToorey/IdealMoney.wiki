@@ -269,7 +269,7 @@ At first [players complained about the outlier](https://forumserver.twoplustwo.c
 
 Eventually Micheal Josem a well known now ex-PokerStars Employee) that used a statistical approach to show the likelihood of cheating made it undeniable.
 
-This sort of a 'signal' allowed the game theorists to decode the cheating.  On thewealthofchips we showed over the time players have been deprived of this signal.
+This sort of a 'signal' allowed the game theorists to decode the cheating.  On thewealthofchips.com we showed over the time players have been deprived of this signal.
 
 This is where we got the idea such a signal exists in our global financial systems.  
 
@@ -474,5 +474,3 @@ Mises they would say, “Just can’t Machiavellian think”.
 And so there is a search for a holy grail protocol upgrade that can release the Griggordian Knot. And a presupposed religious belief in its existence.
 
 But who believes it exists, who wants to believe, and who wants who to believe?
-
-
