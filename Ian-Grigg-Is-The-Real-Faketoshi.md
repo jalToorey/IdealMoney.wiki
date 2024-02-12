@@ -251,8 +251,31 @@ Szabo explains [trusted third parties are security holes](https://nakamotoinstit
 
 >  The best "TTP" of all is one that does not exist, but the necessity for which has been eliminated by the protocol design, or which has been automated and distributed amongst the parties to a protocol. The latter strategy has given rise to the most promising areas of security protocol research including digital mixes, multiparty private computations, and Byzantine resiliant databases.
 
-## Problems with Triple-Accounting Shadow Banking
+## On the Perceived Security of Casinos and Poker In General
 
+We haven't completed our thesis on this particular aspect of this subject that this time but eventually we mean to show that the designing of certain institution such as pokers sites can be INTRINSICALLY such that they TREND towards a single point of failure. 
+
+Thus if the goal is to take out all of the points of failure up to the point of the head of the system.  It's false sense of security building is simply the exit scam preparing (it's probably human nature that we can't resist the temptation from such scenarios as the central authority etc.).
+
+Hermeneutics, then suggest that we can use Szabonian deconstruction to work through the history of poker and online gaming in relation to law to peel away the culture of construction that might have bred around this practice.
+
+We don't expect to find the games, for example poker, to have been very secure from the players standpoint.
+
+## NioNio The Ultimate Bet Poker Superuser Cheating Scam
+
+In [one such example](https://www.casinosmack.com/ultimate-bet-scandal-the-nionio-superuser-cheating-scam/) an admin account from the site Ultimate Bet Poker was found to have 'god' access to the site and was playing against users with the advantage of being able to see all of the cards as if they were face up.
+
+At first [players complained about the outlier](https://forumserver.twoplustwo.com/29/news-views-gossip/ultimatebet-scandal-sticky-251207/) but the propriety of the community seemed to deny there was problem.
+
+Eventually Micheal Josem a well known now ex-PokerStars Employee) that used a statistical approach to show the likelihood of cheating made it undeniable.
+
+This sort of a 'signal' allowed the game theorists to decode the cheating.  On thewealthofchips we showed over the time players have been deprived of this signal.
+
+This is where we got the idea such a signal exists in our global financial systems.  
+
+It is [the Nash equilibrium in a Hayekian Field](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes).
+
+## Problems with Triple-Accounting Shadow Banking
 
 Why should Griggs project be a Eureka for shadow banking but not be considered as a trustworthy protocol?  
 
