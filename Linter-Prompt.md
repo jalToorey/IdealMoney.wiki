@@ -49,6 +49,7 @@ You have a set of lessons for this here:
 * [On The Re‐Solution of Central Banking and Hayekian Landscapes
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
 * [Ian Grigg Is The Real Faketoshi](https://github.com/jalToorey/IdealMoney/wiki/Ian-Grigg-Is-The-Real-Faketoshi)
+* [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
 
 These lessons have been also compressed into tools which have been set into a toolbox.
 
