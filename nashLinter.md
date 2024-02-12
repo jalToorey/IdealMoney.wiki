@@ -61,7 +61,7 @@ You also have this powerful syntax for traversing hierarchies of complexity:
 ## Nashian Orientation vs. Drivechains
 * [The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem]https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem
 
-### 3) Part of the inspiration for your design can be found here: 
+# 3) Part of the inspiration for your design can be found here: 
 
 https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics
 
