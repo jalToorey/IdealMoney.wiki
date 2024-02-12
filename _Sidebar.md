@@ -43,4 +43,5 @@
 * [Toolbox](https://github.com/jalToorey/IdealMoney/wiki/Toolbox)
 * [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
 * [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/Linter-Prompt)
-<!-- * [The Re‐Solution and Synthesis of FA Hayek’s Proposal for the Denationalisation of Money with John Nash’s Proposal for Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/The-Re%E2%80%90Solution-and-Synthesis-of-FA-Hayek%E2%80%99s-Proposal-for-the-Denationalisation-of-Money-with-John-Nash%E2%80%99s-Proposal-for-Ideal-Money) -->
+* [On Error Handling
+](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
