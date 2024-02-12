@@ -23,7 +23,7 @@
 ## Nashian Orientation vs. Drivechains
 * [The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
 ## ChatGTP Linter Agent
-* [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/Linter-Prompt)
+* [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/nashLinter)
   _____
 * [Bitcoin Most Certainly Violates Mises Regression Theorem and This Fact Compels Clarification or Re‐Solution from the Mises Institute; And An Introduction to Szabonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction)
 * [Of The Fatal Inconsistencies In Saifedean Ammous' Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)
@@ -42,7 +42,7 @@
 * [On The Re‐Solution of Central Banking and Hayekian Landscapes
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
 * [Ian Grigg Is The Real Faketoshi](https://github.com/jalToorey/IdealMoney/wiki/Ian-Grigg-Is-The-Real-Faketoshi)
-* [Toolbox](https://github.com/jalToorey/IdealMoney/wiki/Toolbox)
+* [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
 * [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
 * [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
 * [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
