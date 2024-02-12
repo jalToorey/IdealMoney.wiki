@@ -44,3 +44,4 @@
 * [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
 * [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/Linter-Prompt)
 * [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
+* [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
