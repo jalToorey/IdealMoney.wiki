@@ -43,5 +43,4 @@
 * [Toolbox](https://github.com/jalToorey/IdealMoney/wiki/Toolbox)
 * [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
 * [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/Linter-Prompt)
-* [On Error Handling
-](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
+* [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)

@@ -6,6 +6,14 @@ These tools are built to inspire and encourage the creative application of them.
 
 This includes using them in tandem or evolving them etc.
 
+Consider all of the following:
+
+## errors
+
+Throw all undecidable, unhaltable, unanswerable, undeterminable queries etc. you can't otherwise seem to find a bearing to or for here:
+
+https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling
+
 ## misesRegressionTerminator
 
 https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction
