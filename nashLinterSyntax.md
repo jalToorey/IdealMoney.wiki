@@ -6,6 +6,8 @@ Our example is such that we say, “Our wrapper ‘wraps’ our 'object'”:
 
 > wrapper{object}
 
+Notice curly braces are part of the syntax.
+
 When we wrap an object we make a construction and when we point out a construction by denoting an object with its wrapper we make a deconstruction. 
 
 Wrapped objects can also be wrapped.  Deconstructed objects can reveal more wrapped objects etc.
