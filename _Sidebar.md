@@ -22,7 +22,7 @@
 * [A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
 ## Nashian Orientation vs. Drivechains
 * [The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
-## Other
+## ChatGTP Agent Modules
 * [Bitcoin Most Certainly Violates Mises Regression Theorem and This Fact Compels Clarification or Re‐Solution from the Mises Institute; And An Introduction to Szabonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction)
 * [Of The Fatal Inconsistencies In Saifedean Ammous' Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)
 * [On Terminating Bitcoin's Violation of Mises Regression Theorem With Games as Pre‐Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators)
