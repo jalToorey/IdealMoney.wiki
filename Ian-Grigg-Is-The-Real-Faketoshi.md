@@ -461,7 +461,7 @@ We have thus hermeneutically re-interpreted the story of Babel as the loss of pr
 ## On Giggorian Privacy
 With regard to this special offering for Liberty Reserve customers we can consider then the trickery of it:
 
->> In addition, for an additional "privacy fee" of 75 cents per transaction, a user could hide his own LIBERTY RESERVE account number when transferring funds, effectively making the transfer completely untraceable, even within LIBERTY RESERVE's already opaque system
+> In addition, for an additional "privacy fee" of 75 cents per transaction, a user could hide his own LIBERTY RESERVE account number when transferring funds, effectively making the transfer completely untraceable, even within LIBERTY RESERVE's already opaque system
 
 Not only are transactions as linkable as Bitcoin, not only are linked transactions in the hands of the world's most professional money launderers and crooks, but you PAY to FEEL more secure about it.
 
@@ -474,3 +474,33 @@ Mises they would say, “Just can’t Machiavellian think”.
 And so there is a search for a holy grail protocol upgrade that can release the Griggordian Knot. And a presupposed religious belief in its existence.
 
 But who believes it exists, who wants to believe, and who wants who to believe?
+## On Smart Contracts of the Smart and of the Griggorian Sort
+
+We designed cypherPoker to run with the same sort of Griggorian Implementation of Szabo's smart contracts.  
+
+Szabo is the coiner of the term and he has specific concerns about the nature of language and code and law etc. [Here he explains the difference between 'dry' and 'wet' code](https://unenumerated.blogspot.com/2006/11/wet-code-and-dry.html):
+
+> There's a strong distinction to be made between "wet code," interpreted by the brain, and "dry code," interpreted by computers. Human-read media is wet code whereas computer code and computer-readable files (to the extent a computer deals meaningfully with them) are "dry code." Law is wet code, interpreted by those on whom the law is imposed, and interpreted (often somewhat differently) by law enforcers, but most authoritatively (and even more differently) interpreted by judges. Human language is mostly wet code but to the extent computer programs crudely translate from one language to another, keyword-ad programs parse text to made an educated guess as to what ads a user will most likely click, and so on, human language text can also be dry code. Traditional contracts are wet code whereas smart contracts are mostly dry code. Secure property titles and the domain name system are mostly dry code.
+
+Note dry code, or programmatic code isn't as verifiable as we would think:
+> Even "mostly dry code" often has surprisingly soggy portions.
+
+In the case of a Griggorian contract there was wet code quite readily and costlessly avaible (eye is in the beholder as to whether or not there was cost here).  
+
+We derived this same use from Ideal Money and infused it in our implementation of Ideal Poker-[cypherpoker](https://github.com/monicanagent/cypherpoker).
+
+However, in our implementation the 'security' of the system relies on the lack of a centralized authority that would expect to profit on the enterprise as well as the relatively small sized transactions involved etc.
+
+It's much like the same system whereby the contracts are sent to a decentralized set of trustworthy validators like a nostr field.
+
+In this sense we still call OUR contracts Szabonian smart. 
+
+## On the Complexity Distance of Grigg And Wright
+
+We find it obvious that Craig Wright suffers from a phenomenon related to an inverse of pareidolia.  People seem to take his literal words as if he said the opposite. 
+
+As if he could convince the jury he said something in which he actually said the opposite.  Like a perpetual sarcastic tone that everyone follows.
+
+A True Pied Piper. 
+
+However in tandem and relation, we find Grigg, through our findings outlined in this essay, of his ideas, has  zero complexity difference in intellect from Wright. Their reasoning and implementation, suggests some amount of probability such as twin genetics.
