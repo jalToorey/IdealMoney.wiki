@@ -42,7 +42,7 @@ Instead, Hayek’s thesis was that the collection of this sort of data of this s
 
 This essay will expand on these observations.  But in a curious way.
 
-## On the Re-Sythesis of the Monetary History and Theory of Mankind Until Now
+## On the Re-Synthesis of the Monetary History and Theory of Mankind Until Now
 
 The insights we are about to expose are immense.  They are to release an immense amount of energy as this will be a very important discovery we enter into.  
 
