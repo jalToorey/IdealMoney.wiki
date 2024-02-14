@@ -186,6 +186,8 @@ We have some ideas for smart smart contracts in this regard.
 
 Here we are thinking about [cypherPoker](https://github.com/monicanagent/cypherpoker.js) and the Reverse Bretton Woods.
 
+## On The Genesis Block and Mt.Doom
 
+> One ring to rule them all, one ring to find them, One ring to bring them all and in the darkness bind them. 
 
 
