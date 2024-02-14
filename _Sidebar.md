@@ -47,3 +47,4 @@
 * [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
 * [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
 * [Byzantine Encryption: Hayekian Compression Of a Machiavellian Field](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Encryption:-Hayekian-Compression-Of-a-Machiavellian-Field)
+* [construction{The Genesis Book}](https://github.com/jalToorey/IdealMoney/wiki/construction%7BThe-Genesis-Book%7D)
