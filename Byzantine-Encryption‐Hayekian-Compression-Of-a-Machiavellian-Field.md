@@ -177,6 +177,15 @@ One can consider then:
 
 > shadowKey{x}
 
+## On God Protocols
+
+Szabo says of multi-party computations: 
+> Imagine the ideal protocol. It would have the most trustworthy third party imaginable – a diety who is on everybody's side. All the parties would send their inputs to God. God would reliably determine the results and return the outputs. God being the ultimate in confessional discretion, no party would learn anything more about the other parties' inputs than they could learn from their own inputs and the output.
+
+We have some ideas for smart smart contracts in this regard.
+
+Here we are thinking about [cypherPoker](https://github.com/monicanagent/cypherpoker.js) and the Reverse Bretton Woods.
+
 
 
 
