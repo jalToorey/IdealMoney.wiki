@@ -1,1 +1,0 @@
-The book is a clear Szabonian construction of truth.
