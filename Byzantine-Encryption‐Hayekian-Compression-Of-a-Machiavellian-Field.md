@@ -1,10 +1,4 @@
 
-
-
-
-
-
-
 ## Given the Context and the Time
 Our works certainly  has an interesting context. 
 
@@ -37,12 +31,6 @@ The example is commutative encryption.  The idea is each encryption layer is ind
 
 > The genius behind this discovery: cryptography guru David Chaum. The brilliance lies in step 3: Chaum discovered that some signatures have the property of being "commutative" with the blinding functions: Alice can strip off the blinding in the reverse order which the blinding and signature were applied, leaving just Alice's signature of n. It is as if Alice put a piece of carbon paper inside the envelope!
 
-
-
-
-
-
-
 ## Nash and Hermeneutics
 
 We find Nash’s work rich in Hermeneutics.  Here its interesting and given the present day circumstances it’s difficult to determine if this is metaphorical or literal: 
@@ -50,7 +38,6 @@ We find Nash’s work rich in Hermeneutics.  Here its interesting and given the 
 > Our topic is focused on an ideal, specifically on “Ideal Money”, and it is not hard to see that there are naturally different routes by which a system of money might become either improved or might become, in some senses, more degraded and less worthy of praise. Change can come at a stroke, like when Alexander cut the Gordian knot, or it can come in a gradual fashion, through many smaller steps, and this latter can be classed as the pathway of “evolu-tionary change”. 
 
 It’s that there maybe actually have been a sort of historical line of such a gordian knot, whether it was broken at times or not.  Obviously encryption was important but here we are understanding we can compress prices into such a knot and transport them.  That is to say the Riccardian, Or Grigorian, or Mediccian shadow-banking field has no real bounds.  It’s a wonder we could conceive it existed (Nash alludes to Machiavelli was an early game theorist which is at least a partial reference to this type of observation and thinking).
-
 
 ## On Newton And the Pound And Light
 
@@ -74,10 +61,17 @@ Many interesting thoughts of game theory arise.
 
 The key here is the transport cost and its relation to the types of communication available etc.  
 
-
 ## Machiavellian Field Considerations
 
 Here we are thinking byzantine general type considerations as well as law. Law here could involve a type of signaling theory (biology).  The idea is that unilateral action can’t take place with a type of Hayekian compression (like compressing prices into a cypher etc). 
+
+## Context of the Times
+
+Here we are thinking of the statement of Nash about considerations of the context and the times and especially Putin’s recent speech:
+
+> We published a paper entitled "Ideal Money" in the Southern Economic Journal (in 2002) and it was essentially the text of a keynote lecture that we gave on that topic at the meeting of the Southern Economic Association in Tampa, Florida. Of course, necessarily, on a topic with such a universal relevance to human affairs, it is difficult, really, to say something new. But there can be novelty in the details and in terms of the context and the times.
+
+
 
 
 
