@@ -140,7 +140,7 @@ Bitcoin and the Nuclear bomb are examples of technology that exist primarily bec
 
 However, it is a hermeneutic truth to understand that it is nature from which we derive and evolve our reason.
 
-Helena taught us this.
+Helena taught us this; she also said horses are from the Americas.
 
 ## On the Discovery of Einstein’s Equations and His Claim of God
 
