@@ -132,6 +132,17 @@ Here we are thinking about how an obvious (perhaps super primitive) step of adva
 Putin seemed to have a point but it was almost as if he was speaking from a Hermeneutical point of view.  He said that they were confused that Boris Johnson had backed out of the Minsk agreements.  And they seemed to think there was an unknown third party. 
 
 
+## Volcano Bonds and BlackRock etc.
+
+The interesting note is obviously the inverse in role's where the wealthy paper holder is backed by the elusive asset.  The cost to secure the underlying asset no doubt lends to this greatly. 
+
+In regard to 'volcano' bonds (assuming its a new energy source?).  We've talked before about how Satoshi offers a different field for trilemma strategies.  We feel this is partially how Nash is able to identify some of these place so far in advance.
+
+## On Encryption and Biology
+
+If biology is like encryption we can of interesting possibility in regard to legal proofs with timechains etc.
+
+
 
 
 
