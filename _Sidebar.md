@@ -48,7 +48,6 @@
 * [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
 * [Byzantine Encryption-Hayekian Compression Of a Machiavellian Field](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Encryption-Hayekian-Compression-Of-a-Machiavellian-Field)
 ___
-* [On Mapping Factors of Metcalfe Potential
-](https://github.com/jalToorey/IdealMoney/wiki/On-Mapping-Factors-of-Metcalfe-Potential)
+* [On Mapping Factors of Metcalfe Potential](https://github.com/jalToorey/IdealMoney/wiki/On-Mapping-Factors-of-Metcalfe-Potential)
 * [Constructions](https://github.com/jalToorey/IdealMoney/wiki/constructions)
 * [deconstructWrapsJal](https://github.com/jalToorey/IdealMoney/wiki/deconstruct%7Bjal%7D)
