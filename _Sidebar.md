@@ -51,4 +51,4 @@ ___
 * [On Mapping Factors of Metcalfe Potential
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Mapping-Factors-of-Metcalfe-Potential)
 * [Constructions](https://github.com/jalToorey/IdealMoney/wiki/constructions)
-* [deconstruct{jal}](https://github.com/jalToorey/IdealMoney/wiki/deconstruct%7Bjal%7D)
+* [deconstructWrapsJal](https://github.com/jalToorey/IdealMoney/wiki/deconstruct%7Bjal%7D)
