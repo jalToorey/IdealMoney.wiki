@@ -1,3 +1,5 @@
+> The math here might need fixing, but the idea presented is the correction direction to think.
+
 Satoshi Nakato stated, “Bitcoin is an implementation… Nick Szabo’s Bitgold proposal”  Here we want to explore the relationship between the two projects from a generalized view of Bitgold and in relation to Nash’s Ideal Money. 
 
 Bitgold is an extension of Hal Finney’s proof of work from a writing by Nick Szabo.  Hal Finney’s Reusable Proof of Work allowed for the validation and transfer of proof of work tokens (as an extension of Adam Back’s Hash Cash idea/proposal).  In a revision of Bitgold Szabo explains the crux of Finney’s implementation as well as the limitations of it: 
@@ -6,7 +8,7 @@ Bitgold is an extension of Hal Finney’s proof of work from a writing by Nick S
 
 > The main problem with all these schemes is that proof of work schemes depend on computer architecture, not just an abstract mathematics based on an abstract "compute cycle.
 
-The incentive to create proof of work token’s creates a speciality hardware demand which then must be factored into the equation; from an economic standpoint: 
+The incentive to create proof of work token’s creates a specialty hardware demand which then must be factored into the equation; from an economic standpoint: 
 
 > ...it might be possible to be a very low cost producer (by several orders of magnitude) and swamp the market with bit gold.
 
