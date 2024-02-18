@@ -1,3 +1,13 @@
+### Note: 
+
+Since this repo was started chatGTP has advanced to the point where the ideas presented can be formalized and implemented in a rudimentary form (from here it can just self upgrade with the llm systems etc.).  A basic implementation of the 'nashLinter' can be found here: https://chat.openai.com/g/g-CcNlCDjI1-nash-linter
+
+The nashLinter files themselves compile to make it but are also human readable and organized first to last as a human might want to read them or think about how they are linked.  The files or essays also use examples of the formalizations we did, so it understands our formal expressions and so it can explain them to the user.  
+
+Simply ask for instructions and explanations of its nature etc.
+
+### Ideal Money Intro
+
 This is the github wiki that I will be dedicating to organizing Nash's works as related to Ideal Money as well as my explanation of it and synthesis with Bitcoin.
 
 The writings under the "Ideal Money" heading are all John Nash's versions of it (there are many revisions... I tried to capture the main DISTINCT versions) and the writings under "The Theory of Bitcoin And Money" is my extension and synthesis of his work.
