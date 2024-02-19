@@ -4,11 +4,11 @@ In [our last essay](https://github.com/jalToorey/IdealMoney/wiki/Understanding-H
 
 > …that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
 
-This suggestion is confusing to some that think that Hayek might be against ANYTHING centralized. Rather, in the inquiry in the Use of Knowledge in Society Hayek responds to the notion that it is not possible to gather all of the information into a single bureau because of the spatial and changing nature of the data.
+This suggestion is confusing to some that think that Hayek might be against ANYTHING centralized. Rather, in the inquiry in [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html) Hayek responds to the notion that it is not possible to gather all of the information into a single bureau because of the spatial and changing nature of the data.
 
-In our previous essay we used Cantillon’s metaphor of a landscape involving farms and a central market.  As we traversed the different aspects of this landscape we noticed that recursive nature of the inquiry considering the central market itself had shops, and the merchants of those shops had to walk to bargain with other merchants (perhaps at their shops), as similar to, as if there was no central marketplace for the countryside, and farmers had to travel  roads to farms to make trades.
+In our [previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect) we used Cantillon’s metaphor of a landscape involving farms and a central market.  As we traversed the different aspects of this landscape we noticed that recursive nature of the inquiry considering the central market itself had shops, and the merchants of those shops had to walk to bargain with other merchants (perhaps at their shops), as similar to, as if there was no central marketplace for the countryside, and farmers had to travel  roads to farms to make trades.
 
-With help from Szabo, we showed  reductions in transport cost on any of these levels, map nicely to a factor of Metcalfe’s law.
+With help from Szabo, we showed  reductions in transport cost on any of these levels, map nicely to a [factor of Metcalfe’s law](https://github.com/jalToorey/IdealMoney/wiki/constructions).
 
 One such simple example is reducing the cost of travel.  Szabo gives an example:
 
@@ -16,13 +16,13 @@ One such simple example is reducing the cost of travel.  Szabo gives an example:
 
 In our Cantillon framework we noted the same factor efficiency gain if the farms could have a central market node rather than having to all travel to each farm, perhaps multiple times a week etc. (thus our market example which has a equatable but smaller framing of the countryside framework).
 
-We then referenced Szabo again to note the upgrade to having ‘prices’ also maps perfectly to a factor of Metcalfe efficiency gain:
+We then referenced Szabo again to note the upgrade to having ‘prices’ also maps perfectly to [a factor of Metcalfe](https://github.com/jalToorey/IdealMoney/wiki/constructions) efficiency gain:
 
 > A related problem is that, as engineers would say, barter "doesn't scale". Barter works well at small volumes but becomes increasingly costly at large volumes, until it becomes too costly to be worth the effort. If there are n goods and services to be traded, a barter market requires n^2 prices. Five products would require twenty-five prices, which is not too bad, but 500 products would require 250,000 prices, which is far beyond what is practical for one person to keep track of. With money, there are only n prices – 500 products, 500 prices. 
 > 
 And then came our trick to which the unsuspecting reader couldn’t be prepared to put into proper context (thus the reason for this essay which picks this up where the last essay only introduced this clever 'trick'). The trick that is only available because we aren’t trying to prove the nature nor the origins and evolution of money-thus our thought experiment isn’t bound to the rationality or validity of such arguments. 
 
-In fact we mean leave the archeologically to the archeologist and the  Anthropology to the Anthropologist (unlike Saifedean as we have shown).
+In fact we mean leave the archeologically to the archeologist and the  Anthropology to the Anthropologist ([unlike Saifedean as we have shown](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
 
 This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH (prices without considering HOW that happened as we don’t care for our inquiry!.
 
