@@ -32,7 +32,7 @@ Bohm begins with the example and explanation ‘to levate’ as root of the firs
 
 > As a step in developing the rheomode, we then propose that the verb ‘to levate’ shall mean, ‘The spontaneous and unrestricted act of lifting into attention any content whatsoever, which includes the lifting into attention of the question of whether this content fits a broader context or not, as well as that of lifting into attention the very function of calling attention which is initiated by the verb itself.’ This implies an unrestricted breadth and depth of meaning, that is not fixed within static limits.
 
-## "TRUTH AND FACT IN RHEOMODE"
+## "Truth and Fact in Rheomode"
 
 Bohm notes the static limited notion of truth in our conventional approach to language:
 
