@@ -36,6 +36,6 @@ Consider the possibility of `re-ordination`:
 ## On the Implications of the Ordination of Bitcoin
 > Finally, the noun ‘ordination’ means, of course, an unrestricted and generalized totality of acts of ordering. Evidently, ordination implies levation, vidation and di-vidation, and ultimately, all these latter imply ordination. Thus, to see whether a given content is re-levant, attention has to be suitably ordered to perceive this content; a suitable set of divisions or categories will have to be set up in thought, etc., etc
 ## On the Re-Ordination of Bitcoin As an Example of Implementing Rheomodes
-By calling a more wholistic attention to the ordination of Bitcoin there could be then a re-ordination.
+By calling a more wholistic attention to `the ordination of Bitcoin` there could be then a re-ordination.
 
 This is an example of the use of Bohmian Rheomodes.
