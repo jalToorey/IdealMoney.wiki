@@ -52,6 +52,8 @@ ___
 * [Constructions](https://github.com/jalToorey/IdealMoney/wiki/constructions)
 * [deconstructWrapsJal](https://github.com/jalToorey/IdealMoney/wiki/deconstructWrapsJal)
 * [Esoteric Poker](https://github.com/jalToorey/IdealMoney/wiki/Esoteric-Poker)
-<!-- * [deconstructMarkGoodinWrapsTruth](https://github.com/jalToorey/deconstructMarkGoodinWrapsTruth) -->
+___
 * [On Rheomodes](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes)
-* 
+* [rheomodeExamples](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples)
+* [On Languages With or WO Rheomodes and Their Shaping Of Our World Views](https://github.com/jalToorey/IdealMoney/wiki/On-Languages-With-or-WO-Rheomodes-and-Their-Shaping-Of-Our-World-Views)
+* [On Rheomodic Truth](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodic-Truth)

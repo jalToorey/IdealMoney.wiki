@@ -1,5 +1,5 @@
 
-# # Szabonian Deconstruction Syntax
+## Szabonian Deconstruction Syntax
 
 Including the concepts of horizontal (transient) and vertical (traditional) intersubjective truths adds depth and specificity to the explanation of the syntax, emphasizing the framework's ability to navigate and articulate complex relationships between ideas and entities over time and tradition. Here's an updated version of the prompt that incorporates these concepts:
 
