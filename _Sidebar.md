@@ -53,6 +53,7 @@ ___
 * [deconstructWrapsJal](https://github.com/jalToorey/IdealMoney/wiki/deconstructWrapsJal)
 * [Esoteric Poker](https://github.com/jalToorey/IdealMoney/wiki/Esoteric-Poker)
 ___
+## Bohmian Rheomodic Experiment Continued
 * [On Rheomodes](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes)
 * [rheomodeExamples](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples)
 * [On Languages With or WO Rheomodes and Their Shaping Of Our World Views](https://github.com/jalToorey/IdealMoney/wiki/On-Languages-With-or-WO-Rheomodes-and-Their-Shaping-Of-Our-World-Views)
