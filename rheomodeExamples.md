@@ -1,7 +1,7 @@
 
 The following are Bohms examples of rheomodes followed by his explanations of their definitions and usage.  
 
-Each explanation leads into the next for a complete introduction, however, since the concept of `rheomodes` is an inquiry and experiment, creative experimentation and extension (and the observation of such) is implicitly encouraged. 
+Each explanation leads into the next for a complete introduction, however, since the concept of rheomodes is an inquiry and experiment, creative experimentation and extension (and the observation of such) is implicitly encouraged. 
 
 ## Examples:
 
