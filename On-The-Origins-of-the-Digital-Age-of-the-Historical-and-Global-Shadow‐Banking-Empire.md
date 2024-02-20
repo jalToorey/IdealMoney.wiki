@@ -139,7 +139,7 @@ Antigua challenged and won:
 
 > Second, a rider to the arbitration ruling affirmed the right of Antigua to take retaliatory steps in view of the prior failure of the US to comply with GATS. These included the rare, but not unprecedented, right to disregard intellectual property obligations to the US.[42]
 
-## From Antigua With Love
+## From Antigua
 
 [Thus Ayre avoided charges by self exile in Antigua:](https://www.theglobeandmail.com/report-on-business/rob-magazine/in-the-booming-online-poker-business-amaya-will-raise-you-billions/article20758193/)
 
