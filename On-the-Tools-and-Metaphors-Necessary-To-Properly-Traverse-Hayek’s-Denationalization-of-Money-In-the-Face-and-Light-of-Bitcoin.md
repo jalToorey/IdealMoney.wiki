@@ -245,7 +245,7 @@ Hayek notes its, ‘... an extraordinary truth that competing currencies have un
 
 In the the footnote he is more explicate:
 
->There is no answer in the available literature to the question why a government monopoly of the provision of money is universally regarded as indispensable, or whether the belief is simply derived from the unexplained postulate that there must be within any given territory one single kind of money in circulation-which, so long as only gold and silver were seriously considered as possible kinds of money, might have appeared a definite convenience. Nor can we find an answer to the question ofwhat would happen ifthat monopoly were abolished and the provision of money were thrown open to the competition of private concerns supplying different currencies. 
+>There is no answer in the available literature to the question why a government monopoly of the provision of money is universally regarded as indispensable, or whether the belief is simply derived from the unexplained postulate that there must be within any given territory one single kind of money in circulation-which, so long as only gold and silver were seriously considered as possible kinds of money, might have appeared a definite convenience. Nor can we find an answer to the question of what would happen if that monopoly were abolished and the provision of money were thrown open to the competition of private concerns supplying different currencies. 
 
 Notice, in contrast to the Bitcoin or gold maximalist view, Hayek explains its a mistake and habit to attribute the idea of competing currencies to the idea that everyone gets to issue but the same currency:
 
@@ -254,7 +254,6 @@ Notice, in contrast to the Bitcoin or gold maximalist view, Hayek explains its a
 In a sybil attacked social sphere its impossible to get this nuance through, but its by no means acceptable to suggest Hayek’s argument applies to one currency monopolizing the rest in any shape or form.  It is based on the competition of the currencies that Hayek means to show us something.  If there is no such competition, he isn’t able to reach his conclusion.
 
 For this the ducat played the role of the pestering notion that government monopoly rules don’t apply.
-
 
 ## On the Axiom of Survival of Fittest in Regard to Currencies and Hayek’s Argument
 
