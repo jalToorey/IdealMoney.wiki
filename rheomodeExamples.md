@@ -17,7 +17,7 @@ Each explanation leads into the next for a complete introduction, however, since
 
 ## Explanations:
 
-`to re-levate`
+`to levate`
 
 > We then introduce the verb ‘to re-levate’. This means: ‘To lift a certain content into attention again, for a particular context, as indicated by thought and language.’ 
 
