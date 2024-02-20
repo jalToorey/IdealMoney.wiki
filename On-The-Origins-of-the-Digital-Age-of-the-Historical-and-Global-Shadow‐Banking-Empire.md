@@ -151,7 +151,7 @@ Antigua challenged and won:
 
 > Answering questions by e-mail from his new home base of Antigua, Ayre says that the Scheinbergs cleverly unloaded a hot potato on Amaya. “I think the Scheinbergs clearly got the best of that deal. 
 
-## Re-visiting the Ideal Poker
+## Re-visiting Ideal Poker
 
 On thewealthofchips website by synthesizing Nash’s work Ideal Money with poker we extended the theory of poker in relation to emerging economics.  Our observations were about how the networks and economies of poker sites map to the field of banking where casinos and chips are as if like banks and currency units.
 
