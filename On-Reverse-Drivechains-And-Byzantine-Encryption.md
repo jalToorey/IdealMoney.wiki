@@ -1,0 +1,1 @@
+It is obvious then that an upgrade that supports 'reverse drivechains' could decrypt [an otherwise byzantine encrypted system](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Encryption-Hayekian-Compression-Of-a-Machiavellian-Field)
