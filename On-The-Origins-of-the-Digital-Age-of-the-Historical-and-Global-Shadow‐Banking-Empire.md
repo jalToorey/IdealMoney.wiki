@@ -139,7 +139,7 @@ Antigua challenged and won:
 
 > Second, a rider to the arbitration ruling affirmed the right of Antigua to take retaliatory steps in view of the prior failure of the US to comply with GATS. These included the rare, but not unprecedented, right to disregard intellectual property obligations to the US.[42]
 
-## From Antigua With Love
+## From Antigua
 
 [Thus Ayre avoided charges by self exile in Antigua:](https://www.theglobeandmail.com/report-on-business/rob-magazine/in-the-booming-online-poker-business-amaya-will-raise-you-billions/article20758193/)
 
@@ -151,7 +151,7 @@ Antigua challenged and won:
 
 > Answering questions by e-mail from his new home base of Antigua, Ayre says that the Scheinbergs cleverly unloaded a hot potato on Amaya. “I think the Scheinbergs clearly got the best of that deal. 
 
-## Re-visiting the Ideal Poker
+## Re-visiting Ideal Poker
 
 On thewealthofchips website by synthesizing Nash’s work Ideal Money with poker we extended the theory of poker in relation to emerging economics.  Our observations were about how the networks and economies of poker sites map to the field of banking where casinos and chips are as if like banks and currency units.
 
