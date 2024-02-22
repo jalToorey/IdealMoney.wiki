@@ -2,7 +2,7 @@ note: We suggest a specification in the way a Rheomodes is read and pronounced:
 
 > I’m suggesting that “re-” that is used to denoted rheomodes be pronounced “ray-yuh”.
 
-We have enough knowledge now for a Rheomode Linguist LLM Agent.  Here we want to explore a rheomode that could capture the phenomenon of bitcoin covenants. 
+We have enough knowledge now for [a Rheomode Linguist LLM Agent](https://chat.openai.com/g/g-aNXjsALTZ-rheomode-linguist).  Here we want to explore a rheomode that could capture the phenomenon of bitcoin covenants. 
 
 Consider a standard definition of covenant: 
 
