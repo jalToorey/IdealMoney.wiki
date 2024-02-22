@@ -63,4 +63,6 @@ ___
 * [On Rheomodic Truth](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodic-Truth)
 ___
 Rheomode Usage
-* [On the Ordination of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Ordination-of-Bitcoin)
+* [On The Ordination of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Ordination-of-Bitcoin)
+* [On The Covenation of Bitcoin
+](https://github.com/jalToorey/IdealMoney/wiki/On-The-Covenation-of-Bitcoin)
