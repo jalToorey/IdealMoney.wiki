@@ -4,16 +4,15 @@ Consider a standard definition of covenant:
 
 > A covenant is a relationship between two partners who make binding promises to each other and work together to reach a common goal. 
 
-
 With our wrapper syntax we can wrap covenants in bitcoin: 
 
 > bitcoin{covenants}
 
-With respect to bitcoin we get a definition of covenants such as: 
+With respect to bitcoin we get [a definition of covenants](https://medium.com/coinmonks/bitcoin-covenants-the-path-to-enhanced-security-and-flexibility-in-cryptocurrency-218ef76ab0d8#:~:text=Bitcoin%20covenants%20propose%20a%20method,transaction%20but%20into%20the%20future.) such as: 
 
 > Bitcoin covenants propose a method to enforce additional conditions on Bitcoin transactions, which could govern the spending of bitcoins not just at the point of transaction but into the future.
 
- Since our examples root down such as `Levate, Vidate, Ordinate, Factate, Con-statate` we ask our rheomode linguist:
+ Since [our examples](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples) root down such as `Levate, Vidate, Ordinate, Factate, Con-statate` we ask our rheomode linguist:
 
 > lets make a rheomode for `covenant' so `to covenate`
 
@@ -21,7 +20,7 @@ The linguist knows the idea is to capture a more wholistic present type phenomen
 
 > To transform "covenant" into a rheomode, we might consider "to covenate" as a verb that encapsulates the active, continuous process of engaging in, maintaining, and evolving a covenant.
 
-Our explanation of the root of the rheomode ‘to covenate’:
+Thus as explanation of the root of the rheomode ‘to covenate’:
 
 > The rheomode "to covenate" could then be understood as:
 
@@ -33,7 +32,7 @@ Our explanation of the root of the rheomode ‘to covenate’:
 
 > Encouraging adaptability and responsiveness: The verb form suggests a readiness to modify and adjust the terms of engagement in response to new insights and circumstances, embodying the fluid and flexible nature of genuine covenants.
 
-The phrase or rheomode ‘to covenate’ then seems to well encompass the phenomenon and process of Bitcoin convents as a social field over time:
+The phrase or rheomode ‘to covenate’ then seems to well encompass the phenomenon and process of Bitcoin convents as [a social field](https://github.com/jalToorey/IdealMoney/wiki/On-Mapping-Factors-of-Metcalfe-Potential) over time:
 
 > Through "to covenate," we articulate a vision of covenant not just as a formal agreement but as a living, breathing process that reflects the dynamic interplay of relationships, commitments, and the ongoing journey of mutual understanding and cooperation. This rheomode brings to the forefront the essence of covenanting as an active, evolving practice that is integral to fostering deeper connections and collaborative endeavors.
 
