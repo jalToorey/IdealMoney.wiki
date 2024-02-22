@@ -36,7 +36,7 @@ The phrase or rheomode ‘to covenate’ then seems to well encompass the phenom
 
 > Through "to covenate," we articulate a vision of covenant not just as a formal agreement but as a living, breathing process that reflects the dynamic interplay of relationships, commitments, and the ongoing journey of mutual understanding and cooperation. This rheomode brings to the forefront the essence of covenanting as an active, evolving practice that is integral to fostering deeper connections and collaborative endeavors.
 
-Since Bohm gave us examples we can construct our Rheomode further with prompt such as: 
+Since Bohm gave us [examples](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples) we can construct our Rheomode further with a prompt such as: 
 
 > ok now lets construct it like the examples:
 
@@ -63,7 +63,7 @@ For our Rheomode Linguist its a simple translation to convert and thus extend th
 
 > Irre-covenation: A state where the covenant is no longer applicable, relevant, or in effect, highlighting disengagement or dissolution.
 
-The summary explanation seems quite satisfactory.  `to convenate` as a rheomode points to the communal and temporal aspects of the subject.  Together with its conjugations participants in ‘covenant’ related discussions have access to a richer language set:
+The summary explanation seems quite satisfactory. `to convenate` as a rheomode points to the communal and temporal aspects of the subject (covenants).  With these conjugations, participants in ‘covenant’ related discussions have access to a richer language set which can intrinsically and naturally bring awareness and communal awareness to phenomenon our traditional (and perhaps limited) language set was never able to:
 
 > This construction not only adheres to the principles of rheomodic language by emphasizing process, flow, and dynamic engagement but also expands the conceptual framework around "covenant" to include aspects of renewal, ongoing participation, and the dissolution of agreements. It reflects a nuanced understanding of covenants as living, evolving commitments that require active engagement and can exist in various states of relevance and applicability.
 
