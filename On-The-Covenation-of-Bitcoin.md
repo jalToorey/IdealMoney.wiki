@@ -14,7 +14,7 @@ With respect to bitcoin we get [a definition of covenants](https://medium.com/co
 
  Since [our examples dividant, ordinant, factant, con-statant](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples) root down such as `vidate, ordinate, factate, con-statate` we ask our rheomode linguist:
 
-> lets make a rheomode for covenant so `to covenate`
+> lets make a rheomode for `covenant` so `to covenate`
 
 The linguist knows the idea is to capture a more wholistic present type phenomenon of the subject: 
 
