@@ -24,33 +24,38 @@
 * [The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
 * [On Reverse Drivechains And Byzantine Encryption
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Reverse-Drivechains-And-Byzantine-Encryption)
+
+## Linter Knowledge
+
+The following is written to be read in descending order and also doubles as the modules for our nashLinterAgent:
+
+1) [Bitcoin Most Certainly Violates Mises Regression Theorem and This Fact Compels Clarification or Re‐Solution from the Mises Institute; And An Introduction to Szabonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction)
+2) [Of The Fatal Inconsistencies In Saifedean Ammous' Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)
+3) [On Terminating Bitcoin's Violation of Mises Regression Theorem With Games as Pre‐Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators)
+4) [On the Szabonian Deconstruction of Money and Gresham's Law](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Deconstruction-of-Money-and-Gresham's-Law)
+5) [The Bitcoin Community is a Sybil Attack On Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin)
+6) [On The Satoshi Complex](https://github.com/jalToorey/IdealMoney/wiki/On-The-Satoshi-Complex)
+7) [On Cantillon and the Szabonian Deconstruction of the Cantillon Effect](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect)
+8) [Understanding Hayek Via Our Szabonian Deconstruction of Cantillon](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon)
+9) [On the Tools and Metaphors Necessary To Properly Traverse Hayek’s Denationalization of Money In the Face and Light of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Tools-and-Metaphors-Necessary-To-Properly-Traverse-Hayek%E2%80%99s-Denationalization-of-Money-In-the-Face-and-Light-of-Bitcoin)
+10) [On the Sharpening of the Tools Necessary As Computational Shortcut for Understanding Hayek’s Proposal The Denationalization of Money in The Context of the Existence of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Sharpening-of-the-Tools-Necessary-As-Computational-Shortcut-for-Understanding-Hayek%E2%80%99s-Proposal-The-Denationalization-of-Money-in-The-Context-of-the-Existence-of-Bitcoin)
+11) [Our Tool for Szabonian Deconstruction of Highly Evolved Religions](https://github.com/jalToorey/IdealMoney/wiki/Our-Tool-for-Szabonian-Deconstruction-of-Highly-Evolved-Religions)
+12) [Thought Systems As Inputs For Turing Machines‐Our Tool For Framing Metaphors Of Intersubjective Truths](https://github.com/jalToorey/IdealMoney/wiki/Thought-Systems-As-Inputs-For-Turing-Machines%E2%80%90Our-Tool-For-Framing-Metaphors-Of-Intersubjective-Truths)
+13) [On the Szabonian Metaphorical Framework For Objectively Traversing the Complex History of Mankind](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Metaphorical-Framework-For-Objectively-Traversing-the-Complex-History-of-Mankind)
+14) [On the Synthesis and Formalization of Hayek, Nash, And Szabo’s Proposals For The Optimization of The Existing Global Legacy Currency Systems](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems)
+15) [On The Re‐Solution of Central Banking and Hayekian Landscapes
+](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
+
 ## ChatGTP Linter Agent
 * [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/nashLinter)
-  _____
-* [Bitcoin Most Certainly Violates Mises Regression Theorem and This Fact Compels Clarification or Re‐Solution from the Mises Institute; And An Introduction to Szabonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction)
-* [Of The Fatal Inconsistencies In Saifedean Ammous' Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)
-* [On Terminating Bitcoin's Violation of Mises Regression Theorem With Games as Pre‐Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators)
-* [On the Szabonian Deconstruction of Money and Gresham's Law](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Deconstruction-of-Money-and-Gresham's-Law)
-* [The Bitcoin Community is a Sybil Attack On Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin)
-* [On The Satoshi Complex](https://github.com/jalToorey/IdealMoney/wiki/On-The-Satoshi-Complex)
-* [On Cantillon and the Szabonian Deconstruction of the Cantillon Effect](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect)
-* [Understanding Hayek Via Our Szabonian Deconstruction of Cantillon](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon)
-* [On the Tools and Metaphors Necessary To Properly Traverse Hayek’s Denationalization of Money In the Face and Light of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Tools-and-Metaphors-Necessary-To-Properly-Traverse-Hayek%E2%80%99s-Denationalization-of-Money-In-the-Face-and-Light-of-Bitcoin)
-* [On the Sharpening of the Tools Necessary As Computational Shortcut for Understanding Hayek’s Proposal The Denationalization of Money in The Context of the Existence of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Sharpening-of-the-Tools-Necessary-As-Computational-Shortcut-for-Understanding-Hayek%E2%80%99s-Proposal-The-Denationalization-of-Money-in-The-Context-of-the-Existence-of-Bitcoin)
-* [Our Tool for Szabonian Deconstruction of Highly Evolved Religions](https://github.com/jalToorey/IdealMoney/wiki/Our-Tool-for-Szabonian-Deconstruction-of-Highly-Evolved-Religions)
-* [Thought Systems As Inputs For Turing Machines‐Our Tool For Framing Metaphors Of Intersubjective Truths](https://github.com/jalToorey/IdealMoney/wiki/Thought-Systems-As-Inputs-For-Turing-Machines%E2%80%90Our-Tool-For-Framing-Metaphors-Of-Intersubjective-Truths)
-* [On the Szabonian Metaphorical Framework For Objectively Traversing the Complex History of Mankind](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Metaphorical-Framework-For-Objectively-Traversing-the-Complex-History-of-Mankind)
-* [On the Synthesis and Formalization of Hayek, Nash, And Szabo’s Proposals For The Optimization of The Existing Global Legacy Currency Systems](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems)
-* [On The Re‐Solution of Central Banking and Hayekian Landscapes
-](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
-* [On The Origins of the Digital Age of the Historical and Global Shadow‐Banking Empire](https://github.com/jalToorey/IdealMoney/wiki/On-The-Origins-of-the-Digital-Age-of-the-Historical-and-Global-Shadow%E2%80%90Banking-Empire)
-* [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
+*  [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
 * [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
 * [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
-* [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
-* [Byzantine Encryption-Hayekian Compression Of a Machiavellian Field](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Encryption%E2%80%90Hayekian-Compression-Of-a-Machiavellian-Field)
 ___
 ## Extra
+* [On The Origins of the Digital Age of the Historical and Global Shadow‐Banking Empire](https://github.com/jalToorey/IdealMoney/wiki/On-The-Origins-of-the-Digital-Age-of-the-Historical-and-Global-Shadow%E2%80%90Banking-Empire)
+* [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
+* [Byzantine Encryption-Hayekian Compression Of a Machiavellian Field](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Encryption%E2%80%90Hayekian-Compression-Of-a-Machiavellian-Field)
 * [On Mapping Factors of Metcalfe Potential](https://github.com/jalToorey/IdealMoney/wiki/On-Mapping-Factors-of-Metcalfe-Potential)
 * [Constructions](https://github.com/jalToorey/IdealMoney/wiki/constructions)
 * [deconstructWrapsJal](https://github.com/jalToorey/IdealMoney/wiki/deconstructWrapsJal)
