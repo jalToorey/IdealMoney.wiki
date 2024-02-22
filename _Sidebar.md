@@ -61,7 +61,7 @@ ___
 * [deconstructWrapsJal](https://github.com/jalToorey/IdealMoney/wiki/deconstructWrapsJal)
 * [Esoteric Poker](https://github.com/jalToorey/IdealMoney/wiki/Esoteric-Poker)
 ___
-# ChatGTP nashLinterAgent
+# ChatGTP rheomodeLinguistAgent
 
 ## Bohmian Rheomode Modules
 * [On Rheomodes](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes)
