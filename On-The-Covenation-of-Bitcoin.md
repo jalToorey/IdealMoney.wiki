@@ -12,9 +12,9 @@ With respect to bitcoin we get [a definition of covenants](https://medium.com/co
 
 > Bitcoin covenants propose a method to enforce additional conditions on Bitcoin transactions, which could govern the spending of bitcoins not just at the point of transaction but into the future.
 
- Since [our examples](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples) root down such as `Levate, Vidate, Ordinate, Factate, Con-statate` we ask our rheomode linguist:
+ Since [our examples dividant, ordinant, factant, con-statant](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples) root down such as `vidate, ordinate, factate, con-statate` we ask our rheomode linguist:
 
-> lets make a rheomode for `covenant' so `to covenate`
+> lets make a rheomode for covenant so `to covenate`
 
 The linguist knows the idea is to capture a more wholistic present type phenomenon of the subject: 
 
