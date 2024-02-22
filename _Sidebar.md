@@ -25,7 +25,13 @@
 * [On Reverse Drivechains And Byzantine Encryption
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Reverse-Drivechains-And-Byzantine-Encryption)
 
-## Linter Knowledge
+# ChatGTP nashLinterAgent
+* [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/nashLinter)
+*  [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
+* [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
+* [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
+
+### Linter Knowledge
 
 The following is written to be read in descending order and also doubles as the modules for our nashLinterAgent:
 
@@ -45,12 +51,6 @@ The following is written to be read in descending order and also doubles as the 
 14) [On the Synthesis and Formalization of Hayek, Nash, And Szabo’s Proposals For The Optimization of The Existing Global Legacy Currency Systems](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems)
 15) [On The Re‐Solution of Central Banking and Hayekian Landscapes
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
-
-## ChatGTP Linter Agent
-* [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/nashLinter)
-*  [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
-* [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
-* [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
 ___
 ## Extra
 * [On The Origins of the Digital Age of the Historical and Global Shadow‐Banking Empire](https://github.com/jalToorey/IdealMoney/wiki/On-The-Origins-of-the-Digital-Age-of-the-Historical-and-Global-Shadow%E2%80%90Banking-Empire)
@@ -61,6 +61,8 @@ ___
 * [deconstructWrapsJal](https://github.com/jalToorey/IdealMoney/wiki/deconstructWrapsJal)
 * [Esoteric Poker](https://github.com/jalToorey/IdealMoney/wiki/Esoteric-Poker)
 ___
+# ChatGTP nashLinterAgent
+
 ## Bohmian Rheomode Modules
 * [On Rheomodes](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes)
 * [rheomodeExamples](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples)
