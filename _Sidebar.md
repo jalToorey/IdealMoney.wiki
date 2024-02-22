@@ -25,7 +25,8 @@
 * [On Reverse Drivechains And Byzantine Encryption
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Reverse-Drivechains-And-Byzantine-Encryption)
 
-# ChatGTP nashLinterAgent
+# nashLinter chatGPT Agent
+[nashLinterGPT Demo](https://chat.openai.com/g/g-CcNlCDjI1-nash-linter)
 * [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/nashLinter)
 *  [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
 * [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
@@ -52,7 +53,7 @@ The following is written to be read in descending order and also doubles as the 
 15) [On The Re‐Solution of Central Banking and Hayekian Landscapes
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
 ___
-## Extra
+## Extra (these aren't added to the demo yet)
 * [On The Origins of the Digital Age of the Historical and Global Shadow‐Banking Empire](https://github.com/jalToorey/IdealMoney/wiki/On-The-Origins-of-the-Digital-Age-of-the-Historical-and-Global-Shadow%E2%80%90Banking-Empire)
 * [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
 * [Byzantine Encryption-Hayekian Compression Of a Machiavellian Field](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Encryption%E2%80%90Hayekian-Compression-Of-a-Machiavellian-Field)
@@ -62,14 +63,15 @@ ___
 * [Esoteric Poker](https://github.com/jalToorey/IdealMoney/wiki/Esoteric-Poker)
 ___
 # ChatGTP rheomodeLinguistAgent
+[rheomodeLinguist GTPAgent Demo](https://chat.openai.com/g/g-aNXjsALTZ-rheomode-linguist)
 
-## Bohmian Rheomode Modules
+Bohmian Rheomode Modules
 * [On Rheomodes](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes)
 * [rheomodeExamples](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples)
-* [On Languages With or WO Rheomodes and Their Shaping Of Our World Views](https://github.com/jalToorey/IdealMoney/wiki/On-Languages-With-or-WO-Rheomodes-and-Their-Shaping-Of-Our-World-Views)
+* [On Languages With or W/O Rheomodes and Their Shaping Of Our World Views](https://github.com/jalToorey/IdealMoney/wiki/On-Languages-With-or-WO-Rheomodes-and-Their-Shaping-Of-Our-World-Views)
 * [On Rheomodic Truth](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodic-Truth)
 ___
-Rheomode Usage
+Rheomode Construction Examples
 * [On The Ordination of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Ordination-of-Bitcoin)
 * [On The Covenation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Covenation-of-Bitcoin)
