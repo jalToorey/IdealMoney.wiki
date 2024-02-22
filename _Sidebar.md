@@ -48,7 +48,7 @@
 * [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
 * [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
 * [On K, Chomsky, Language, and Human Existence](https://github.com/jalToorey/IdealMoney/wiki/On-K,-Chomsky,-Language,-and-Human-Existence)
-* [Byzantine Encryption-Hayekian Compression Of a Machiavellian Field](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Encryption-Hayekian-Compression-Of-a-Machiavellian-Field)
+* [Byzantine Encryption-Hayekian Compression Of a Machiavellian Field](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Encryption%E2%80%90Hayekian-Compression-Of-a-Machiavellian-Field)
 ___
 ## Extra
 * [On Mapping Factors of Metcalfe Potential](https://github.com/jalToorey/IdealMoney/wiki/On-Mapping-Factors-of-Metcalfe-Potential)
