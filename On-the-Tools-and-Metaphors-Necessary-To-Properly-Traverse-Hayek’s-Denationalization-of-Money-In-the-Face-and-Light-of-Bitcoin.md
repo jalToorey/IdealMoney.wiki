@@ -290,7 +290,7 @@ This is again only because of the axiom of competition in we express as Satoshi 
 
 Thus in Hayek's argument the ducat, as one such competing currency, doesn’t quite work like Bitcoin and again our distinction here is wholly conducive to what we feel would also be a Hayekian’s interpretation of Hayek’s work here. In fact they should find it quite re-reviving.  
 
-That is to say the ducat has a demand and a supply ratio that changes and cant be controlled by the issuer.  In this case in fact the issuer is Hayek, as in his arguments it is the currency HE issues, as if he is a new competing private currency issuer in his argument.
+That is to say the ducat has a demand and a supply ratio that changes and CAN be controlled by the issuer.  In this case in fact the issuer is Hayek, as in his arguments it is the currency HE issues, as if he is a new competing private currency issuer in his argument.
 
 And so in a way its as if he was so intent on arguing for the importance of the most properly managed ducat, he forget to signify to the reader, to help them enter into and understand his inquiry, that the ducat if not properly managed would have a supply to demand ratio where it is either oversupplied:
 
