@@ -61,6 +61,7 @@ ___
 * [Constructions](https://github.com/jalToorey/IdealMoney/wiki/constructions)
 * [deconstructWrapsJal](https://github.com/jalToorey/IdealMoney/wiki/deconstructWrapsJal)
 * [Esoteric Poker](https://github.com/jalToorey/IdealMoney/wiki/Esoteric-Poker)
+* [Satoshi's Implicit Commandments](https://github.com/jalToorey/IdealMoney/wiki/Satoshi's-Implicit-Commandments)
 ___
 # ChatGTP rheomodeLinguistAgent
 [rheomodeLinguist GTPAgent Demo](https://chat.openai.com/g/g-aNXjsALTZ-rheomode-linguist)
