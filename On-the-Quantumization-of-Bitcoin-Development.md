@@ -1,4 +1,6 @@
-The below is an examples of a useful mapping of Quantum theory to the consensus field (which we see as having a fluxable definition in which we will sharpen and define over time based on what is useful). The first part is the declaration (convenation?) from the official website (as far as we know) followed by an example of a news article explaining the phenomenon (deconstructing the metaphor).
+The below is an examples of a useful mapping of Quantum theory to the consensus field (which we see as having a fluxable definition in which we will sharpen and define over time based on what is useful). The first part is the declaration (convenation?) from the official website (as far as we know) followed by an example of a news article explaining the phenomenon (deconstructing the metaphor):
+
+***
 
 From the website: https://www.quantumcats.xyz/
 
@@ -15,7 +17,9 @@ Instead, like Schrödinger's cat, OP_CAT is trapped in a quantum realm where it 
 If OP_CAT can escape its quantum cage, it would fulfill its purpose and bring about an orange tsunami of Bitcoin innovation!
 The Quantum Cats are on a mission to rescue OP_CAT from this state of purgatory and bring it back to the land of the living, so it can Make Bitcoin Magical again.
 
-This with the news story:
+***
+
+[This news story gives a good explanation](https://www.coindesk.com/tech/2024/01/12/taproot-wizards-bitcoin-ordinals-project-that-raised-75m-to-sell-quantum-cats-collection):
 
 The "NFTs on Bitcoin" project has capitalized on the popularity of the controversial Ordinals protocol, which has generated a flurry of interest in the original blockchain but added to congestion and higher fees.
 Taproot Wizards, which capitalized on last year's frenzy in Bitcoin Ordinals inscriptions to [raise $7.5 million](https://www.coindesk.com/business/2023/11/16/bitcoin-focused-ordinals-project-taproot-wizards-raises-75m-in-seed-round/), is now moving forward with its first sale of a collection, Quantum Cats.
