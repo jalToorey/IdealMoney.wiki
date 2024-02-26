@@ -1,4 +1,4 @@
-[The following is the work of Casey Rodarmor](https://rodarmor.com/blog/ordinal-theory/) we are using as an example for our chat agent:
+[The following is the work of Casey Rodarmor](https://rodarmor.com/blog/ordinal-theory/) we are using as an example for our chat agent.  We find it a using application of the parallel of useful laymen level metaphor mapping with higher level math theory (ie highly memeable):
 
 
 ***
