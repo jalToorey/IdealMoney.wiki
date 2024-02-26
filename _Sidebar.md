@@ -76,3 +76,15 @@ Rheomode Construction Examples
 * [On The Ordination of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Ordination-of-Bitcoin)
 * [On The Covenation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Covenation-of-Bitcoin)
+
+___
+# Quantum Curiousity (the Schrodinger's Cat) LLM Agent Modules
+* (uses the ,Ordination and Covenation of Bitcoin modules from above,  On Rheomodes,  and The Origins of the Shadow Banking Field)
+* uses a nashLinter chat which the notes below were fed into
+
+* hiddenVarNotes
+* consensusFieldPrompt
+
+* On The Great Renumbering or the Great Re‐Numbering Or the Re‐Ordination of Bitcoin
+* On the Origins of Inscriptions Ordinals Runes and Digital Artifacts as Defined by Casey Rodarmor
+ 
