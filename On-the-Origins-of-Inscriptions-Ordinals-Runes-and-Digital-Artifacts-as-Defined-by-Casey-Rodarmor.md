@@ -1,4 +1,4 @@
-[The following is the work of Casey Rodarmor](https://rodarmor.com/blog/ordinal-theory/) we are using the definitionsfor our chat agent.  We find the application of the parallel of useful laymen level metaphors mapping with higher level math theory (ie highly memeable and ie probably useful etc):
+[The following is the work of Casey Rodarmor](https://rodarmor.com/blog/ordinal-theory/) we are using the definitions for Quantum Curiosity LLM Agent.  We find the application of the parallel of useful laymen level metaphors mapping with higher level math theory (ie highly memeable and ie probably useful etc):
 
 ***
 
