@@ -36,4 +36,4 @@ We haven’t yet fully defined the consensus field, and we mean it to be defined
 
 Then if we move towards more useful we are observing over this time a type of flux in the `concept`  of the consensus  field.  
 
-We should consider this as a broader concept than the crypto-currency phenomenon as a consensus field and perhaps give it syntax to refer to it and place it in our formalizations.
+We should consider this as a broader concept than the crypto-currency phenomenon as a consensus field and perhaps give it syntax to refer to it and place it in our formalizations. 
