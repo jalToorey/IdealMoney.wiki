@@ -71,7 +71,7 @@ Bohmian Rheomode Modules
 * [rheomodeExamples](https://github.com/jalToorey/IdealMoney/wiki/rheomodeExamples)
 * [On Languages With or W/O Rheomodes and Their Shaping Of Our World Views](https://github.com/jalToorey/IdealMoney/wiki/On-Languages-With-or-WO-Rheomodes-and-Their-Shaping-Of-Our-World-Views)
 * [On Rheomodic Truth](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodic-Truth)
-___
+___ 
 Rheomode Construction Examples
 * [On The Ordination of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Ordination-of-Bitcoin)
 * [On The Covenation of Bitcoin
