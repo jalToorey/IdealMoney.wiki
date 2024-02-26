@@ -78,7 +78,7 @@ Rheomode Construction Examples
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Covenation-of-Bitcoin)
 
 ___
-# Quantum Curiousity (the Schrodinger's Cat) LLM Agent Modules
+# Quantum Curiosity (the Schrodinger's Cat) LLM Agent Modules
 * (uses the ,Ordination and Covenation of Bitcoin modules from above,  On Rheomodes,  and The Origins of the Shadow Banking Field)
 * uses a nashLinter chat which the notes below were fed into
 
