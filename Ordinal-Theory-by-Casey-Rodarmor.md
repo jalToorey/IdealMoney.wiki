@@ -1,4 +1,4 @@
-[The following is the work of Casey Rodarmor](https://rodarmor.com/blog/ordinal-theory/) we are using as an example for our chat agent.
+[The following is the work of Casey Rodarmor](https://rodarmor.com/blog/ordinal-theory/) we are using as an example for our chat agent:
 
 
 ***
