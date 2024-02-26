@@ -5,7 +5,6 @@ https://chat.openai.com/g/g-CcNlCDjI1-nash-linter/c/c193d1e3-98f3-4720-8b57-5ce7
 http://www.gci.org.uk/Documents/DavidBohm-WholenessAndTheImplicateOrder.pdf
 
 83
-
 The question of whether there are hidden variables underlying the quantum theory was thought to have been settled definitely in the negative long ago. As a result, the majority of modern physicists no longer regard this question as relevant for physical theory. In the past few years, however, a number of physicists, including the author, have developed a new approach to this problem, which raises the question of hidden variables again.1
 
 
