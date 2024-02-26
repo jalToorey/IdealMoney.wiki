@@ -1,3 +1,5 @@
+[This is work of Casey Rodarmor](https://rodarmor.com/blog/ordinal-theory/) we are using as an example for our chat agent.
+
 I've been working on a numbering scheme for satoshis that allows tracking and transferring individual sats. These numbers are called [ordinals](https://ordinals.com/), and constitute a numeric namespace for Bitcoin. Satoshis are numbered in the order in which they're mined, and transferred from transaction inputs to transaction outputs in first-in-first-out order. More details are available in [the BIP](https://github.com/casey/ord/blob/master/bip.mediawiki).
 
 Ordinals don't require a separate token, another blockchain, or any changes to Bitcoin. They work right now.
