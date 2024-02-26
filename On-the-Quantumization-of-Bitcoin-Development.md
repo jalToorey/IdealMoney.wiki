@@ -20,7 +20,7 @@ The Quantum Cats are on a mission to rescue OP_CAT from this state of purgatory 
 ***
 
 This with the news story:
-https://www.coindesk.com/tech/2024/01/12/taproot-wizards-bitcoin-ordinals-project-that-raised-75m-to-sell-quantum-cats-collection/?_gl=1*ndc9wc*_up*MQ..*_ga*NjY4NjA1NDkwLjE3MDg5NDAwNTg.*_ga_VM3STRYVN8*MTcwODk0MDA0OS4xLjAuMTcwODk0MDA0OS4wLjAuMA..*_ga_FVWZ0RM4DH*MTcwODk0MDA1OC4xLjAuMTcwODk0MDA1OC4wLjAuMA..
+https://www.coindesk.com/tech/2024/01/12/taproot-wizards-bitcoin-ordinals-project-that-raised-75m-to-sell-quantum-cats-collection
 The "NFTs on Bitcoin" project has capitalized on the popularity of the controversial Ordinals protocol, which has generated a flurry of interest in the original blockchain but added to congestion and higher fees.
 Taproot Wizards, which capitalized on last year's frenzy in Bitcoin Ordinals inscriptions to [raise $7.5 million](https://www.coindesk.com/business/2023/11/16/bitcoin-focused-ordinals-project-taproot-wizards-raises-75m-in-seed-round/), is now moving forward with its first sale of a collection, Quantum Cats.
 The series includes 3,333 of the cats, designed to honor a Bitcoin improvement proposal known as OP_CAT, according to a press release.
