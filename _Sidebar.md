@@ -87,4 +87,5 @@ ___
 
 * On The Great Renumbering or the Great Re‐Numbering Or the Re‐Ordination of Bitcoin
 * On the Origins of Inscriptions Ordinals Runes and Digital Artifacts as Defined by Casey Rodarmor
+* On the Quantumization of Bitcoin Development
  
