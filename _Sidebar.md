@@ -93,4 +93,3 @@ ___
 * Example of Quantum Catenation of Bitcoin Development
 * On the Runation of Bitcoin
 
- 
