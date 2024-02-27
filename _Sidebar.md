@@ -92,4 +92,4 @@ ___
 * On The Catenation of Bitcoin and the Quantum Extension of Such
 * Example of Quantum Catenation of Bitcoin Development
 * On the Runation of Bitcoin
-[On the Generalization and Possible Transformations of the Byzantines Generals Problem](On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)
+* [On the Generalization and Possible Transformations of the Byzantines Generals Problem](On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)
