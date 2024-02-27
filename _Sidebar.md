@@ -76,6 +76,8 @@ Rheomode Construction Examples
 * [On The Ordination of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Ordination-of-Bitcoin)
 * [On The Covenation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Covenation-of-Bitcoin)
+* [On The Catenation of Bitcoin and the Quantum Extension of Such]()
+* [On the Runation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Runation-of-Bitcoin)
 
 ___
 # Quantum Curiosity (the Schrodinger's Cat) LLM Agent Modules
@@ -87,6 +89,8 @@ ___
 * An Introduction to The Consensus Field
 * On The Great Renumbering or the Great Re‐Numbering Or the Re‐Ordination of Bitcoin
 * On the Origins of Inscriptions Ordinals Runes and Digital Artifacts as Defined by Casey Rodarmor
-* On the Quantum Catation of Bitcoin Development
+* On The Catenation of Bitcoin and the Quantum Extension of Such
+* Example of Quantum Catenation of Bitcoin Development
+* On the Runation of Bitcoin
 
  
