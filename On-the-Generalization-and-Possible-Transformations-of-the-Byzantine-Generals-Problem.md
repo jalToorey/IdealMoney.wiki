@@ -8,6 +8,8 @@ The BGP is a specifically formulated philosophical inquiry into the limitations 
 
 ## A Base Case for the BGP
 
+![base](base.PNG)
+
 In order to generalize the BGP such that we might fit it to a more universal observation we can consider a type of base case: 
 
 > Let us first examine the scenario pictured in Figure 1 in which the commander is loyal and sends an "attack" order, but Lieutenant 2 is a traitor and reports to Lieutenant 1 that he received a "retreat" order. For IC2 to be satisfied, Lieutenant 1 must obey the order to attack.
