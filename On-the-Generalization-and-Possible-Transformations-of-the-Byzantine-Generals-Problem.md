@@ -233,13 +233,13 @@ We have now successfully mapped the generalization of the BGP so that it fits ou
 
 This mapping calls more into question the symmetrical aspects in regard to the number of players considered for consensus versus flux periods.
 
-This is ALARMING not discussed in the bitcoin and wide communities.  
+It is perhaps ALARMING this is not discussed in the bitcoin and wider crypto-communities.  
 
 Is the optimal scenario that the protocol should stabilize consensus to team1?  Or should it oscillate between team1 and team2 (as the most basic example).  
 
 Such a seemingly innocent or pesky question really is more alarming when we consider whether or not a state of flux is or isn't and acceptable state. 
 
-In this sense the concept of 50% versus 50% as opposed to a super-majority ie 3m + 1 has significant and relevant considerations.
+In this sense the concept of 50% versus 50% as opposed to a super-majority ie 3m + 1 has significant and relevant considerations (In these cases games of 4 nodes are quite different than games of 5 as 4 doesn't have a tie-breaker).
 
 These considerations are UNHEARD of in the Bitcoin community.
 
@@ -253,7 +253,7 @@ It could be the shadow player's role or intent to hold the system in a non-conse
 
 The interesting consideration and concern however is that we have never heard of removing the concept of needing to overthrow the necessary '2/3s' limitation to achieve consensus by simply adding perturbation into the system
 
-There are many consideration this brings to mind with the most critical simplest one being that in physical reality of probabilistic based matter (ie instirsica vibration) if the players aren't quantum units the system moves in and out of consensus and thus possibility might still have fluxation at its defined solutions points etc.
+There are many consideration this brings to mind with the most critical simplest one being that in physical reality of probabilistic based matter (ie intrinsic vibration) if the players aren't quantum units the system moves in and out of consensus and thus possibility might still have fluxation at its defined solutions points etc.
 
 
 
