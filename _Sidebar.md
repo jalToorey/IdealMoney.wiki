@@ -86,10 +86,9 @@ ___
 
 * hiddenVarNotes
 * consensusFieldPrompt
-* An Introduction to The Consensus Field
+* [An Introduction to The Consensus Field](https://github.com/jalToorey/IdealMoney/wiki/An-Introduction-to-The-Consensus-Field)
 * On The Great Renumbering or the Great Re‐Numbering Or the Re‐Ordination of Bitcoin
 * On the Origins of Inscriptions Ordinals Runes and Digital Artifacts as Defined by Casey Rodarmor
 * On The Catenation of Bitcoin and the Quantum Extension of Such
 * Example of Quantum Catenation of Bitcoin Development
 * On the Runation of Bitcoin
-
