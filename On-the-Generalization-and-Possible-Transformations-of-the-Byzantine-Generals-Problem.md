@@ -245,7 +245,7 @@ In this sense the concept of 50% versus 50% as opposed to a super-majority ie 3m
 
 These considerations are UNHEARD of in the Bitcoin community.
 
-## On the Removal of + 1 from 3m + 1
+## On Perturbations with Regard to Physical Implementations of BGP
 
 We have already noted the natural mapping of the 3 generals problem to one in which at least one of the generals has an army.  
 
