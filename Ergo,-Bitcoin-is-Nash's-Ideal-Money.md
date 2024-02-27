@@ -1,6 +1,6 @@
 > The math here might need fixing, but the idea presented is the correction direction to think.
 
-Satoshi Nakato stated, “Bitcoin is an implementation… Nick Szabo’s Bitgold proposal”  Here we want to explore the relationship between the two projects from a generalized view of Bitgold and in relation to Nash’s Ideal Money. 
+Satoshi Nakamoto stated, “Bitcoin is an implementation… Nick Szabo’s Bitgold proposal”  Here we want to explore the relationship between the two projects from a generalized view of Bitgold and in relation to Nash’s Ideal Money. 
 
 Bitgold is an extension of Hal Finney’s proof of work from a writing by Nick Szabo.  Hal Finney’s Reusable Proof of Work allowed for the validation and transfer of proof of work tokens (as an extension of Adam Back’s Hash Cash idea/proposal).  In a revision of Bitgold Szabo explains the crux of Finney’s implementation as well as the limitations of it: 
 
