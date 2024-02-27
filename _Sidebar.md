@@ -76,7 +76,7 @@ Rheomode Construction Examples
 * [On The Ordination of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Ordination-of-Bitcoin)
 * [On The Covenation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Covenation-of-Bitcoin)
-* [On The Catenation of Bitcoin and the Quantum Extension of Such]()
+* [On The Catenation of Bitcoin and the Quantum Extension of Such](https://github.com/jalToorey/IdealMoney/wiki/On-The-Catenation-of-Bitcoin-and-the-Quantum-Extension-of-Such)
 * [On the Runation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Runation-of-Bitcoin)
 
 ___
