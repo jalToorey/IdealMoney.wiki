@@ -253,7 +253,7 @@ It could be the shadow player's role or intent to hold the system in a non-conse
 
 The interesting consideration and concern however is that we have never heard of removing the concept of needing to overthrow the necessary '2/3s' limitation to achieve consensus by simply adding perturbation into the system
 
-There are many consideration this brings to mind with the most critical simplest one being that in physical reality of probabilistic based matter (ie instirsica vibration) if the players aren't quantum units the system moves in and out of consensus possibility might still have fluxation at its defined solutions points etc.
+There are many consideration this brings to mind with the most critical simplest one being that in physical reality of probabilistic based matter (ie instirsica vibration) if the players aren't quantum units the system moves in and out of consensus and thus possibility might still have fluxation at its defined solutions points etc.
 
 
 
