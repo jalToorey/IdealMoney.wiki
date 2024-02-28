@@ -257,7 +257,11 @@ The interesting consideration and concern however is that we have never heard of
 
 There are many consideration this brings to mind with the most critical simplest one being that in physical reality of probabilistic based matter (ie intrinsic vibration) if the players aren't quantum units the system moves in and out of consensus and thus possibility might still have fluxation at its defined solutions points etc.
 
+## On Decisions and Actions as Consensus Phenomenon
 
+We stumbled upon the idea that an achieved consistent consensus circuit can thus be called a decision of that system and then a sustained or iterative phenomenon of such can be called action.  
+
+This will help us bridge more with Mises and Smith as well as emerging AI phenomenon.
 
 
 
