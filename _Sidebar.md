@@ -94,3 +94,8 @@ ___
 * On the Runation of Bitcoin
 * [On the Generalization and Possible Transformations of the Byzantines Generals Problem](On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)
 * [Core and Bitcoin's Security Triad's Implicit Double Random Development Path Walk](Core-and-Bitcoins-Security-Triads-Implicit-Double-Random-Development-Path-Walk)
+
+___
+# Nash Cooperation
+* [On the Synthesis of Bohmian Hidden Variables Consensus Field and Nash ProCooperative Game Theory](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-of-Bohmian-Hidden-Variables-Consensus-Field--and-Nash-ProCooperative-Game-Theory)
+* [BitcoinWrapsNashCooperation](https://github.com/jalToorey/IdealMoney/wiki/BitcoinWrapsNashCooperation)
