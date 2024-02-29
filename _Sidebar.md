@@ -93,3 +93,4 @@ ___
 * Example of Quantum Catenation of Bitcoin Development
 * On the Runation of Bitcoin
 * [On the Generalization and Possible Transformations of the Byzantines Generals Problem](On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)
+* [Core and Bitcoin's Security Triad's Implicit Double Random Development Path Walk](Core-and-Bitcoins-Security-Triads-Implicit-Double-Random-Development-Path-Walk)
