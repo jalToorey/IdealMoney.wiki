@@ -44,8 +44,8 @@ Thus, Nash's theoretical frameworks, when wrapped in Bitcoin's context, emphasiz
 
 Therefore, in the Bitcoin context, Nash's approach can be deconstructed and understood as:
 
-Nash-Cooperation{Bitcoin miners and users form coalitions, similar to game players, to maintain the network's integrity and achieve mutual benefits.}
+`Nash-Cooperation{Bitcoin miners and users form coalitions, similar to game players, to maintain the network's integrity and achieve mutual benefits.}`
 
-Nash-AgenciesMethod{Reflects the decentralized decision-making process in Bitcoin, where miners and users, as agents, follow protocol rules for the network's success.}
+`Nash-AgenciesMethod{Reflects the decentralized decision-making process in Bitcoin, where miners and users, as agents, follow protocol rules for the network's success.}`
 
-Nash-ProCooperativeGames{Aligns with Bitcoin's economic incentives that encourage participants to act in the network's best interest, ensuring its security and efficiency.}
+`Nash-ProCooperativeGames{Aligns with Bitcoin's economic incentives that encourage participants to act in the network's best interest, ensuring its security and efficiency.}`
