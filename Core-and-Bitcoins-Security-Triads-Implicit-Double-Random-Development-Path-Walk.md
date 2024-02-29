@@ -127,3 +127,7 @@ This is of course ON TOP of the random walk the Bitcoin Security Triad is also t
 ## On The (Shadow) Tele-communications Field As An  Exogenous Third Player 
 
 Our model allows for the tele-communication field to act as if it is a third player thus bring about considerations of hidden strategies and effects of having either existing or exogenous players having various controls over the communications of related and mappable systems
+
+## On The Byzantium Uncertainty Principle
+
+It seems there is a comparable uncertainty principle here in regard to the need for Byzantine Consensus and thus the approach of a probabilistic output.
