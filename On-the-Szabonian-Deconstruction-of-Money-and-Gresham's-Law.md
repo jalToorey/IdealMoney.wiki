@@ -2,7 +2,7 @@
 
 The possibility that money arose from something intra-kin still needs further deconstruction of our understanding of the word money in the context we might mean to use it. It’s quite obvious there is complexity distance between the concept of money today and of any time when money could have somehow have said to have originated. 
 
-There is money now however, this is undoubtable, and there must have been a time we feel in which there was no money.  Recurse these down, and therefore there must have been a time in history when money originated. 
+There is money now however, this is unarguable, and there must have been a time we feel in which there was no money.  Recurse these down, and therefore there must have been a time in history when money originated. 
 
 But to the civilized human today that explanation breeds calculus considerations that we attribute Newton to memeing into our common frameworks.  It begs the question of how money originated in the time that it did and in the way that it did.  
 
@@ -94,13 +94,15 @@ However, if we were to inquire into the history of money by ‘unwrapping’ the
 
 We might be fooled into instantly thinking it infinitely regresses but of course through our understanding of the Szabonian construction of 'wrapping money to evolve money' we are simply stating that there is a complete loss of continuity of information in this regard. 
 
-Once money evolves to wrap itself, you can’t necessarily deconstruct the  (capacitant) origin of it. 
+Once money evolves to wrap itself, you can’t necessarily deconstruct the (capacitant) origin of it. 
 
 In this sense the value in the money is inducted.
 
-## On the Inductance of Culturally Instilled Value of Otherwise Un-Valued Object
+## On Inductance or Capacitance as Culturally Instilled Value of Otherwise Un-Valued Objects
 
-This gives us a better framework for both anthropological inquiries and economic understanding of our past and present time.  That one culture could wrap a culturally significant object of another's culture is something we feel an anthropologist would be able to naturally enter into.  
+This gives us a better framework for both anthropological inquiries and economic understanding of our past and present time.  That one culture could wrap a culturally significant object or object of another's culture is something we feel an anthropologist would be able to naturally enter into.  
+
+We can call this phenomenon capacitance to make it more conducive to electrical theory.
 
 And this concept can be extended to money as well.  That one culture’s money could extend or wrap another's capacitor or their money.  Or perhaps find capacitance by wrapping other culture’s money etc. 
 
