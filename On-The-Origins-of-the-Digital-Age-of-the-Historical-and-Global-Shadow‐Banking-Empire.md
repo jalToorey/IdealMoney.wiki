@@ -334,7 +334,7 @@ Mises gives us an interesting statement in regard to inside money that Liberty R
 
 The liberty reserves were as if the separation of liabilities and assets created a new asset class for the world out of an old accounting method not yet ported to the internet.
 
-From our previous frameworks of using electrical metaphors its as if a network of criminals was able to coalse and induct their culture capacitance into the liberty reserves.
+From our previous frameworks of using electrical metaphors its as if a network of criminals was able to coalesce and induct their cultural capacitance into the liberty reserves.
 
 ## On Comparisons To Selgin’s Ruritania
 

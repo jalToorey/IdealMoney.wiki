@@ -94,7 +94,8 @@ However, if we were to inquire into the history of money by ‘unwrapping’ the
 
 We might be fooled into instantly thinking it infinitely regresses but of course through our understanding of the Szabonian construction of 'wrapping money to evolve money' we are simply stating that there is a complete loss of continuity of information in this regard. 
 
-Once money evolves to wrap itself, you can’t necessarily deconstruct the (capacitant) origin of it. 
+Once money evolves to wrap itself, you can’t necessarily deconstruct the (capacitant) origin of it.
+
 
 In this sense the value in the money is inducted.
 
