@@ -1,4 +1,6 @@
-I had always found this passing reference by Nash to be curious:
+## Re-Considerations of the Machiavellian Field
+
+Consider this passing reference from Nash's Ideal Money:
 
 >  The voters in the U.K. are expecting to have the opportunity to vote in a referendum relating to the adoption, for the U.K., of the euro (which is already adopted in Ireland). Here they have a dramatic conflict, since the pound was the original currency of “the gold standard”, with its value pegged to gold in 1717 by Isaac Newton who was then Master of the Mint. (Of course it was not irrelevant that George II, the king then, was an early Hanoverian and also ruled territories in Germany.)
 
