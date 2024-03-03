@@ -99,3 +99,4 @@ ___
 # Nash Cooperation
 * [On the Synthesis of Bohmian Hidden Variables Consensus Field and Nash ProCooperative Game Theory](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-of-Bohmian-Hidden-Variables-Consensus-Field--and-Nash-ProCooperative-Game-Theory)
 * [BitcoinWrapsNashCooperation](https://github.com/jalToorey/IdealMoney/wiki/BitcoinWrapsNashCooperation)
+* [asdf](https://github.com/jalToorey/IdealMoney/On-Nash-Consensus-as-An-Extension-of-Nakamoto-Consensus)
