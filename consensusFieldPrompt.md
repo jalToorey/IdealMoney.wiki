@@ -30,7 +30,7 @@ Depending on what is used as the basis for canonical transformation then would d
 
 And so this is an example that shows how the consensus field can be a concept that is very well and broadly defined.
 
-##On The Fluxation of the Consensus Field
+## On The Fluxation of the Consensus Field
 
 We haven’t yet fully defined the consensus field, and we mean it to be defined as usefully as possible, and so thus we have implied a transformation from the former to the latter.  
 
