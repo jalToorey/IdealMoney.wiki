@@ -29,7 +29,7 @@
 [nashLinterGPT Demo](https://chat.openai.com/g/g-CcNlCDjI1-nash-linter)
 * [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/nashLinter)
 *  [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
-* [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter--Syntax)
+* [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/Our-Linter-Syntax)
 * [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
 
 ### Linter Knowledge
