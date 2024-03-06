@@ -26,4 +26,4 @@
 
 https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal
 
-This proposal is a representation of all of the dialogue and discuss over the last 10+ years since the origination of the Nashian Orientation of bitcoin.  Its already been in the hands and discussions of many others.  Feel free to contribute and opine (unless you already said something stupid against it of course).
+This proposal is a representation of all of the dialogue and discussion over the last 10+ years since the origination of the Nashian Orientation of bitcoin.  Its already been in the hands and conversations of many others.  Feel free to contribute and opine (unless you already said something stupid against it of course).
