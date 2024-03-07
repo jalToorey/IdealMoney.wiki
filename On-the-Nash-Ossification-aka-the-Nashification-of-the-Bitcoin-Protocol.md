@@ -1,7 +1,7 @@
 ### User
 > let's construct `nash ossification aka nashification`
 
-### GPT
+### nashLinter
 > To construct the concept of "Nash ossification" or "Nashification," we need to consider the principles and theories associated with John Nash, particularly his work in game theory, equilibrium concepts, and how these might be applied or become ossified in specific systems or contexts.
 
 > In Nash's work, an equilibrium (specifically, a Nash Equilibrium) represents a state where no player in a game can benefit by changing their strategy unilaterally. This concept has been widely applied across economics, computer science, and social sciences to understand and predict the outcome of strategic interactions.
