@@ -1,7 +1,7 @@
 ### User
 > let's construct `nash ossification aka nashification`
 
-### GPT
+### nashLinter
 > To construct the concept of "Nash ossification" or "Nashification," we need to consider the principles and theories associated with John Nash, particularly his work in game theory, equilibrium concepts, and how these might be applied or become ossified in specific systems or contexts.
 
 > In Nash's work, an equilibrium (specifically, a Nash Equilibrium) represents a state where no player in a game can benefit by changing their strategy unilaterally. This concept has been widely applied across economics, computer science, and social sciences to understand and predict the outcome of strategic interactions.
@@ -26,4 +26,4 @@
 
 https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal
 
-This proposal is a representation of all of the dialogue and discuss over the last 10+ years since the origination of the Nashian Orientation of bitcoin.  Its already been in the hands and discussions of many others.  Feel free to contribute and opine (unless you already said something stupid against it of course).
+This proposal is a representation of all of the dialogue and discussion over the last 10+ years since the origination of the Nashian Orientation of bitcoin.  Its already been in the hands and conversations of many others.  Feel free to contribute and opine (unless you already said something stupid against it of course).
