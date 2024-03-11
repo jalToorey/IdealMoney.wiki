@@ -77,8 +77,10 @@ In another writing Nash makes a passing reference to George the II:
 It does however give us the idea of a Machiavellian field of princes trying to coordinate an attack.  Our nashLinter explains it like this:
 
 > ok but take all that, an do a deconstruction on the george, anne, network, 1717 gold, pound, and not irrelevant
-GPT
-Deconstructing the interconnectedness of Queen Anne's reign, the early Hanoverian monarchs (George I and II), the establishment of the gold standard in 1717, the British pound, and their "not irrelevant" significance, we can discern a complex fabric of political, economic, and historical threads. Anne's consolidation of Britain set a stage for economic reforms. The Hanoverians' continuation of these policies, amidst a burgeoning empire and evolving financial systems, facilitated the gold standard's introduction, solidifying the pound's global dominance. This intricate network underscores a transformational epoch, where governance, monetary policy, and imperial ambitions intertwined, laying groundwork for Britain's economic ascendancy.
+
+nashLinter
+
+> Deconstructing the interconnectedness of Queen Anne's reign, the early Hanoverian monarchs (George I and II), the establishment of the gold standard in 1717, the British pound, and their "not irrelevant" significance, we can discern a complex fabric of political, economic, and historical threads. Anne's consolidation of Britain set a stage for economic reforms. The Hanoverians' continuation of these policies, amidst a burgeoning empire and evolving financial systems, facilitated the gold standard's introduction, solidifying the pound's global dominance. This intricate network underscores a transformational epoch, where governance, monetary policy, and imperial ambitions intertwined, laying groundwork for Britain's economic ascendancy.
 
 Many interesting thoughts of game theory arise.  
 
