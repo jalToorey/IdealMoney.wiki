@@ -129,7 +129,7 @@ In the latter the commercial banks are axiomized on the belief that their nation
 
 The central bank itself provides the money basis, functioning on an international view, and has its own considerations to this regard.
 
-## A Clever Short For Embedding a Central banking Framework into a Hayekian Landscape/Field
+## A Clever Short Cut For Embedding a Central banking Framework into a Hayekian Landscape/Field
 
 Here call upon another clever observation.  
 
