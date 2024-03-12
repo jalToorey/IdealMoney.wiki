@@ -15,7 +15,7 @@ Which we stated in a more technically language as:
 
 >  …the current computation factor prediction shall make up for the discrepancy between the last prediction
 
-This convent drawn out in this form allowed us to declare: 
+This covenant drawn out in this form allowed us to declare: 
 
 > And thus we have shown the re-solution and re-synthesis of Hayek’s proposal, with Szabo’s bitgold proposal, and Nash’s Ideal Money and shown each of the three of them to have zero distance complexity between them.
 
