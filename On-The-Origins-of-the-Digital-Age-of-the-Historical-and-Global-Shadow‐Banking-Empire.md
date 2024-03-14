@@ -100,7 +100,7 @@ Full Tilt was said to have been a ponzi and that when its payment processing was
 
 > Scheinberg was indicted on five criminal charges related to Pokerstars under United States federal laws.[4] In September 2020, he was sentenced to pay a fine of $30,000 with no jail time.[5]
 
-## Of Bodgo Casino Owner Calvin Ayre
+## Of Bodgog Casino Owner Calvin Ayre
 On February 23 2012 [Calvin Ayre](https://en.wikipedia.org/wiki/Calvin_Ayre) et al faced [charges for their website casino Bodog based on the new re-interpretation of the Wire Act](https://www.govinfo.gov/content/pkg/CRPT-109hrpt412/html/CRPT-109hrpt412-pt2.htm):
 
 > In February 2012, Ayre and three other individuals were indicted by the US Attorney for Maryland on charges of illegal gambling and money laundering related to conduct that occurred before the 2006 passage of the Unlawful Internet Gambling Enforcement Act (UIGEA). Ayre released a statement via CalvinAyre.com saying he viewed the indictment as "abuse of the US criminal justice system for the commercial gain of large US corporations." Ayre also noted that the US Attorney had seized Bodog.com, a domain that had been dormant since the Bodog brand revoked its licensing agreement with MMGG the previous year.[35][36]
@@ -116,7 +116,7 @@ James Philip, age 58;
 David Ferguson; and
 Derrick Maloney.
 
-Bodgo was serving US accounts from different countries around the world: 
+Bodgog was serving US accounts from different countries around the world: 
 
 > The two count indictment alleges that from at least June 9, 2005 to January 6, 2012 the defendants conducted an illegal gambling business involving online sports betting. The defendants and their conspirators allegedly moved funds from Bodog’s accounts located in Switzerland, England, Malta, Canada and elsewhere to pay winnings to gamblers, and to pay media brokers and advertisers located in the United States
 
