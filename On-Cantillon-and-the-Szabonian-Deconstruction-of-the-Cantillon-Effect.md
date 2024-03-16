@@ -4,7 +4,7 @@ The Cantillon effect is often cited by those that tout gold or bitcoin as the sa
 
 The Cantillon effect is usually cited by these groups with the implication that it shows that money printed by central banks makes the rich richer. That new money introduced benefits those that receive it first and those that receive it first are the wealthy and political privileged.
 
-These groups advocate then of central banking and return to commodity backed money.
+These groups advocate the end of central banking and return to commodity backed money.
 
 Consider the explanation of what is called [the ‘Cantillon effect’ from wiki](https://en.wikipedia.org/wiki/Richard_Cantillon#cite_note-64):
 
