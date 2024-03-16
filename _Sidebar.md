@@ -78,6 +78,7 @@ Rheomode Construction Examples
 ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Covenation-of-Bitcoin)
 * [On The Catenation of Bitcoin and the Quantum Extension of Such](https://github.com/jalToorey/IdealMoney/wiki/On-The-Catenation-of-Bitcoin-and-the-Quantum-Extension-of-Such)
 * [On the Runation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Runation-of-Bitcoin)
+* [di‐vi‐nation](https://github.com/jalToorey/IdealMoney/wiki/di%E2%80%90vi%E2%80%90nation)
 
 ___
 # Quantum Curiosity (the Schrodinger's Cat) LLM Agent Modules
