@@ -17,7 +17,7 @@ Bohm encourages us to consider that our thought has intrinsic fragmentation that
 
 > … it has been pointed out that our thought is fragmented, mainly by our taking it for an image or model of ‘what the world is’.
 
-Bohm wants us to conisder that our use of thought, or the role we ascribe to it etc., has a ‘resistive’ or counterproductive phenomenon that affects our ability to properly organize as a society:
+Bohm wants us to consider that our use of thought, or the role we ascribe to it etc., has a ‘resistive’ or counterproductive phenomenon that affects our ability to properly organize as a society:
 
 > Such thought was shown to bring about a thoroughgoing confusion that tends to permeate every phase of life, and that ultimately makes impossible the solution of individual and social problems.
 

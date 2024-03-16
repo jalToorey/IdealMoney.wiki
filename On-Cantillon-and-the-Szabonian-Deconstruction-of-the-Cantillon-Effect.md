@@ -4,7 +4,7 @@ The Cantillon effect is often cited by those that tout gold or bitcoin as the sa
 
 The Cantillon effect is usually cited by these groups with the implication that it shows that money printed by central banks makes the rich richer. That new money introduced benefits those that receive it first and those that receive it first are the wealthy and political privileged.
 
-These groups advocate then of central banking and return to commodity backed money.
+These groups advocate the end of central banking and return to commodity backed money.
 
 Consider the explanation of what is called [the ‘Cantillon effect’ from wiki](https://en.wikipedia.org/wiki/Richard_Cantillon#cite_note-64):
 
@@ -66,7 +66,7 @@ Cantillon expounds on the effects of the addition of new money to the economy.  
 
 > I reckon in general that an increase in actual money produces a proportional increase in consumption in a state, which gradually increases prices. If the increase in actual money comes from a state’s gold and silver mines, the mines’ owner, the entrepreneurs, the smelters, the refiners, and generally all those who work in them will increase their expenditure in line with their gains. At home they will consume more meat and wine or beer than they used to, and they will become accustomed to having better clothes, finer linen, and more ornate houses and other soughtafter commodities. Consequently they will give employment to some craftsmen who hitherto had not as much work and who, for the same reason, will increase their expenditure.  All of this increased expenditure on meat, wine, wool, and the like will necessarily reduce the share of other people in the state who are not the initial beneficiaries from the wealth of the mines in question. The bargaining in the market, with the demand for meat, wine, wool, and the like being stronger than usual, will not fail to increase their prices.
 
-He then continues with the effects, that same of the labor leaves, and what remains will demand higher wages: 
+He then continues with the effects, that some of the labor leaves, and what remains will demand higher wages: 
 
 > These high prices will encourage farmers to employ more land to produce them in another year; these same farmers will profit from this price increase and will, like the others, increase their family’s expenditure. As a consequence those who suffer first from this dearness and the increase in consumption [217] will be the landlords during the term of their leases, then their servants and all the workers or people on fixed wages on which their families depend. All of them will have to reduce their expenditure in proportion to the new consumption, which will force a large number of them to leave the state to earn their living elsewhere. Some will be laid off by the landlords, and it will happen that the others will ask for an increase in their wages so as to live as before.
 
@@ -102,13 +102,13 @@ Cantillon explains of the nature of increasing the money supply of a state via f
 
 > Now if the increase of money in the state comes from a balance of foreign trade (that is, exporting articles and manufactures of greatervalue and in greater quantity than is imported, and consequently receiving the surplus in money), this annual increase in money will enrich a great number of the state’s merchants and entrepreneurs, and will give employment to numerous craftsmen and workers who provide the articles that are exported to the country from which the money is drawn. This will gradually increase the industrious inhabitants’ consumption, and raise the prices of land and labor. But the industrious people, who are eager to accumulate assets, will not initially increase their expenditure. They will wait until they have accumulated a good sum on which they can earn a guaranteed rate of interest independently of their trade. 
 
-Notice specifically the claim here, that as people get richer from being beneficiaries of foreign trade prices in their local land increase:
+Notice specifically the claim here, that as people get richer from being beneficiaries of foreign trade, prices in their local land increase:
 
 > When a great number of people have acquired considerable fortunes from this money, which regularly and annually enters the state, they are sure to increase their consumption and to raise the price of everything. Although this dearness leads them to greater expenditure, which they had not initially contemplated, they will for the most part continue as long as their capital lasts, given that nothing is easier or more agreeable for families than to increase their expenditure, and nothing is more difficult or more disagreeable for them than to cut back.
 
 That an inflow and thus an increase of gold money would INCREASE the prices is NOT concordant with the theory of money-printing that cites Cantillon.
 
-Rather what Cantillon is expounding on is the theory trade equilibrium among nations: 
+Rather what Cantillon is expounding on is the theory of trade equilibrium among nations: 
 
 > If an annual and continuous balance causes a considerable increase of money in a state, it will not fail to increase consumption, raise the price of everything, and even diminish the number of inhabitants, unless an additional amount of commodities is drawn from abroad proportional to the increase in consumption. Moreover, it is normal for states that have acquired a considerable quantity of money to import many things from neighboring countries where money is scarce and consequently everything is cheap. But as money must be sent to pay for this, the balance of trade will be reduced. The cheap price of land and labor in foreign countries where money is scarce will naturally encourage the establishment of manufactures and works there similar to those of the state, but initially they will not be as perfect or as greatly valued.
 
@@ -203,7 +203,7 @@ What is inevitable, Cantillon points out, is that the increase in money in the o
 
 ##  On the Effects of the Cost of Shipping on the Profits of Respective States of Manufacturing Same Goods
 
-Cantillon begins to extends his observation of the cost of transport from the capital/province paradigm to the nation level (a higher level or meta-view but with distance complexity) with regards to maritime shipping.  Comparative efficiencies in this kind of transport cost would undercut cheaper labor and draw the flow of money form the object state:
+Cantillon begins to extend his observation of the cost of transport from the capital/province paradigm to the nation level (a higher level or meta-view but with distance complexity) with regards to maritime shipping.  Comparative efficiencies in this kind of transport cost would undercut cheaper labor and draw the flow of money form the object state:
 
 > However, if some other maritime state tries to perfect similar articles along with its shipping, it will, through its cheap prices, capture many branches of trade from the state in question. Consequently, this latter state will start to lose its balance of trade and will be obliged every year to send abroad part of its money to pay for the commodities that it imports.
 
@@ -320,7 +320,7 @@ Through our framework of Szabonian deconstruction we would see this act as most 
 
 In today’s current events this deconstruction speaks interestingly to the efforts of Ukraine but also perhaps Argentina as their new state head claims to be starkly anti-socialist but must find new investment (traditionally this might suggest pressure to sell a socialist type framework so there could be the test of whether or not the new anti-socialist leader is just a socialist with the added axiom that he is not).
 
-##On the Equilibrium of States that Fall And Revive
+## On the Equilibrium of States that Fall And Revive
 
 Again it's not Cantillon's point to suggest that adding money to an economy, even through foreign investment, leads to its ruin.  But rather that ultimately its its the circle of life of a state to rise and fall again and again, through this fashion:
 
@@ -409,7 +409,7 @@ On the part that Cantillon admits there is "chicanery", trickery, he states its 
 
 He notes this process doesn’t necessarily add excessive banknotes into the system:
 
- It is then certain that a bank, in concert with a minister, is able to increase and support the price of public stock and to lower the state’s rate of interest with the consent of this minister, when these operations are discreetly managed and in this way free the state of its debts. But these refinements, which open the door to making great fortunes, are rarely managed for the sole benefit of the state, and those who operate them are often corrupted. The excessive banknotes that are created and issued on these occasions do not disturb the circulation because, as they are employed for the purchase and sale of capital stock, they are not used for household expenditure and they are not converted into silver. 
+> It is then certain that a bank, in concert with a minister, is able to increase and support the price of public stock and to lower the state’s rate of interest with the consent of this minister, when these operations are discreetly managed and in this way free the state of its debts. But these refinements, which open the door to making great fortunes, are rarely managed for the sole benefit of the state, and those who operate them are often corrupted. The excessive banknotes that are created and issued on these occasions do not disturb the circulation because, as they are employed for the purchase and sale of capital stock, they are not used for household expenditure and they are not converted into silver. 
 
 Cantillon ends with observation that if the system reverses it could implode:
 
