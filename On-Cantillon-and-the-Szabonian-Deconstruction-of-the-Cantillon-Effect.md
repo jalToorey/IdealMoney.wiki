@@ -203,7 +203,7 @@ What is inevitable, Cantillon points out, is that the increase in money in the o
 
 ##  On the Effects of the Cost of Shipping on the Profits of Respective States of Manufacturing Same Goods
 
-Cantillon begins to extends his observation of the cost of transport from the capital/province paradigm to the nation level (a higher level or meta-view but with distance complexity) with regards to maritime shipping.  Comparative efficiencies in this kind of transport cost would undercut cheaper labor and draw the flow of money form the object state:
+Cantillon begins to extend his observation of the cost of transport from the capital/province paradigm to the nation level (a higher level or meta-view but with distance complexity) with regards to maritime shipping.  Comparative efficiencies in this kind of transport cost would undercut cheaper labor and draw the flow of money form the object state:
 
 > However, if some other maritime state tries to perfect similar articles along with its shipping, it will, through its cheap prices, capture many branches of trade from the state in question. Consequently, this latter state will start to lose its balance of trade and will be obliged every year to send abroad part of its money to pay for the commodities that it imports.
 
