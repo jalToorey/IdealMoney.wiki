@@ -409,7 +409,7 @@ On the part that Cantillon admits there is "chicanery", trickery, he states its 
 
 He notes this process doesn’t necessarily add excessive banknotes into the system:
 
- It is then certain that a bank, in concert with a minister, is able to increase and support the price of public stock and to lower the state’s rate of interest with the consent of this minister, when these operations are discreetly managed and in this way free the state of its debts. But these refinements, which open the door to making great fortunes, are rarely managed for the sole benefit of the state, and those who operate them are often corrupted. The excessive banknotes that are created and issued on these occasions do not disturb the circulation because, as they are employed for the purchase and sale of capital stock, they are not used for household expenditure and they are not converted into silver. 
+> It is then certain that a bank, in concert with a minister, is able to increase and support the price of public stock and to lower the state’s rate of interest with the consent of this minister, when these operations are discreetly managed and in this way free the state of its debts. But these refinements, which open the door to making great fortunes, are rarely managed for the sole benefit of the state, and those who operate them are often corrupted. The excessive banknotes that are created and issued on these occasions do not disturb the circulation because, as they are employed for the purchase and sale of capital stock, they are not used for household expenditure and they are not converted into silver. 
 
 Cantillon ends with observation that if the system reverses it could implode:
 
