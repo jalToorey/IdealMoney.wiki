@@ -125,7 +125,7 @@ In [Central Banking 101 Andrew Wang](https://www.amazon.ca/Central-Banking-101-J
 
 > The basic business model of a shadow bank is to use shorter-term loans to invest in longer-dated assets. This mismatch creates an opportunity for profit as longer-term interest rates are usually higher than shorter-interest rates. The shadow bank may also be earning a risk premium by investing in riskier assets. This bank-like business model also makes shadow banks vulnerable to bank runs when their investors refuse to renew their loans. Without access to the Fed as lender of last resort, shadow banks may have to sell assets to meet investor withdrawals. During a panic, they would have to s assets at large discounts, potentially incurring large losses. The 2008 Financial Crisis and the 2020 COVID-19 panic were largely due to runs of the the shadow banking system.
 
-Then such a need for a general trend would have great difficulty in a deflationary wave.  This would be because of the effects the REVERSE of the Cantillon effect.  There is reason that bringing the tides back IN should have any order at all.  An strong wind of deflation would have strong smoke-out effects.
+Then such a need for a general trend would have great difficulty in a deflationary wave.  This would be because of the effects the REVERSE of the Cantillon effect.  There is reason that bringing the tides back IN should have any order at all.  A strong wind of deflation would have strong smoke-out effects.
 
 ## On the Technology Required for Shadowbanking 
 
