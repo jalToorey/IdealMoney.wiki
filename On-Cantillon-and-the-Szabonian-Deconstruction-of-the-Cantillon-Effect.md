@@ -320,7 +320,7 @@ Through our framework of Szabonian deconstruction we would see this act as most 
 
 In today’s current events this deconstruction speaks interestingly to the efforts of Ukraine but also perhaps Argentina as their new state head claims to be starkly anti-socialist but must find new investment (traditionally this might suggest pressure to sell a socialist type framework so there could be the test of whether or not the new anti-socialist leader is just a socialist with the added axiom that he is not).
 
-##On the Equilibrium of States that Fall And Revive
+## On the Equilibrium of States that Fall And Revive
 
 Again it's not Cantillon's point to suggest that adding money to an economy, even through foreign investment, leads to its ruin.  But rather that ultimately its its the circle of life of a state to rise and fall again and again, through this fashion:
 
