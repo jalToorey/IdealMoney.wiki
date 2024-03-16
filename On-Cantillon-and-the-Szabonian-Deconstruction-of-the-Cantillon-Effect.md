@@ -102,7 +102,7 @@ Cantillon explains of the nature of increasing the money supply of a state via f
 
 > Now if the increase of money in the state comes from a balance of foreign trade (that is, exporting articles and manufactures of greatervalue and in greater quantity than is imported, and consequently receiving the surplus in money), this annual increase in money will enrich a great number of the state’s merchants and entrepreneurs, and will give employment to numerous craftsmen and workers who provide the articles that are exported to the country from which the money is drawn. This will gradually increase the industrious inhabitants’ consumption, and raise the prices of land and labor. But the industrious people, who are eager to accumulate assets, will not initially increase their expenditure. They will wait until they have accumulated a good sum on which they can earn a guaranteed rate of interest independently of their trade. 
 
-Notice specifically the claim here, that as people get richer from being beneficiaries of foreign trade prices in their local land increase:
+Notice specifically the claim here, that as people get richer from being beneficiaries of foreign trade, prices in their local land increase:
 
 > When a great number of people have acquired considerable fortunes from this money, which regularly and annually enters the state, they are sure to increase their consumption and to raise the price of everything. Although this dearness leads them to greater expenditure, which they had not initially contemplated, they will for the most part continue as long as their capital lasts, given that nothing is easier or more agreeable for families than to increase their expenditure, and nothing is more difficult or more disagreeable for them than to cut back.
 
