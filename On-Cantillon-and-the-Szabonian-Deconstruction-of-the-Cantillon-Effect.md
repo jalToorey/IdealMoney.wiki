@@ -108,7 +108,7 @@ Notice specifically the claim here, that as people get richer from being benefic
 
 That an inflow and thus an increase of gold money would INCREASE the prices is NOT concordant with the theory of money-printing that cites Cantillon.
 
-Rather what Cantillon is expounding on is the theory trade equilibrium among nations: 
+Rather what Cantillon is expounding on is the theory of trade equilibrium among nations: 
 
 > If an annual and continuous balance causes a considerable increase of money in a state, it will not fail to increase consumption, raise the price of everything, and even diminish the number of inhabitants, unless an additional amount of commodities is drawn from abroad proportional to the increase in consumption. Moreover, it is normal for states that have acquired a considerable quantity of money to import many things from neighboring countries where money is scarce and consequently everything is cheap. But as money must be sent to pay for this, the balance of trade will be reduced. The cheap price of land and labor in foreign countries where money is scarce will naturally encourage the establishment of manufactures and works there similar to those of the state, but initially they will not be as perfect or as greatly valued.
 
