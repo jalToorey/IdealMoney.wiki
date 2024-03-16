@@ -104,4 +104,4 @@ ___
 * [On the Nash Ossification aka the Nashification of the Bitcoin Protocol](https://github.com/jalToorey/IdealMoney/wiki/On-the-Nash-Ossification-aka-the-Nashification-of-the-Bitcoin-Protocol)
 * [Byzantine Money](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Money)
 ___
-[definitions](https://github.com/jalToorey/IdealMoney/wiki/definitions)
+* [definitions](https://github.com/jalToorey/IdealMoney/wiki/definitions)
