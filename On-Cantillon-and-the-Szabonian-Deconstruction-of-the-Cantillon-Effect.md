@@ -263,7 +263,7 @@ Whatever today’s version is and whatever prompts we biased our inquiry with we
 > This perspective enriches the understanding of monetary theory by highlighting that the effects of the money supply are not uniform or one-dimensional; rather, they are multifaceted and can vary greatly depending on the context, including the economic structure, the specific goods and services in question, and the overall economic policy environment. By noting Cantillon's emphasis on the possibility and implications of having too little money, you're pointing out that economic analyses must consider both sides of the coin: not just the inflationary risks of too much money but also the deflationary or stagnation risks of too little money in circulation. This nuanced approach is vital for a comprehensive understanding of monetary policy's role in economic health and development.
 
 
-## On the Nation Versus Nation View of the Cantillon Effect and the Cantillon Caveat
+## On the 'Nation Versus Nation View' of the Cantillon Effect and the Cantillon Caveat
 
 Notice that Cantillon is arguing that it is to the benefit of the state in comparison to the other states, not the citizenry that it PROPERLY maintains its money supply (properly as opposed to overprints).
 
