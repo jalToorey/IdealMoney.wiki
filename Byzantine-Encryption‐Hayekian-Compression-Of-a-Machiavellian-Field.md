@@ -121,7 +121,7 @@ We would like to reconsider the value of such a thought experiment and suggest t
 Hidden variables were a useful construct throughout our studies and our work.
 ## On Chasing The Shadow Dragon
 
-In [Central Banking 101 Andrew Wang](https://www.amazon.ca/Central-Banking-101-Joseph-Wang/dp/0999136747) reminds us that shadowing banking intrinsically relies on credit waves from its onshore counterpart:
+In [Central Banking 101 Joseph Wang](https://www.amazon.ca/Central-Banking-101-Joseph-Wang/dp/0999136747) reminds us that shadowing banking intrinsically relies on credit waves from its onshore counterpart:
 
 > The basic business model of a shadow bank is to use shorter-term loans to invest in longer-dated assets. This mismatch creates an opportunity for profit as longer-term interest rates are usually higher than shorter-interest rates. The shadow bank may also be earning a risk premium by investing in riskier assets. This bank-like business model also makes shadow banks vulnerable to bank runs when their investors refuse to renew their loans. Without access to the Fed as lender of last resort, shadow banks may have to sell assets to meet investor withdrawals. During a panic, they would have to s assets at large discounts, potentially incurring large losses. The 2008 Financial Crisis and the 2020 COVID-19 panic were largely due to runs of the the shadow banking system.
 
