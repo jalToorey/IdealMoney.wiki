@@ -119,7 +119,7 @@ We would like to reconsider the value of such a thought experiment and suggest t
 > Physicists such as Alain Aspect and Paul Kwiat have performed experiments that have found violations of these inequalities up to 242 standard deviations.[23] This rules out local hidden-variable theories, but does not rule out non-local ones. Theoretically, there could be experimental problems that affect the validity of the experimental findings.
 
 Hidden variables were a useful construct throughout our studies and our work.
-## On Chasing a The Shadow Dragon
+## On Chasing The Shadow Dragon
 
 In [Central Banking 101 Andrew Wang](https://www.amazon.ca/Central-Banking-101-Joseph-Wang/dp/0999136747) reminds us that shadowing banking intrinsically relies on credit waves from its onshore counterpart:
 
