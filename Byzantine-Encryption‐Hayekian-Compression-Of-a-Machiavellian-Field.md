@@ -129,7 +129,7 @@ Then such a need for a general trend would have great difficulty in a deflationa
 
 ## On the Technology Required for Shadowbanking 
 
-The eerie thing about Wang's observations is that we have never not had shadowbanking, and the internet implies shadowbanking could manifest itself anywhere.
+The eerie thing about Wang's observations is that we have never not had shadowbanking, although the internet implies shadowbanking could manifest itself anywhere with even greater efficiency.
 
 This gives the credit waves a different narrative. 
 
