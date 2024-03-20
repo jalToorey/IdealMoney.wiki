@@ -181,7 +181,7 @@ The concept of the provinces where goods are produced versus the capital where a
 
 As does Cantillon.
 
-Nevertheless he assert his intention and point which is not a framework for central banking but simply an observation of the unpredictability of the the DISTRIBUTION of the change in prices:
+Nevertheless he asserts his intention and point which is not a framework for central banking but simply an observation of the unpredictability of the the DISTRIBUTION of the change in prices:
 
 > I conclude that an expansion of actual money in a state always produces an increase of consumption and a propensity toward greater expenditure. But the higher prices caused by this money are not found equally across all kinds of commodities and merchandise in proportion to the quantity of this money, except when what is introduced remains in the same channels of circulation as before, that is, unless those who used to pay one ounce of money in the markets are the same, and the only ones who now pay two ounces when the amount of money in circulation is increased to double its weight, which is something that seldom occurs. I conceive that when a large amount of extra money is introduced into a state, the new money brings a new turn to consumption and even to the speed of circulation; however, it is not possible to assess the exact extent.
 
@@ -263,7 +263,7 @@ Whatever today’s version is and whatever prompts we biased our inquiry with we
 > This perspective enriches the understanding of monetary theory by highlighting that the effects of the money supply are not uniform or one-dimensional; rather, they are multifaceted and can vary greatly depending on the context, including the economic structure, the specific goods and services in question, and the overall economic policy environment. By noting Cantillon's emphasis on the possibility and implications of having too little money, you're pointing out that economic analyses must consider both sides of the coin: not just the inflationary risks of too much money but also the deflationary or stagnation risks of too little money in circulation. This nuanced approach is vital for a comprehensive understanding of monetary policy's role in economic health and development.
 
 
-## On the Nation Versus Nation View of the Cantillon Effect and the Cantillon Caveat
+## On the 'Nation Versus Nation View' of the Cantillon Effect and the Cantillon Caveat
 
 Notice that Cantillon is arguing that it is to the benefit of the state in comparison to the other states, not the citizenry that it PROPERLY maintains its money supply (properly as opposed to overprints).
 
