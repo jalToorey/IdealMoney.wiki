@@ -17,3 +17,20 @@ Now, combining the principles of rheomodes with the action of inscribing, we mig
 > Irre-inscriptation: This could denote a situation or approach where the act of inscribing is misaligned with the context, failing to recognize the deeper interconnectedness of the message, medium, and process.
 
 Using these concepts, "to inscribe" in the rheomodic sense would not just mean to etch or write on something, but to engage in a mindful, interconnected process of communication and creation that acknowledges and respects the dynamics between the message, the medium, and the broader context.
+
+
+___
+
+On the Inscriptation of [the Jewish holy site ‘the western wall’](https://en.wikipedia.org/wiki/Placing_notes_in_the_Western_Wall):
+
+> Placing notes in the Western Wall refers to the practice of placing slips of paper containing written prayers to God into the cracks of the Western Wall, a Jewish holy site in the Old City of Jerusalem.
+
+> It is claimed that occurrence of such a phenomenon dates from the early 18th century and stems from the Jewish tradition that the Divine Presence rests upon the Western Wall. There is however a dispute as to whether it is permissible according to Jewish law to insert slips of paper in to the crevices.[1] Some argue that the practice debases the holiness of the Wall and that the placement of notes should be discontinued.[1]
+
+The earliest account of placing prayer notes into the cracks and crevices of the Western Wall was recounted by Rabbi Chaim Elazar Spira of Munkatch (d. 1937) and involved Rabbi Chaim ibn Attar (d. 1743) who instructed a destitute man to place an amulet between the stones of the Wall.[2]
+
+The rationale behind placing prayer notes in the Wall has been traced to the Midrashic teaching that the Divine Presence has never moved from the Western Wall,[3][dubious – discuss] and the Kabbalistic teaching that all prayers ascend to Heaven through the Temple Mount, which the Western Wall abuts.[4][5][6]
+
+On The Burning or Burying of Western Wall Inscriptations
+
+> According to Jewish law, prayer notes may not be thrown away[citation needed]; there is a difference of opinion as to whether they should be burned or buried. According to Rabbi Shmuel Rabinowitz, Rabbi of the Western Wall and author of Minhagei HaKotel, a book of halakhot about the Western Wall, burning is a "pure" way to deal with the notes, but burying them is more honorable.[8] Rabinowitz further states that the letters are buried because they have the status of letters to God.[11] Twice a year, ahead of Rosh Hashanah and Passover,[12] Rabinowitz and his assistants collect the notes left in the Wall and bury them in the Jewish cemetery on the Mount of Olives.[8][13]
