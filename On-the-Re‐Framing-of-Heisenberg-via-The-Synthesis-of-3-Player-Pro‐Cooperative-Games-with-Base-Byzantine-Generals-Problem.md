@@ -10,7 +10,7 @@ To ‘re-frame’ something, is to change the nature of the observations of cont
 
 ## Nash Pro-cooperative 3 Players Games
 
->  Related to the display charts we are presenting is a concept of "pro-cooperative games".~ https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Archives.and.Prior.Communications/Commentaries/Pro-Cooperative_Games/pro-coop.319.505.2005.txt
+>  Related to the display charts we are presenting is a concept of "pro-cooperative games".~[Nash meme pro-cooperative games](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Archives.and.Prior.Communications/Commentaries/Pro-Cooperative_Games/pro-coop.319.505.2005.txt)
 
 From [Nash’s Research Studies Approaching Cooperative Games with New Methods](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Book_Chapter_text.2012.429/) he outlines the concept of pro-cooperative games with 3 players: 
 
