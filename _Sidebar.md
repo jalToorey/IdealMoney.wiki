@@ -104,5 +104,6 @@ ___
 * [On Nash Consensus as An Extension of Nakamoto Consensus](https://github.com/jalToorey/IdealMoney/wiki/On-Nash-Consensus-as-An-Extension-of-Nakamoto-Consensus)
 * [On the Nash Ossification aka the Nashification of the Bitcoin Protocol](https://github.com/jalToorey/IdealMoney/wiki/On-the-Nash-Ossification-aka-the-Nashification-of-the-Bitcoin-Protocol)
 * [Byzantine Money](https://github.com/jalToorey/IdealMoney/wiki/Byzantine-Money)
+*[On the Re‐Framing of Heisenberg Via The Synthesis of 3 Player Pro‐Cooperative Games With Base Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Re%E2%80%90Framing-of-Heisenberg-Via-The-Synthesis-of-3-Player-Pro%E2%80%90Cooperative-Games-With-Base-Byzantine-Generals-Problem)
 ___
 * [definitions](https://github.com/jalToorey/IdealMoney/wiki/definitions)
