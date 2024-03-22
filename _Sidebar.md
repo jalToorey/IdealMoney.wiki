@@ -108,3 +108,7 @@ ___
 * [On the Re‐Framing of Heisenberg Via The Synthesis of 3 Player Pro‐Cooperative Games With Base Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Re%E2%80%90Framing-of-Heisenberg-Via-The-Synthesis-of-3-Player-Pro%E2%80%90Cooperative-Games-With-Base-Byzantine-Generals-Problem)
 ___
 * [definitions](https://github.com/jalToorey/IdealMoney/wiki/definitions)
+
+___
+
+[Similarities and Differences Between Mankind’s First Flight and the First Moon Landing](https://github.com/jalToorey/IdealMoney/wiki/Similarities-and-Differences--Between-Mankind%E2%80%99s-First-Flight--and-the-First-Moon-Landing)
