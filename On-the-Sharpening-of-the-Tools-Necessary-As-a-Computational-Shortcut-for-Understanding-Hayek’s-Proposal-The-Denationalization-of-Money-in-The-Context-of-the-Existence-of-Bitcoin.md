@@ -168,7 +168,7 @@ And then we derived from Nash’s Equilibrium proof the corollary that if we can
 
 Another burst of energy releases now when we consider a landscape of competing currencies each with their own ducat rating that falls somewhere on the range of ducat- to ducat+.
 
-Then to re-synthesis, and begin the formalization of Hayek we simply suggest that there is a Nash Equilibrium such that if all currency providers did in fact manage to provide ducatH stable currencies no issuer would be able to change their issuance strategy and gain.
+Then to re-synthesize, and begin the formalization of Hayek we simply suggest that there is a Nash Equilibrium such that if all currency providers did in fact manage to provide ducatH stable currencies no issuer would be able to change their issuance strategy and gain.
 
 This metaphor should be so easy to enter into that there is no need to produce the rigorous math to suggest it to be formalizable.  
 
