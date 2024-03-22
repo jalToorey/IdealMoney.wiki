@@ -69,7 +69,7 @@ Let us however think of this problem as an construction from Hayek’s view-but 
 
  We want to ask how we optimally distribute the resources of the world.  And so we ask how do we coordinate relations among the Nations?
 
-These are considerations are of a “Hayekian” landscape that he paints as follows:
+These are considerations of a “Hayekian” landscape that he paints as follows:
 
 > I shall assume for the rest of this discussion that it will be possible to establish a number of institutions in various parts of the world which are free to issue notes incompetition and similarly to carry cheque accounts in their individual denominations. I shall call these institutions simply 'banks', or 'issue banks' when necessary to distinguish them from other banks that do not choose to issue notes. I shall further assume that the name or denomination a bank chooses for its issue will be protected like a brand name or trade mark against unauthorised use, and that there will be the same protection against forgery as against that of any other document. These banks will then be vying for the use of their issue by the public by making them as convenient to use as possible.
 
