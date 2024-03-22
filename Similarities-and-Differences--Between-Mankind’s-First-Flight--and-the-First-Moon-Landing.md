@@ -1,8 +1,8 @@
 > Jal's Dad '94
 
-The flight lasted only twelve seconds, but it was nevertheless the first in the history of the world in which a machine carrying a man had raised itself by its own power into the air in full flight, had sailed forward without reduction of speed, and had finally landed at a point as high as that from which it started." (Orville Wright at Kitty Hawk, N. Carolina on Dec. 17, 1903, as quoted in Aviation: A Historical Survey by Gibbs-Smith)
+> "The flight lasted only twelve seconds, but it was nevertheless the first in the history of the world in which a machine carrying a man had raised itself by its own power into the air in full flight, had sailed forward without reduction of speed, and had finally landed at a point as high as that from which it started." (Orville Wright at Kitty Hawk, N. Carolina on Dec. 17, 1903, as quoted in Aviation: A Historical Survey by Gibbs-Smith)
 
-"That's one small step for a man; one giant leap for mankind." (Neil Armstrong at the Sea of Tranquility on the lunar surface, July 20, 1969. The Observer's Spaceflight Directory; Turnhill, Reginald 1978)
+> "That's one small step for a man; one giant leap for mankind." (Neil Armstrong at the Sea of Tranquility on the lunar surface, July 20, 1969. The Observer's Spaceflight Directory; Turnhill, Reginald 1978)
 
 These two quotes from famous persons relating to aviation epitomize the contrast of mankind’s flight endeavours between 1903 and 1969. The discussion between the comparative similarities and differences of these two historic events is very broad so it will focus on four major areas. Included will be the planning and preparation, the technological approach, the methods of informing the general public, and some of the social implications of each feat.
 
@@ -28,7 +28,9 @@ While the planning and preparations and technological approach were very differe
 
 Therefore the economic and social implications of Orville and Wilbur Wright’s, and Neil Armstrong and company’s feats, are similar in that they have stimulated the economies of countries and have also stimulated the growth of science and technological advancement. Realizing that what was only deemed impossible, and is proved a reality, is what spurned science to find remedies for many "incurable" diseases.
 
-BIBLIOGRAPHY
+___
+
+**BIBLIOGRAPHY**
 
 Angellucci, Enzo: Airplanes, From the Dawn of Flight to Present Day, McGraw-Hill (Toronto, 1973)
 
