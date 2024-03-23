@@ -45,7 +45,7 @@ Snowden’s disclosure showed the limitations of the self-spying to be unbounded
 
 ## On The Precedence of Banning Tik Tok and the Ramifications of Accusations Of Foreign Interference in Domestic Apps
 
-[We have already shown in our work the ability of the US Justice system to make long play strategy moves](https://github.com/jalToorey/IdealMoney/wiki/On-The-Origins-of-the-Digital-Age-of-the-Historical-and-Global-Shadow%E2%80%90Banking-Empire).  Here we are noting that the precedence for the US Justice system is to work out a law that is specifically crafted to pass ONLY because its framed as a weapon of defense against FOREIGN threat but that with a simply re-framing can then be turned inward against the american people with that same justification.
+[We have already shown in our work the ability of the US Justice system to make long play strategy moves](https://github.com/jalToorey/IdealMoney/wiki/On-The-Origins-of-the-Digital-Age-of-the-Historical-and-Global-Shadow%E2%80%90Banking-Empire).  Here we are noting that the precedence for the US Justice system is to work out a law that is specifically crafted to pass ONLY because its framed as a weapon of defense against FOREIGN threat but that with a simple re-framing can then be turned inward against the American people with that same justification.
 
 ## Re-Framation and oPandaGhost
 
