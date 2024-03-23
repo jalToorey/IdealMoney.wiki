@@ -16,7 +16,7 @@ The PATRIOT act was outcome of the 9/11’s which changed america forever:
 
 > The USA PATRIOT Act (commonly known as the Patriot Act) was a landmark Act of the United States Congress, signed into law by President George W. Bush. The formal name of the statute is the Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism (USA PATRIOT) Act of 2001
 
-The key point here is the narrative that the act was meant to protect the people and this allowed it to pass through the constitutional filters:
+The key point here is the narrative that the act was meant to protect the people from FOREIGN attack and this allowed it to pass through the constitutional filters:
 
 > Expanded [surveillance](https://en.wikipedia.org/wiki/Surveillance) abilities of law enforcement, including by [tapping](https://en.wikipedia.org/wiki/Telephone_tapping) domestic and international phones;
 Easier interagency communication to allow federal agencies to more effectively use all available resources in [counterterrorism](https://en.wikipedia.org/wiki/Counterterrorism) efforts; and
