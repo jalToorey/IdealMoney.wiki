@@ -112,3 +112,5 @@ ___
 ___
 
 [Similarities and Differences Between Mankind’s First Flight and the First Moon Landing](https://github.com/jalToorey/IdealMoney/wiki/Similarities-and-Differences--Between-Mankind%E2%80%99s-First-Flight--and-the-First-Moon-Landing)
+
+[On Integrated (Body and Awareness) Rheomodic Therapy](https://github.com/jalToorey/IdealMoney/wiki/On-Integrated-(Body-and-Awareness)-Rheomodic-Therapy)
