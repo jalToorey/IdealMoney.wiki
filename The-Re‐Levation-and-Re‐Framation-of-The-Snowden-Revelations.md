@@ -1,6 +1,6 @@
 In his book [Profit Over People](https://en.wikipedia.org/wiki/Profit_over_People) Noam Chomsky explains how the american deepstate aka CIA used undemocratic methods to rig the democratic process of Italy just after the world wars:
 
-> One of the first tasks of the CIA was to take part join the large-scale effort to undermine democracy in Italy In 1948, when it was feared that elections might come out the wrong way….
+> One of the first tasks of the CIA was to take part in the large-scale effort to undermine democracy in Italy In 1948, when it was feared that elections might come out the wrong way….
 
 > These are described as efforts “to stabilize. Italy.”
 
