@@ -111,6 +111,7 @@ ___
 
 ___
 
-[Similarities and Differences Between Mankind’s First Flight and the First Moon Landing](https://github.com/jalToorey/IdealMoney/wiki/Similarities-and-Differences--Between-Mankind%E2%80%99s-First-Flight--and-the-First-Moon-Landing)
+* [Similarities and Differences Between Mankind’s First Flight and the First Moon Landing](https://github.com/jalToorey/IdealMoney/wiki/Similarities-and-Differences--Between-Mankind%E2%80%99s-First-Flight--and-the-First-Moon-Landing)
 
-[On Integrated (Body and Awareness) Rheomodic Therapy](https://github.com/jalToorey/IdealMoney/wiki/On-Integrated-(Body-and-Awareness)-Rheomodic-Therapy)
+* [On Integrated (Body and Awareness) Rheomodic Therapy](https://github.com/jalToorey/IdealMoney/wiki/On-Integrated-(Body-and-Awareness)-Rheomodic-Therapy)
+* [The Re‐Levation and Re‐Framation of The Snowden Revelations](https://github.com/jalToorey/IdealMoney/wiki/The-Re%E2%80%90Levation-and-Re%E2%80%90Framation-of-The-Snowden-Revelations)
