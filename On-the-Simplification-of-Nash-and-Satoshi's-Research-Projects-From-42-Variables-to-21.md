@@ -10,6 +10,11 @@ Nash's observations of the difficulties of some formations of 3 player games bei
 
 ![image](https://github.com/jalToorey/IdealMoney/assets/8444850/acb3bee9-99c5-4552-a085-efafa5bcc46f)
 
+## Observed Market Clearing Phenomena
+
+In the paper [THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf) Nash notes in a section called "Observed Market Clearing Phenomena":
+
+> Relatively late in the period of the work on the calculation of numerical solutions we found, empirically (by observation), that some of the parameter values in calculated 556 J. F. Nash solutions were coming out the same. This was first noticed, but not understood, when we initially solved for solutions of entirely symmetric games (where b1 = b2 = b3). We found that of 4 distinct quantities describing a player’s choice for the allocation of utility (if the player would become the “final agent”) that two of these quantities were very nearly the same (according to the numerical calculations done with many decimal places of accuracy using Mathematica).
 
 ## Satoshi on the Addition 21 Million Until Covenant as a Basis For a Market Clearing Mechanism
 
@@ -17,8 +22,3 @@ Nash's observations of the difficulties of some formations of 3 player games bei
 
 > this inflation discussion was before the transaction fee mechanism and  fixed plan of 21 million coins was posted, so it may not be as  applicable anymore
 
-## Markets
-
-In the paper [THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf) Nash notes in a section called "Observed Market Clearing Phenomena":
-
-> Relatively late in the period of the work on the calculation of numerical solutions we found, empirically (by observation), that some of the parameter values in calculated 556 J. F. Nash solutions were coming out the same. This was first noticed, but not understood, when we initially solved for solutions of entirely symmetric games (where b1 = b2 = b3). We found that of 4 distinct quantities describing a player’s choice for the allocation of utility (if the player would become the “final agent”) that two of these quantities were very nearly the same (according to the numerical calculations done with many decimal places of accuracy using Mathematica).
