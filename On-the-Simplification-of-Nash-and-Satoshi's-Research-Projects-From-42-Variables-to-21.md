@@ -1,0 +1,17 @@
+In the writing [Research Studies Approaching Cooperative Games with New Methods](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Book_Chapter_text.2012.429/) Nash explains there is a limitation in solutions plausible or approachable when two players have too strong of 'control' (here we use control as a loose reference to whatever coalition gravitates to as there could be different applications to Nash's work):
+
+> Effectively, this phenomenon of alternative modes of cooperation, for the players in a game, was noticed mathematically when the smooth graph describing the cooperative behavior of the players in a model for cooperation of three players via “agencies” and “acceptances” failed to be continuable when one or two of the coalitions having only two members became too strong in comparison with the “grand coalition” (of all three of the players in the game
+
+## Re-Visiting the Base Case for the BGP
+
+## Transaction Fess 
+
+>  Inflation issues were superseded by changes I made later to support transaction fees and the limited circulation plan. 
+
+> this inflation discussion was before the transaction fee mechanism and  fixed plan of 21 million coins was posted, so it may not be as  applicable anymore
+
+## Markets
+
+In the paper [THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf) Nash notes in a section called "Observed Market Clearing Phenomena":
+
+> Relatively late in the period of the work on the calculation of numerical solutions we found, empirically (by observation), that some of the parameter values in calculated 556 J. F. Nash solutions were coming out the same. This was first noticed, but not understood, when we initially solved for solutions of entirely symmetric games (where b1 = b2 = b3). We found that of 4 distinct quantities describing a player’s choice for the allocation of utility (if the player would become the “final agent”) that two of these quantities were very nearly the same (according to the numerical calculations done with many decimal places of accuracy using Mathematica).
