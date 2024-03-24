@@ -4,13 +4,12 @@ In the writing [Research Studies Approaching Cooperative Games with New Methods]
 
 ## Re-Visiting the Base Case for the BGP
 
-Nash's observations of the difficulties of some formations of 3 player games being effectively irre-solvable is well exemplified by our base case representation of the Byzantine Generals problem which observers:
+Nash's observations of the difficulties of some formations of 3 player games being effectively irre-solvable is well exemplified by our base case representation of the [the Generalization and Possible Transformations of the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem) which observers:
 
 > no solution exists for three generals that works in the presence of a single traitor.
 
 ![image](https://github.com/jalToorey/IdealMoney/assets/8444850/acb3bee9-99c5-4552-a085-efafa5bcc46f)
 
-[On the Generalization and Possible Transformations of the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)
 
 ## Transaction Fess 
 
