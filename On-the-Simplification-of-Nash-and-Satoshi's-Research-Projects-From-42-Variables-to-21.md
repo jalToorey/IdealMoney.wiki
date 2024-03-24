@@ -22,3 +22,11 @@ In the paper [THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAME
 
 > this inflation discussion was before the transaction fee mechanism and  fixed plan of 21 million coins was posted, so it may not be as  applicable anymore
 
+
+## On the Functions Describing the Players
+
+> The Equations for the Equilibrium Solutions From the quantities above, not including the demand numbers, the patterns of the actual (steady) behavior of the three players is fully described. These numbers, 18 a-numbers and 24 u-numbers, or 42 parameters in all, therefore describe the directly observed behavior of the players.
+
+## On the Simplification From 42 to 21 Variables Of What Can Be Called The Lion's Share
+
+> When the game has symmetries the equation set can be much reduced. If b1 = b2 = b3 then all of the two player coalitions have the same strength and then we can look for solutions involving the same behavior for all players. Then the equations reduced to merely 7 in number (and this was a good basis for finding the first solutions!). If merely b1 = b2 then the coalitions (1, 3) and (2, 3) have the same strength and we can look for solutions with P1 and P2 in symmetrically patterned behavior. This leads to a reduction to 21 equations, and we did most of our work on calculations with these 21 equations since that level of symmetry was enough to yield differentiation among the various value concepts that could be compared.
