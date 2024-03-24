@@ -11,7 +11,7 @@ Nash's observations of the difficulties of some formations of 3 player games bei
 ![image](https://github.com/jalToorey/IdealMoney/assets/8444850/acb3bee9-99c5-4552-a085-efafa5bcc46f)
 
 
-## Transaction Fess 
+## Satoshi on the Addition 21 Million Until Covenant as a Basis For a Market Clearing Mechanism
 
 >  Inflation issues were superseded by changes I made later to support transaction fees and the limited circulation plan. 
 
