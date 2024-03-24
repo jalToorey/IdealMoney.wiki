@@ -17,7 +17,7 @@ In the paper [THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAME
 > Relatively late in the period of the work on the calculation of numerical solutions we found, empirically (by observation), that some of the parameter values in calculated 556 J. F. Nash solutions were coming out the same. This was first noticed, but not understood, when we initially solved for solutions of entirely symmetric games (where b1 = b2 = b3). We found that of 4 distinct quantities describing a player’s choice for the allocation of utility (if the player would become the “final agent”) that two of these quantities were very nearly the same (according to the numerical calculations done with many decimal places of accuracy using Mathematica).
 
 ## Satoshi's 21 Million Re-Covenation as a Basis For a Market Clearing Mechanism
-
+[Satoshi - Sirius emails 2009-2011](https://mmalmi.github.io/satoshi/)
 >  Inflation issues were superseded by changes I made later to support transaction fees and the limited circulation plan. 
 
 > this inflation discussion was before the transaction fee mechanism and  fixed plan of 21 million coins was posted, so it may not be as  applicable anymore
