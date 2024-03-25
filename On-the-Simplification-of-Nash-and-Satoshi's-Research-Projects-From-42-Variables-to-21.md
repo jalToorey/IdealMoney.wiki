@@ -84,6 +84,16 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 
 > Thus, in principle, game theorists working with this sort of modeling, where cooperation results from a repeated game equilibrium, need to consider to what extent they can justifiably think that perfection has been achieved with regard to how each player’s behavior can be considered to optimize in relation to his/her interaction with the others.
 
+## Re-visting the Re-Framation of Rheomodes
+
+Recall [our framework for The Bohmian Rheomode experiment](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) in Bohm describes dualistic nature of observation:
+
+> ..it is possible merely to observe language as it is, and has been, in various differing social groups and periods of history, but what we wish to do in this chapter is to experiment with changes in the structure of the common language. In this experimentation our aim is not to produce a well-defined alternative to present language structures. Rather, it is to see what happens to the language function as we change it, and thus perhaps to make possible a certain insight into how language contributes to the general fragmentation
+
+There is the language experimenter that perhaps uses a rheomode etc. but also the overall evolution of language the experiment insipres (for example maybe there can be other language experiments beyond rheomodes):
+
+> … one of the best ways of learning how one is conditioned by a habit (such as the common usage of language is, to a large extent) is to give careful and sustained attention to one’s overall reaction when one ‘makes the test’ of seeing what takes place when one is doing something significantly different from the automatic and accustomed function.
+
 ## On the Rheomodic Principle of the Nash Program
 
 The Nash Program is as if an evolving experiment in and of itself to be observed as it also makes its own internal observations.
