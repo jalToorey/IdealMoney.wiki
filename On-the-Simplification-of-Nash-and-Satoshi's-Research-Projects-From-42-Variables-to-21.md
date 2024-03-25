@@ -49,15 +49,19 @@ We feel this maps well to the [Byzantine Generals Problem](https://lamport.azure
 
 > "A small number of traitors cannot cause the loyal generals to adopt a bad plan."
 
-## On Studies of Possibilities for Games of Four Players 
-
-> There are types of CF games of 4 players that are essentially different from games of three or two players, yet which, because of symmetries of the game, would involve a much smaller number of strategy parameters to be determined than would be needed for a plausible model for a general sort of 4-person CF game.
-
-> Or another variety of very simple 4-person game for computational study would be, instead, a 4-person game where one player is different and three are isomorphic in form
 
 # Nash Program
 
 In THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES Nash coins and explains the Nash Program: 
 
 >...“Nash program” (which was the suggestion that the study of cooperative games should, somehow, be reduced to that of non-cooperative games).
+
+## On Studies of Possibilities for Games of Four Players
+
+The Nash Program considers games of players with respect to symmetrical simplifications:  
+
+> There are types of CF games of 4 players that are essentially different from games of three or two players, yet which, because of symmetries of the game, would involve a much smaller number of strategy parameters to be determined than would be needed for a plausible model for a general sort of 4-person CF game.
+
+> Or another variety of very simple 4-person game for computational study would be, instead, a 4-person game where one player is different and three are isomorphic in form
+
 
