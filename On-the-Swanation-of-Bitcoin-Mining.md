@@ -1,5 +1,6 @@
-Raphael Zagury
+ From [The What Bitcoin Did Podcast Episode The Perfect Bitcoin Allocation with Raphael Zagury](https://www.whatbitcoindid.com/podcast/the-perfect-bitcoin-allocation)
  
+RZ:
 > ….the 1% fee again which again doesn't make any sense no one at least not where I saw no one guessed that we were **mining and it's the only obvious answer** 
 
 > …we've been thinking about okay and even before…. **Cory has been thinking this for a long time it's like how do we, if we want to be longterm, we want to be a Bitcoin only company right and we want to be around, what else we need to do…?**
@@ -26,8 +27,10 @@ Raphael Zagury
 
 > **…we give transparency on everything so we have a dashboard** our mining dashboard which is the one we use to control the sites that they have access to **the same dashboard that we have so which again there are good things and bad things about that** the good part is that they saw the cash flow coming they saw the Bitcoin addresses right and again beauty of Bitcoin right they can actually literally track the address see what Bitcoin how much being Mined.
 
->_ **Peter: Riot's facility and I've I've seen them building I mean it's almost like a production line you have a uh one building that's completely done and full of as6 and hashing you got the next building that like you go in and they're still just doing the wiring and the next one's like the and it's like this production line of buildings that are basically Asic production, sorry Bitcoin production facilities, right this these take time they do so like I I I still can't get my head around how you deployed it so quickly**_
+Peter W Mac: 
+>_ **Riot's facility and I've I've seen them building I mean it's almost like a production line you have a uh one building that's completely done and full of as6 and hashing you got the next building that like you go in and they're still just doing the wiring and the next one's like the and it's like this production line of buildings that are basically Asic production, sorry Bitcoin production facilities, right this these take time they do so like I I I still can't get my head around how you deployed it so quickly**_
 
+RZ:
 > …so the difference between what Riot does and what we did something that is similar to what marathan did so **we don't hold we don't own our infrastructure right now so there are people there are some companies out there that all they do is build infrastructure** right so they were **they had access to cheap power right so they built a storage facility at the size of cheap power and Bitcoin miners would come in and would rent these rent these facilities** right and all of these guys that did that and these are usually in smaller scale but there's some large ones right uh all **most of them were suffering** because there was massive demand in the boom Market all of them overbuilt…
 
 > **because some of these they would pay long-term contracts for energy they need to have somebody they hashing** right and for most of these we got with them and said okay so here's what we're going to do, let's say you're getting 5 cents energy, you're going to give us the 5 cents energy, so it's pass through, but we're going to share some of the upside, so when we mine one Bitcoin we're going to give, I'm making this up, we're going to give you 0.1 Bitcoin for you right you-derisk both sides
