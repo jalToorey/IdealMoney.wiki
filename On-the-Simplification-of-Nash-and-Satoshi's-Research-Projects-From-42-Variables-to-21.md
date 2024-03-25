@@ -49,7 +49,6 @@ We feel this maps well to the [Byzantine Generals Problem](https://lamport.azure
 
 > "A small number of traitors cannot cause the loyal generals to adopt a bad plan."
 
-
 # Nash Program
 
 In THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES Nash coins and explains the Nash Program: 
@@ -64,7 +63,6 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 
 > Or another variety of very simple 4-person game for computational study would be, instead, a 4-person game where one player is different and three are isomorphic in form
 
-
 ## On Iterating Models of Models of Models of Games
 
 > The Methods for Finding Solutions and Calculating Data Points 
@@ -78,7 +76,7 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 
 ## On the Rheomodic Principle of the Nash Program
 
-The Nash Program is as if an evolving experiment in and of itself to be observe as it makes its own internal observations
+The Nash Program is as if an evolving experiment in and of itself to be observe as it makes its own internal observations.
 
 ## On Game Theoretical Re-evolutionary Re-Framation of The Three Body Problem
 
