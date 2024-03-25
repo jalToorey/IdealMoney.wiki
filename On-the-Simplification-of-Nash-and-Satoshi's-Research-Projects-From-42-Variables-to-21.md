@@ -39,7 +39,8 @@ He continues through the rigorous game theoretical explanation to conclude:
 
 > The forthcoming book of E. Maskin, which expands on his Presidential Address to the Econometric Society, has a theme that connects with our idea of “ProCooperative Games”. This is the theme of “externalities” as realistic considerations that are not included in the formal description of a game (say as a “CF game” in particular) and which COULD act, for example, to (effectively) prevent the formation of the grand coalition. We began to see that in our games studied by our modeling method (with agencies) that if the strengths of all of the 2-player coalitions were quite large (and comparable to v = (1, 2, 3) = +1) then that it would be quite reasonable, in a repeated game context, for there to be various stable equilibria. Thus any two of the players could be seen as being able to “learn” that they are natural allies and then, through an alliance, gain the lion’s share of all the possible benefits from the game.
 
-##
+## On The Re-Mapation of Nakamoto Consensus with Nash Consensus
+
 In THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES Nash notes a specification of the model: 
 
 > In the experiments it was found that it was possible to preserve and utilize “the method of acceptances”, in a general sense, so that coalitions were formed always by a process in which one player or one leader of an established coalition (or alliance) would elect to “accept” the leadership of another player or coalition leader.
