@@ -1,4 +1,4 @@
-
+## Are Greedy Wheat Grass Lumber (and Cattle) Farmers Responsible For Inflation and High Costs of Living
 Here we offer a more local re-framing of [Cantillon re: the Cantillon effect](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect) using Cantillon's words:
 
 > …an increase in actual money…gradually increases prices.
