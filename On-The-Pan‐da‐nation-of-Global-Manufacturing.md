@@ -24,6 +24,6 @@ From Richard Cantillon’s [An Essay on Economic Theory](https://mises.org/libra
 
 ## Re-Framation of Rainbows, light, PRISM and Meta-Data
 
-Recall from[The Re‐Levation and Re‐Framation of The Snowden Revelations](https://github.com/jalToorey/IdealMoney/wiki/The-Re%E2%80%90Levation-and-Re%E2%80%90Framation-of-The-Snowden-Revelations) [On the Simplification of Nash and Satoshi's Research Projects From 42 Variables to 21](https://github.com/jalToorey/IdealMoney/wiki/On-the-Simplification-of-Nash-and-Satoshi's-Research-Projects-From-42-Variables-to-21)):
+Recall from[The Re‐Levation and Re‐Framation of The Snowden Revelations](https://github.com/jalToorey/IdealMoney/wiki/The-Re%E2%80%90Levation-and-Re%E2%80%90Framation-of-The-Snowden-Revelations):
 
 >  Snowden summarized that "in general, the reality is this: if an NSA, FBI, CIA, DIA, etc. analyst has access to query raw SIGINT [signals intelligence] databases, they can enter and get results for anything they want.
