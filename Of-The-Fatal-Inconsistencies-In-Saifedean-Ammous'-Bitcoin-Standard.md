@@ -29,7 +29,7 @@ This is what we refer to as Szabonian deconstruction.  We mean to explain histor
 With that is mind, and with a quote of Mises from our previous essay, we note the curious nature of his assertion of the strength of his system:
 
 
-Its statements and propositions are not derived from experience. They are, like those of logic and mathematics, a priori. They are not subject to verification or falsification on the ground of experience and facts. 
+> Its statements and propositions are not derived from experience. They are, like those of logic and mathematics, a priori. They are not subject to verification or falsification on the ground of experience and facts. 
 
 And we said in our previous essay that Mises doesn’t mean to add an axiom to his system here, but rather he’s trying to express the notion that, praxeology, to which his system extends from, means to extend logic and reason, therefore IF DONE PROPERLY, one could make the assertion that even nature couldn’t break the reasoning. 
 
