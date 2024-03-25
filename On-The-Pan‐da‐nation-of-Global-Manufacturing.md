@@ -22,7 +22,7 @@ From Richard Cantillon’s [An Essay on Economic Theory](https://mises.org/libra
 
 > The money made from the mines will necessarily flow overseas to pay for what is imported when an excessive abundance of money from the mines has reduced the population of a state, accustomed those who remain to lavish expenditure, increased excessively the prices of the output of land and labor, and ruined the state’s manufactures because of the landlords’ and mineworkers’ recourse to foreign goods.
 
-## Re-Framation of Rainbows, light, and PRISM
+## Re-Framation of Rainbows, light, PRISM and Meta-Data
 
 Recall from[The Re‐Levation and Re‐Framation of The Snowden Revelations](https://github.com/jalToorey/IdealMoney/wiki/The-Re%E2%80%90Levation-and-Re%E2%80%90Framation-of-The-Snowden-Revelations) [On the Simplification of Nash and Satoshi's Research Projects From 42 Variables to 21](https://github.com/jalToorey/IdealMoney/wiki/On-the-Simplification-of-Nash-and-Satoshi's-Research-Projects-From-42-Variables-to-21)):
 
