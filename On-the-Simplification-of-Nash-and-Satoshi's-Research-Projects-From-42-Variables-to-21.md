@@ -74,14 +74,16 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 
 > ... from the general viewpoint of evolutionary theory, we DO NOT KNOW, from the apparent success of the model, that we have found an ultimately PERFECT form of modeling for the natural process of cooperation. Therefore, in a logical or philosophical sense, we should think that we don’t know that a specific model (which allows for a natural mode of cooperative behavior in a repeated game context) is perfect and gives the final answer until we have made some further explorations
 
-## On the Rheomodic Principle of the Nash Program
-
-The Nash Program is as if an evolving experiment in and of itself to be observe as it makes its own internal observations.
-
 ## On Game Theoretical Re-evolutionary Re-Framation of The Three Body Problem
 
 > In Nature an example is given by lichen species. In a complex case there will be combined (1) a fungus, (2) a green alga species, and (3) a cyanobacterial species, with all of the three contributing distinct and essential functions. Over a period of time, like, say, 100 million years, a complex lichen variety existing today might naturally evolve into a form exhibiting changes in the two or three component species and changes in how the components would effectively cooperate.
 
+> The analogy to this is that a found formula (as it were) for the cooperation of three payers in a three-player game context might not be perfect (and a final answer) if a better formula might appear as a natural evolution of a search for reasonable models (that naturally enable cooperation in repeated game contexts).
+
 ## A Caution On Achieving Early Stage Cooperative Results
 
 > Thus, in principle, game theorists working with this sort of modeling, where cooperation results from a repeated game equilibrium, need to consider to what extent they can justifiably think that perfection has been achieved with regard to how each player’s behavior can be considered to optimize in relation to his/her interaction with the others.
+
+## On the Rheomodic Principle of the Nash Program
+
+The Nash Program is as if an evolving experiment in and of itself to be observed as it also makes its own internal observations.
