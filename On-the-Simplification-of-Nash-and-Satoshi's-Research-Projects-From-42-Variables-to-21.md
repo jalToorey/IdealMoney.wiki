@@ -74,6 +74,14 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 
 > ... from the general viewpoint of evolutionary theory, we DO NOT KNOW, from the apparent success of the model, that we have found an ultimately PERFECT form of modeling for the natural process of cooperation. Therefore, in a logical or philosophical sense, we should think that we don’t know that a specific model (which allows for a natural mode of cooperative behavior in a repeated game context) is perfect and gives the final answer until we have made some further explorations
 
+ode experiment](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) in which Bohm prescribes the dualistic nature of observation:
+
+> ..it is possible merely to observe language as it is, and has been, in various differing social groups and periods of history, but what we wish to do in this chapter is to experiment with changes in the structure of the common language. In this experimentation our aim is not to produce a well-defined alternative to present language structures. Rather, it is to see what happens to the language function as we change it, and thus perhaps to make possible a certain insight into how language contributes to the general fragmentation
+
+There is the language "experimenter" that perhaps uses a rheomode etc. but also the overall evolution of language the experiment inspires (for example maybe there can be other language experiments beyond rheomodes):
+
+> … one of the best ways of learning how one is conditioned by a habit (such as the common usage of language is, to a large extent) is to give careful and sustained attention to one’s overall reaction when one ‘makes the test’ of seeing what takes place when one is doing something significantly different from the automatic and accustomed function.
+
 ## On Game Theoretical Re-evolutionary Re-Framation of The Three Body Problem
 
 > In Nature an example is given by lichen species. In a complex case there will be combined (1) a fungus, (2) a green alga species, and (3) a cyanobacterial species, with all of the three contributing distinct and essential functions. Over a period of time, like, say, 100 million years, a complex lichen variety existing today might naturally evolve into a form exhibiting changes in the two or three component species and changes in how the components would effectively cooperate.
@@ -86,14 +94,7 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 
 ## Re-visting the Re-Framation of Rheomodes
 
-Recall [our framework for The Bohmian Rheomode experiment](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) in which Bohm prescribes the dualistic nature of observation:
-
-> ..it is possible merely to observe language as it is, and has been, in various differing social groups and periods of history, but what we wish to do in this chapter is to experiment with changes in the structure of the common language. In this experimentation our aim is not to produce a well-defined alternative to present language structures. Rather, it is to see what happens to the language function as we change it, and thus perhaps to make possible a certain insight into how language contributes to the general fragmentation
-
-There is the language "experimenter" that perhaps uses a rheomode etc. but also the overall evolution of language the experiment inspires (for example maybe there can be other language experiments beyond rheomodes):
-
-> … one of the best ways of learning how one is conditioned by a habit (such as the common usage of language is, to a large extent) is to give careful and sustained attention to one’s overall reaction when one ‘makes the test’ of seeing what takes place when one is doing something significantly different from the automatic and accustomed function.
-
+Recall [our framework for The Bohmian Rheom
 ## On the Rheomodic Principle of the Nash Program
 
 The Nash Program is as if an evolving experiment in and of itself to be observed as it also makes its own internal observations.
