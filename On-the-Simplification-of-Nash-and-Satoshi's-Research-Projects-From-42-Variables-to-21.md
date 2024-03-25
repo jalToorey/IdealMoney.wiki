@@ -69,12 +69,13 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 
 > This work has in two ways an experimental character. First, the actual design of a model is like a matter of artistic discretion, and it is simply an ATTEMPT to provide for the possibility of naturally reactive behavior so that the phenomenon of “the evolution of cooperation” may occur and may be revealed through the actual calculation of equilibrium solutions Our present work, in its nature, does not attempt to find the ultimately ideal form of reactive behavior (of an individual player) so that, with that behavior, that the resulting equilibrium in the context of a repeated game of interactive behavior would be optimized as far as the interests of that player are concerned. In principle, we feel, the issue of the optimization of the form of the reactive behavior pattern of an individual player is what would be done in Nature by selective evolution. In game-theoretical studies the parallel achievement might be realized by comparison of alternative models. (It is certainly rather straightforward to compare various programs, say for playing chess or Go by simply letting the programs compete in playing the game.)
 
-
 > Because the whole concept of our idea of modeling the attainment of cooperation by the players in a 3-party game situation in terms of a process involving a sequence of elections of agencies was inspired by thinking of the analogy to evolution in Nature, it is logical to consider that when evolution has already arrived at SOME DEGREE of success in improving the cooperativeness of the behavior of players (that initially were entirely independent in their interests, and with regard to their utility functions); because of this, we should consequently realize that a found modeling that favors effectively cooperative behavior by the players in a form that derives from their independently motivated actions (like actions in a non-cooperative game) may not PERFECTLY model the NATURAL possibilities for the attainment of cooperative behavior by the route of a form of evolution. This is because evolution in Nature is generally viewed as an ONGOING process and thus it cannot be expected, presumably, at any particular time, to have arrived at final perfection.
 
 > ... from the general viewpoint of evolutionary theory, we DO NOT KNOW, from the apparent success of the model, that we have found an ultimately PERFECT form of modeling for the natural process of cooperation. Therefore, in a logical or philosophical sense, we should think that we don’t know that a specific model (which allows for a natural mode of cooperative behavior in a repeated game context) is perfect and gives the final answer until we have made some further explorations
 
-ode experiment](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) in which Bohm prescribes the dualistic nature of observation:
+## Re-visting the Re-Framation of Rheomodes
+
+Recall [our framework for The Bohmian Rheomode experiment](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) in which Bohm prescribes the dualistic nature of observation:
 
 > ..it is possible merely to observe language as it is, and has been, in various differing social groups and periods of history, but what we wish to do in this chapter is to experiment with changes in the structure of the common language. In this experimentation our aim is not to produce a well-defined alternative to present language structures. Rather, it is to see what happens to the language function as we change it, and thus perhaps to make possible a certain insight into how language contributes to the general fragmentation
 
@@ -92,9 +93,7 @@ There is the language "experimenter" that perhaps uses a rheomode etc. but also 
 
 > Thus, in principle, game theorists working with this sort of modeling, where cooperation results from a repeated game equilibrium, need to consider to what extent they can justifiably think that perfection has been achieved with regard to how each player’s behavior can be considered to optimize in relation to his/her interaction with the others.
 
-## Re-visting the Re-Framation of Rheomodes
 
-Recall [our framework for The Bohmian Rheom
 ## On the Rheomodic Principle of the Nash Program
 
 The Nash Program is as if an evolving experiment in and of itself to be observed as it also makes its own internal observations.
