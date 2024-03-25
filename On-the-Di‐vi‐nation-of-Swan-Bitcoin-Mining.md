@@ -1,4 +1,26 @@
- From [The What Bitcoin Did Podcast Episode The Perfect Bitcoin Allocation with Raphael Zagury](https://www.whatbitcoindid.com/podcast/the-perfect-bitcoin-allocation)
+## Rheomode: Di-vi-nation
+
+Recall [our rheomodic construction for `to divinate](https://github.com/jalToorey/IdealMoney/wiki/di%E2%80%90vi%E2%80%90nation)'
+
+> Dividation:
+
+> Building on "di-vidant," dividation could represent the process or state resulting from this act of perceiving division. It's not just the act of dividing but also the ongoing state or outcome that results from this division. This could refer to the tangible division of objects, but in a more abstract sense, it could also refer to the societal, psychological, or philosophical divides. Divination:
+
+> While traditionally associated with foreseeing the future or gaining insight through supernatural means, in the context of rheomodes, we could dissect it further.
+
+> Di-: As before, representing division or duality.
+
+> Vi-: This could be seen as a variant or derivative of "vidate," again relating to seeing or understanding.
+
+> Nation: In a conventional sense, this refers to a large group of people or a territory. But in rheomodic terms, it could symbolize a collective concept or a large-scale manifestation of ideas or principles.
+
+> Therefore, "di-vi-nation" in a rheomodic context might be interpreted not just as foresight or prediction but as understanding or perceiving the underlying divisions or dualities within collective human experiences or societal constructs.
+
+> When we piece these interpretations together, we construct a nuanced view of how division, perception, and collective human constructs interact in our understanding and language. The rheomodic approach allows us to delve deeper into these concepts, providing a richer and more interconnected understanding of the words and the ideas they represent.
+
+##  The Perfect Bitcoin Allocation
+
+From [The What Bitcoin Did Podcast Episode The Perfect Bitcoin Allocation with Raphael Zagury](https://www.whatbitcoindid.com/podcast/the-perfect-bitcoin-allocation)
  
 RZ:
 > ….the 1% fee again which again doesn't make any sense no one at least not where I saw no one guessed that we were **mining and it's the only obvious answer** 
