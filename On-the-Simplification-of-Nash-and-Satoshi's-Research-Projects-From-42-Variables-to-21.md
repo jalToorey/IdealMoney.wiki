@@ -1,0 +1,40 @@
+In the writing [Research Studies Approaching Cooperative Games with New Methods](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Book_Chapter_text.2012.429/) Nash explains there is a limitation in solutions plausible or approachable when two players have too strong of 'control' (here we use control as a loose reference to whatever coalition gravitates to as there could be different applications to Nash's work):
+
+> Effectively, this phenomenon of alternative modes of cooperation, for the players in a game, was noticed mathematically when the smooth graph describing the cooperative behavior of the players in a model for cooperation of three players via “agencies” and “acceptances” failed to be continuable when one or two of the coalitions having only two members became too strong in comparison with the “grand coalition” (of all three of the players in the game
+
+## Re-Visiting the Base Case for the BGP
+
+Nash's observations of the difficulties of some formations of 3 player games being effectively irre-solvable is well exemplified by our base case representation of the [the Generalization and Possible Transformations of the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem) which observers:
+
+> no solution exists for three generals that works in the presence of a single traitor.
+
+![image](https://github.com/jalToorey/IdealMoney/assets/8444850/acb3bee9-99c5-4552-a085-efafa5bcc46f)
+
+## Observed Market Clearing Phenomena
+
+In the paper [THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf) Nash notes in a section called "Observed Market Clearing Phenomena":
+
+> Relatively late in the period of the work on the calculation of numerical solutions we found, empirically (by observation), that some of the parameter values in calculated 556 J. F. Nash solutions were coming out the same. This was first noticed, but not understood, when we initially solved for solutions of entirely symmetric games (where b1 = b2 = b3). We found that of 4 distinct quantities describing a player’s choice for the allocation of utility (if the player would become the “final agent”) that two of these quantities were very nearly the same (according to the numerical calculations done with many decimal places of accuracy using Mathematica).
+
+He continues through the rigorous game theoretical explanation to conclude:
+
+> This suggests the economic concept of a “market price” which is associated with the “market clearing” concept.
+
+## Satoshi's 21 Million Re-Covenation as a Basis For a Market Clearing Mechanism
+[Satoshi - Sirius emails 2009-2011](https://mmalmi.github.io/satoshi/)
+>  Inflation issues were superseded by changes I made later to support transaction fees and the limited circulation plan. 
+
+> this inflation discussion was before the transaction fee mechanism and  fixed plan of 21 million coins was posted, so it may not be as  applicable anymore
+
+
+## On the Functions Describing the Players
+
+> The Equations for the Equilibrium Solutions From the quantities above, not including the demand numbers, the patterns of the actual (steady) behavior of the three players is fully described. These numbers, 18 a-numbers and 24 u-numbers, or 42 parameters in all, therefore describe the directly observed behavior of the players.
+
+## On the Simplification From 42 to 21 Variables Of What Can Be Called The Lion's Share
+
+> When the game has symmetries the equation set can be much reduced. If b1 = b2 = b3 then all of the two player coalitions have the same strength and then we can look for solutions involving the same behavior for all players. Then the equations reduced to merely 7 in number (and this was a good basis for finding the first solutions!). If merely b1 = b2 then the coalitions (1, 3) and (2, 3) have the same strength and we can look for solutions with P1 and P2 in symmetrically patterned behavior. This leads to a reduction to 21 equations, and we did most of our work on calculations with these 21 equations since that level of symmetry was enough to yield differentiation among the various value concepts that could be compared.
+
+## Pro-Cooperative Games and Evaluations of Games
+
+> The forthcoming book of E. Maskin, which expands on his Presidential Address to the Econometric Society, has a theme that connects with our idea of “ProCooperative Games”. This is the theme of “externalities” as realistic considerations that are not included in the formal description of a game (say as a “CF game” in particular) and which COULD act, for example, to (effectively) prevent the formation of the grand coalition. We began to see that in our games studied by our modeling method (with agencies) that if the strengths of all of the 2-player coalitions were quite large (and comparable to v = (1, 2, 3) = +1) then that it would be quite reasonable, in a repeated game context, for there to be various stable equilibria. Thus any two of the players could be seen as being able to “learn” that they are natural allies and then, through an alliance, gain the lion’s share of all the possible benefits from the game.

@@ -1,4 +1,4 @@
-In his book [Profit Over People](https://en.wikipedia.org/wiki/Profit_over_People) Noam Chomsky explains how the american deepstate aka CIA used undemocratic methods to rig the democratic process of Italy just after the world wars:
+In his book [Profit Over People](https://en.wikipedia.org/wiki/Profit_over_People) Noam Chomsky explains how the American deepstate aka CIA used undemocratic methods to rig the democratic process of Italy just after the world wars:
 
 > One of the first tasks of the CIA was to take part in the large-scale effort to undermine democracy in Italy In 1948, when it was feared that elections might come out the wrong way….
 
@@ -10,13 +10,13 @@ We confirm the truth of this from wikipedia that cites the CIA’s own admission
 
 > The U.S. government's Voice of America radio began broadcasting anti-Communist propaganda to Italy on 24 March 1948.[11] The CIA, by its own admission, gave US$1 million (equivalent to $12 million in 2022) to what they referred to as "center parties"[12] and was accused of publishing forged letters to discredit the leaders of the PCI.[13] The National Security Act of 1947, that made foreign covert operations possible, had been signed into law about six months earlier by the American President Harry S. Truman.
 
-## Since 9/11
+## "Since 9/11"
 
 The PATRIOT act was outcome of the 9/11’s which changed america forever:
 
 > The USA PATRIOT Act (commonly known as the Patriot Act) was a landmark Act of the United States Congress, signed into law by President George W. Bush. The formal name of the statute is the Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism (USA PATRIOT) Act of 2001
 
-The key point here is the narrative that the act was meant to protect the people and this allowed it to pass through the constitutional filters:
+The key point here is the narrative that the act was meant to protect the people from FOREIGN attack and this allowed it to pass through the constitutional filters:
 
 > Expanded [surveillance](https://en.wikipedia.org/wiki/Surveillance) abilities of law enforcement, including by [tapping](https://en.wikipedia.org/wiki/Telephone_tapping) domestic and international phones;
 Easier interagency communication to allow federal agencies to more effectively use all available resources in [counterterrorism](https://en.wikipedia.org/wiki/Counterterrorism) efforts; and
@@ -45,7 +45,7 @@ Snowden’s disclosure showed the limitations of the self-spying to be unbounded
 
 ## On The Precedence of Banning Tik Tok and the Ramifications of Accusations Of Foreign Interference in Domestic Apps
 
-[We have already shown in our work the ability of the US Justice system to make long play strategy moves](https://github.com/jalToorey/IdealMoney/wiki/On-The-Origins-of-the-Digital-Age-of-the-Historical-and-Global-Shadow%E2%80%90Banking-Empire).  Here we are noting that the precedence for the US Justice system is to work out a law that is specifically crafted to pass ONLY because its framed as a weapon of defense against FOREIGN threat but that with a simply re-framing can then be turned inward against the american people with that same justification.
+[We have already shown in our work the ability of the US Justice system to make long play strategy moves](https://github.com/jalToorey/IdealMoney/wiki/On-The-Origins-of-the-Digital-Age-of-the-Historical-and-Global-Shadow%E2%80%90Banking-Empire).  Here we are noting that the precedence for the US Justice system is to work out a law that is specifically crafted to pass ONLY because its framed as a weapon of defense against FOREIGN threat but that with a simple re-framing can then be turned inward against the American people with that same justification.
 
 ## Re-Framation and oPandaGhost
 
