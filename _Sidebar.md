@@ -117,3 +117,4 @@ ___
 * [On the Simplification of Nash and Satoshi's Research Projects From 42 Variables to 21](https://github.com/jalToorey/IdealMoney/wiki/On-the-Simplification-of-Nash-and-Satoshi's-Research-Projects-From-42-Variables-to-21)
 * [On the Di‐vi‐nation of Swan Bitcoin Mining](https://github.com/jalToorey/IdealMoney/wiki/On-the-Di%E2%80%90vi%E2%80%90nation-of-Swan-Bitcoin-Mining)
 * [On The Pan‐da‐nation of Global Manufacturing](https://github.com/jalToorey/IdealMoney/wiki/On-The-Pan‐da‐nation-of-Global-Manufacturing)
+* [Are Greedy Wheat Grass Lumber (and Cattle) Farmers Responsible For Inflation and High Costs of Living](https://github.com/jalToorey/IdealMoney/wiki/Are-Greedy-Wheat-Grass-Lumber-(and-Cattle)-Farmers-Responsible-For-Inflation-and-High-Costs-of-Living)
