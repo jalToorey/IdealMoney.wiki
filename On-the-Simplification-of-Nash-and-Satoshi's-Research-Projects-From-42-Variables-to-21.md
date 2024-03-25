@@ -49,7 +49,7 @@ We feel this maps well to the [Byzantine Generals Problem](https://lamport.azure
 
 > "A small number of traitors cannot cause the loyal generals to adopt a bad plan."
 
-# Nash Program
+## Nash Program
 
 In THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES Nash coins and explains the Nash Program: 
 
@@ -92,7 +92,6 @@ There is the language "experimenter" that perhaps uses a rheomode etc. but also 
 ## A Caution On Achieving Early Stage Cooperative Results
 
 > Thus, in principle, game theorists working with this sort of modeling, where cooperation results from a repeated game equilibrium, need to consider to what extent they can justifiably think that perfection has been achieved with regard to how each player’s behavior can be considered to optimize in relation to his/her interaction with the others.
-
 
 ## On the Rheomodic Principle of the Nash Program
 
