@@ -65,3 +65,21 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 > Or another variety of very simple 4-person game for computational study would be, instead, a 4-person game where one player is different and three are isomorphic in form
 
 
+## On Iterating Models of Models of Models of Games
+
+> The Methods for Finding Solutions and Calculating Data Points 
+
+> This work has in two ways an experimental character. First, the actual design of a model is like a matter of artistic discretion, and it is simply an ATTEMPT to provide for the possibility of naturally reactive behavior so that the phenomenon of “the evolution of cooperation” may occur and may be revealed through the actual calculation of equilibrium solutions Our present work, in its nature, does not attempt to find the ultimately ideal form of reactive behavior (of an individual player) so that, with that behavior, that the resulting equilibrium in the context of a repeated game of interactive behavior would be optimized as far as the interests of that player are concerned. In principle, we feel, the issue of the optimization of the form of the reactive behavior pattern 554 J. F. Nash of an individual player is what would be done in Nature by selective evolution. In game-theoretical studies the parallel achievement might be realized by comparison of alternative models. (It is certainly rather straightforward to compare various programs, say for playing chess or Go by simply letting the programs compete in playing the game.)
+
+
+> Because the whole concept of our idea of modeling the attainment of cooperation by the players in a 3-party game situation in terms of a process involving a sequence of elections of agencies was inspired by thinking of the analogy to evolution in Nature, it is logical to consider that when evolution has already arrived at SOME DEGREE of success in improving the cooperativeness of the behavior of players (that initially were entirely independent in their interests, and with regard to their utility functions); because of this, we should consequently realize that a found modeling that favors effectively cooperative behavior by the players in a form that derives from their independently motivated actions (like actions in a non-cooperative game) may not PERFECTLY model the NATURAL possibilities for the attainment of cooperative behavior by the route of a form of evolution. This is because evolution in Nature is generally viewed as an ONGOING process and thus it cannot be expected, presumably, at any particular time, to have arrived at final perfection.
+
+> ... from the general viewpoint of evolutionary theory, we DO NOT KNOW, from the apparent success of the model, that we have found an ultimately PERFECT form of modeling for the natural process of cooperation. Therefore, in a logical or philosophical sense, we should think that we don’t know that a specific model (which allows for a natural mode of cooperative behavior in a repeated game context) is perfect and gives the final answer until we have made some further explorations
+
+## On the Rheomodic Principle of the Nash Program
+
+The Nash Program is as if an evolving experiment in and of itself to be observe as it makes its own internal observations
+
+## On Game Theoretical Re-evolutionary Re-Framtion of The Three Body Problem
+
+> In Nature an example is given by lichen species. In a complex case there will be combined (1) a fungus, (2) a green alga species, and (3) a cyanobacterial species, with all of the three contributing distinct and essential functions. Over a period of time, like, say, 100 million years, a complex lichen variety existing today might naturally evolve into a form exhibiting changes in the two 560 J. F. Nash or three component species and changes in how the components would effectively cooperate.
