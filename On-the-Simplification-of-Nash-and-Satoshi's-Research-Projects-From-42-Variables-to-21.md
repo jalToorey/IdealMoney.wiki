@@ -83,3 +83,7 @@ The Nash Program is as if an evolving experiment in and of itself to be observe 
 ## On Game Theoretical Re-evolutionary Re-Framation of The Three Body Problem
 
 > In Nature an example is given by lichen species. In a complex case there will be combined (1) a fungus, (2) a green alga species, and (3) a cyanobacterial species, with all of the three contributing distinct and essential functions. Over a period of time, like, say, 100 million years, a complex lichen variety existing today might naturally evolve into a form exhibiting changes in the two 560 J. F. Nash or three component species and changes in how the components would effectively cooperate.
+
+## A Caution On Achieving Early Stage Cooperative Results
+
+> Thus, in principle, game theorists working with this sort of modeling, where cooperation results from a repeated game equilibrium, need to consider to what extent they can justifiably think that perfection has been achieved with regard to how each player’s behavior can be considered to optimize in relation to his/her interaction with the others.
