@@ -1,10 +1,10 @@
 In the writing [Research Studies Approaching Cooperative Games with New Methods](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Book_Chapter_text.2012.429/) Nash explains there is a limitation in solutions plausible or approachable when two players have too strong of 'control' (here we use control as a loose reference to whatever coalition gravitates to as there could be different applications to Nash's work):
 
-> Effectively, this phenomenon of alternative modes of cooperation, for the players in a game, was noticed mathematically when the smooth graph describing the cooperative behavior of the players in a model for cooperation of three players via “agencies” and “acceptances” failed to be continuable when one or two of the coalitions having only two members became too strong in comparison with the “grand coalition” (of all three of the players in the game
+> Effectively, this phenomenon of alternative modes of cooperation, for the players in a game, was noticed mathematically when the smooth graph describing the cooperative behavior of the players in a model for cooperation of three players via “agencies” and “acceptances” failed to be continuable when one or two of the coalitions having only two members became too strong in comparison with the “grand coalition” (of all three of the players in the game).
 
 ## Re-Visiting the Base Case for the BGP
 
-Nash's observations of the difficulties of some formations of 3 player games being effectively irre-solvable is well exemplified by our base case representation of the [the Generalization and Possible Transformations of the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem) which observers:
+Nash's observations of the difficulties of some formations of 3 player games being effectively irre-solvable is well exemplified by our base case representation of the [the Generalization and Possible Transformations of the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem) which observes:
 
 > no solution exists for three generals that works in the presence of a single traitor.
 
