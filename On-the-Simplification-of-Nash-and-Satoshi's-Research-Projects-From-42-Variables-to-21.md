@@ -45,6 +45,6 @@ In THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES Nash note
 
 > In the experiments it was found that it was possible to preserve and utilize “the method of acceptances”, in a general sense, so that coalitions were formed always by a process in which one player or one leader of an established coalition (or alliance) would elect to “accept” the leadership of another player or coalition leader.
 
-We feel this maps well to the Byzantine Generals Problem specification as outlined here where:
+We feel this maps well to the [Byzantine Generals Problem](https://lamport.azurewebsites.net/pubs/byz.pdf) specification as outlined here where:
 
 > "A small number of traitors cannot cause the loyal generals to adopt a bad plan."
