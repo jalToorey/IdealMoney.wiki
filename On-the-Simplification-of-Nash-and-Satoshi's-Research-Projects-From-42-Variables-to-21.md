@@ -86,11 +86,11 @@ The Nash Program considers games of players with respect to symmetrical simplifi
 
 ## Re-visting the Re-Framation of Rheomodes
 
-Recall [our framework for The Bohmian Rheomode experiment](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) in Bohm describes dualistic nature of observation:
+Recall [our framework for The Bohmian Rheomode experiment](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) in which Bohm prescribes the dualistic nature of observation:
 
 > ..it is possible merely to observe language as it is, and has been, in various differing social groups and periods of history, but what we wish to do in this chapter is to experiment with changes in the structure of the common language. In this experimentation our aim is not to produce a well-defined alternative to present language structures. Rather, it is to see what happens to the language function as we change it, and thus perhaps to make possible a certain insight into how language contributes to the general fragmentation
 
-There is the language experimenter that perhaps uses a rheomode etc. but also the overall evolution of language the experiment insipres (for example maybe there can be other language experiments beyond rheomodes):
+There is the language "experimenter" that perhaps uses a rheomode etc. but also the overall evolution of language the experiment inspires (for example maybe there can be other language experiments beyond rheomodes):
 
 > … one of the best ways of learning how one is conditioned by a habit (such as the common usage of language is, to a large extent) is to give careful and sustained attention to one’s overall reaction when one ‘makes the test’ of seeing what takes place when one is doing something significantly different from the automatic and accustomed function.
 
