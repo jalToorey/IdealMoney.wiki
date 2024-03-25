@@ -85,6 +85,8 @@ There is the language "experimenter" that perhaps uses a rheomode etc. but also 
 
 ## On Game Theoretical Re-evolutionary Re-Framation of The Three Body Problem
 
+Nash gives a metaphorical framework that suggests we consider such evolution of games and with regard to the evolution of the characteristic interactions of the players:
+
 > In Nature an example is given by lichen species. In a complex case there will be combined (1) a fungus, (2) a green alga species, and (3) a cyanobacterial species, with all of the three contributing distinct and essential functions. Over a period of time, like, say, 100 million years, a complex lichen variety existing today might naturally evolve into a form exhibiting changes in the two or three component species and changes in how the components would effectively cooperate.
 
 > The analogy to this is that a found formula (as it were) for the cooperation of three payers in a three-player game context might not be perfect (and a final answer) if a better formula might appear as a natural evolution of a search for reasonable models (that naturally enable cooperation in repeated game contexts).
