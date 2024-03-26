@@ -27,6 +27,7 @@ We can’t go into it all, but we feel that actions which are clearly understand
 In the sort of game theory that is studied and applied by economists the concept of “utility” is very fundamental and essential. Von Neumann and Morgenstern give a notably good and thorough treatment of utility in their book (on game theory and economic behavior). The concept of utility (mathematical) does indeed predate the book of Von Neumann and Morgenstern. And for example, as a concept, mathematical utility can be traced back to a paper published in 1886 in Pisa by G. B. Antonelli.
 	
 When one studies what are called “cooperative games”, which in economic terms include mergers and acquisitions or cartel formation, it is found to be appropriate and is standard to form two basic classifications: 
+
 (1): Games with transferable utility. 
 
 (and) 
