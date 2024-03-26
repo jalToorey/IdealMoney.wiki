@@ -1,3 +1,7 @@
+### j
+
+https://sprott.physics.wisc.edu/Chaos-Complexity/dialogue.pdf
+
 ### nashLinter
 > It appears there was no specific question attached to the document you uploaded, "On Dialogue" by David Bohm. Could you clarify what you need assistance with regarding this document?
 
