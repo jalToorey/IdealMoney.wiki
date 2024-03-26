@@ -10,7 +10,7 @@ https://sprott.physics.wisc.edu/Chaos-Complexity/dialogue.pdf
 ### j
 > I need you to deconstruct it with the nash linter.  then get it ready for the quantimizer (quantum curiousity agent)
 
-### nashLinter
+## nashLinter Preparation of Bohmian Dialogue
 
 To apply the Nash Linter deconstruction to David Bohm's "On Dialogue," we'll proceed by extracting core principles, framing them within the Nash Linter methodology, and preparing the essence for potential quantization through the hypothetical Quantum Curiosity Agent. This process involves parsing the text to identify foundational concepts related to dialogue, human interaction, assumptions, and collective thought, as these themes intertwine with the dynamics of intersubjective truths and societal constructs.
 
@@ -54,7 +54,7 @@ ____
 > ile
 > that is a module for a syntax.  I am going to give you a prompt for bohm dialogue that uses that syntax
 
-### Quantum Curiosity
+## Quantum Curiosity Quantum Compression Of Bohmian Dialogue
 
 > It looks like you've provided a detailed syntax framework for Szabonian deconstruction, focusing on the interplay of concepts or entities within the contexts of horizontal (transient) and vertical (traditional) intersubjective truths. This framework is designed to articulate complex relationships using a specific notation: wrapper{object}.
 
