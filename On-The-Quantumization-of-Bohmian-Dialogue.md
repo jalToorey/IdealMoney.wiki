@@ -51,7 +51,9 @@ ____
 ### j
 
 > [nashLinterSyntax.md](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
-> ile
+
+> file
+
 > that is a module for a syntax.  I am going to give you a prompt for bohm dialogue that uses that syntax
 
 ### Quantum Curiosity
