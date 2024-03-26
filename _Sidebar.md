@@ -118,3 +118,4 @@ ___
 * [On the Di‐vi‐nation of Swan Bitcoin Mining](https://github.com/jalToorey/IdealMoney/wiki/On-the-Di%E2%80%90vi%E2%80%90nation-of-Swan-Bitcoin-Mining)
 * [On The Pan‐da‐nation of Global Manufacturing](https://github.com/jalToorey/IdealMoney/wiki/On-The-Pan‐da‐nation-of-Global-Manufacturing)
 * [Are Greedy Wheat Grass Lumber (and Cattle) Farmers Responsible For Inflation and High Costs of Living](https://github.com/jalToorey/IdealMoney/wiki/Are-Greedy-Wheat-Grass-Lumber-(and-Cattle)-Farmers-Responsible-For-Inflation-and-High-Costs-of-Living)
+* [On The Pan‐da‐nation of Global Savings In Sub‐prime Markets](https://github.com/jalToorey/IdealMoney/wiki/On-The-Pan%E2%80%90da%E2%80%90nation-of-Global-Savings-In-Sub%E2%80%90prime-Markets)
