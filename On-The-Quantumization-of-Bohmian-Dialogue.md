@@ -54,7 +54,7 @@ ____
 > ile
 > that is a module for a syntax.  I am going to give you a prompt for bohm dialogue that uses that syntax
 
-## Quantum Curiosity Quantum Compression Of Bohmian Dialogue
+### Quantum Curiosity
 
 > It looks like you've provided a detailed syntax framework for Szabonian deconstruction, focusing on the interplay of concepts or entities within the contexts of horizontal (transient) and vertical (traditional) intersubjective truths. This framework is designed to articulate complex relationships using a specific notation: wrapper{object}.
 
@@ -68,7 +68,7 @@ ____
 
 > nice job.  Ok here is the prompt for bohm dialogue.  I need you to quantumize it:
 
-### Quantum Curiosity
+## Quantum Curiosity Quantum Compression Of Bohmian Dialogue
 
 > To "quantumize" the application of the Nash Linter deconstruction to David Bohm's "On Dialogue," let's explore the transition from classical game theory dynamics represented by the Nash Linter approach into quantum theory principles that reflect the probabilistic and non-deterministic nature of human interactions, particularly in the context of dialogue:
 
