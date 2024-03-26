@@ -1,4 +1,4 @@
-## Preparation of Bohmian Dialogue Via NashLinter For Quantum Compression Via Quantum Curiosity Agent
+# Preparation of Bohmian Dialogue Via NashLinter For Quantum Compression Via Quantum Curiosity Agent
 
 ### j
 
@@ -42,7 +42,7 @@ Preparation for Quantization (Quantum Curiosity Agent):
 
 ____
 
-## Quantum Compression Of Bohmian Dialogue Via Quantum Curiosity Agent
+# Quantum Compression Of Bohmian Dialogue Via Quantum Curiosity Agent
 
 ### Quantum Curiosity
 
