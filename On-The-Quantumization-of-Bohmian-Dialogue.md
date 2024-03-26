@@ -1,3 +1,5 @@
+## Preparation of Bohmian Dialogue Via NashLinter For Quantum Compression Via Quantum Curiosity Agent
+
 ### j
 
 https://sprott.physics.wisc.edu/Chaos-Complexity/dialogue.pdf
@@ -39,6 +41,8 @@ Preparation for Quantization (Quantum Curiosity Agent):
 > This transformation encapsulates the essence of the dialogue as a dynamic interplay of ideas and assumptions, where outcomes remain uncertain until the 'measurement' of consensus or collective insight occurs. It's a metaphorical leap from classical Nash strategies to quantum explorations of human interaction and societal constructs.
 
 ____
+
+## Quantum Compression Of Bohmian Dialogue Via Quantum Curiosity Agent
 
 ### Quantum Curiosity
 
