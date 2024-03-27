@@ -6,8 +6,6 @@ From bohm's rheomodes: re-framing (the dash denotes the rheomode)
 
 So to ‘re-frame’ something, is to change the nature of the observations of content, by calling attention to the way it's framed. 
 
-To ‘re-frame’ something, is to change the nature of the observations of content, by calling attention to the way it's framed. 
-
 ## Nash Pro-cooperative 3 Players Games
 
 >  Related to the display charts we are presenting is a concept of "pro-cooperative games".~[Nash meme pro-cooperative games](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Archives.and.Prior.Communications/Commentaries/Pro-Cooperative_Games/pro-coop.319.505.2005.txt)
