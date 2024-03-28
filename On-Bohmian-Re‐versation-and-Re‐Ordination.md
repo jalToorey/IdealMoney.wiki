@@ -39,6 +39,69 @@ ___
 
 `A′ : B′ :: B′ : C′ :: C′ : D′ ....`
 
+___
+## Bohmian Re-Ordination
+
+> This order is not present to the senses. Yet its reality may be
+demonstrated by reversing the motion of the fluid, so that the
+ensembles, `A′, B′, C′, D′ . . .`, will unfold to give rise to the
+original linearly arranged series of droplets, `A, B, C, D ....`
+
+> In the above, we have taken a pre-existent explicate order, consisting of ensembles of ink particles arranged along a line, and transformed it into an order of enfolded ensembles, which is in some key way similar
+
+___
+
+> We shall next consider a more subtle kind of order, not derivable from such a transformation.
+
+> Suppose now that we insert an ink droplet, A, and turn the outer cylinder n times. We then insert a second ink droplet, B, at the same place, and again turn the cylinder n times. We keep up this procedure with further droplets, `C, D, E . . . .`
+
+> The resulting ensembles of ink particles, a, b, c, d, e, . . ., will now differ in a new way, for, when the motion of the fluid is reversed, the ensembles will successively come together to form droplets in an order opposite to the one in which they were put in
+
+> For example, at a certain stage the particles of ensemble d will come together (after which they will be drawn out into a thread again).
+
+> This will happen to those of c, then to b, etc. It is clear from this that ensemble d is related to c as c is to b, and so on. So these ensembles form a certain sequential order.
+
+___
+## Intrinsically Implicate Order
+
+> However, this is in no sense a transformation of a linear order in space (as was that of the sequence `A′, B′, C′, D′ . . .`, that we considered earlier), for in general only one of these ensembles will unfold at a time; when any one is unfolded, the rest are still enfolded. 
+
+> ...we have an order which cannot all be made explicate at once and which is nevertheless real, as may be revealed when successive droplets become visible as the cylinder is turned.
+
+> We call this an intrinsically implicate order, to distinguish it from an order that may be enfolded but which can unfold all at once into a single explicate order. So we have here an example of how, as stated in section 2, an explicate order is a particular case of a more general set of implicate orders.
+
+## On the Re-Solution of A single Explicate Order and Intrinsically Implicate Order
+
+> Let us now go on to combine both of the above-described types of order.
+
+> We first insert a droplet, A, in a certain position and turn the cylinder n times. We then insert a droplet, B, in a slightly different position and turn the cylinder n more times (so that A has been enfolded by 2n turns).
+
+> We then insert C further along the line AB and turn n more times, so that A has been enfolded by 3n turns, B 2n turns, and C by n turns.
+
+> We proceed in this way to enfold a large number of droplets. 
+
+> We then move the cylinder fairly rapidly in the reverse direction.
+
+> If the rate of emergence of droplets is faster than the minimum time of resolution of the human eye, what we will see is apparently a particle moving continuously and crossing the space.
+
+## Enfoldment and Unfoldment With Respect to Implicate Order
+
+> Such enfoldment and unfoldment in the implicate order may evidently provide a new model of, for example, an electron, which is quite different from that provided by the current mechanistic notion of a particle that exists at each moment only in a small region of space and that changes its position continuously with time.
+
+> What is essential to this new model is that the electron is instead to be understood through a total set of enfolded ensembles, which are generally not localized in space.
+
+> At any given moment one of these may be unfolded and therefore localized, but in the next moment, this one enfolds to be replaced by the one that follows.
+
+> The notion of continuity of existence is approximated by that of very rapid recurrence of similar forms, changing in a simple and regular way (rather as a rapidly spinning bicycle wheel gives the impression of a solid disc, rather than of a sequence of rotating spokes)
+
+> Of course, more fundamentally, the particle is only an abstraction that is manifest to our senses. What is is always a totality of ensembles, all present together, in an orderly series of stages of enfoldment and unfoldment, which intermingle and inter-penetrate each other in principle throughout the whole of space.
+____
+
+> It is further evident that we could have enfolded any number of such ‘electrons’, whose forms would have intermingled and inter-penetrated in the implicate order.
+
+> Nevertheless, as these forms unfolded and became manifest to our senses, they would have come out as a set of ‘particles’ clearly separated from each other.
+
+
 
 
 
