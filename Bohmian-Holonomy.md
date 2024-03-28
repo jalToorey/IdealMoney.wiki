@@ -20,11 +20,12 @@ http://www.gci.org.uk/Documents/DavidBohm-WholenessAndTheImplicateOrder.pdf
 
 ___
 
-## asynordinary order
+## Asynordinary Order
 
 > In this movement, the ‘picture’ present at any given moment would consist only of aspects that can be explicated together (i.e., aspects corresponding to a certain value of the implication parameter T). As events happening at the same time are said to be synchronous, so aspects that can be explicated together can be called synordinate, while those that cannot be explicated together may then be called asynordinate. Evidently, the new notions of structure under discussion here involve asynordinate aspects, whereas previous notions involve only synordinate aspects.
 
 ## Time 
+
 > It has to be emphasized here that the order of implication, as measured by the parameter T, has no necessary relationship to the order of time (as measured by another parameter, t). These two parameters are only related in a contingent manner (in this case by the rate of turning of the stirring device). It is the T parameter that is directly relevant to the description of the implicate structure, and not the t parameter.
 
 > When a structure is asynordinate (that is, constituted of aspects with different degrees of implication), then evidently the time order is not in general the primary one that is pertinent for the expression of law 
@@ -38,11 +39,11 @@ this implicate order can be described without giving any primary role to time
 
 ## Irre-levance of Heisenberg Framework
 
-, the wave-particle properties of matter show that the overall movement depends on the total experimental arrangement in a way that is not consistent with the idea of autonomous motion of localized particles; and, of course, the discussion of the Heisenberg microscope experiment indicates the relevance of a new order of undivided wholeness in which it has no meaning to talk about an observed object as if it were separate from the entire experimental situation in which observation takes place. So the use of the descriptive term ‘particle’ in this ‘quantum’ context is very misleading.
+> ...the wave-particle properties of matter show that the overall movement depends on the total experimental arrangement in a way that is not consistent with the idea of autonomous motion of localized particles; and, of course, the discussion of the Heisenberg microscope experiment indicates the relevance of a new order of undivided wholeness in which it has no meaning to talk about an observed object as if it were separate from the entire experimental situation in which observation takes place. So the use of the descriptive term ‘particle’ in this ‘quantum’ context is very misleading.
 
 ## Autonomy 
 
-> ..we have here to deal with something that is similar in certain important ways to the example of stirring a dye into a viscous fluid.
+> ...we have here to deal with something that is similar in certain important ways to the example of stirring a dye into a viscous fluid.
 
 >  In both cases, there appears in immediate perception an explicate order that cannot consistently be regarded as autonomous.
 
