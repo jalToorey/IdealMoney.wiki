@@ -61,3 +61,30 @@ this implicate order can be described without giving any primary role to time
 ## Formalization of A New General Physical Description In Which 'Everything Implicates Everything' In An Order of Undivided Wholeness
 
 > Thus, we come to a new general physical 196 wholeness and the implicate order description in which ‘everything implicates everything’ in an order of undivided wholeness. A mathematical discussion of how the ‘quantum’ context can be assimilated in terms of the sort of implicate order discussed above is given in the appendix to this chapter.
+
+## Holomony and Law
+
+> We have seen that in the ‘quantum’ context, the order in every immediately perceptible aspect of the world is to be regarded as coming out of a more comprehensive implicate order, in which all aspects ultimately merge in the undefinable and immeasurable holomovement. How, then, are we to understand the fact that descriptions involving the analysis of the world into autonomous components do actually work, at least in certain contexts (e.g., those in which classical physics is valid)?
+
+> To answer the question, we first note that the word ‘autonomy’ is based on two Greek words: ‘auto’, meaning ‘self’, and ‘nomos’ meaning ‘law’. So, to be autonomous is to be self-ruling.>
+
+> Evidently, nothing is ‘a law unto itself’. At most, something may behave with a relative and limited degree of autonomy, under certain conditions and in certain degrees of approximation. Indeed, at the very least, each relatively autonomous thing (e.g., a particle) is limited by other such relatively autonomous things. Such a limitation is currently described in terms of interaction. However, we shall introduce here the word ‘heteronomy’ to call attention to a law in which many relatively autonomous things are related in this way, i.e., externally and more or less mechanically.
+
+> Now, what is characteristic of heteronomy is the applicability of analytic descriptions. (As pointed out in chapter 5, the root of the word ‘analysis’ is the Greek ‘lysis’ meaning ‘to dissolve’ or ‘to loosen’. Since the prefix ‘ana’ means ‘above’, it may be said that ‘to analyse’ is to ‘loosen from above’, i.e., to obtain a broad view as if from a great height in terms of components that are regarded as autonomous and separately evident though in mutual interaction.)
+
+## Law Of The Whole
+
+> As has been seen, however, in sufficiently broad contexts such analytic descriptions cease to be adequate. What is then called for is holonomy, i.e., the law of the whole. Holonomy does not totally deny the relevance of analysis in the sense discussed above. Indeed, ‘the law of the whole’ will generally include the possibility of describing the ‘loosening’ of aspects from each other, so that they will be relatively autonomous in limited contexts (as well as the possibility of describing the interactions of these aspects in a system of heteronomy). However, any form of relative autonomy (and heteronomy) is ultimately limited by holonomy, so that in a broad enough context such forms are seen to be merely aspects, relevated in the holomovement, rather than disjoint and separately existent things in interaction.
+
+> Scientific investigations have generally tended to begin by relevating apparently autonomous aspects of the totality. The study of the laws of these aspects has generally been emphasized at first, but as a rule this kind of study has led gradually to an awareness that such aspects are related to others originally thought to have no significant bearing on the subject of primary interest.
+
+> From time to time, a wide range of aspects has been comprehended within a ‘new whole’. But of course the general tendency until now has been to fix on this ‘new whole’ as a finally valid general order that is henceforth to be adapted (in the manner discussed in section 1) to fit any further facts that may be observed or discovered.
+
+> It is implied here, however, that even such a ‘new whole’ will itself be revealed as an aspect in yet another new whole. Thus, holonomy is not to be regarded as a fixed and final goal of scientific research, but rather as a movement in which ‘new wholes’ are continually emerging. And of course this further implies that the total law of the undefinable and immeasurable holomovement could never be known or specified or put into words. Rather, such a law has necessarily to be regarded as implicit.
+
+> The general question of the assimilation of the overall fact in physics in such a notion of law will now be discussed.
+
+
+
+
+
