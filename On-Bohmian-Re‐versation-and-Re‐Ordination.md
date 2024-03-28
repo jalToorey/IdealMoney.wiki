@@ -11,3 +11,27 @@
 > When the fluid motions are reversed, however, each thread-like element of fluid will draw back into itself until eventually the two gather into clearly separated regions once again. If one were able to watch what is happening more closely (e.g., with a microscope) one would see red and blue particles that were close to each other beginning to separate, while particles of a given colour that were far from each other would begin to come together. It is almost as if distant particles of a given colour had ‘known’ that they had a common destiny, separate from that of particles of the other colour, to which they were close..
 
 > In the case of this device, the overall necessity operates mechanically as the movement of fluid, according to certain well-known laws of hydrodynamics.
+
+
+____
+
+> As indicated earlier, however, we will eventually drop this mechanical analogy and go on to consider the holomovement. In the holomovement, there is still an overall necessity (which in chapter 6 we called ‘holonomy’) but its laws are no longer mechanical.
+
+> ...as pointed out in section 2 of this chapter, its laws will be in a first approximation those of the quantum theory, while more accurately they will go beyond even these, in ways that are at present only vaguely discernible.
+
+> ...ensembles of elements which intermingle or inter-penetrate in space can nevertheless be distinguished, but only in the context of certain total situations in which the members of each ensemble are related through the force of an overall necessity, inherent in these situations, that can bring them together in a specifiable way
+
+___
+
+> Now that we have established a new kind of distinction of ensembles that are enfolded together in space, we can go on to put these distinctions into an order. The simplest notion of order is that of a sequence or succession. We shall start with such a simple idea and develop it later to much more complex and subtle notions of order.
+
+> chapter 5, the essence of a simple, sequential order is in the series of relationships among distinct elements:
+
+`A : B :: B : C :: C : D ....`
+
+
+
+
+
+
+
