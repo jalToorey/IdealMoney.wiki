@@ -61,7 +61,7 @@ this implicate order can be described without giving any primary role to time
 
 ## Formalization of A New General Physical Description In Which 'Everything Implicates Everything' In An Order of Undivided Wholeness
 
-> Thus, we come to a new general physical 196 wholeness and the implicate order description in which ‘everything implicates everything’ in an order of undivided wholeness. A mathematical discussion of how the ‘quantum’ context can be assimilated in terms of the sort of implicate order discussed above is given in the appendix to this chapter.
+> Thus, we come to a new general physical description in which ‘everything implicates everything’ in an order of undivided wholeness. A mathematical discussion of how the ‘quantum’ context can be assimilated in terms of the sort of implicate order discussed above is given in the appendix to this chapter.
 
 ## Holomony and Law
 
