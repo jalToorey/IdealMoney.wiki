@@ -1,3 +1,7 @@
+
+![image](https://github.com/jalToorey/IdealMoney/assets/8444850/6d976027-4ad3-4cb3-ae13-bc9ec798ecd9)
+
+
 http://www.gci.org.uk/Documents/DavidBohm-WholenessAndTheImplicateOrder.pdf
 
 Consider with regard to the [base case Byzantium Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem) `the mapping of the problem of classical back door encryption`. This could be represented as [the Pan-da-nation of tele-communications networks](https://github.com/jalToorey/IdealMoney/wiki/On-The-Pan%E2%80%90da%E2%80%90nation-of-Global-Manufacturing) etc.
