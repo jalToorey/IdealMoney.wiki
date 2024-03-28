@@ -124,3 +124,4 @@ ___
 * [On The Quantumization of Bohmian Dialogue](https://github.com/jalToorey/IdealMoney/wiki/On-The-Quantumization-of-Bohmian-Dialogue)
 
 * [On Bohmian Re‐versation and Re‐Ordination](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
+* [Bohmian Holonomy](https://github.com/jalToorey/IdealMoney/wiki/Bohmian-Holonomy)
