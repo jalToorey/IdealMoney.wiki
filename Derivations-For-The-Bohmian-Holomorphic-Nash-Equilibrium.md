@@ -65,3 +65,7 @@ He gives his description here and we will use the concept of 'turns' as a loose 
 ## Formalization of A New General Physical Description In Which 'Everything Implicates Everything' In An Order of Undivided Wholeness
 
 > ...a new general physical description in which ‘everything implicates everything’ in an order of undivided wholeness. A mathematical discussion of how the ‘quantum’ context can be assimilated in terms of the sort of implicate order discussed above is given in the appendix to this chapter.
+
+## Intersubjective Implicit Cooperative as Represented by an Invisible Hand
+
+> What, then, is the meaning of the appearance of the apparently independent and self-existent ‘manifest world’ in the explicate order? The answer to this question is indicated by the root of the word ‘manifest’, which comes from the Latin ‘manus’, meaning ‘hand’. 
