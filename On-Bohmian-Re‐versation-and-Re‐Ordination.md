@@ -101,6 +101,37 @@ ____
 
 > Nevertheless, as these forms unfolded and became manifest to our senses, they would have come out as a set of ‘particles’ clearly separated from each other.
 
+> The arrangement of ensembles could have been such that these particle-like manifestations came out ‘moving’ independently in straight lines, or equally well, along curved paths that were mutually related and dependent, as if there had been a force of interaction between them.
+
+> Since classical physics traditionally aims to explain everything in terms of interacting systems of particles, it is clear that in principle one could equally well treat the entire domain that is correctly covered by such classical concepts in terms of our model of ordered sequences of enfolding and unfolding ensembles.
+
+## Bohm's Proposal
+
+> What we are proposing here is that in the quantum domain this model is a great deal better than is the classical notion of an interacting set of particles. Thus, although successive localized manifestations of an electron, for example, may be very close to each other, so that they approximate a continuous track, this need not always be so. In principle, discontinuities may be allowed in the manifest tracks – and these may, of course, provide the basis of an explanation of how, as stated in section 2, an electron can go from one state to another without passing through states in between. This is possible, of course, because the ‘particle’ is only an abstraction of a much greater totality of structure. This abstraction is what is manifest to our senses (or instruments) but evidently there is no reason why it has to have continuous movement (or indeed continuous existence).
+
+## On Bohmian Re-Formation of Bohiam Process
+
+> Next, if the total context of the process is changed, entirely new modes of manifestation may arise. Thus, returning to the ink-in-fluid analogy, if the cylinders are changed, or if obstacles are placed in the fluid, the form and order of manifestation will be different. Such a dependence – the dependence of what manifests to observation on the total situation – has a close parallel to a feature which we have also mentioned in section 2, i.e., that according to the quantum theory electrons may show properties resembling either those of particles or those of waves (or of something in between) in accordance with the total situation involved in which they exist and in which they may be observed experimentally.
+
+## Summary
+
+> What has been said thus far indicates that the implicate order gives generally a much more coherent account of the quantum properties of matter than does the traditional mechanistic order. What we are proposing here is that the implicate order therefore be taken as fundamental. To understand this proposal fully, however, it is necessary to contrast it carefully with what is implied in a mechanistic approach based on the explicate order; for, even in terms of this latter approach, it may of course be admitted that in a certain sense at least, enfoldment and unfoldment can take place in various specific situations (e.g., such as that which happens with the ink droplet).
+
+> However, this sort of situation is not regarded as having a fundamental kind of significance. All that is primary, independently existent, and universal is thought to be expressible in an explicate order, in terms of elements that are externally related (and these are usually thought to be particles, or fields, or some combination of the two). Whenever enfoldment and unfoldment are found actually to take place, it is therefore assumed that these can ultimately be explained in terms of an underlying explicate order through a deeper mechanical analysis (as, indeed, does happen with the ink-droplet device).
+
+> Our proposal to start with the implicate order as basic, then, means that what is primary, independently existent, and universal has to be expressed in terms of the implicate order. So we are suggesting that it is the implicate order that is autonomously active while, as indicated earlier, the explicate order flows out of a law of the implicate order, so that it is secondary, derivative, and appropriate only in certain limited contexts. Or, to put it another way, the relationships constituting the fundamental law are between the enfolded structures that interweave and interpenetrate each other, throughout the whole of space, rather than between the abstracted and separated forms that are manifest to the senses (and to our instruments).
+
+## Holonomy
+
+> What, then, is the meaning of the appearance of the apparently independent and self-existent ‘manifest world’ in the explicate order? The answer to this question is indicated by the root of the word ‘manifest’, which comes from the Latin ‘manus’, meaning ‘hand’. Essentially, what is manifest is what can be held with the hand – something solid, tangible and visibly stable. The implicate order has its ground in the holomovement which is, as we have seen, vast, rich, and in a state of unending flux of enfoldment and unfoldment, with laws most of which are only vaguely known, and which may even be ultimately unknowable in their totality. Thus it cannot be grasped as something solid, tangible and stable to the senses (or to our instruments). Nevertheless, as has been indicated earlier, the overall law (holonomy) may be assumed to be such that in a certain sub-order, within the whole set of implicate order, there is a totality of forms that have an approximate kind of recurrence, stability and separability. Evidently, these forms are capable of appearing as the relatively solid, tangible, and stable elements that make up our ‘manifest world’. The special distinguished sub-order indicated above, which is the basis of the possibility of this manifest world, is then, in effect, what is meant by the explicate order.
+
+## Vidation of Explicate Order
+
+> We can, for convenience, always picture the explicate order, or imagine it, or represent it to ourselves, as the order present to the senses. The fact that this order is actually more or less the one appearing to our senses must, however, be explained. This can be done only when we bring consciousness into our ‘universe of discourse’ and show that matter in general and consciousness in particular may, at least in a certain sense, have this explicate (manifest) order in common. This question will be explored further when we discuss consciousness in sections 7 and 8.
+
+
+
+
 
 
 
