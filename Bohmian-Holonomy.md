@@ -33,7 +33,7 @@ ___
 > Rather, as one can see by considering the previous examples, the whole implicate order is present at any moment, in such a way that the entire structure growing out of
 this implicate order can be described without giving any primary role to time
 
-## Indeterministic Time
+## The Temporally Indeterministic Nature of the Bohmian Holonomy Structure of Law
 
 > The law of the structure will then just be a law relating aspects with various degrees of implication. Such a law will, of course, not be deterministic in time. But, as has been indicated in chapter 5 determinism in time is not the only form of ratio or reason; and as long as we can find ratio or reason in the orders that are primarily relevant, this is all that is needed for law
 
