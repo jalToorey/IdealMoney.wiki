@@ -6,7 +6,7 @@ http://www.gci.org.uk/Documents/DavidBohm-WholenessAndTheImplicateOrder.pdf
 
 ![image](https://github.com/jalToorey/IdealMoney/assets/8444850/896ec507-c76e-481a-af6d-40b3942b4d81)
 
-> To illustrate what it means to relevate certain aspects of the implicate order in the holomovement, it is useful to consider once again the example of the mechanical device for stirring a viscous fluid, as described in the previous section. Suppose that we first put in a droplet of dye and turn the stirring mechanism n times. We could then place another droplet of dye nearby and stir once again through n turns. We could repeat this process
+> To illustrate what it means to relevate certain aspects of the implicate order in the holomovement, it is useful to consider once again the example of the mechanical device for stirring a viscous fluid, as described in the previous section. Suppose that we first put in a droplet of dye and turn the stirring mechanism n times. We could then place another droplet of dye nearby and stir once again through n turns.
 
 > Suppose, then, that after thus ‘enfolding’ a large number of droplets, we turn the stirring device in a reverse direction, but so rapidly that the individual droplets are not resolved in perception. Then we will see what appears to be a ‘solid’ object (e.g. a particle) moving continuously through space. This form of a moving object appears in immediate perception primarily because the eye is not sensitive to concentrations of dye lower than a certain minimum, so that one does not directly see the ‘whole movement’ of the dye. Rather, such perception relevates a certain aspect. That is to say, it makes this aspect stand out ‘in relief’ while the rest of the fluid is seen only as a ‘grey background’ within which the related ‘object’ seems to be moving.
 
@@ -33,7 +33,7 @@ ___
 > Rather, as one can see by considering the previous examples, the whole implicate order is present at any moment, in such a way that the entire structure growing out of
 this implicate order can be described without giving any primary role to time
 
-## Indeterministic Time
+## The Temporally Indeterministic Nature of the Bohmian Holonomy Structure of Law
 
 > The law of the structure will then just be a law relating aspects with various degrees of implication. Such a law will, of course, not be deterministic in time. But, as has been indicated in chapter 5 determinism in time is not the only form of ratio or reason; and as long as we can find ratio or reason in the orders that are primarily relevant, this is all that is needed for law
 
@@ -61,7 +61,7 @@ this implicate order can be described without giving any primary role to time
 
 ## Formalization of A New General Physical Description In Which 'Everything Implicates Everything' In An Order of Undivided Wholeness
 
-> Thus, we come to a new general physical 196 wholeness and the implicate order description in which ‘everything implicates everything’ in an order of undivided wholeness. A mathematical discussion of how the ‘quantum’ context can be assimilated in terms of the sort of implicate order discussed above is given in the appendix to this chapter.
+> Thus, we come to a new general physical description in which ‘everything implicates everything’ in an order of undivided wholeness. A mathematical discussion of how the ‘quantum’ context can be assimilated in terms of the sort of implicate order discussed above is given in the appendix to this chapter.
 
 ## Holomony and Law
 
