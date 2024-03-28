@@ -120,5 +120,7 @@ ___
 * [Are Greedy Wheat Grass Lumber (and Cattle) Farmers Responsible For Inflation and High Costs of Living](https://github.com/jalToorey/IdealMoney/wiki/Are-Greedy-Wheat-Grass-Lumber-(and-Cattle)-Farmers-Responsible-For-Inflation-and-High-Costs-of-Living)
 * [On The Pan‐da‐nation of Global Savings In Sub‐prime Markets](https://github.com/jalToorey/IdealMoney/wiki/On-The-Pan%E2%80%90da%E2%80%90nation-of-Global-Savings-In-Sub%E2%80%90prime-Markets)
 ___
-# Protocols
-[On The Quantumization of Bohmian Dialogue](https://github.com/jalToorey/IdealMoney/wiki/On-The-Quantumization-of-Bohmian-Dialogue)
+# Protocols etc.
+* [On The Quantumization of Bohmian Dialogue](https://github.com/jalToorey/IdealMoney/wiki/On-The-Quantumization-of-Bohmian-Dialogue)
+
+* [On Bohmian Re‐versation and Re‐Ordination](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
