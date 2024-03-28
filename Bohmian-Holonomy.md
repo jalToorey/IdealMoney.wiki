@@ -40,3 +40,24 @@ this implicate order can be described without giving any primary role to time
 
 , the wave-particle properties of matter show that the overall movement depends on the total experimental arrangement in a way that is not consistent with the idea of autonomous motion of localized particles; and, of course, the discussion of the Heisenberg microscope experiment indicates the relevance of a new order of undivided wholeness in which it has no meaning to talk about an observed object as if it were separate from the entire experimental situation in which observation takes place. So the use of the descriptive term ‘particle’ in this ‘quantum’ context is very misleading.
 
+## Autonomy 
+
+> ..we have here to deal with something that is similar in certain important ways to the example of stirring a dye into a viscous fluid.
+
+>  In both cases, there appears in immediate perception an explicate order that cannot consistently be regarded as autonomous.
+
+> In the example of the dye, the explicate order is determined as an intersection of the implicate order of ‘the whole movement’ of the fluid and an implicate order of distinctions of density of dye that are relevated in sense perception.
+
+> In the ‘quantum’ context, there similarly will be an intersection of an implicate order of some ‘whole movement’ corresponding to what we have called, for example, ‘the electron’, and another implicate order of distinctions that are relevated (and recorded) by our instruments.
+
+## Decoherence of the Electron as A Vidative Metaphor
+
+> ...the word ‘electron’ should be regarded as no more than a name by which we call attention to a certain aspect of the holomovement, an aspect that can be discussed only by taking into account the entire experimental situation and that cannot be specified in terms of localized objects moving autonomously through space
+
+## Autonomy and Particles as Fields
+
+>  ...of course, every kind of ‘particle’ which in current physics is said to be a basic constituent of matter will have to be discussed in the same sort of terms (so that such ‘particles’ are no longer considered as autonomous and separately existent).
+
+## Formalization of A New General Physical Description In Which 'Everything Implicates Everything' In An Order of Undivided Wholeness
+
+> Thus, we come to a new general physical 196 wholeness and the implicate order description in which ‘everything implicates everything’ in an order of undivided wholeness. A mathematical discussion of how the ‘quantum’ context can be assimilated in terms of the sort of implicate order discussed above is given in the appendix to this chapter.
