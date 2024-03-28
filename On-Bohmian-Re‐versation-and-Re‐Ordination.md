@@ -29,8 +29,15 @@ ___
 
 `A : B :: B : C :: C : D ....`
 
+> For example, if A represents one segment of a line, B the succeeding one, etc., the sequentiality of segments of the line follows from the above set of relationships
 
+> Let us now return to our ink-in-fluid analogy, and suppose that we have inserted into the fluid a large number of droplets, set close to each other and arranged in a line (this time we do not suppose different colours). These we label as A, B, C, D ....
 
+> ...We then turn the outer cylinder many times, so that each of the droplets gives rise to an ensemble of ink particles, enfolded in so large a region of space that particles from all the droplets intermingle. We label the successive ensembles A′, B′, C′, D′....
+
+> It is clear that, in some sense, an entire linear order has been enfolded into the fluid. This order may be expressed through the relationships 
+
+`A′ : B′ :: B′ : C′ :: C′ : D′ ....`
 
 
 
