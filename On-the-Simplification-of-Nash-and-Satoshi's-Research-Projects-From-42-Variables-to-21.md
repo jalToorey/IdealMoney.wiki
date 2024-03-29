@@ -35,6 +35,8 @@ He continues through the rigorous game theoretical explanation to conclude:
 
 > When the game has symmetries the equation set can be much reduced. If b1 = b2 = b3 then all of the two player coalitions have the same strength and then we can look for solutions involving the same behavior for all players. Then the equations reduced to merely 7 in number (and this was a good basis for finding the first solutions!). If merely b1 = b2 then the coalitions (1, 3) and (2, 3) have the same strength and we can look for solutions with P1 and P2 in symmetrically patterned behavior. This leads to a reduction to 21 equations, and we did most of our work on calculations with these 21 equations since that level of symmetry was enough to yield differentiation among the various value concepts that could be compared.
 
+> ...we can remark that FULL symmetry reduces the number of descriptive variables needed down to 7 (from 42 in general or 21 with two players being symmetrically situated in the game)
+
 ## Pro-Cooperative Games and Evaluations of Games
 
 > The forthcoming book of E. Maskin, which expands on his Presidential Address to the Econometric Society, has a theme that connects with our idea of “ProCooperative Games”. This is the theme of “externalities” as realistic considerations that are not included in the formal description of a game (say as a “CF game” in particular) and which COULD act, for example, to (effectively) prevent the formation of the grand coalition. We began to see that in our games studied by our modeling method (with agencies) that if the strengths of all of the 2-player coalitions were quite large (and comparable to v = (1, 2, 3) = +1) then that it would be quite reasonable, in a repeated game context, for there to be various stable equilibria. Thus any two of the players could be seen as being able to “learn” that they are natural allies and then, through an alliance, gain the lion’s share of all the possible benefits from the game.
@@ -97,4 +99,27 @@ Nash gives a metaphorical framework that suggests we consider such evolution of 
 
 ## On the Rheomodic Principle of the Nash Program
 
-The Nash Program is as if an evolving experiment in and of itself to be observed as it also makes its own internal observations.
+The Nash Program is as if an evolving experiment in and of itself to be observed as it also makes its own internal observations:
+
+THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES
+
+> I feel, personally, that the study of experimental games is the proper route of travel for finding “the ultimate truth” in relation to games as played by human players. But in practical game theory the players can be corporations or states; so the problem of usefully analyzing a game does not, in a practical sense, reduce to a problem only of the analysis of human behavior
+
+> It is apparent that actual human behavior is guided by complex human instincts promoting cooperation among individuals and that moreover there are also the various cultural influences acting to modify individual human behavior and at least often to influence the behavior of humans toward enhanced cooperativeness.
+
+> This work has in two ways an experimental character. First, the actual design of a model is like a matter of artistic discretion, and it is simply an ATTEMPT to provide for the possibility of naturally reactive behavior so that the phenomenon of “the evolution of cooperation” may occur and may be revealed through the actual calculation of equilibrium solutions.
+
+> Our study has the character of an experiment, but rather than working directly with human subjects we computationally discover the evolutionarily of a triad of bargaining or negotiative players. And these players are, as far as the experimental science is concerned, equivalent to a set of three robots. So whether or not the experiment can be carried out successfully becomes simply a matter of the mathematics
+
+> Whatever choices we make at first, with regard to how the players are to reactively behave, there is, a priori, the possibility that some other design might have each player (or an individual player) behaving more effectively in terms of effectively inducing desirably cooperative behavior on the part of the other players.
+
+> Our present work, in its nature, does not attempt to find the ultimately ideal form of reactive behavior (of an individual player) so that, with that behavior, that the resulting equilibrium in the context of a repeated game of interactive behavior would be optimized as far as the interests of that player are concerned. 
+
+> In principle, we feel, the issue of the optimization of the form of the reactive behavior pattern of an individual player is what would be done in Nature by selective evolution. 
+
+> In game-theoretical studies the parallel achievement might be realized by comparison of alternative models. (It is certainly rather straightforward to compare various programs, say for playing chess or Go by simply letting the programs compete in playing the game.)
+
+## Approximate Solutions as Solutions To 21 Variable Problems
+
+> We developed a series of Mathematica programs for improving the quality of an initially given approximate solution of a system of simultaneous equations. (Versions of these programs and of associated computational data developed in the work on this research project will be made available in a reference web site that we are preparing to be available to readers of this publication.) These programs work by modifying the variables (e.g.: y1,...,y21) of an approximate solution
+
