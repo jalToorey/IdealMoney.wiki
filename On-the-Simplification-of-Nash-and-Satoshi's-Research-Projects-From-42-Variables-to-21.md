@@ -115,9 +115,9 @@ THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES
 
 > Our present work, in its nature, does not attempt to find the ultimately ideal form of reactive behavior (of an individual player) so that, with that behavior, that the resulting equilibrium in the context of a repeated game of interactive behavior would be optimized as far as the interests of that player are concerned. 
 
-In principle, we feel, the issue of the optimization of the form of the reactive behavior pattern of an individual player is what would be done in Nature by selective evolution. 
+> In principle, we feel, the issue of the optimization of the form of the reactive behavior pattern of an individual player is what would be done in Nature by selective evolution. 
 
-In game-theoretical studies the parallel achievement might be realized by comparison of alternative models. (It is certainly rather straightforward to compare various programs, say for playing chess or Go by simply letting the programs compete in playing the game.)
+> In game-theoretical studies the parallel achievement might be realized by comparison of alternative models. (It is certainly rather straightforward to compare various programs, say for playing chess or Go by simply letting the programs compete in playing the game.)
 
 ## Approximate Solutions as Solutions To 21 Variable Problems
 
