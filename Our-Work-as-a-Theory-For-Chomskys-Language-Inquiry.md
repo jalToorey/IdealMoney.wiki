@@ -15,7 +15,7 @@ Thus our work addresses [Chomsky’s inquiry](https://www.youtube.com/watch?v=vb
 
 > So we're all fundamentally identical for all practical purposes
 
-> A foreign and outside extraterrestrial observer looking at us the way we look at frogs which is only one human and one language with minor variations on the one hand it's gotta be uniform the other hand the it seemed to be the case that each particular language had a highly intricate and complex system rules computational system and they're very different from one another and that is a paradox
+> A foreign and outside extraterrestrial observer looking at us the way we look at frogs which is only one human and one language with minor variations on the one hand it's gotta be uniform the other hand the it seemed to be the case that each particular language had a highly intricate and complex system of rules and they're very different from one another and that is a paradox
 
 > The principles and parameters view,  there are fixed principles, which are already there no one has to acquire them. They are part of universal grammar, and then there are a number of options that can be taken, called parameters, that the child has to pick up from experience.  And they have to be pretty simple; you have to be able to pick them up with limited evidence because that's all there is. 
 
