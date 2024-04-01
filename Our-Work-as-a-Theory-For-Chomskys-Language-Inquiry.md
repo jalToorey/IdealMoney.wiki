@@ -5,7 +5,7 @@ Thus our work addresses [Chomsky’s inquiry](https://www.youtube.com/watch?v=vb
 
 > but that then poses a paradox because 
 
-> If you take a child from say a hunter gather tribe in the Amazon and the child is raised in Cambridge Mass it'll become a graduate student studying quantum physics at MIT with no different from anyone else him and conversely. 
+> If you take a child from say a hunter gather tribe in the Amazon and the child is raised in Cambridge Mass it'll become a graduate student studying quantum physics at MIT with no difference from anyone else, and conversely. 
 
 > So we all have the same capacity. And its more or less understood why.
 
