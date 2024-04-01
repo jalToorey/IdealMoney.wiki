@@ -5,13 +5,17 @@ Thus our work addresses [Chomsky’s inquiry](https://www.youtube.com/watch?v=vb
 
 > but that then poses a paradox because 
 
-> if you take girl a child from say build a hundred gather tribe in the Amazon and the child is raised in I'll Cambridge Mass it'll the perfect made this become old graduate student studying quantum physics at MIT with no different from anyone else him and conversely 
+> If you take a child from say a hunter gather tribe in the Amazon and the child is raised in Cambridge Mass it'll become a graduate student studying quantum physics at MIT with no difference from anyone else, and conversely. 
 
-> so we all have the same capacity as were less understood why the capacity developed a very recently an evolutionary time probably in some window between 200,000 and fifty thousand years ago something
+> So we all have the same capacity. And its more or less understood why.
 
-> so we're all fundamentally identical for all practical purposes
+>  The capacity developed a very recently in evolutionary time. Probably in some window between 100 and 50 thousand years ago something like that and that's just a flick of an eye.
 
-> A foreign and outside extraterrestrial observer looking at us the way we look at frogs which is only one human and one language with minor variations on the one hand it's gotta be uniform the other hand the it seemed to be the case that each particular language had a highly intricate and complex system rules computational system and they're very different from one another and that is a paradox
+> So whatever happened never changed except extremely marginally.
+
+> So we're all fundamentally identical for all practical purposes
+
+> A foreign and outside extraterrestrial observer looking at us the way we look at frogs which is only one human and one language with minor variations on the one hand it's gotta be uniform the other hand the it seemed to be the case that each particular language had a highly intricate and complex system of rules and they're very different from one another and that is a paradox
 
 > The principles and parameters view,  there are fixed principles, which are already there no one has to acquire them. They are part of universal grammar, and then there are a number of options that can be taken, called parameters, that the child has to pick up from experience.  And they have to be pretty simple; you have to be able to pick them up with limited evidence because that's all there is. 
 
