@@ -125,4 +125,6 @@ ___
 * [On Bohmian Re‐versation and Re‐Ordination](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
 * [Bohmian Holonomy](https://github.com/jalToorey/IdealMoney/wiki/Bohmian-Holonomy)
 * [Derivations For The Bohmian Holomorphic Nash Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Derivations-For-The-Bohmian-Holomorphic-Nash-Equilibrium)
-* 
+
+# Chomsky
+* [Our Work as a Theory For Chomskys Language Inquiry](https://github.com/jalToorey/IdealMoney/wiki/Our-Work-as-a-Theory-For-Chomskys-Language-Inquiry)
