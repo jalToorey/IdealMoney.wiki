@@ -37,6 +37,8 @@ The ordering is part of the training set in the environment:
 
 > ...the languages are virtually mirror images of each other. And you have to set the parameters-the child has to set the parameters to say am I talking English or Am I talking Japanese. 
 
+This reversibility maps well with our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
+
 ## Parameters Versus Principles
 
 This gives us  a distinction of a parameters versus a principle:
@@ -67,7 +69,6 @@ Language is only a comparative recent technology:
 
 > You wouldn’t expect a series of extensive stages like the development of limbs over millions of years.
 
-
 ## Chomsky's Prediction Of a Recursively Enumerative Technological Order
 
 Chomsky therefore predicts there is a missing component to our evolution of language that explains the paradox of highly evolved principles in a seemingly otherwise paradoxically short period of time:
@@ -78,14 +79,11 @@ This leads him to suggest there must be a natural cause to the origination of re
 
 > Well that sets forth a new goal of research to ask to see if you can determine if the principles themselves do not have the intricacies that they appear to have that are actually the result of application of NON-linguistic in fact maybe NON-human principles, like general principles of computational efficiency, Through whatever small change took place.  And the small change was probably the capacity to carry out recursive enumeration basically the capacity it gives you the number system for example.
 
-
 ## On the Re-versibility of Language and Proto-Language Technology
 
 We will return to this in our work.  Here we note the re-versibility requirements of Chomsky's hidden recursive enumeration variable in the inquiry into the origin of language:
 
 > To take two things, two objects already constructed in the mind, and make up a new object out of them and then keep that process indefinitely so you get an infinite array of possible expressions each with some semantic interpretation and some motive of externalization. Speech sign whatever it may be.  
-
-This reversibility maps well with our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
 
 ## The Goal of Re-solving Chomsky's Paradox
 
