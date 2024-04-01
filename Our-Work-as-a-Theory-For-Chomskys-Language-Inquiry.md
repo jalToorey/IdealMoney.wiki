@@ -9,7 +9,7 @@ Thus our work addresses [Chomsky’s inquiry](https://www.youtube.com/watch?v=vb
 
 > So we all have the same capacity. And its more or less understood why.
 
->  The capacity developed a very recently in evolutionary time. Probably in some window between 100,000 and fifty thousand years ago something like that and that's just a flick of an eye.
+>  The capacity developed a very recently in evolutionary time. Probably in some window between 100 and 50 thousand years ago something like that and that's just a flick of an eye.
 
 > So whatever happened never changed except extremely marginally.
 
