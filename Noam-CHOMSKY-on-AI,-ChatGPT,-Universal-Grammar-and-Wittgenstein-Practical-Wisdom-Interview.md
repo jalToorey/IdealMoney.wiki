@@ -56,7 +56,7 @@ There IS something called inner speech, you talk to yourself,  that's actually E
 
 We have good evidence of the normal scientific kind of what's happening internally, but you can’t introspect into it any more than you can introspect into how your enteric nervous system is functioning.  That shouldn’t surprise us very much. What reaches consciousness, awareness, is fragments of whatever's going on in our minds
 
-But the actual processes are beyond awareness.  You are going to have to study them the way you study any other topic in science.  You can’t introspect into how your visual system is converting psychotic eye motion which gives dots on the retina successive thoughts on the retina.  You can’t introspect into how that's turning into my seeing a person.  You have  to study that from the outside from what philosophers sometimes call the 3rd person point of view. Same as language, it's not going to be any different. You should have no illusions about that
+But the actual processes are beyond awareness.  You are going to have to study them the way you study any other topic in science.  You can’t introspect into how your visual system is converting saccadic eye motion which gives dots on the retina successive thoughts on the retina.  You can’t introspect into how that's turning into my seeing a person.  You have  to study that from the outside from what philosophers sometimes call the 3rd person point of view. Same as language, it's not going to be any different. You should have no illusions about that
 
 Language and thought have to be studied like any other topics in science.  You are not going to get very far by introspection-mostly misleading.
 
