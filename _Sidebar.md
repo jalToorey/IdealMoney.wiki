@@ -128,3 +128,5 @@ ___
 
 # Chomsky
 * [Our Work as a Theory For Chomskys Language Inquiry](https://github.com/jalToorey/IdealMoney/wiki/Our-Work-as-a-Theory-For-Chomskys-Language-Inquiry)
+* [Noam CHOMSKY on AI, ChatGPT, Universal Grammar and Wittgenstein Practical Wisdom Interview](https://github.com/jalToorey/IdealMoney/wiki/Noam-CHOMSKY-on-AI,-ChatGPT,-Universal-Grammar-and-Wittgenstein-Practical-Wisdom-Interview)
+* [ChomskyTool](https://github.com/jalToorey/IdealMoney/wiki/ChomskyTool)
