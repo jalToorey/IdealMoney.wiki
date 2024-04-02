@@ -1,26 +1,25 @@
-This page will need correction.  I'll be updating it but in the meantime referencing it as I build it into a module/essay.  Chomsky's words come from the interview that hasn't released a transcript so my transcription here is at the mercy of my mistakes (I haven't looked up the names and papers referenced for proper spelling etc.)[Noam CHOMSKY on AI, ChatGPT, Universal Grammar and Wittgenstein: Unlocking Language & Mind](https://www.youtube.com/watch?v=VdszZJMbBIU).
+The below uses the transcript of the interview from [Noam CHOMSKY on AI, ChatGPT, Universal Grammar and Wittgenstein: Unlocking Language & Mind](https://www.youtube.com/watch?v=VdszZJMbBIU). It's a very good interview and can probably be used as a module in its entirety (its not available at this time on youtube). 
 
----
+he following means to sharpen it into a few certain points and tools.
 
-Defeating a grandmaster in chess is a triviality.  That was a PR campaign.  Perfectly obvious back in the 1950’s.  If you bring a dozen grand masters, have them sit for 10 days working out every possible program, every possible likely move, and feed it into a huge memory, then you will be able to defeat  a grandmaster that has 45 minutes to think about the next move.  Very exciting its PR for IBM, it has no further significance.  
+## Chomsky On The Limitations of Computational Significance
 
-The current systems, they’re not doing the things you described.  They are systems that are scanning astronomically amounts of data with billions of parameters and supercomputers that are able to put together from the materials they’ve scanned something that looks more or less like the kind of thing that a person might produce. 
+> Defeating a grandmaster in chess is a triviality.  That was a PR campaign.  Perfectly obvious back in the 1950’s.  If you bring a dozen grand masters, have them sit for 10 days working out every possible program, every possible likely move, and feed it into a huge memory, then you will be able to defeat  a grandmaster that has 45 minutes to think about the next move.  Very exciting its PR for IBM, it has no further significance.  
 
-It's essentially high tech plagiarism. 
+> The current systems, they’re not doing the things you described.  They are systems that are scanning astronomically amounts of data with billions of parameters and supercomputers that are able to put together from the materials they’ve scanned something that looks more or less like the kind of thing that a person might produce. 
 
-Maybe it has some use, maybe not,  it's telling us, it's teaching us nothing, but it's just as well for impossible systems as for possible systems.
+> It's essentially high tech plagiarism. 
 
-It’s certainly going to cause plenty of harm, that's clear, whether it might have some utility we don’t know, maybe, I don’t think it's been shown.  But all the talk about sentience and intelligence. 
+## A Metaphorical Example of Whether or Not LLM's Can Think Etc.
 
----
+> It’s like asking whether submarines swim.  Do you wanna call that swimming?  Okay submarines swim.  What the programs are doing is scanning huge amounts of data, finding statistical irregularities.  Enough so that you can make a fair guess as to what the next word will be in some sequence
 
-It’s like asking whether submarines swim.  Do you wanna call that swimming?  Okay submarines swim.  What the programs are doing is scanning huge amounts of data, finding statistical irregularities.  Enough so that you can make a fair guess as to what the next word will be in some sequence
+> Is that thinking?  Do submarines swim?
 
-Is that thinking?  Do submarines swim?
+> It's the same question.
 
-It's the same question.
+## A Good Basic Syntax Set For Language Theory Inquiry
 
----
 First of all let's disentangle the terminology, machines don’t do anything.  
  
 I have a computer in front of me. It's basically a paperweight.  It doesn't do anything.  What the computer in front of me is capable of doing is implementing a program.  That's it.  
