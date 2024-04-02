@@ -62,7 +62,7 @@ Language and thought have to be studied like any other topics in science.  You a
 
 ---
 
-Take the familiar case, say the moon delusion.  You look at the moon on the horizon; it's much bigger than when it's high in the sky.  Nobody understands that there is no successful theory about it.  Nevertheless every successful scientist assumes that the moon hasn’t' changed size.  Ever thought you don’t have an explanation.  So you dismiss the data because you don’t understand it and you try to find a theory. 
+Take the familiar case, say the moon delusion.  You look at the moon on the horizon; it's much bigger than when it's high in the sky.  Nobody understands that there is no successful theory about it.  Nevertheless every successful scientist assumes that the moon hasn’t changed size.  Ever thought you don’t have an explanation.  So you dismiss the data because you don’t understand it and you try to find a theory. 
 
 The point is the data does not provide explanations on its sleeve-the data is not evidence.  Evidence is a relational concept-evidence FOR something.  Data is just data.  You don’t know what it is until you have some theoretical framework in which you can interpret it. 
 
