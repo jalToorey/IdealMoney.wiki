@@ -242,3 +242,7 @@ He re-iterates the difficulty and limitations in experiments studies language an
 ## On Possible Extensions To Studies and Theories of Morality
 
 > Here, I can mention again the work of john michail that I mentioned before, open the study of the basis of how our moral reasoning, or practical wisdom if you like, might have fundamental properties of generation and construction that do relate in interesting ways to the basic cognitive processes that underlying language, arithmetic, maybe other mental faculties, these are areas to be on the border of inquiry and investigation
+
+## Chomsky Corollary 2
+
+Our derivation from Chomsky's points here is that IF we have AI it's likele or plausible etc that we experimented on human's to get it.
