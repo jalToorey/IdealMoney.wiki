@@ -125,7 +125,7 @@ He re-iterates the difficulty and limitations in experiments studies language an
 
 > We then try to investigate to find out which properties there are. There has been a far amount of progress in that-plenty unknown. 
 
-On Arithmetic as a Primitive Component of Language
+## On Arithmetic as a Primitive Component of Language
 
 > Well on that there is quite interesting work. 
 
