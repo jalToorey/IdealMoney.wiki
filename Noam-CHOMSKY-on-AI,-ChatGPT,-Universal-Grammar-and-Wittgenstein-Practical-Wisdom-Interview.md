@@ -12,7 +12,7 @@ Maybe it has some use, maybe not,  it's telling us, it's teaching us nothing, bu
 
 It’s certainly going to cause plenty of harm, that's clear, whether it might have some utility we don’t know, maybe, I don’t think it's been shown.  But all the talk about sentience and intelligence. 
 
------------------------
+---
 
 It’s like asking whether submarines swim.  Do you wanna call that swimming?  Okay submarines swim.  What the programs are doing is scanning huge amounts of data, finding statistical irregularities.  Enough so that you can make a fair guess as to what the next word will be in some sequence
 
@@ -33,7 +33,7 @@ The question is whether this strange kind of theory can be a theory of intellige
 
 We know quite a bit about that already. Lots of unanswered questions but progress.
 
-Maybe you could say something about a consensus. If you can, you could program it if you answered the unanswered questions. You could run it on a computer.  There is nothing magic about this. 
+Maybe you could say something about a consciousness. If you can, you could program it if you answered the unanswered questions. You could run it on a computer.  There is nothing magic about this. 
 
 ---
 But another problem is you can’t do experiments with humans for ethical reasons.  We can’t raise human children in artificial environments.  You can’t put electrodes into single cells in the cortex to figure out what's going on. 
