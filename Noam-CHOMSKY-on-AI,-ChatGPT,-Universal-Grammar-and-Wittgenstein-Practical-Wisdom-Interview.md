@@ -200,7 +200,7 @@ It just looks on the surface that it has to be very rich.   And on the other han
 
 And shortly after that humans began to disperse, we know that from genomic evidence.  They all seem to have the same language faculty.  So it seems it was all in place before they disappeared.  Well shortly after the dispersal you get pretty rich symbolic activity, almost  modern. 
 
-All of this seems to indicate that whatever the fundamental core Universal Grammar is as it appeared,  pretty much along with modern humans.  Which would be quite simple-a conundrum.  How could it be very simple and  very complex?  How could it account for the diversity of languages? 
+All of this seems to indicate that whatever the fundamental core Universal Grammar is it appeared  pretty much along with modern humans.  So it should be quite simple. A conundrum.  How could it be very simple and very complex?  How could it account for the diversity of languages? 
 
 Well the work on Universal Grammar which is the same as linguistic theory, the same topic, over the years has moved to simply and sharpen fundamental principles.  To the point where  maybe we can now see how the conundrum is resolved with fundamental very simple principles for Universal Grammar complemented by rich reliance on principles of computational efficiency.  
 
