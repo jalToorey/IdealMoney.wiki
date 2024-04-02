@@ -214,4 +214,4 @@ So superficially languages changes quite rapidly.  But that seems to be the exte
 
 ---
 
-Hear I can mention again the work of john michail that I mentioned before, open the study of the basis of how our moral reasoning, or practical wisdom if you like, might have fundamental properties of generation and construction that do relate in interesting ways to the basic cognitive processes that underlying language, arithmetic, maybe other mental faculties, these are areas to be on the border of inquiry and investigation
+Here, I can mention again the work of john michail that I mentioned before, open the study of the basis of how our moral reasoning, or practical wisdom if you like, might have fundamental properties of generation and construction that do relate in interesting ways to the basic cognitive processes that underlying language, arithmetic, maybe other mental faculties, these are areas to be on the border of inquiry and investigation
