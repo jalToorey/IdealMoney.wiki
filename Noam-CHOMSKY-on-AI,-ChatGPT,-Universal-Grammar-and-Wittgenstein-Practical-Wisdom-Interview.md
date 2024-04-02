@@ -194,11 +194,11 @@ So it's a narrow element of pretty modern human history, Sumerial, Egypt.  It fo
  
 ---
 
-The earliest proposals were about 75 yeras ago.  There has been a kind of conundrum, a problem, that is been faced over these years and it's becoming sharper and clearer.  Wherever Universal Grammer is, it must be rich enough to account for the gap between the data available to a child, which is very scanty, and the rich knowledge that’s obtained by 3 or 4 years old.  That’s basically Universal Grammar that bridges that gap, the innate structure, same for every other kind of group.
+The earliest proposals were about 75 yeras ago.  There has been a kind of conundrum, a problem, that is been faced over these years and it's becoming sharper and clearer.  Whatever Universal Grammar is, it must be rich enough to account for the gap between the data available to a child, which is very scanty, and the rich knowledge that’s obtained by 3 or 4 years old.  That’s basically Universal Grammar that bridges that gap, the innate structure, same for every other kind of group.
 
-It looks on the surface that it has to be very rich.   And on the other hand if you look at the evolutionary record, of which not much was known until quite recently, but now we have some knowledge of, there is very strong evidence that language emerged pretty suddenly and along modern humans.  There is no evidence for symbolic activity of any kind.
+It just looks on the surface that it has to be very rich.   And on the other hand if you look at the evolutionary record, of which not much was known until quite recently, but now we have some knowledge of, there is very strong evidence that language emerged pretty suddenly and along with modern humans.  There is no evidence for symbolic activity of any kind.
 
-And shortly after that humans began to disperse,we know that from genomic evidence.  They all seem to have the same language faculty.  So it seems it was all in place before they disappeared.  Well shortly after the dispersal you get pretty rich symbolic activity, almost  modern. 
+And shortly after that humans began to disperse, we know that from genomic evidence.  They all seem to have the same language faculty.  So it seems it was all in place before they disappeared.  Well shortly after the dispersal you get pretty rich symbolic activity, almost  modern. 
 
 All of this seems to indicate that whatever the fundamental core Universal Grammar is as it appeared,  pretty much along with modern humans.  Which would be quite simple-a conundrum.  How could it be very simple and  very complex?  How could it account for the diversity of languages? 
 
