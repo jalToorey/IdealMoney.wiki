@@ -137,3 +137,4 @@ ___
   
 # The Chomsky Primitive and It's Relevance and Significance To Bitcoin
 * [recursiveEnumerationWrapsNashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/recursiveEnumerationWrapsNashLinterSyntax)
+
