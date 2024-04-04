@@ -10,6 +10,8 @@ Observing this flow chart from Nash's work we start with the following in the co
 
 ![Nash flow chart](https://github.com/jalToorey/IdealMoney/assets/8444850/2a3fcfe6-08e1-4441-8413-0637c409677e)
 
+(Hal Finney had talked about not being able to work out the internal algorithm in his early expressions about bitcoin his quote on that belongs here and a comment on how this flowchart could represent that expression Finney was reaching for etc.)
+
 ## A Loosely Describe Framework For the Rheomodic and Evolutionary Nature of the Nash Program
 
 Nash talks about finding 'the ultimate truth' in regard to the study of human nature through games: 
