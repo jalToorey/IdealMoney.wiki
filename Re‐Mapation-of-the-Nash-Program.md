@@ -6,12 +6,9 @@ The following will be updated to collect and narrate this mapation.
 
 ## Initial Nash Program Flow Chart
 
-From Nash's work we see and start with the following in the context of grand coalition aka consensus:
+Observing this flow chart from Nash's work we start with the following in the context of grand coalition aka consensus. In such a flow chart there are 3 phases described and with those phases there can be multiple loops of paths etc. 
 
-![WhatsApp Image 2024-03-31 at 12 18 13_bb55238d](https://github.com/jalToorey/IdealMoney/assets/8444850/2a3fcfe6-08e1-4441-8413-0637c409677e)
-
-In such a flow chart there are 3 phases described and with those phases there can be multiple loops of paths etc. 
-
+![Nash flow chart](https://github.com/jalToorey/IdealMoney/assets/8444850/2a3fcfe6-08e1-4441-8413-0637c409677e)
 
 ## A Loosely Describe Framework For the Rheomodic and Evolutionary Nature of the Nash Program
 
@@ -22,7 +19,7 @@ The program started with initial conditions and a direction of understanding coo
 
 > This work has in two ways an experimental character: 1) the actual design of a model is like a matter of artistic discretion 2) it is simply an ATTEMPT to provide for the possibility of naturally reactive behavior so that the phenomenon of “the evolution of cooperation” may occur…
 
-A key component of the program is the constant consideration of 3 players and their transformation or reduction to 2 or a consensus (we have and will map this to the Byzantine Generals Problem):
+A key component of the program is the constant consideration of 3 players and their transformation or reduction to 2 or a consensus ([we have and will map this to the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)):
 
 > Our study has the character of an experiment, but rather than working directly with human subjects we computationally discover the evolutionarily of a triad of bargaining or negotiative players. And these players are, as far as the experimental science is concerned, equivalent to a set of three robots. 
 
