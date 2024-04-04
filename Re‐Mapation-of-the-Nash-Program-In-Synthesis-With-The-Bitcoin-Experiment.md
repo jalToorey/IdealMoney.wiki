@@ -4,6 +4,10 @@ The Nash program is a [rheomodic](https://github.com/jalToorey/IdealMoney/wiki/O
 
 The following will be updated to collect and narrate this mapation.
 
+## Initial Computational Power Upgrade
+
+> These computations are found to be “heavy” so that our research could not have been done in the earlier days of game theory, like in the 50’s, because of the inadequacy of the computing resources then.
+
 ## Initial Nash Program Flow Chart
 
 Observing this flow chart from Nash's work we start with the following in the context of grand coalition aka consensus. In such a flow chart there are 3 phases described and with those phases there can be multiple loops of paths etc. 
