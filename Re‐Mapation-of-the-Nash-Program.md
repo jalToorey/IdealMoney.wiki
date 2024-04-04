@@ -45,3 +45,19 @@ From Research Studies Approaching Cooperative Games with New Methods:
 >  A specified game may also have intrinsic characteristics that make it plausible that, even though it is a “cooperative game” in that the players are regarded as free to undertake all sorts of cooperative acts of collaboration (outside of the formal structure of the presentation of the game), they might NATURALLY not act in a simple pattern of cooperation (and the sharing, somehow, of wealth and resources) but rather there might be various differing forms of behavior that might possibly emerge as the observable behavior of the players. 
 
 > This is analogous to the patterns observed in international politics and warfare, where shifting alliances and patterns of opposition have emerged regularly, for example, in European history.
+
+## On Homotophic Evolutionary Considerations of the Nash Program
+
+The approach of the Nash program seems to be conducive with our re-mapation experiment:
+
+> Methods Used for Improving Approximations to Solutions Working either with 42 equations for x1, x2,...,x42 or with 21 equations for y1, y2,...,y21, we used Mathematica (on Linux) as the general framework for calculations. After initially obtaining one or a few good numerical solutions then others could be obtained by the use of what are called, mathematically, “homotopy methods”, and this was essentially a matter of always simply finding a new solution that would be numerically in close approximation to a known solution that had been previously found." 
+
+## On Embedding Funding of the Nash Program Via TU Via Bitcoin's Supply Mechanism
+
+In the early rounds of the program it lacked funding: 
+
+> Currently I am very much into some computational work for a model which would progress from the previously studied model which led to the publication in the IGTR journal. I have no assistants right now and no NSF project grant is applicable at this time (late 2010); so I am limited to doing the calculations myself and attempting to check the formal accuracy of my work myself.
+
+Nash eventually [noted](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Newer_Modeling_Work_2010/Memo.2010.d08.a.txt): 
+
+> And with the general move towards a more elaborated model to be studied (with the use of modern resources and technology for actual computations!) we have also the idea of setting up a game model with properly transferable utility.
