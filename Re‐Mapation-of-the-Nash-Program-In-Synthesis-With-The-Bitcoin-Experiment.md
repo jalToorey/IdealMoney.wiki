@@ -27,7 +27,7 @@ The program started with initial conditions and a direction of understanding coo
 
 > This work has in two ways an experimental character: 1) the actual design of a model is like a matter of artistic discretion 2) it is simply an ATTEMPT to provide for the possibility of naturally reactive behavior so that the phenomenon of “the evolution of cooperation” may occur…
 
-A key component of the program is the constant consideration of 3 players and their transformation or reduction to 2 or a consensus ([we have and will map this to the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)):
+A key component of the program is the constant consideration of 3 players and their transformation or reduction to 2 or a consensus ([we have mapped this to the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)):
 
 > Our study has the character of an experiment, but rather than working directly with human subjects we computationally discover the evolutionarily of a triad of bargaining or negotiative players. And these players are, as far as the experimental science is concerned, equivalent to a set of three robots. 
 
