@@ -245,4 +245,8 @@ He re-iterates the difficulty and limitations in experiments studies language an
 
 ## Chomsky Corollary 2
 
-Our derivation from Chomsky's points here is that IF we have AI it's likele or plausible etc that we experimented on human's to get it.
+Our derivation from Chomsky's points here is that IF we have AI it's likely or plausible etc that we experimented on human's to get it.
+
+## The Chomskian Framation of Language and The Mapability to Cryptography
+
+Chomsky describes a firmware we all share-an inner process not introspectable etc.  Although there are many copies of this firmware this would be as if it is a private key of a private/public key pair. This firmware (private key) pairs with evolutions/branches of language (public keys) that we assume are in and of themselves complex to the point of the private key being not 'feasibly' backwards derivable (feasibly hardly needs to be defined for this mapation).
