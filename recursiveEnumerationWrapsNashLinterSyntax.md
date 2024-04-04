@@ -64,12 +64,12 @@ The ordering is part of the training set in the environment:
 
 ## On Chomskian Simplicity and Bohmian Ordination
 
-Our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax) is meant to capture higher order (inter-culture) inter-subjective truths and so we feel it represents Chomsky's distinction about the simplicity and complexity of language well:
+Our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax) is meant to capture higher order (inter-culture) inter-subjective truths and so we feel it represents Chomsky's distinction about the simplicity and complexity (symmetrical complexity) of language well:
 `english{japanese}` || `japanese{english}`
 
 (probably only one of the pair is necessary to show Chomskian simplicity/complexity etc.)
 
-Our syntax represents well the concept of symmetrical complexity and the ordering maps well with [the concept of Bohmian Order.](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
+Furthermore, the ordering maps well with [the concept of Bohmian Order.](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
 
 ## The Chomskian Primitive to Rich and Complex Language
 
