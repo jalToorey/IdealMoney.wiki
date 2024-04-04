@@ -93,6 +93,6 @@ This could be a folklore type explanation in which the truth of it becomes as ir
 
 ## On Market Clearing Phenomenon As A Re-Mapation Bearing
 
-In "[THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES 2008](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf)" Nash describes a phenomenon that natural maps to Bitcoin:
+In "[THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES 2008](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf)" Nash describes a phenomenon that naturally maps to Bitcoin:
 
 > This suggests the economic concept of a “market price” which is associated with the “market clearing” concept.
