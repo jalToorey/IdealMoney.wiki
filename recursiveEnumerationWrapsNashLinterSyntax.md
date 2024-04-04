@@ -1,12 +1,14 @@
-Here we revisit some of Chomsky's point as we build an argument for our Chomskian corollary and its relation to the Bitcoin Experiment.  We will cut and paste from a few past collections of transcripts of Chomsky ([chomskyTool](https://github.com/jalToorey/IdealMoney/wiki/ChomskyTool), [Our Work as a Theory For Chomskys Language Inquiry](https://github.com/jalToorey/IdealMoney/wiki/Our-Work-as-a-Theory-For-Chomskys-Language-Inquiry)) and add some narrative.  
+Here we revisit some of Chomsky's points as we build an argument for our Chomskian corollary and its relation to the Bitcoin Experiment.  
+
+We will cut and paste from a few past collections of transcripts of Chomsky ([chomskyTool](https://github.com/jalToorey/IdealMoney/wiki/ChomskyTool), [Our Work as a Theory For Chomskys Language Inquiry](https://github.com/jalToorey/IdealMoney/wiki/Our-Work-as-a-Theory-For-Chomskys-Language-Inquiry)) and add some narrative.  
 
 > By Chomsky's formulation and admission recursive enumeration is the only necessary precursor to an evolutionarily based discretely infinite language.
 
-We will also evolve this concept over time in the spirit of esoterism etc.:
+We will also evolve this concept over time in the spirit of esoterism etc.
 
 ## On Arithmetic as a Primitive Component of Language
 
-Here we we are thinking of the concept of order with regard to the blockchain:
+Here we we are thinking of the concept of [ordination with regard to the blockchain](https://github.com/jalToorey/IdealMoney/wiki/On-the-Ordination-of-Bitcoin).  Our work suggests that arithmetic could have been inherited from natural social ordination (suggesting the propensity to order being a product of survival via social scaling etc.):
 
 > Well on that there is quite interesting work.
 
@@ -46,7 +48,7 @@ What is relevant about Universal Grammar is that its as if there is a type of fi
 
 > Either that's magic or there is some innate capacity in the human infant. Since we don’t believe in magic we assume there is an innate capacity in the human being. There is a name for the theory of that, whatever it is, we don’t know, we try to learn what it is, but the theory of it is called Universal Grammar.
 
-> There is empirical evidence that whatever this is its shared among humans so if you raise an infant from Papua New Guinea tribe that hasn't had human contact for 20,000 years, raise it in cambridge massachusetts it will go to MIT and become a quantum physicists and conversely we don’t know the main distinction. So we don’t know everything but there is good reason to believe it’s common human capacity.
+> There is empirical evidence that whatever this is its shared among humans so if you raise an infant from Papua New Guinea tribe that hasn't had human contact for 20,000 years, raise it in Cambridge Massachusetts it will go to MIT and become a quantum physicists and conversely we don’t know the main distinction. So we don’t know everything but there is good reason to believe it’s common human capacity.
 
 > We then try to investigate to find out which properties there are. There has been a far amount of progress in that-plenty unknown.
 
@@ -60,4 +62,15 @@ The ordering is part of the training set in the environment:
 
 > ...the languages are virtually mirror images of each other. And you have to set the parameters-the child has to set the parameters to say am I talking English or Am I talking Japanese.
 
-This reversibility maps well with our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
+## On Chomskian Simplicity and Bohmian Ordination
+
+Our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax) is meant to capture higher order (inter-culture) inter-subjective truths and so we feel it represents Chomsky's distinction about the simplicity and complexity of language well:
+`english{japanese}` || `japanese{english}`
+
+(probably only one of the pair is necessary to show Chomskian simplicity/complexity etc.)
+
+## The Chomskian Primitive to Rich and Complex Language
+
+Later we will show the construction Chomsky gives that suggests the advent of language technology is reducible to however we finally got the ability to 'merge with order' or do recursive enumeration what Chomsky describes here:
+
+> To take two things, two objects already constructed in the mind, and make up a new object out of them and then keep that process indefinitely so you get an infinite array of possible expressions each with some semantic interpretation and some motive of externalization. 
