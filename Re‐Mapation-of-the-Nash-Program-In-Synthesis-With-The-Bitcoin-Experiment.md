@@ -4,7 +4,9 @@ The Nash program is a [rheomodic](https://github.com/jalToorey/IdealMoney/wiki/O
 
 The following will be updated to collect and narrate this mapation.
 
-## Initial Computational Power Upgrade
+## Initial Computation Limitation
+
+Nash notes the initial considerations for the Nash program were limited by lack of computational power (thus we discover/imply an early evolution of the program):
 
 > These computations are found to be “heavy” so that our research could not have been done in the earlier days of game theory, like in the 50’s, because of the inadequacy of the computing resources then.
 
