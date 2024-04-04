@@ -75,12 +75,11 @@ Later we will show the construction Chomsky gives that suggests the advent of la
 
 > To take two things, two objects already constructed in the mind, and make up a new object out of them and then keep that process indefinitely so you get an infinite array of possible expressions each with some semantic interpretation and some motive of externalization. 
 
-The Goal of Re-solving Chomsky's Paradox
+## The Goal of Re-solving Chomsky's Paradox
 
 > And the goal would be to try to show that that was essentially instantaneous once the small mutation took place given this operation recursive enumeration operation which allows you to create discrete infinity of expressions.
 
-...principles of computational efficiency to a system which had only ability to construct an infinite hierarchy of expressions…it could have been a very small mutation.
-
+> ...principles of computational efficiency to a system which had only ability to construct an infinite hierarchy of expressions…it could have been a very small mutation.
 
 ## The Chomskian Primitive and Catenation Considerations
 
