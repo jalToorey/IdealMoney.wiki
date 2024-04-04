@@ -1,8 +1,10 @@
-The Nash program is a [rheomodic](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) (self-updating via introspection, observation, and awareness of all parties and players involved etc.) experiment meant to evolve by its own implicit introspection.  Here we mean to make obserations that begin to map the bitcoin experiment and its genesis to the evolution or rounds of the Nash program.  This writing then is a proposal as such and an exerimpment in and of itself.  The method of synthesis here is via Bohmian Dialogue and we are in the on going process already of sustain such dialogue with a few other key and early participants.  
+## On the Rheomodic Nature of the Nash Program
 
-The follow, which will be updated will begin to collect and narrate the mapation.
+The Nash program is a [rheomodic](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes) experiment-it's meant to evolve by its own implicit introspection.  Here we mean to make observations that begin to map the bitcoin experiment and its genesis to the evolution or rounds of the Nash program.  This writing then is a proposal as such and an experiment in and of itself.  The method of synthesis here is via Bohmian Dialogue and we are in the on going process already of sustain such dialogue with a few other key and early participants.  
 
-## Inital Nash Program Flow Chart
+The following will be updated to collect and narrate this mapation.
+
+## Initial Nash Program Flow Chart
 
 From Nash's work we see and start with the following in the context of grand coalition aka consensus:
 
