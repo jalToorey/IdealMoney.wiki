@@ -130,3 +130,7 @@ ___
 * [Our Work as a Theory For Chomskys Language Inquiry](https://github.com/jalToorey/IdealMoney/wiki/Our-Work-as-a-Theory-For-Chomskys-Language-Inquiry)
 * [Noam CHOMSKY on AI, ChatGPT, Universal Grammar and Wittgenstein Practical Wisdom Interview Transcript](https://github.com/jalToorey/IdealMoney/wiki/Noam-CHOMSKY-on-AI,-ChatGPT,-Universal-Grammar-and-Wittgenstein-Practical-Wisdom-Interview)
 * [ChomskyTool](https://github.com/jalToorey/IdealMoney/wiki/ChomskyTool)
+
+# Nash Program Upgrade
+
+[Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
