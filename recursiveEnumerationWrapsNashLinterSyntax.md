@@ -85,4 +85,6 @@ Later we will show the construction Chomsky gives that suggests the advent of la
 
 We can thus re-consider the Chomsky primitive `recursiveEnumeration` with respect to the concept of [The Catenation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-The-Catenation-of-Bitcoin-and-the-Quantum-Extension-of-Such)
 
+``recursiveEnumeration{con-catenation}`
+
 
