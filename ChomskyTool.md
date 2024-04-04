@@ -137,7 +137,7 @@ He re-iterates the difficulty and limitations in experiments studies language an
 
 > But we now have a possible answer.  If you look at current contemporary theories about the nature of Universal Grammar it turns out if you take those assumptions and you simplify them to the limit you imagine a language that has only one element in it, one word if you like, and it uses the simplest possible forms, you get something like arithmetic, could be the answer, could be the reason why it's there, might be either an offshoot of language or the same evolutionary step that yielded language yielded this general property.
 
-## On Universal Language
+## On Universal Music
 
 > With regard to music the question was really opened for discussion by, about 50 years ago, by Leonard Burnstein and his Charles Eliot  Norton lectures at Harvard on language and music which raised some interesting questions about commonality of structure.  Since then there has been quite a bit of research and interesting ideas about common properties of certain musical genres particularly tonal music and western classical tradition and linguistic structure could be that they again kind of like arithmetic have the same roots. There is interesting work on this .  
 
@@ -242,3 +242,7 @@ He re-iterates the difficulty and limitations in experiments studies language an
 ## On Possible Extensions To Studies and Theories of Morality
 
 > Here, I can mention again the work of john michail that I mentioned before, open the study of the basis of how our moral reasoning, or practical wisdom if you like, might have fundamental properties of generation and construction that do relate in interesting ways to the basic cognitive processes that underlying language, arithmetic, maybe other mental faculties, these are areas to be on the border of inquiry and investigation
+
+## Chomsky Corollary 2
+
+Our derivation from Chomsky's points here is that IF we have AI it's likele or plausible etc that we experimented on human's to get it.
