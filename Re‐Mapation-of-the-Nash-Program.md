@@ -54,7 +54,7 @@ The approach of the Nash program seems to be conducive with our re-mapation expe
 
 ## On Embedding Funding of the Nash Program Via TU Via Bitcoin's Supply Mechanism
 
-In the early rounds of the program it lacked funding: 
+In the early iterations of the program there was no official funding grant: 
 
 > Currently I am very much into some computational work for a model which would progress from the previously studied model which led to the publication in the IGTR journal. I have no assistants right now and no NSF project grant is applicable at this time (late 2010); so I am limited to doing the calculations myself and attempting to check the formal accuracy of my work myself.
 
@@ -63,3 +63,9 @@ Nash eventually [noted](https://web.math.princeton.edu/jfnj/texts_and_graphics/M
 > And with the general move towards a more elaborated model to be studied (with the use of modern resources and technology for actual computations!) we have also the idea of setting up a game model with properly transferable utility.
 
 This concept maps well with Bitcoin as the integration of a funding mechanism within the program which doubles as a TU between players (however the Nash program defined or defines players etc).
+
+## On Symmetrical Reduction
+
+Depending on the evolution, observations, and design there can be symmetrical reductions as noted in regard to previous iterations:
+
+> The Equations for the Equilibrium Solutions From the quantities above, not including the demand numbers, the patterns of the actual (steady) behavior of the three players is fully described. These numbers, 18 a-numbers and 24 u-numbers, or 42 parameters in all, therefore describe the directly observed behavior of the players.
