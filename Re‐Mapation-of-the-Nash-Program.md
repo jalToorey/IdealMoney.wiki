@@ -89,6 +89,10 @@ One possible approach for the early Nash program model involved "random proposer
 
 Via our studies of Ideal Poker as a generalization and specification of Ideal Money this gives us the idea to map or use a poker application for bitcoin.  The synthetic narrative here is that early in the Nash program poker failed to provide a random proposer solution that was re-elevant or superior later solutions or evolutions etc. 
 
-This could be a folklore type explanation in which the truth of it becomes as irrelevant as both the poker software in Satoshi's implmentation and the random proposers methods themselves etc. 
+This could be a folklore type explanation in which the truth of it becomes as irrelevant as both the poker software in Satoshi's implementation and the random proposers methods themselves etc. 
 
-## On Market Clearing
+## On Market Clearing Phenomenon As A Re-Mapation Bearing
+
+In "[THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES 2008](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf)" Nash describes a phenomenon that natural maps to Bitcoin:
+
+> This suggests the economic concept of a “market price” which is associated with the “market clearing” concept.
