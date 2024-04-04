@@ -136,4 +136,4 @@ ___
 * [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
   
 # The Chomsky Primitive and It's Relevance and Significance To Bitcoin
-[recursiveEnumerationWrapsNashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/recursiveEnumerationWrapsNashLinterSyntax)
+* [recursiveEnumerationWrapsNashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/recursiveEnumerationWrapsNashLinterSyntax)
