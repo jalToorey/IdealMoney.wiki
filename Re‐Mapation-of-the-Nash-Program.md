@@ -47,7 +47,7 @@ From Research Studies Approaching Cooperative Games with New Methods:
 
 ## On Homotophic Evolutionary Considerations of the Nash Program
 
-The approach of the Nash program seems to be conducive with our re-mapation experiment:
+The approach of the Nash program seems to be conducive with our re-mapation experiment (that natural observation are approximately conducive to a re-mapation of the Nash Program and the Bitcoin experiment):
 
 > Methods Used for Improving Approximations to Solutions Working either with 42 equations for x1, x2,...,x42 or with 21 equations for y1, y2,...,y21, we used Mathematica (on Linux) as the general framework for calculations. After initially obtaining one or a few good numerical solutions then others could be obtained by the use of what are called, mathematically, “homotopy methods”, and this was essentially a matter of always simply finding a new solution that would be numerically in close approximation to a known solution that had been previously found." 
 
