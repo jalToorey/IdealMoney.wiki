@@ -26,5 +26,22 @@ A key component of the program is the constant consideration of 3 players and th
 
 Nash admits from the beginning its understood that there is a limitation to the optimization of the initial choice of conditions (a reason why the evolutionary aspect of the program is implicit and important):
 
-> Whatever choices we make at first, with regard to how the players are to reactively behave, there is, a priori, the possibility that some other design might have each player (or an individual player) behaving more effectively in terms of effectively inducing desirably cooperative behavior… 
+> Whatever choices we make at first, with regard to how the players are to reactively behave, there is, a priori, the possibility that some other design might have each player (or an individual player) behaving more effectively in terms of effectively inducing desirably cooperative behavior
 
+From Research Studies Approaching Cooperative Games with New Methods:
+
+>  I want to say that it is very valuable that the observations derived from one set of experiments, possibly motivated by one theoretical model relating to bargaining or cooperative play and negotiations, would naturally often shed light on other variously differing theoretical models.
+
+## On Players In the Nash Program
+
+>    In terms of the design of the experiments, the players of a game, as experimental subjects, were not told how they must or should react to the observed behavior of the other players with whom they were interacting repeatedly in the plays of the experimental repeated games. Of course the design idea was that, analogously to a repeated game derived from a stage game of “Prisoners’ Dilemma” form, it would be possible for the experimental player-subjects to interact among themselves, in the repeated play, so that each player would tend to encourage cooperativeness by rewarding behavior (of a reactive sort) that would have comparably cooperative values.
+
+## When Instability of a Two-Player Equilibrium Might be Important or Useful
+
+> the cooperative behavior of the players in a model for cooperation of three players via “agencies” and “acceptances” failed to be continuable when one or two of the coalitions having only two members became too strong in comparison with the “grand coalition” (of all three of the players in the game)).
+
+## Framing Games and Exogenous Considerations
+
+>  A specified game may also have intrinsic characteristics that make it plausible that, even though it is a “cooperative game” in that the players are regarded as free to undertake all sorts of cooperative acts of collaboration (outside of the formal structure of the presentation of the game), they might NATURALLY not act in a simple pattern of cooperation (and the sharing, somehow, of wealth and resources) but rather there might be various differing forms of behavior that might possibly emerge as the observable behavior of the players. 
+
+> This is analogous to the patterns observed in international politics and warfare, where shifting alliances and patterns of opposition have emerged regularly, for example, in European history.
