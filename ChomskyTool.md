@@ -245,7 +245,7 @@ He re-iterates the difficulty and limitations in experiments studies language an
 
 ## Chomsky Corollary 2
 
-Our derivation from Chomsky's points here is that IF we have AI it's likely or plausible etc that we experimented on human's to get it.
+Our derivation from Chomsky's points here is that IF we have AI it's likely or plausible etc that we experimented on human's to get it (although we will present another way through the special study of certain historical persons).
 
 ## The Chomskian Framation of Language and The Mapability to Cryptography
 
