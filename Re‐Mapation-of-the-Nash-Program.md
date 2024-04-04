@@ -62,10 +62,23 @@ Nash eventually [noted](https://web.math.princeton.edu/jfnj/texts_and_graphics/M
 
 > And with the general move towards a more elaborated model to be studied (with the use of modern resources and technology for actual computations!) we have also the idea of setting up a game model with properly transferable utility.
 
-This concept maps well with Bitcoin as the integration of a funding mechanism within the program which doubles as a TU between players (however the Nash program defined or defines players etc).
+This concept maps well with Bitcoin as the integration of a funding mechanism within the program which doubles as a TU between players (however the Nash program defined or defines players etc). For this the components of Bitcoin are re-levant and necessary:
+
+> Unfortunately, proof of work is the only solution I've found to make p2p e-cash work without a trusted third party.  Even if I wasn't using it secondarily as a way to allocate the initial distribution of currency, PoW is fundamental to coordinating the network and preventing double-spending. ~ Satoshi Nakamoto
 
 ## On Symmetrical Reduction
 
-Depending on the evolution, observations, and design there can be symmetrical reductions as noted in regard to previous iterations:
+Depending on the [evolution, observations, and design](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf) there can be symmetrical reductions as noted in regard to previous iterations:
+
+> When the game has symmetries the equation set can be much reduced.
 
 > The Equations for the Equilibrium Solutions From the quantities above, not including the demand numbers, the patterns of the actual (steady) behavior of the three players is fully described. These numbers, 18 a-numbers and 24 u-numbers, or 42 parameters in all, therefore describe the directly observed behavior of the players.
+
+> This leads to a reduction to 21 equations, and we did most of our work on calculations with these 21 equations since that level of symmetry was enough to yield differentiation among the various value concepts that could be compared.
+
+## Rounds and Iterations of Games and Sub Programs
+
+Perhaps there can be determined some of the evolving definitions with regard to the evolution framework or scope of the games, subprogram, and program etc. There is some description of the concept of iterations of rounds in the early Nash program modeling which we will collect and gather here to explain and extrapolate from. 
+
+For now there is the obvious consideration that the new 'bell' or 'gong' or signal for rounds or iterations might be best considered to be each Bitcoin halvening. This would then extend Bitcoin's consensus and coordination mechanisms out as a very general and broadened consensus field. 
+
