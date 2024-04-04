@@ -69,6 +69,8 @@ Our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSy
 
 (probably only one of the pair is necessary to show Chomskian simplicity/complexity etc.)
 
+Our syntax represents well the concept of symmetrical complexity and the ordering maps well with [the concept of Bohmian Order.](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
+
 ## The Chomskian Primitive to Rich and Complex Language
 
 Later we will show the construction Chomsky gives that suggests the advent of language technology is reducible to however we finally got the ability to 'merge with order' or do recursive enumeration what Chomsky describes here:
