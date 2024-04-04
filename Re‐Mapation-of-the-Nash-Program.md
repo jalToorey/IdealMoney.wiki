@@ -81,3 +81,14 @@ Perhaps there can be determined some of the evolving definitions with regard to 
 
 For now there is the obvious consideration that the new 'bell' or 'gong' or signal for rounds or iterations might be best considered to be each Bitcoin halvening. This would then extend Bitcoin's consensus and coordination mechanisms out as a very general and broadened consensus field. 
 
+## On Poker and Random Proposers
+
+One possible approach for the early Nash program model involved "random proposers":
+
+> I have been myself, in recent years, one of the game theorists who have sought to (somehow) reduce 3-person cooperative games to non-cooperative games so that equilibrium methods could be applied to these games. And the ultimate objective could be merely to estimate “values” for the players or to also, conceivably, obtain predictions as to which of the coalitions might tend to form in intermediate negotiations of the players. A group of these approaches depend on the device of “random proposers” to achieve the descent from the level of the difficulties suggested by three-party games in general to the level of non-cooperative games of three players.
+
+Via our studies of Ideal Poker as a generalization and specification of Ideal Money this gives us the idea to map or use a poker application for bitcoin.  The synthetic narrative here is that early in the Nash program poker failed to provide a random proposer solution that was re-elevant or superior later solutions or evolutions etc. 
+
+This could be a folklore type explanation in which the truth of it becomes as irrelevant as both the poker software in Satoshi's implmentation and the random proposers methods themselves etc. 
+
+## On Market Clearing
