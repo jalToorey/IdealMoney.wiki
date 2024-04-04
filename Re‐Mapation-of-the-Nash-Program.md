@@ -61,3 +61,5 @@ In the early rounds of the program it lacked funding:
 Nash eventually [noted](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Newer_Modeling_Work_2010/Memo.2010.d08.a.txt): 
 
 > And with the general move towards a more elaborated model to be studied (with the use of modern resources and technology for actual computations!) we have also the idea of setting up a game model with properly transferable utility.
+
+This concept maps well with Bitcoin as the integration of a funding mechanism within the program which doubles as a TU between players (however the Nash program defined or defines players etc).
