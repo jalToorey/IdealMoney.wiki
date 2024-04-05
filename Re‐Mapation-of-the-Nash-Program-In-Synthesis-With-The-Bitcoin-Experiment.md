@@ -69,6 +69,18 @@ Nash eventually [noted](https://web.math.princeton.edu/jfnj/texts_and_graphics/M
 
 > And with the general move towards a more elaborated model to be studied (with the use of modern resources and technology for actual computations!) we have also the idea of setting up a game model with properly transferable utility.
 
+And in Ideal Money he notes the formal benefits of TU with respect to cooperative games:
+
+> When one studies what are called “cooperative games”, which in economic terms include mergers and acquisitions or cartel formation, it is found to be appropriate and is standard to form two basic classifications:
+
+> (1): Games with transferable utility.
+
+> (and)
+
+> (2): Games without transferable utility (or “NTU” games).
+
+> In the world of practical realities it is money which typically causes the existence of a game of type (1) rather than of type (2); money is the “lubrication” which enables the efficient “transfer of utility”. And generally if games can be transformed from type (2) to type (1) there is a gain, on average, to all the players in terms of whatever might be expected to be the outcome.
+
 This concept maps well with Bitcoin as the integration of a funding mechanism within the program which doubles as a TU between players (however the Nash program defined or defines players etc). For this the components of Bitcoin are re-levant and necessary:
 
 > Unfortunately, proof of work is the only solution I've found to make p2p e-cash work without a trusted third party.  Even if I wasn't using it secondarily as a way to allocate the initial distribution of currency, PoW is fundamental to coordinating the network and preventing double-spending. ~ Satoshi Nakamoto
