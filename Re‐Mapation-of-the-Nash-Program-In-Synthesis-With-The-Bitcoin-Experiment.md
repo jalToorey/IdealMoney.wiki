@@ -104,3 +104,10 @@ This could be a folklore type explanation in which the truth of it becomes as ir
 In "[THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES 2008](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf)" Nash describes a phenomenon that naturally maps to Bitcoin:
 
 > This suggests the economic concept of a “market price” which is associated with the “market clearing” concept.
+
+This is reminiscent perhaps of the limited supply and block limitations that imply a fee market for bitcoin transactions ([Satoshi - Sirius emails 2009-2011](https://mmalmi.github.io/satoshi/)
+):
+
+> Inflation issues were superseded by changes I made later to support transaction fees and the limited circulation plan.
+
+> this inflation discussion was before the transaction fee mechanism and fixed plan of 21 million coins was posted, so it may not be as applicable anymore
