@@ -101,7 +101,7 @@ Nash gives a metaphorical framework that suggests we consider such evolution of 
 
 The Nash Program is as if an evolving experiment in and of itself to be observed as it also makes its own internal observations:
 
-THE AGENCIES METHOD FOR MODELINGCOALITIONS AND COOPERATION IN GAMES
+THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES
 
 > I feel, personally, that the study of experimental games is the proper route of travel for finding “the ultimate truth” in relation to games as played by human players. But in practical game theory the players can be corporations or states; so the problem of usefully analyzing a game does not, in a practical sense, reduce to a problem only of the analysis of human behavior
 
