@@ -12,7 +12,7 @@ Nash notes the initial considerations for the Nash program were limited by lack 
 
 ## Initial Nash Program Flow Chart
 
-Observing this flow chart from Nash's work (UPF.n11.n27.d03.2007.L)we start with the following in the context of grand coalition aka consensus. In such a flow chart there are 3 phases described and with those phases there can be multiple loops of paths etc. 
+Observing this flow chart from Nash's work (UPF.n11.n27.d03.2007.L) we start with the following in the context of grand coalition aka consensus. In such a flow chart there are 3 phases described and with those phases there can be multiple loops of paths etc. 
 
 ![Nash flow chart](https://github.com/jalToorey/IdealMoney/assets/8444850/2a3fcfe6-08e1-4441-8413-0637c409677e)
 
