@@ -16,7 +16,7 @@ From [Wiki On Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_
 
 ## On Commutative Nature of Some Blinded Signatures
 
->  Meet the greatest simple equation since e=mc2
+>  Meet the greatest simple equation since e=mc2 ~ Szabo
 
 [Szabo explains ‘blind signatures’](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/bearer_contracts.html) encapsulated in this formula:
 
