@@ -14,6 +14,12 @@ From [Wiki On Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_
 
 > Only the journalist who knows the corresponding private key can decrypt the ciphertexts to obtain the sources' messages—an eavesdropper reading email on its way to the journalist cannot decrypt the ciphertexts
 
+## On Genealogy of Hierarchical Deterministic Key Pairs
+
+> A sequential deterministic wallet utilizes a simple method of generating addresses from a known starting string or "seed". This would utilize a cryptographic hash function, e.g. SHA-256 (seed + n), where n is an ASCII-coded number that starts from 1 and increments as additional keys are needed.[43]
+
+> The hierarchical deterministic (HD) wallet was publicly described in BIP32.[[44]](https://en.wikipedia.org/wiki/Cryptocurrency_wallet#cite_note-44) As a deterministic wallet, it also derives keys from a single master root seed, but instead of having a single "chain" of keypairs, an HD wallet supports multiple key pair chains.
+
 ## On The Relevant Generalization of a One-Way Function
 
 > In computer science, a one-way function is a function that is easy to compute on every input, but hard to invert given the image of a random input. Here, "easy" and "hard" are to be understood in the sense of computational complexity theory, specifically the theory of polynomial time problems.
