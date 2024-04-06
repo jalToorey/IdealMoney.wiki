@@ -14,7 +14,7 @@ From [Wiki On Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_
 
 > Only the journalist who knows the corresponding private key can decrypt the ciphertexts to obtain the sources' messages—an eavesdropper reading email on its way to the journalist cannot decrypt the ciphertexts
 
-## On Commutative
+## On Commutative Nature of Some Blinded Signatures
 
 >  Meet the greatest simple equation since e=mc2
 
