@@ -54,4 +54,6 @@ Below will begin to explain a main reason Bohm had to be removed from the projec
 
 ## On The Significance of Revealing Assumptions and Bohmian Dialogue As The Tool To Do So
 
-> ...it is crucial to be able to share our judgement, to share our assumptions and listen to each other's assumptions. In the case of Einstein and Bohr it didn't lead to violence that they did not; but in general, if somebody doesn't listen to your basic assumptions you feel it as an act of violence, and then you are inclined to be violent yourself. Therefore, this is crucial both individually and collectively; and dialogue is the collective way of opening up judgements and assumptions.
+> ...it is crucial to be able to share our judgement, to share our assumptions and listen to each other's assumptions.
+
+>...in general, if somebody doesn't listen to your basic assumptions you feel it as an act of violence, and then you are inclined to be violent yourself. Therefore, this is crucial both individually and collectively; and dialogue is the collective way of opening up judgements and assumptions.
