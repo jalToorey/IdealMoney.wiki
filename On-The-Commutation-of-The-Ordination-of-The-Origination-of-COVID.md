@@ -16,6 +16,8 @@ From [Wiki On Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_
 
 ## On Genealogy of Hierarchical Deterministic Key Pairs
 
+Of [Cryptocurrency wallets](https://en.wikipedia.org/wiki/Cryptocurrency_wallet) we note the evolution to  hierarchical determinism:
+
 > A sequential deterministic wallet utilizes a simple method of generating addresses from a known starting string or "seed". This would utilize a cryptographic hash function, e.g. SHA-256 (seed + n), where n is an ASCII-coded number that starts from 1 and increments as additional keys are needed.[43]
 
 > The hierarchical deterministic (HD) wallet was publicly described in BIP32.[[44]](https://en.wikipedia.org/wiki/Cryptocurrency_wallet#cite_note-44) As a deterministic wallet, it also derives keys from a single master root seed, but instead of having a single "chain" of keypairs, an HD wallet supports multiple key pair chains.
