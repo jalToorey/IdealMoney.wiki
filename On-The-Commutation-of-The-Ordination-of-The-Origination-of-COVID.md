@@ -18,7 +18,7 @@ From [Wiki On Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_
 
 >  Meet the greatest simple equation since e=mc2
 
-Szabo explains ‘blind signatures’ encapsulated in this formula:
+[Szabo explains ‘blind signatures’](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/bearer_contracts.html) encapsulated in this formula:
 
 > gSf(m) = S(m)
 
