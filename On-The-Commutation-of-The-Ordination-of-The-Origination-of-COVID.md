@@ -1,0 +1,30 @@
+## Re-Visiting Public Key Cryptography
+
+From [Wiki On Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography):
+
+> Public-key cryptography, or asymmetric cryptography, is the field of cryptographic systems that use pairs of related keys. Each key pair consists of a public key and a corresponding private key.
+
+> Key pairs are generated with cryptographic algorithms based on mathematical problems termed one-way functions. 
+
+> Security of public-key cryptography depends on keeping the private key secret; the public key can be openly distributed without compromising security.
+
+>  In a public-key encryption system, anyone with a public key can encrypt a message, yielding a ciphertext, but only those who know the corresponding private key can decrypt the ciphertext to obtain the original message.
+
+> For example, a journalist can publish the public key of an encryption key pair on a web site so that sources can send secret messages to the news organization in ciphertext. 
+
+> Only the journalist who knows the corresponding private key can decrypt the ciphertexts to obtain the sources' messages—an eavesdropper reading email on its way to the journalist cannot decrypt the ciphertexts
+
+## On Commutative
+
+>  Meet the greatest simple equation since e=mc2
+
+Szabo explains ‘blind signatures’ encapsulated in this formula:
+
+> gSf(m) = S(m)
+
+The example is commutative encryption. The idea is each encryption layer is indifferent to each other layer. The order doesn’t matter. Szabo give the example of tricking someone into signing a blank check:
+
+> The genius behind this discovery: cryptography guru David Chaum. The brilliance lies in step 3: Chaum discovered that some signatures have the property of being "commutative" with the blinding functions: Alice can strip off the blinding in the reverse order which the blinding and signature were applied, leaving just Alice's signature of n. It is as if Alice put a piece of carbon paper inside the envelope!
+
+
+
