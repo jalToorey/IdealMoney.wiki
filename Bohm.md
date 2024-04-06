@@ -32,7 +32,7 @@ Below will begin to explain a main reason Bohm had to be removed from the projec
 
 > You can notice the similarity of the difficulties within a group to what we've talked about in the past relative to the conflicts and incoherent thoughts within an individual. The individual would have to suspend his assumptions, and so does the group. There is another factor in a group, though, because collective cultural assumptions come in to a much greater extent. And in a large group like this, many sub-cultures also come in.
 
-> s. I am saying that a genuine culture could arise in which opinions and assumptions are not defended incoherently. 
+> I am saying that a genuine culture could arise in which opinions and assumptions are not defended incoherently. 
 
 ## Hidden Nature of Assumptions
 
@@ -40,7 +40,9 @@ Below will begin to explain a main reason Bohm had to be removed from the projec
 
 ## On the Limitations of Thought and the Assumptions of Scientists
 
-> If scientists could engage in a dialogue, that would be a radical revolution in science - in the very nature of science. Actually, scientists are in principle committed to the concepts involved in dialogue. They say, "We must listen. We shouldn't exclude anything." However, they find that they can't do that. This is not only because scientists share what everybody else shares - assumptions and opinions - but also because the very notion which has been defining science today is that we are going to get truth. Few scientists question the assumption that thought is capable of coming to know 'everything'. But that may not be a valid assumption, because thought is abstraction, which inherently implies limitation. The whole is too much. There is no way by which thought can get hold of the whole, because thought only abstracts; it limits and defines. And the past from which thought draws contains only a certain limited amount. The present is not contained in thought; thus, an analysis cannot actually cover the moment of analysis
+> If scientists could engage in a dialogue, that would be a radical revolution in science - in the very nature of science. Actually, scientists are in principle committed to the concepts involved in dialogue. They say, "We must listen. We shouldn't exclude anything." 
+
+> However, they find that they can't do that. This is not only because scientists share what everybody else shares - assumptions and opinions - but also because the very notion which has been defining science today is that we are going to get truth. Few scientists question the assumption that thought is capable of coming to know 'everything'. But that may not be a valid assumption, because thought is abstraction, which inherently implies limitation. The whole is too much. There is no way by which thought can get hold of the whole, because thought only abstracts; it limits and defines. And the past from which thought draws contains only a certain limited amount. The present is not contained in thought; thus, an analysis cannot actually cover the moment of analysis.
 
 ## On Cultural Assumptions
 
