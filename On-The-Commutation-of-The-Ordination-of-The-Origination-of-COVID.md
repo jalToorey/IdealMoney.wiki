@@ -14,6 +14,13 @@ From [Wiki On Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_
 
 > Only the journalist who knows the corresponding private key can decrypt the ciphertexts to obtain the sources' messages—an eavesdropper reading email on its way to the journalist cannot decrypt the ciphertexts
 
+## On The Relevant Generalization of a One-Way Function
+
+> In computer science, a one-way function is a function that is easy to compute on every input, but hard to invert given the image of a random input. Here, "easy" and "hard" are to be understood in the sense of computational complexity theory, specifically the theory of polynomial time problems.
+
+Here for our generalization we note there can be zero complexity distance between the concept of a very computationally hard inversion and an impossible 
+ or implausible backward deduction/inversion etc.
+
 ## On Commutative Nature of Some Blinded Signatures
 
 >  Meet the greatest simple equation since e=mc2 ~ Szabo
