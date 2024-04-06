@@ -21,6 +21,10 @@ From [Wiki On Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_
 Here for our generalization we note there can be zero complexity distance between the concept of a very computationally hard inversion and an impossible 
  or implausible backward deduction/inversion etc.
 
+["Asymmetric encryption"](https://www.ionos.com/digitalguide/server/security/public-key-encryption/). IONOS Digitalguide. Retrieved 9 June 2022.
+
+> This one-way function is the main idea behind the asymmetric cryptosystem. The two keys are completely independent from one another. Even if an attacker has access to the public key, they cannot use it to draw any conclusions about the private key. 
+
 ## On Commutative Nature of Some Blinded Signatures
 
 >  Meet the greatest simple equation since e=mc2 ~ Szabo
