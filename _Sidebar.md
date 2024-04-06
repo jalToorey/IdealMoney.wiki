@@ -142,4 +142,8 @@ ___
 
 * [Bohm](https://github.com/jalToorey/IdealMoney/wiki/Bohm)
 
+# Other
+
+* [On The Commutation of The Ordination of The Origination of COVID
+](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
 
