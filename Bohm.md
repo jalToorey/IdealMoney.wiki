@@ -4,7 +4,7 @@
 
 Below will begin to explain a main reason Bohm had to be removed from the project...
 
-## On Possible Ancient Dialectic Technology
+## On Possible Ancient Tacit Dialectic Technology
 
 [From On Dialogue](https://sprott.physics.wisc.edu/Chaos-Complexity/dialogue.pdf)
 
