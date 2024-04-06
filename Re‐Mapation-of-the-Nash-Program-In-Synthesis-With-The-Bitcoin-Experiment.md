@@ -4,9 +4,15 @@ The Nash program is a [rheomodic](https://github.com/jalToorey/IdealMoney/wiki/O
 
 The following will be updated to collect and narrate this mapation.
 
+## Initial Computation Limitation
+
+Nash notes the initial considerations for the Nash program were limited by lack of computational power (thus we discover/imply an early evolution of the program):
+
+> These computations are found to be “heavy” so that our research could not have been done in the earlier days of game theory, like in the 50’s, because of the inadequacy of the computing resources then.
+
 ## Initial Nash Program Flow Chart
 
-Observing this flow chart from Nash's work we start with the following in the context of grand coalition aka consensus. In such a flow chart there are 3 phases described and with those phases there can be multiple loops of paths etc. 
+Observing this flow chart from Nash's work (UPF.n11.n27.d03.2007.L) we start with the following in the context of grand coalition aka consensus. In such a flow chart there are 3 phases described and with those phases there can be multiple loops of paths etc. 
 
 ![Nash flow chart](https://github.com/jalToorey/IdealMoney/assets/8444850/2a3fcfe6-08e1-4441-8413-0637c409677e)
 
@@ -21,7 +27,7 @@ The program started with initial conditions and a direction of understanding coo
 
 > This work has in two ways an experimental character: 1) the actual design of a model is like a matter of artistic discretion 2) it is simply an ATTEMPT to provide for the possibility of naturally reactive behavior so that the phenomenon of “the evolution of cooperation” may occur…
 
-A key component of the program is the constant consideration of 3 players and their transformation or reduction to 2 or a consensus ([we have and will map this to the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)):
+A key component of the program is the constant consideration of 3 players and their transformation or reduction to 2 or a consensus ([we have mapped this to the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)):
 
 > Our study has the character of an experiment, but rather than working directly with human subjects we computationally discover the evolutionarily of a triad of bargaining or negotiative players. And these players are, as far as the experimental science is concerned, equivalent to a set of three robots. 
 
@@ -63,7 +69,19 @@ Nash eventually [noted](https://web.math.princeton.edu/jfnj/texts_and_graphics/M
 
 > And with the general move towards a more elaborated model to be studied (with the use of modern resources and technology for actual computations!) we have also the idea of setting up a game model with properly transferable utility.
 
-This concept maps well with Bitcoin as the integration of a funding mechanism within the program which doubles as a TU between players (however the Nash program defined or defines players etc). For this the components of Bitcoin are re-levant and necessary:
+And in Ideal Money he notes the formal benefits of TU with respect to cooperative games:
+
+> When one studies what are called “cooperative games”, which in economic terms include mergers and acquisitions or cartel formation, it is found to be appropriate and is standard to form two basic classifications:
+
+> (1): Games with transferable utility.
+
+> (and)
+
+> (2): Games without transferable utility (or “NTU” games).
+
+> In the world of practical realities it is money which typically causes the existence of a game of type (1) rather than of type (2); money is the “lubrication” which enables the efficient “transfer of utility”. And generally if games can be transformed from type (2) to type (1) there is a gain, on average, to all the players in terms of whatever might be expected to be the outcome.
+
+Here we map this with the integration of Bitcoin as funding mechanism embedded in the program which doubles as a TU between players (however the Nash program defined or defines players etc). For this the components of Bitcoin are re-levant and necessary:
 
 > Unfortunately, proof of work is the only solution I've found to make p2p e-cash work without a trusted third party.  Even if I wasn't using it secondarily as a way to allocate the initial distribution of currency, PoW is fundamental to coordinating the network and preventing double-spending. ~ Satoshi Nakamoto
 
@@ -98,3 +116,10 @@ This could be a folklore type explanation in which the truth of it becomes as ir
 In "[THE AGENCIES METHOD FOR MODELING COALITIONS AND COOPERATION IN GAMES 2008](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf)" Nash describes a phenomenon that naturally maps to Bitcoin:
 
 > This suggests the economic concept of a “market price” which is associated with the “market clearing” concept.
+
+This is reminiscent perhaps of the limited supply and block limitations that imply a fee market for bitcoin transactions ([Satoshi - Sirius emails 2009-2011](https://mmalmi.github.io/satoshi/)
+):
+
+> Inflation issues were superseded by changes I made later to support transaction fees and the limited circulation plan.
+
+> this inflation discussion was before the transaction fee mechanism and fixed plan of 21 million coins was posted, so it may not be as applicable anymore
