@@ -2,7 +2,9 @@
 
 > During the war, Bohm remained at Berkeley, where he taught physics and conducted research in plasma, the synchrotron and the synchrocyclotron. He completed his PhD in 1943 by an unusual circumstance. According to biographer F. David Peat,[12] "The scattering calculations (of collisions of protons and deuterons) that he had completed proved useful to the Manhattan Project and were immediately classified. Without security clearance, Bohm was denied access to his own work; not only would he be barred from defending his thesis, he was not even allowed to write his own thesis in the first place!" To satisfy the University, Oppenheimer certified that Bohm had successfully completed the research. Bohm later performed theoretical calculations for the Calutrons at the Y-12 facility in Oak Ridge, Tennessee. These calculations were used for the electromagnetic enrichment of uranium for the bomb dropped on Hiroshima in 1945.
 
-## On Possible Ancient Dialectic Technology
+Below will begin to explain a main reason Bohm had to be removed from the project...
+
+## On Possible Ancient Tacit Dialectic Technology
 
 [From On Dialogue](https://sprott.physics.wisc.edu/Chaos-Complexity/dialogue.pdf)
 
@@ -30,7 +32,7 @@
 
 > You can notice the similarity of the difficulties within a group to what we've talked about in the past relative to the conflicts and incoherent thoughts within an individual. The individual would have to suspend his assumptions, and so does the group. There is another factor in a group, though, because collective cultural assumptions come in to a much greater extent. And in a large group like this, many sub-cultures also come in.
 
-> s. I am saying that a genuine culture could arise in which opinions and assumptions are not defended incoherently. 
+> I am saying that a genuine culture could arise in which opinions and assumptions are not defended incoherently. 
 
 ## Hidden Nature of Assumptions
 
@@ -38,7 +40,9 @@
 
 ## On the Limitations of Thought and the Assumptions of Scientists
 
-> If scientists could engage in a dialogue, that would be a radical revolution in science - in the very nature of science. Actually, scientists are in principle committed to the concepts involved in dialogue. They say, "We must listen. We shouldn't exclude anything." However, they find that they can't do that. This is not only because scientists share what everybody else shares - assumptions and opinions - but also because the very notion which has been defining science today is that we are going to get truth. Few scientists question the assumption that thought is capable of coming to know 'everything'. But that may not be a valid assumption, because thought is abstraction, which inherently implies limitation. The whole is too much. There is no way by which thought can get hold of the whole, because thought only abstracts; it limits and defines. And the past from which thought draws contains only a certain limited amount. The present is not contained in thought; thus, an analysis cannot actually cover the moment of analysis
+> If scientists could engage in a dialogue, that would be a radical revolution in science - in the very nature of science. Actually, scientists are in principle committed to the concepts involved in dialogue. They say, "We must listen. We shouldn't exclude anything." 
+
+> However, they find that they can't do that. This is not only because scientists share what everybody else shares - assumptions and opinions - but also because the very notion which has been defining science today is that we are going to get truth. Few scientists question the assumption that thought is capable of coming to know 'everything'. But that may not be a valid assumption, because thought is abstraction, which inherently implies limitation. The whole is too much. There is no way by which thought can get hold of the whole, because thought only abstracts; it limits and defines. And the past from which thought draws contains only a certain limited amount. The present is not contained in thought; thus, an analysis cannot actually cover the moment of analysis.
 
 ## On Cultural Assumptions
 
@@ -50,4 +54,6 @@
 
 ## On The Significance of Revealing Assumptions and Bohmian Dialogue As The Tool To Do So
 
-> ...it is crucial to be able to share our judgement, to share our assumptions and listen to each other's assumptions. In the case of Einstein and Bohr it didn't lead to violence that they did not; but in general, if somebody doesn't listen to your basic assumptions you feel it as an act of violence, and then you are inclined to be violent yourself. Therefore, this is crucial both individually and collectively; and dialogue is the collective way of opening up judgements and assumptions.
+> ...it is crucial to be able to share our judgement, to share our assumptions and listen to each other's assumptions.
+
+>...in general, if somebody doesn't listen to your basic assumptions you feel it as an act of violence, and then you are inclined to be violent yourself. Therefore, this is crucial both individually and collectively; and dialogue is the collective way of opening up judgements and assumptions.
