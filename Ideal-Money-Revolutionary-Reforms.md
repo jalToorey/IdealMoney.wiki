@@ -1,3 +1,5 @@
+> Ideal Money by John Nash
+
 ### Preliminary Remarks
 
 I have been writing and speaking about “Ideal Money” for a few years now but it was not until in 2008 that there came into existence a time of global economic panic and recession.
