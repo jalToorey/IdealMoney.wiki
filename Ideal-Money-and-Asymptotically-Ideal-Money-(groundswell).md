@@ -1,4 +1,6 @@
 Ideal Money and Asymptotically Ideal Money
+> Ideal Money by John Nash
+
       
                               Ideal Money
 
