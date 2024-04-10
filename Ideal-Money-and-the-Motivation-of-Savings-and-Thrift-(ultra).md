@@ -1,3 +1,5 @@
+> Ideal Money by John Nash
+
 ### Keynesianism
 
 It is as if what we call an "ideal money" (having ultra-stable value) is the natural alternative concept to that sort of money which is to be expected if "Keynesian" policies and/or influences are operating to influence and guide the central banks and treasuries. 
