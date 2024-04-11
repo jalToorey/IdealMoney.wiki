@@ -4,8 +4,6 @@ The Nash program is a [rheomodic](https://github.com/jalToorey/IdealMoney/wiki/O
 
 The following will be updated to collect and narrate this mapation.
 
-[This video](https://www.youtube.com/watch?v=mScpHTIi-kM) might serve as a good primer for those new to game theory etc.  and perhaps [the Axlerod tournaments](https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation) referenced can be considered proto-Nash Program iterations.
-
 ## Initial Computation Limitation
 
 Nash notes the initial considerations for the Nash program were limited by lack of computational power (thus we discover/imply an early evolution of the program):
@@ -125,3 +123,7 @@ This is reminiscent perhaps of the limited supply and block limitations that imp
 > Inflation issues were superseded by changes I made later to support transaction fees and the limited circulation plan.
 
 > this inflation discussion was before the transaction fee mechanism and fixed plan of 21 million coins was posted, so it may not be as applicable anymore
+
+## Re-Mapation of Proto-Nash Program Experimentation
+
+[This video](https://www.youtube.com/watch?v=mScpHTIi-kM) might serve as a good primer for those new to game theory etc.  and perhaps [the Axlerod tournaments](https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation) referenced can be considered proto-Nash Program iterations.
