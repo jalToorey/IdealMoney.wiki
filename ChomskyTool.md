@@ -167,7 +167,7 @@ He re-iterates the difficulty and limitations in experiments studies language an
 
 > The relationship between language and the world is what is called semantics in ethical terminology and the terminology of Greg Barsky coined that.  Semantics is the relation between elements of language and things in the world. 
 
-> That's why you have books like Coin’s `word and object` that's the relation between the word and an object. Well it turns out that its very likely that there is no such relationship for natural language.  
+> That's why you have books like[ Quine’s `Word and Object`](https://danielwharris.com/teaching/364/readings/QuineWordObject.pdf) that's the relation between the word and an object. Well it turns out that its very likely that there is no such relationship for natural language.  
 
 > There is no relation of what's called reference .  A word referring to a thing.  Now intuitively it seems like that-but when you think about it it just doesn’t work.  What you find is people USE words to refer to things but that's an action. 
 

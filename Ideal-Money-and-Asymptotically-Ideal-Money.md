@@ -1,3 +1,6 @@
+> by John Nash
+
+
 After writing and speaking on a concept of "ideal money" I later also thought of a parallel concept which can be called "asymptotically ideal money". The former concept was finally described in a paper published in July 2002 and it essentially involves the concept of some sort of an international convention which would define a good basis for standardizing the value of currencies. The concept presented in "Ideal Money" was there described as not suited to the conceivable situation where a world empire would exist and provide a global currency.
 	
 (For example, if the Byzantine Empire had been able to expand so as to cover all of the world (or the "known world") then the currency of that empire would be the world currency, whether good or bad, but the imperial government would be influenced by different incentives than those which influence separate and differentiable states which, to some extent, compete with regard to seeking to appear advanced and well-governed.)

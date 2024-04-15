@@ -1,3 +1,5 @@
+> Ideal Money by John Nash
+
 ### Preliminary Remarks
 
 I have been writing and speaking about “Ideal Money” for a few years now but it was not until in 2008 that there came into existence a time of global economic panic and recession.
@@ -161,7 +163,7 @@ But I also knew that, for commodities with typically fluctuating values, that it
 	
 But really, fundamentally, a link to a commodity like silver or gold has been, historically, a means for keeping governments, and the politicians in governments, honest about their service to society in providing a medium for exchange, for reserves, for savings, etc.
 	
-IF the concept can be accepted that "honesty is the best policy" then, achieved by honestly striving "central bankers" and governments, a procedure analogous to "inflation targeting" would be sufficient (and perhaps ideal). The inflation rate target would be ZERO (!!), but this would be measured in relation to commodities and/or services that are not in intrinsically limited supply. (There is a subtle point here.) And a form of "ideal" money would also be, of itself, a sort of artifact that would be, more or less, worthy of hoard- ing, to some extent, rather than being like a collapsing Argentine, German, or Zimbabwean currency that should be exchanged as quickly as possible by any worker being paid in that currency.
+IF the concept can be accepted that "honesty is the best policy" then, achieved by honestly striving "central bankers" and governments, a procedure analogous to "inflation targeting" would be sufficient (and perhaps ideal). The inflation rate target would be ZERO (!!), but this would be measured in relation to commodities and/or services that are not in intrinsically limited supply. (There is a subtle point here.) And a form of "ideal" money would also be, of itself, a sort of artifact that would be, more or less, worthy of hoard-ing, to some extent, rather than being like a collapsing Argentine, German, or Zimbabwean currency that should be exchanged as quickly as possible by any worker being paid in that currency.
 	
 Therefore we propose that by convention (national or preferably inter-national) that a normative index of costs and/or prices should be defined and established. Then, if a sort of "central bank" or "currency board" or "treasury" were issuing a form of currency related to this normative index, that the proper duty of this source of the currency would be to act so as to achieve that IN THE LONG TERM that the index of costs should be asymptotically constant (or fluctuating around a constant mean value).
 	
