@@ -2,17 +2,19 @@ Here for esoteric reasons we will present a basic framework for what we can call
 
 ## A Metaphor For Direct vs Alternating Current
 
-We find the relevant metaphor here in speed skating (or skating straight in general etc.).  Isn’t it that each push or stride of the skaters leg pushes out as if almost perpendicular from the forward motion that results?
+We find the relevant metaphor here in speed skating (or skating straight in general etc.).  Isn’t it that each push or stride of the skater's leg pushes out as if almost perpendicular from the forward motion that results?
 
 Then the skater pushes with their OPPOSITE leg and gets the same forward motion energy as a result.  
 
-Each pump is in opposite directions with a net zero result but the angles allow the results to summate into two times the increased forward motion/momentum,
+Each pump is in opposite directions with a net zero result side to side, but the angles of the skates allow the energy from each left or right stride to summate into two times the increased forward motion/momentum.
+
+This is in a sense how a sending an electron flow forwards and backwards rapidly (aka alternating current) produces a steady energy flow for our 'electronics'.
 
 ## On Observation An AC Circuit From a Higher Order
 
-We can think of a chain of humans passing water down a line by each dump and receiving water from their neighboring humans in the chain.  Without tracking the flow of the water the humans look like their net output is zero and oscillating for no net gain etc. 
+We can think of a chain of humans passing water down a line by each dumping and receiving water from their neighboring humans in the chain.  Without tracking the flow of the water the humans look like their net output is zero and oscillating for no net gain etc. 
 
-The concept of oscillation here is something we will map well with our Bohiman hidden variables framework.
+The concept of oscillation here is something we call attention to allow us to map the Bohrian Consensus to our Bohiman hidden variables framework.
 
 ## On Neutralic Design as a Building Practice
 
@@ -20,8 +22,7 @@ Here we call attention to the practice of wiring electrical circuits using ident
 
 This intentionally maps well to the concept of neutralic based electrically circuity design and implementation. 
 
-
-## Bohrian Concensus
+## Bohrian Consensus
 
 In his Open Letter to the United Nations Bohr forewarned the double edged nation of the achievement of the atomic age of mankind.  In that letter he referenced a previous memorandum he wrote:
 
