@@ -8,7 +8,7 @@ Then the skater pushes with their OPPOSITE leg and gets the same forward motion 
 
 Each pump is in opposite directions with a net zero result but the angles allow the results to summate into two times the increased forward motion/momentum,
 
-## On observation An AC Circuit From a Higher Order
+## On Observation An AC Circuit From a Higher Order
 
 We can think of a chain of humans passing water down a line by each dump and receiving water from their neighboring humans in the chain.  Without tracking the flow of the water the humans look like their net output is zero and oscillating for no net gain etc. 
 
