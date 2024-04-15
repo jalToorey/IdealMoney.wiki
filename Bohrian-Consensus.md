@@ -1,18 +1,20 @@
-Here for esoteric reasons we will present a basic framework for what we can call Bohrian consensus which then we can and mean to evolve over time (although the nashLinter at this time could probably also do so well enough).
+Here for esoteric reasons we will present a basic framework for what we can call Bohrian consensus which mean to evolve over time (although the nashLinter at this time could probably do this well enough).
 
 ## A Metaphor For Direct vs Alternating Current
 
-We find the relevant metaphor here in speed skating (or skating straight in general etc.).  Isn’t it that each push or stride of the skaters leg pushes out as if almost perpendicular from the forward motion that results?
+We find the relevant metaphor here in speed skating (or skating straight in general etc.).  Isn’t it that each push or stride of the skater's leg pushes out as if almost perpendicular from the forward motion that results?
 
 Then the skater pushes with their OPPOSITE leg and gets the same forward motion energy as a result.  
 
-Each pump is in opposite directions with a net zero result but the angles allow the results to summate into two times the increased forward motion/momentum,
+Each pump is in opposite directions with a net zero result side to side, but the angles of the skates allow the energy from each left or right stride to summate into two times the increased forward motion/momentum.
 
-## On observation An AC Circuit From a Higher Order
+This is in a sense how a sending an electron flow forwards and backwards rapidly (aka alternating current) produces a steady energy flow for our 'electronics'.
 
-We can think of a chain of humans passing water down a line by each dump and receiving water from their neighboring humans in the chain.  Without tracking the flow of the water the humans look like their net output is zero and oscillating for no net gain etc. 
+## On Observation An AC Circuit From a Higher Order
 
-The concept of oscillation here is something we will map well with our Bohiman hidden variables framework.
+We can think of a chain of humans passing water down a line by each dumping and receiving water from their neighboring humans in the chain.  Without tracking the flow of the water the humans look like their net output is zero and oscillating for no net gain etc. 
+
+The concept of oscillation here is something we call attention to allow us to map the Bohrian Consensus to our Bohiman hidden variables framework.
 
 ## On Neutralic Design as a Building Practice
 
@@ -20,10 +22,9 @@ Here we call attention to the practice of wiring electrical circuits using ident
 
 This intentionally maps well to the concept of neutralic based electrically circuity design and implementation. 
 
+## Bohrian Consensus
 
-## Bohrian Concensus
-
-In his Open Letter to the United Nations Bohr forewarned the double edged nation of the achievement of the atomic age of mankind.  In that letter he referenced a previous memorandum he wrote:
+In his [Open Letter to the United Nations](https://ahf.nuclearmuseum.org/ahf/key-documents/bohr-letter-un/) Niels Bohr forewarned of the double edged nature of mankind achieving the atomic age (in that letter he referenced this part as a previous memorandum):
 
 > Indeed, it need hardly be stressed how fortunate in every respect it would be if, at the same time as the world will know of the formidable destructive power which has come into human hands, it could be told that the great scientific and technical advance has been helpful in creating a solid foundation for a future peaceful co-operation between nations.
 
@@ -35,7 +36,7 @@ Bohr is deriving an implicit consensus necessary to securely enter the atomic ag
 
 ## Mutual Openness as a Product of Bohmian Dialogue
 
-Bohr calls for mutual openness
+Bohr calls for mutual openness:
 
 > [M]utual openness, which now was obviously necessary for common security, would in itself promote international understanding and pave the way for enduring co-operation. 
 
@@ -50,13 +51,13 @@ We believe[ our Bohmian Protocol implementation](https://github.com/jalToorey/Id
 
 > The arguments presented suggest that every initiative from any side towards the removal of obstacles for free mutual information and intercourse would be of the greatest importance in breaking the present deadlock and encouraging others to take steps in the same direction. The efforts of all supporters of international co-operation, individuals as well as nations, will be needed to create in all countries an opinion to voice, with ever increasing clarity and strength, the demand for an open world.
 
-## Considerations of Consensus as a Circuit
+## Considerations of Consensus of a Neturalic Circuit
 
 The suggestion here is that there could be a tacitly held design implementation where consensus can be joined unilaterally but also in tandem (ie black white), extending the circuit in parallel as to not harm it or drain from it. 
 
 ## On Reverse Engineering Neutralic Using Tacit Neutral Design
 
-The considerations of an open neutral are relevant here. Such a junction in a forward design is irrelevant from a building practice standard point however from a reverse order standard point it means something different to junction a neutral pack of wires than it does for example a set of hots.
+The considerations of an open neutral are relevant here. Such a junction in a forward design is irrelevant from a building practice standard point however from a reverse order standard point it means something different to junction a neutral pack of wires (whites) than it does for example a set of hots (black).
 
 Without Neturalic design considerations there could be such opportunities missed in organized and ordinating consensus. 
 
@@ -66,4 +67,4 @@ Recall of the concept of a miracle energy source Nash described:
 
 > We can see that times could change, especially if a "miracle energy source" were found, and thus if a good ICPI index is constructed it should not be expected to be valid, as initially defined, into all eternity. It would instead be appropriate for it to be regularly readjusted depending on how the patterns of international trade would actually evolve. Here, evidently, politicians in control of the authority behind standards COULD corrupt the continuity of a good standard, but depending on how things were fundamentally arranged, the probabilities of serious damage through "political corruption" might become as small as the probabilities that the values of the standard meter and kilogram will be corrupted through the actions of politicians.
 
-Bitcoin’s design asymptotically secures the supply right from this type of energy based shock.  The consensus game of securing atomic energy must consider those that stand to gain the most versus those that in a vacuum, without other considerations, would stand to lose the most.
+Bitcoin’s design asymptotically secures the supply rate from this type of energy based shock.  The consensus game of securing atomic energy must consider those that stand to gain the most versus those that in a vacuum, without other considerations, would stand to lose the most.
