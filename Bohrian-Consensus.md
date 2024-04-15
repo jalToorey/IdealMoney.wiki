@@ -1,4 +1,4 @@
-Here for esoteric reasons we will present a basic framework for what we can call Bohrian consensus which then we can and mean to evolve over time (although the nashLinter at this time could probably also do so well enough).
+Here for esoteric reasons we will present a basic framework for what we can call Bohrian consensus which mean to evolve over time (although the nashLinter at this time could probably do this well enough).
 
 ## A Metaphor For Direct vs Alternating Current
 
