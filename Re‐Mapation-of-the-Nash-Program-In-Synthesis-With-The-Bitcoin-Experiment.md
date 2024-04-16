@@ -10,6 +10,16 @@ Nash notes the initial considerations for the Nash program were limited by lack 
 
 > These computations are found to be “heavy” so that our research could not have been done in the earlier days of game theory, like in the 50’s, because of the inadequacy of the computing resources then.
 
+## Initial Framework
+
+##Initial Framework
+
+> Nash, in the earlier 50's (of last century), published three papers in Econometrica that were concerned with this area for studies. These specifically consider games of two persons in which cooperative optimization is the concern. First, “The Bargaining Problem” finds an axiomatic approach leading to a definite formula for, effectively, the canonical arbitration of a bargaining problem in which two players (or participants) have the possi-bility of gaining mutual benefits if they can agree on a formula for cooperation. Then “Two-Person Cooperative Games” reviews the bargaining theory in a more general context where the two players have a variety of actions that they can take, before they are cooperating at all, which can variously affect their welfare circumstances (or their “payoffs”). A fresh approach to the bargaining problem side of this total cooperative game problem shows how a “game of demands”, for the two players, has a natural equilibrium which leads to the previously inferred formula for the allocation of payoffs in the simpler “bargaining problem” topic that Nash earlier studied. And the other concept, that of “threats”, links the competitive/non-cooperative side of the general game of two parties with the cooperative side which is modulated through the “demands” of the players.
+
+> And also a set of axioms is introduced that, as an alternative, leads to the same found cooperative game solution in a fashion parallel to the derivation of the normative bargaining solution found in “The Bargaining Problem”.
+
+> The third early publication in Econometrica was published as a work by three co-authors, Mayberry, Nash, and Shubik. And it was called “A Comparison of Treatments of a Duopoly Problem”. This paper considers a concretely described situation where two producers are producing the same marketable commodity.
+
 ## Initial Nash Program Flow Chart
 
 Observing this flow chart from Nash's work (UPF.n11.n27.d03.2007.L) we start with the following in the context of grand coalition aka consensus. In such a flow chart there are 3 phases described and with those phases there can be multiple loops of paths etc. 
