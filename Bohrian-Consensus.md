@@ -47,6 +47,7 @@ Bohr calls for mutual openness:
 > The ideal of an open world, with common knowledge about social conditions and technical enterprises, including military preparations, in every country, might seem a far remote possibility in the prevailing world situation. Still, not only will such relationship between nations obviously be required for genuine co-operation on progress of civilization, but even a common declaration of adherence to such a course would create a most favourable background for concerted efforts to promote universal security. Moreover, it appeared to me that the countries which had pioneered in the new technical development might, due to their possibilities of offering valuable information, be in a special position to take the initiative by a direct proposal of full mutual openness.
 
 We believe[ our Bohmian Protocol implementation](https://github.com/jalToorey/IdealMoney/wiki/On-The-Quantumization-of-Bohmian-Dialogue) would alleviate the assumptions and cultural restrictions that would otherwise be preventing ‘mutual openness’. 
+
 ## The Bohrian Proposal
 
 > The arguments presented suggest that every initiative from any side towards the removal of obstacles for free mutual information and intercourse would be of the greatest importance in breaking the present deadlock and encouraging others to take steps in the same direction. The efforts of all supporters of international co-operation, individuals as well as nations, will be needed to create in all countries an opinion to voice, with ever increasing clarity and strength, the demand for an open world.
@@ -55,7 +56,7 @@ We believe[ our Bohmian Protocol implementation](https://github.com/jalToorey/Id
 
 The suggestion here is that there could be a tacitly held design implementation where consensus can be joined unilaterally but also in tandem (ie black white), extending the circuit in parallel as to not harm it or drain from it. 
 
-## On Reverse Engineering Neutralic Using Tacit Neutral Design
+## On Reverse Engineering Neutralic Design Using Tacit Neutrality as Implicit Design
 
 The considerations of an open neutral are relevant here. Such a junction in a forward design is irrelevant from a building practice standard point however from a reverse order standard point it means something different to junction a neutral pack of wires (whites) than it does for example a set of hots (black).
 
