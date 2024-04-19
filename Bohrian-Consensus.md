@@ -69,3 +69,13 @@ Recall of the concept of a miracle energy source Nash described:
 > We can see that times could change, especially if a "miracle energy source" were found, and thus if a good ICPI index is constructed it should not be expected to be valid, as initially defined, into all eternity. It would instead be appropriate for it to be regularly readjusted depending on how the patterns of international trade would actually evolve. Here, evidently, politicians in control of the authority behind standards COULD corrupt the continuity of a good standard, but depending on how things were fundamentally arranged, the probabilities of serious damage through "political corruption" might become as small as the probabilities that the values of the standard meter and kilogram will be corrupted through the actions of politicians.
 
 Bitcoin’s design asymptotically secures the supply rate from this type of energy based shock.  The consensus game of securing atomic energy must consider those that stand to gain the most versus those that in a vacuum, without other considerations, would stand to lose the most.
+
+## Global Games of Present Day Concern
+
+[Global Games and “Globalization”](https://github.com/jalToorey/IdealMoney/wiki/Global-Games-and-%E2%80%9CGlobalization%E2%80%9D)
+
+> And in another area there is the global challenge of generally appreciated good value of whatever can be done to minimize the widespread distribution of powerful “nuclear” weapons or of the basic ingredients for their manufacture or construction. The retiring Secretary General of the United Nations, Kofi Annan, spoke emphatically on this topical theme shortly before the end of his term.
+
+> But the problem poses a difficult game for which to seek to find a cooperative solution, with all of the nation-states of the world as Players. It is quite natural for relatively large states without enough of convenient “atomic power” allies to feel that they should not let themselves be “bullied” by the states already having recognized “atomic power” status and to seek for themselves more advanced levels of nuclear technology and partially consequential to this also the recognizable capability of actually using (if only by testing them) some examples of atomic bombs themselves.
+
+> Some relatively more fair and more just and non-discriminatory way of limiting and controlling the widespread distribution of atomic weapons and of the resources to make them quickly MIGHT be achievable by means of a new and re-negotiated treaty for the control of the dangerous proliferation.
