@@ -1,3 +1,5 @@
+> by John Nash
+
 Globalization or “Mondialisation” (in French) is a topic that is very much of general interest and concern nowadays and this is very natural because of the much expanded level of international trade, involving exports and imports, in the world of today. 
 
 I am not myself personally an expert on the economics of international trade nor on the fine structure of the international politics and diplomacy that has naturally accompanied various steps taken in recent times to arrange for ideas like the GATT or the WTO that have been concerned with facilitating this trade and regulating some of the circumstances that affect the conditions of this trade. I have, however, like any person reading a lot of news reports, heard of the recent failure of the “Doha Round” which would have to some degree restructured the WTO. And to me such a “failure” seems quite analogous to the recent occasion when a proposed modification of the constitution of the European Union failed to obtain approval. 
