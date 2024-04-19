@@ -15,8 +15,8 @@
 
 ## Global Games and “Globalization” by John Nash
 
-[Global Games and “Globalization”
-](https://github.com/jalToorey/IdealMoney/wiki/Global-Games-and-%E2%80%9CGlobalization%E2%80%9D)
+- [Global Games and “Globalization”
+  ](https://github.com/jalToorey/IdealMoney/wiki/Global-Games-and-%E2%80%9CGlobalization%E2%80%9D)
 
 ## The Nashian Orientation of Bitcoin
 
