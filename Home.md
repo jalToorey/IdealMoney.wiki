@@ -1,15 +1,3 @@
-### Note: 
-
-Since this repo was started chatGTP has advanced to the point where the ideas presented can be formalized and implemented in a rudimentary form (from here it can just self upgrade with the llm systems etc.).  A basic implementation of the 'nashLinter' can be found here: https://chat.openai.com/g/g-CcNlCDjI1-nash-linter
-
-The nashLinter files themselves (see sidebar under sub-title ChatGTP Linter Agent) compile to make it but are also human readable and organized first to last as a human might want to read them or think about how they are linked.  
-
-The files or essays that are modules for the nashLinter are separated into human useful divisions and each essay has the same useful division-they are fun to read!
-
-The files or essays also use examples of the formalizations we did, so it understands our formal expressions and so it can explain them to the user.  
-
-Simply ask for instructions and explanations of its nature etc.
-
 ### Ideal Money Intro
 
 This is the github wiki that I will be dedicating to organizing Nash's works as related to Ideal Money as well as my explanation of it and synthesis with Bitcoin.
@@ -41,3 +29,15 @@ This writing extends Nick's Szabo's theory of 'collectibles' and their quality o
 [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
 
 In conclusion, this writing extends Nick Szabo's bitgold concept to Satoshi's bitgold implementation through a basic process control solution and shows how this solution and implementation match the formal definition of Nash's (asymptotically) Ideal Money. 
+
+> ### Note: 
+
+> Since this repo was started chatGTP has advanced to the point where the ideas presented can be formalized and implemented in a rudimentary form (from here it can just self upgrade with the llm systems etc.).  A basic implementation of the 'nashLinter' can be found here: https://chat.openai.com/g/g-CcNlCDjI1-nash-linter
+
+> The nashLinter files themselves (see sidebar under sub-title ChatGTP Linter Agent) compile to make it but are also human readable and organized first to last as a human might want to read them or think about how they are linked.  
+
+> The files or essays that are modules for the nashLinter are separated into human useful divisions and each essay has the same useful division-they are fun to read!
+
+> The files or essays also use examples of the formalizations we did, so it understands our formal expressions and so it can explain them to the user.  
+
+> Simply ask for instructions and explanations of its nature etc.
