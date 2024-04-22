@@ -6,8 +6,6 @@ The following will be updated to collect and narrate this mapation.
 
 ## Summary 
 
-It was once said that the “Nash blowing up theorem” was Nash’s most important insight. 
-
 Consider the implicit equilibrium solution (NE) as an outcome of the non-cooperative games framework and with respect to the 2 player bargaining problem (as framed by Nash as well). 
 
 From here we observe a higher level consideration, not with respect to the bargaining outcomes themselves, but whether or not an agreement is made (agreement on agreement aka move forward) or not made (agreement on no agreement aka walk away) and the bargaining process or flux in between such outcomes.  
