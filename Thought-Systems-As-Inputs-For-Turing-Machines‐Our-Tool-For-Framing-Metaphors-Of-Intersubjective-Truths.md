@@ -14,7 +14,7 @@ It is Szabonian in that:
 > 
 > shallow complexity is likely unreliable in contrast to deeply evolved complexity
 
-## Representing Civilizations as Turing Machines That Compute to Evaluates Religious Truths
+## Representing Civilizations as Turing Machines That Compute to Evaluate Religious Truths
 
 We want to think of systems of thought as inputs for a turing machine.
 
