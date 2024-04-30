@@ -54,7 +54,7 @@ If we mean to consider propositions that cannot be proven within a system then w
 
 If we are thinking from Szabo’s intention we can see that this would imply adding an axiom to the thought system, or an additional narrative to the religion, that explains or asserts the unprovable truth to be truth. 
 
-Holy truths then, are clues as such.  They are byproduct of other axioms.  If we are thinking from terms of the observation of a culture they would exist after the culture was exposed to phenomenon not explainable and not previously explained within the system.
+Holy truths then, are clues as such.  They are byproducts of other axioms.  If we are thinking from terms of the observation of a culture they would exist after the culture was exposed to phenomenon not explainable, and not previously explained within the system.
 
 This is the type of framework that Szabo shows us is useful.
 
