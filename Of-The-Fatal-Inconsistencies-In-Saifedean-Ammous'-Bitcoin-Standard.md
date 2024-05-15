@@ -592,7 +592,7 @@ An anthropologically inconsistent construction-his readers can’t vet it and he
 
 Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily.3
 
-Saifedean’s account of the history of salability of different goods is an argument to build an argument that Bitcoin is the most saleable good because it has all of the properties that all of the most saleable goods have (minus a reason to have a commodity price in the first place):
+Saifedean’s account of the history of salability of different goods is an attempt to build an argument that Bitcoin is the most saleable good because it has all of the properties that all of the most saleable goods have (minus a reason to have a commodity price in the first place):
 
 > saifedeadean{Bitcoin}
 
