@@ -1,4 +1,4 @@
-Note:  The following is excerpted from Bohm's Wholeness and The Implicate Order with some edit and titling.  The reason I call this 'fittingness' even though its not very rheomodic is partially to not get confused with the evolutionary concept of 'fitness' (even though there COULD be some parallels made that aren't explored here).  And so there is room to evolve the language and insight present here. Thus it simply serves as a computational short-cut (ie its relevance might change etc).
+Note:  The following is excerpted from Bohm's Wholeness and The Implicate Order with some edits and titling.  The reason I call this 'fittingness' even though its not very rheomodic is partially to not get confused with the evolutionary concept of 'fitness' (even though there COULD be some parallels made that aren't explored here).  And so there is room to evolve the language and insight present here. Thus it simply serves as a computational short-cut (ie its relevance might change etc).
 
 ## Truth or Falsity of Relevance
 
