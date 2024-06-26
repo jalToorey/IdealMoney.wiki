@@ -4,6 +4,19 @@ The Nash program is a [rheomodic](https://github.com/jalToorey/IdealMoney/wiki/O
 
 The following will be updated to collect and narrate this mapation.
 
+## Summary 
+
+Consider the implicit equilibrium solution (NE) as an outcome of the non-cooperative games framework and with respect to the 2 player bargaining problem (as framed by Nash as well). 
+
+From here we observe a higher level consideration, not with respect to the bargaining outcomes themselves, but whether or not an agreement is made (agreement on agreement aka move forward) or not made (agreement on no agreement aka walk away) and the bargaining process or flux in between such outcomes.  
+
+Then we can consider such bargaining games with THREE players but with a framework in which two of the players, upon coming to agreement, CAN be represented as a single player thus reducing the game back to 2 player negotiation for agreement. 
+
+With iteration and the concept of transferable utility we have described the Nash program.
+
+Our observation here is that this also describes the tacit and implicit process that bitcoin's security protocol upholds and guards.
+
+
 ## Initial Computation Limitation
 
 Nash notes the initial considerations for the Nash program were limited by lack of computational power (thus we discover/imply an early evolution of the program):

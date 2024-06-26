@@ -189,3 +189,6 @@ Rheomode Construction Examples
 
 - [On The Commutation of The Ordination of The Origination of COVID
   ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
+- [On Bohmian Fittingness](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Fittingness)
+- [Nash’s Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Nash%E2%80%99s-Equilibrium)
+

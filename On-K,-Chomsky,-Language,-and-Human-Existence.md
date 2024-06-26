@@ -145,6 +145,14 @@ In regard to 'volcano' bonds (assuming its a new energy source?).  We've talked 
 If biology is like encryption we can of interesting possibility in regard to legal proofs with timechains etc.
 
 
+## Szabo and Scaling AI
+https://www.youtube.com/watch?v=-RZgq0mtD18
+> How does our mind work?  How much can we implement that software?" Now there were projections about Moore's law that computers would reach human capacity although the comparisons are actually quite dubious because they work quite differently right we're gonna fall short of those because Moore's laws is not going to keep up with those projections anymore so that kind of sheer hardware capacity thing is going to stop somewhat short of human capacity but we don't know how intelligence works and and the mind works for the most part and so its anybody's guess as to whether this lesser, or was deemed a lesser computational capability, that we are gonna probably plateau at, will be sufficient for for human-level AI and then of course because software can already do a bunch of things much better than humans you know it'll if it can do what we can do as good as us then of course it's better than us 
+
+>  ...but again that's a big unknown because we don't really know how the mind works for the most part so yeah 
+
+> ...it's mostly marketing hype it's like what I will hear about AI just on Twitter or so forth is what you know other people hear about blockchain on Twitter it's like it's not reality 
+
 
 
 
