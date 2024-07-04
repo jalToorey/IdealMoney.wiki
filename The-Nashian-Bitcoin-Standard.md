@@ -26,11 +26,15 @@ It is stated and unsurprising that Nash's work is so perfectly aligned with Haye
 
 > after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).) ~ Nash Ideal Money
 
-## Saifedean Critique of Nash And Hayek's Theoretical Use of an adjustable basket of prices
+## Saifedean's Critique of Nash And Hayek's Theoretical Use of an adjustable basket of prices
 
 And again this runs in perfect contrast to the Saifedeanian exposition of Austrian economics and the bitcoin standard he authored, describes, and professes:
 
+> Exactly. It's just another centrally planned currency, based on ridiculous price stability index measurements. And he's extremely naive to imagine it can be done internationally apolitically. It's far closer to an international CBDC than bitcoin
+
 ![image](https://github.com/jalToorey/IdealMoney/assets/8444850/0f74514f-8347-46eb-a0d2-15a9338fd5b8)
+
+#Nash's Equilibrium is the Key Concept Our Leaders and Global Citizenry Need to Re-levate
 
 Nash's proposal illuminates the concept of what we refer to here as ["Nash's Equilibrium" or perhaps the great equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Nash%E2%80%99s-Equilibrium):
 
@@ -38,9 +42,17 @@ Nash's proposal illuminates the concept of what we refer to here as ["Nash's Equ
 
 > It provides the basis for us to move to a single, stable, politically neutral, monetary order (not a single currency).
 
-The Nashian Bitcoin Standard sees an opposite and than [hyperbitcoinization](https://nakamotoinstitute.org/mempool/hyperbitcoinization/) which professes the idea that Bitcoin will replace fiat by hyperinflating all major currencies:
+Nashification vs. Hyperbitcoinization
+
+The Nashian Bitcoin Standard sees an opposite en than [hyperbitcoinization](https://nakamotoinstitute.org/mempool/hyperbitcoinization/) which professes the idea that Bitcoin will replace fiat by hyperinflating all major currencies:
 
 > This article is about the possibility of Bitcoin-induced currency demonetization, or hyperbitcoinization, which is what would happen to any hapless currency that stands in Bitcoin's path of [total world domination](https://nakamotoinstitute.org/mempool/why-bitcoin-will-continue-to-grow). If this happens, the currency will rapidly lose value as Bitcoin supplants it.
 
-The Nashian Bitcoin Standard instead derives from the consideration that all major currencies, might, could, and should instead by encouraged and demanded by the general public to adopt Bitcoin as their inflation targets, thereby ensuring exchange stability with Bitcoin, all other major currencies that accept such a program, Hayek's ducat money, and Nash's ICPI.
+The Nashian Bitcoin Standard instead derives from the consideration that all major currencies, might, could, and should instead be encouraged and demanded by the general public to adopt Bitcoin as their inflation target, thereby ensuring exchange stability with Bitcoin, all other major currencies that accept such a program, Hayek's ducat money, and Nash's ICPI etc.
+
+## Ideal Money As An End To a New Mean
+
+Achievement of Ideal Money has not happened to humanity yet.  It's a new technological advance humanity hasn't achieved. It will mark a change in our psychology.  It will precludes proper extra-terrestrial contact. It is an eternal achievement we can't lose once we have it as it becomes our culture immediately. It is the biggest technological advancement available and achievable in our time.  
+
+It can only be achieved through [Bohmian dialogue](https://github.com/jalToorey/IdealMoney/wiki/On-The-Quantumization-of-Bohmian-Dialogue) and [Bohrian Consensus](https://github.com/jalToorey/IdealMoney/wiki/Bohrian-Consensus). 
 
