@@ -8,7 +8,7 @@ The Bitcoin Standard as authored, described, and professed famously by Saifedean
 
 Nash's proposal for a monetary standard, which our work wraps around bitcoin:
  
-`(idealMoney{bitcoin} == nashianBitcoinStandard)`
+`idealMoney{bitcoin} == nashianBitcoinStandard`
 
 relies on the utilization of the concept of a basket of world prices Nash calls an ICPI. The ICPI plays a critical theoretical role in the related philosophy and dialogue:
 
