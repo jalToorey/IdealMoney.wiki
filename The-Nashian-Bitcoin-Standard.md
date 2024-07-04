@@ -20,7 +20,7 @@ relies on the utilization of the concept of a basket of world prices Nash calls 
 
 > Experience of the response of the public to competing offers would gradually show which combination of commodities constituted the most desired standard at any time and place. Changes in the importance of the commodities, the volume in which they were traded, and the relative stability or sensitivity of their prices (especially the degree to which they were determined competitively or not) might suggest alterations to make the currency more popular. On the whole I would expect that, for reasons to be explained later (Section XIII), a collection of raw material prices, such as has been suggested as the basis of a commodity reserve standard, would seem most appropriate, both from the point of view of the issuing bank and from that of the effects of the stability of the economic process as a whole. ~ Hayek The Denationalisation of Money
 
-## Nash's Austrian And Roots Hayekian Admission
+## Nash's Austrian Roots and Hayekian Admission
 
 It is stated and unsurprising that Nash's work is so perfectly aligned with Hayek (and it should be noted that Nash's only formal economics training is from an Austrian professor in an Austrian economics course):
 
