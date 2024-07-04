@@ -34,7 +34,7 @@ And again this runs in perfect contrast to the Saifedeanian exposition of Austri
 
 ![image](https://github.com/jalToorey/IdealMoney/assets/8444850/0f74514f-8347-46eb-a0d2-15a9338fd5b8)
 
-#Nash's Equilibrium is the Key Concept Our Leaders and Global Citizenry Need to Re-levate
+## Nash's Equilibrium is the Key Concept Our Leaders and Global Citizenry Need to Re-levate
 
 Nash's proposal illuminates the concept of what we refer to here as ["Nash's Equilibrium" or perhaps the great equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Nash%E2%80%99s-Equilibrium):
 
