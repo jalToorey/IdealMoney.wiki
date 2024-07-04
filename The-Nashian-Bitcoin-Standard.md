@@ -30,7 +30,7 @@ It is stated and unsurprising that Nash's work is so perfectly aligned with Haye
 
 And again this runs in perfect contrast to the Saifedeanian exposition of Austrian economics and the bitcoin standard he authored, describes, and professes:
 
-> Exactly. It's just another centrally planned currency, based on ridiculous price stability index measurements. And he's extremely naive to imagine it can be done internationally apolitically. It's far closer to an international CBDC than bitcoin
+> Exactly. It's just another centrally planned currency, based on ridiculous price stability index measurements. And he's extremely naive to imagine it can be done internationally apolitically. It's far closer to an international CBDC than bitcoin ~ Saifedean Ammous commenting on John Nash's works Ideal Money
 
 ![image](https://github.com/jalToorey/IdealMoney/assets/8444850/0f74514f-8347-46eb-a0d2-15a9338fd5b8)
 
