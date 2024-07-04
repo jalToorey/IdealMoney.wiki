@@ -42,7 +42,7 @@ Nash's proposal illuminates the concept of what we refer to here as ["Nash's Equ
 
 > It provides the basis for us to move to a single, stable, politically neutral, monetary order (not a single currency).
 
-Nashification vs. Hyperbitcoinization
+## Nashification vs. Hyperbitcoinization
 
 The Nashian Bitcoin Standard sees an opposite en than [hyperbitcoinization](https://nakamotoinstitute.org/mempool/hyperbitcoinization/) which professes the idea that Bitcoin will replace fiat by hyperinflating all major currencies:
 
