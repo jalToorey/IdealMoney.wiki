@@ -1,4 +1,4 @@
-> be formless, shapeless
+> Jeet Kune Do favors formlessness so that it can assume all forms and since Jeet Kune Do has no style, it can fit in with all styles. As a result, Jeet Kune Do uses all ways and is bound by none and, likewise, uses any technique or means which serves its end. ~ Tao of Jeet Kune Do
 
 Bruce Lee left us 5 ways of attack
 
