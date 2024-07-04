@@ -4,6 +4,8 @@ The Nashian Bitcoin Standard is an economic framework that runs in prefect and c
 
 The Bitcoin Standard as authored, described, and professed famously by Saifedean Ammous [relies on a series of arguments that lead it to be inconsistent with Mises, Hayek, and therefore the Austrian economic theory and school in general](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) (Mises institute is yet to comment their own inconsistent with regard to the existence of bitcoin).
 
+## The IMPORANCE and RE-LEVANCE of Nash's ICPI and its relation to Hayek's Ducat Proposal
+
 Nash's proposal for a monetary standard, which our work wraps around bitcoin:
  
 `(idealMoney{bitcoin} == nashianBitcoinStandard)`
@@ -18,9 +20,13 @@ relies on the utilization of the concept of a basket of world prices Nash calls 
 
 > Experience of the response of the public to competing offers would gradually show which combination of commodities constituted the most desired standard at any time and place. Changes in the importance of the commodities, the volume in which they were traded, and the relative stability or sensitivity of their prices (especially the degree to which they were determined competitively or not) might suggest alterations to make the currency more popular. On the whole I would expect that, for reasons to be explained later (Section XIII), a collection of raw material prices, such as has been suggested as the basis of a commodity reserve standard, would seem most appropriate, both from the point of view of the issuing bank and from that of the effects of the stability of the economic process as a whole. ~ Hayek The Denationalisation of Money
 
+## Nash's Austrian And Roots Hayekian Admission
+
 It is stated and unsurprising that Nash's work is so perfectly aligned with Hayek (and it should be noted that Nash's only formal economics training is from an Austrian professor in an Austrian economics course):
 
 > after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).) ~ Nash Ideal Money
+
+## Saifedean Critique of Nash And Hayek's Theoretical Use of an adjustable basket of prices
 
 And again this runs in perfect contrast to the Saifedeanian exposition of Austrian economics and the bitcoin standard he authored, describes, and professes:
 
