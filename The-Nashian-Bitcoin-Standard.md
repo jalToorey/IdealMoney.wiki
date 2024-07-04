@@ -52,7 +52,7 @@ The Nashian Bitcoin Standard instead derives from the consideration that all maj
 
 ## Ideal Money As An End To a New Mean
 
-Achievement of Ideal Money (a global equilibrium of inter-relationally/exchange stable money)has not happened to humanity yet.  It's a new technological advance humanity hasn't achieved. It will mark a change in our psychology.  It will precludes proper extra-terrestrial contact. It is an eternal achievement we can't lose once we have it as it becomes our culture immediately. It is the biggest technological advancement available and achievable in our time.  
+Achievement of Ideal Money (a global equilibrium of inter-relationally/exchange stable money) has not happened to humanity yet.  It's a new technological advance humanity hasn't achieved. It will mark a change in our psychology.  It will precludes proper extra-terrestrial contact. It is an eternal achievement we can't lose once we have it as it becomes our culture immediately. It is the biggest technological advancement available and achievable in our time.  
 
 It can only be achieved through [Bohmian dialogue](https://github.com/jalToorey/IdealMoney/wiki/On-The-Quantumization-of-Bohmian-Dialogue) and [Bohrian Consensus](https://github.com/jalToorey/IdealMoney/wiki/Bohrian-Consensus). 
 
