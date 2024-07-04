@@ -1,12 +1,12 @@
 > Jeet Kune Do favors formlessness so that it can assume all forms and since Jeet Kune Do has no style, it can fit in with all styles. As a result, Jeet Kune Do uses all ways and is bound by none and, likewise, uses any technique or means which serves its end. ~ Tao of Jeet Kune Do
 
-Bruce Lee left us 5 ways of attack
+Bruce Lee left us The 5 ways of attack:
 
-> 1. SAA- Simple Angle Attack``
-> 2. PIA Progressive Indirect attack (using distance and change of and curving of lines)``
-> 3. HIA Hand/Hair Immobilization attack - initiating close combat grappling (no distance no lines)``
-> 4. ABC Attack By Combination``
-> 5. ABD Attack By Drawing - when our opponents defense is too balanced.``
+ 1. SAA- Simple Angle Attack
+ 2. PIA Progressive Indirect attack (using distance and change of and curving of lines)
+ 3. HIA Hand/Hair Immobilization attack - initiating close combat grappling (no distance no lines)
+ 4. ABC Attack By Combination
+ 5. ABD Attack By Drawing - when our opponents defense is too balanced.
 
 Defense is derived implicitly. 
 
@@ -21,7 +21,3 @@ At the highest levels the art is an attempt to induce a 'stop-hit' event which i
 Lee derived these divisions from the same truth that K derived his insights (which Bohm formalized) and Lee (and his son) was said to later have been assassinated for bringing such knowledge to the western world. 
 
 The above is the esoteric knowledge. 
-
-
-
-
