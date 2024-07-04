@@ -18,7 +18,7 @@ It is stated and unsurprising that Nash's work is so perfectly aligned with Haye
 
 > after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).) ~ Nash Ideal Money
 
-And again this runs in perfect contrast to the Saifeanian exposition of Austrian economics, Nash's work, and the bitcoin standard he describes, authored, and professes:
+And again this runs in perfect contrast to the Saifedeanian exposition of Austrian economics, Nash's work, and the bitcoin standard he describes, authored, and professes:
 
 ![image](https://github.com/jalToorey/IdealMoney/assets/8444850/0f74514f-8347-46eb-a0d2-15a9338fd5b8)
 
