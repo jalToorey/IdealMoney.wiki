@@ -10,10 +10,24 @@ Nash's proposal for a monetary standard, which our wraps around bitcoin relies o
 
 > Our key proposal was/is that an index that can be called an ICPI or "Indus- trial Consumption Price Index" could be employed as a basis for the standard- ization of the value of money. This proposal was for an index based on the international prices of specific goods. For example like the prices for silver or copper as recorded daily at London.
 
-[That the ICPI is a key component of understanding the implementation of Nash's proposal runs in perfect harmony with Hayek's work The Denationalization of Money](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems) as this is how Hayek described the basis for his theoretical ducat money/device:  
+[That the ICPI is a key component of understanding the implementation of Nash's proposal runs in perfect harmony with Hayek's work The Denationalisation of Money](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems) as this is how Hayek described the basis for his theoretical ducat money/device:  
 
-> Experience of the response of the public to competing offers would gradually show which combination of commodities constituted the most desired standard at any time and place. Changes in the importance of the commodities, the volume in which they were traded, and the relative stability or sensitivity of their prices (especially the degree to which they were determined competitively or not) might suggest alterations to make the currency more popular. On the whole I would expect that, for reasons to be explained later (Section XIII), a collection of raw material prices, such as has been suggested as the basis of a commodity reserve standard, would seem most appropriate, both from the point of view of the issuing bank and from that of the effects of the stability of the economic process as a whole. ~ Hayek
+> Experience of the response of the public to competing offers would gradually show which combination of commodities constituted the most desired standard at any time and place. Changes in the importance of the commodities, the volume in which they were traded, and the relative stability or sensitivity of their prices (especially the degree to which they were determined competitively or not) might suggest alterations to make the currency more popular. On the whole I would expect that, for reasons to be explained later (Section XIII), a collection of raw material prices, such as has been suggested as the basis of a commodity reserve standard, would seem most appropriate, both from the point of view of the issuing bank and from that of the effects of the stability of the economic process as a whole. ~ Hayek The Denationalisation of Money
 
 It is stated and unsurprising that Nash's work is so perfectly aligned with Hayek and Nash's only formal economics training is from an Austrian professor in an Austrian economics course:
 
-> after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).)
+> after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).) ~ Nash Ideal Money
+
+And again this runs in perfect contrast to the Saifeanian exposition of Austrian economics, Nash's work, and the bitcoin standard he describes, authored, and professes:
+
+![image](https://github.com/jalToorey/IdealMoney/assets/8444850/0f74514f-8347-46eb-a0d2-15a9338fd5b8)
+
+Nash's proposal illuminates the concept of what we refer to here as ["Nash's Equilibrium" or perhaps the great equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Nash%E2%80%99s-Equilibrium):
+
+> “Nash’s Equilibrium” is the theoretically driven imposition of an equilibrium in which humans can draw from philosophically in order to begin to reason to a new rational order first as individuals and then, through the construction and use of technology (money, contracts etc.), in a game theoretically cooperative fashion. For this, the validity of Nash’s Equilibrium is self-reflexive, if at all.
+
+> It provides the basis for us to move to a single, stable, politically neutral, monetary order (not a single currency).
+
+
+
+
