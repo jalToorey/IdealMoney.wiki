@@ -44,7 +44,7 @@ Nash's proposal illuminates the concept of what we refer to here as ["Nash's Equ
 
 ## Nashification vs. Hyperbitcoinization
 
-The Nashian Bitcoin Standard sees an opposite en than [hyperbitcoinization](https://nakamotoinstitute.org/mempool/hyperbitcoinization/) which professes the idea that Bitcoin will replace fiat by hyperinflating all major currencies:
+The Nashian Bitcoin Standard sees an opposite end than [hyperbitcoinization](https://nakamotoinstitute.org/mempool/hyperbitcoinization/) which professes the idea that Bitcoin will replace fiat by hyperinflating all major currencies:
 
 > This article is about the possibility of Bitcoin-induced currency demonetization, or hyperbitcoinization, which is what would happen to any hapless currency that stands in Bitcoin's path of [total world domination](https://nakamotoinstitute.org/mempool/why-bitcoin-will-continue-to-grow). If this happens, the currency will rapidly lose value as Bitcoin supplants it.
 
