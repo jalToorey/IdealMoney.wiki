@@ -1,10 +1,14 @@
-
+## The Nashian Bitcoin Standard as OPPOSED and in CONTRAST to the (Saifedean) Bitcoin Standard
 
 The Nashian Bitcoin Standard is an economic framework that runs in prefect and complete contrast [the Bitcoin Standard as authored, described,  and professed by Saifedean Ammous](https://www.amazon.com/Bitcoin-Standard-Decentralized-Alternative-Central/dp/1119473861).
 
 The Bitcoin Standard as authored, described, and professed famously by Saifedean Ammous [relies on a series of arguments that lead it to be inconsistent with Mises, Hayek, and therefore the Austrian economic theory and school in general](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) (Mises institute is yet to comment their own inconsistent with regard to the existence of bitcoin).
 
-Nash's proposal for a monetary standard, which our work wraps around bitcoin (idealMoney{bitcoin} == nashianBitcoinStandard) relies on the utilization of the concept of a basket of world prices Nash calls an ICPI. The ICPI plays a critical theoretical role in the related philosophy and dialogue:
+Nash's proposal for a monetary standard, which our work wraps around bitcoin:
+ 
+`(idealMoney{bitcoin} == nashianBitcoinStandard)`
+
+relies on the utilization of the concept of a basket of world prices Nash calls an ICPI. The ICPI plays a critical theoretical role in the related philosophy and dialogue:
 
 > We published a paper entitled "Ideal Money" in the Southern Economic Journal (in 2002) and it was essentially the text of a keynote lecture that we gave on that topic at the meeting of the Southern Economic Association in Tampa, Florida. Of course, necessarily, on a topic with such a universal relevance to human affairs, it is difficult, really, to say something new. But there can be novelty in the details and in terms of the context and the times.
 
