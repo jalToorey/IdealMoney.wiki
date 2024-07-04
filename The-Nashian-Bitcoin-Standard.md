@@ -1,0 +1,15 @@
+
+
+The Nashian Bitcoin standard is an economic framework that runs in prefect and complete contrast the Bitcoin Standard as describe and authored by Saifedean Ammous.
+
+The Bitcoin Standard as defined and described famously by Saifedean Ammous [relies on a series of arguments that lead it to be inconsistent with Mises, Hayek, and therefore the Austrian economic theory and school in general](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) (Mises institute is yet to comment their own inconsistent with regard to the existence of bitcoin).
+
+Nash's proposal for a monetary standard, which our wraps around bitcoin relies on the utilization of the concept of a basket of world prices Nash calls an ICPI. The ICPI plays a critical theoretical role in the philosophic and dialogue:
+
+> We published a paper entitled "Ideal Money" in the Southern Economic Journal (in 2002) and it was essentially the text of a keynote lecture that we gave on that topic at the meeting of the Southern Economic Association in Tampa, Florida. Of course, necessarily, on a topic with such a universal relevance to human affairs, it is difficult, really, to say something new. But there can be novelty in the details and in terms of the context and the times.
+
+> Our key proposal was/is that an index that can be called an ICPI or "Indus- trial Consumption Price Index" could be employed as a basis for the standard- ization of the value of money. This proposal was for an index based on the international prices of specific goods. For example like the prices for silver or copper as recorded daily at London.
+
+[That the ICPI is a key component of understanding the implementation of Nash's proposal runs in perfect harmony with Hayek's work The Denationalization of Money](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems) as this is how Hayek described the basis for his theoretical ducat money/device:  
+
+> Experience of the response of the public to competing offers would gradually show which combination of commodities constituted the most desired standard at any time and place. Changes in the importance of the commodities, the volume in which they were traded, and the relative stability or sensitivity of their prices (especially the degree to which they were determined competitively or not) might suggest alterations to make the currency more popular. On the whole I would expect that, for reasons to be explained later (Section XIII), a collection of raw material prices, such as has been suggested as the basis of a commodity reserve standard, would seem most appropriate, both from the point of view of the issuing bank and from that of the effects of the stability of the economic process as a whole. ~ Hayek
