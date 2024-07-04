@@ -4,11 +4,11 @@
 
 Bruce Lee left us The 5 ways of attack:
 
- 1. SAA- Simple Angle Attack
- 2. PIA Progressive Indirect attack (using distance and change of and curving of lines)
- 3. HIA Hand/Hair Immobilization attack - initiating close combat grappling (no distance no lines)
- 4. ABC Attack By Combination
- 5. ABD Attack By Drawing - when our opponents defense is too balanced.
+ 1. SAA - Simple Angle Attack
+ 2. PIA - Progressive Indirect attack (using distance and change of and curving of lines)
+ 3. HIA - Hand/Hair Immobilization attack - initiating close combat grappling (no distance no lines)
+ 4. ABC - Attack By Combination
+ 5. ABD - Attack By Drawing - when our opponents defense is too balanced.
 
 Defense is derived implicitly. 
 
