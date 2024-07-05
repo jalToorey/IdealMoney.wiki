@@ -1,4 +1,4 @@
-> Effective rake-If two sites charged 7% rake, all things equal expect site A has a strong player pool, we say site A has higher effective rake.
+> Effective rake-If two sites charged 7% rake, all things equal except site A has a strong player pool, we say site A has higher effective rake.
 
 Ideal Poker as an application of Nash's Ideal Money suggests the use of a grand poker equilibrium with respect to inter-site effective rake.
 
