@@ -185,7 +185,7 @@ Rheomode Construction Examples
 - [Bohrian Consensus
   ](https://github.com/jalToorey/IdealMoney/wiki/Bohrian-Consensus)
 
-# Other
+# New
 
 - [On The Commutation of The Ordination of The Origination of COVID
   ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
@@ -193,3 +193,4 @@ Rheomode Construction Examples
 - [Nash’s Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Nash%E2%80%99s-Equilibrium)
 - [The Pentagon and the 5 Ways of Attack](https://github.com/jalToorey/IdealMoney/wiki/The-Pentagon-and-the-5-Ways-of-Attack)
 - [The Nashian Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Bitcoin-Standard)
+- [Jal's Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Jal's-Equilibrium)
