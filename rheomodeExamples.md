@@ -1,25 +1,24 @@
+The following are Bohms examples of rheomodes followed by his explanations of their definitions and usage.
 
-The following are Bohms examples of rheomodes followed by his explanations of their definitions and usage.  
-
-Each explanation leads into the next for a complete introduction, however, since the concept of rheomodes is an inquiry and experiment, creative experimentation and extension (and the observation of such) is implicitly encouraged. 
+Each explanation leads into the next for a complete introduction, however, since the concept of rheomodes is an inquiry and experiment, creative experimentation and extension (and the observation of such) is implicitly encouraged.
 
 ## Examples:
 
-> Levate, re-levate, re-levant, irre-levant, levation, re-levation, irrelevation. 
+> Levate, re-levate, re-levant, irre-levant, levation, re-levation, irrelevation.
 
-> Vidate, re-vidate, re-vidant, irre-vidant, vidation, re-vidation, irre-vidation.Di-vidate, re-dividate, re-dividant, irre-dividant, di-vidation, re-dividation, irre-dividation. 
+> Vidate, re-vidate, re-vidant, irre-vidant, vidation, re-vidation, irre-vidation.Di-vidate, re-dividate, re-dividant, irre-dividant, di-vidation, re-dividation, irre-dividation.
 
 > Ordinate, re-ordinate, re-ordinant, irre-ordinant, ordination, re-ordination, irre-ordination.
 
 > Factate, re-factate, re-factant, irre-factant
 
->  Con-statate, re-constatate,  re-constatant,  irre-constatant, re-constation
+> Con-statate, re-constatate, re-constatant, irre-constatant, re-constation
 
 ## Explanations:
 
 `to levate`
 
-> We then introduce the verb ‘to re-levate’. This means: ‘To lift a certain content into attention again, for a particular context, as indicated by thought and language.’ 
+> We then introduce the verb ‘to re-levate’. This means: ‘To lift a certain content into attention again, for a particular context, as indicated by thought and language.’
 
 > Here, it has to be emphasized that ‘re’ signifies ‘again’, i.e. on another occasion. It evidently implies time and similarity (as well as difference, since each occasion is not only similar but also different).
 
@@ -43,9 +42,9 @@ Each explanation leads into the next for a complete introduction, however, since
 
 > Clearly, vidation is not to be sharply distinguished from levation. In an act of vidation, it is necessary to levate a content into attention, and in an act of levation, it is necessary to vidate this content. So the two movements of levation and vidation merge and interpenetrate. Each of these words merely emphasizes (i.e., re-levates) a certain aspect of movement in general. It will become evident that this will be true of all verbal roots in the rheomode. They all imply each other, and pass into each other. Thus, the rheomode will reveal a certain wholeness, that is not characteristic of the ordinary use of language (though it is there potentially, in the sense that if we start with movement as primary, then we have likewise to say that all movements shade into each other, to merge and interpenetrate).
 
->  Let us now go on to consider the verb ‘to divide’. We shall take this to be a combination of the verb ‘videre’ and the prefix ‘di’, meaning ‘separate’. So, ‘to divide’ is to be considered1 as meaning ‘to see as separate’
+> Let us now go on to consider the verb ‘to divide’. We shall take this to be a combination of the verb ‘videre’ and the prefix ‘di’, meaning ‘separate’. So, ‘to divide’ is to be considered1 as meaning ‘to see as separate’
 
-> We now consider the verb ‘to re-dividate’, which means through thought and language to perceive a given content again in terms of a particular kind of separation or division. If to do this is seen to fit the indicated context, then we say that ‘to the rheomode 47 re-dividate is re-dividant’. If it is seen not to fit, we say that to ‘re-dividate is irre-dividant’. 
+> We now consider the verb ‘to re-dividate’, which means through thought and language to perceive a given content again in terms of a particular kind of separation or division. If to do this is seen to fit the indicated context, then we say that ‘to the rheomode 47 re-dividate is re-dividant’. If it is seen not to fit, we say that to ‘re-dividate is irre-dividant’.
 
 > Re-dividation is then a continuing state of seeing a certain content in the form of separation or division. Irre-dividation is a continuing state of seeing separation where, in the ordinary language, we would say that separation is irrelevant.
 
@@ -56,7 +55,6 @@ Each explanation leads into the next for a complete introduction, however, since
 `to ordinate`
 
 > This simple notion of a sequential order, expressed in terms of regular divisions in a line on a scale, helps to direct us in our constructional work, our travels and movements on the surface of the Earth and in space, and in a wide range of general practical and scientific activities. But, of course, more complex orders are possible, and these have to be expressed in terms of more subtle divisions and categories of thought, which are significant for more subtle forms of movement. Thus, there is the movement of growth, development and evolution of living beings, the movement of a symphony, the movement that is the essence of life itself, etc. These evidently have to be described in different ways that cannot generally be reduced to a description in terms of simple sequential orders
-
 
 > Beyond all these orders is that of the movement of attention. This movement has to have an order that fits the order in that which is to be observed, or else we will miss seeing what is to be seen. For example, if we try to listen to a symphony while our attention is directed mainly to a sequential time order as indicated by a clock, we will fail to listen to the subtle orders that constitute the essential meaning of the music. Evidently, our ability to perceive and understand is limited by the freedom with which the ordering of attention can change, so as to fit the order that is to be observed.
 
@@ -70,7 +68,6 @@ Each explanation leads into the next for a complete introduction, however, since
 
 > Finally, the noun ‘ordination’ means, of course, an unrestricted and generalized totality of acts of ordering. Evidently, ordination implies levation, vidation and di-vidation, and ultimately, all these latter imply ordination. Thus, to see whether a given content is re-levant, attention has to be suitably ordered to perceive this content; a suitable set of divisions or categories will have to be set up in thought, etc., etc
 
-
 `to verrate`
 
 > We shall begin by considering the Latin ‘verus’, meaning ‘true’. So we shall introduce the root verbal form ‘to verrate’. (The double ‘r’ is brought in here to avoid a certain confusion of a kind that will be evident as we proceed.) This word calls attention, in the manner discussed in the previous section, to a spontaneous and unrestricted act of seeing truth in any form whatsoever, including the act of seeing whether this perception fits or does not fit that which is perceived actually to happen in the apprehension of truth, as well as seeing the truth in the attention-calling function of the word itself. So, ‘to verrate’ is to be in the act of perceiving truth, as well as to be attending to what truth means
@@ -79,7 +76,7 @@ Each explanation leads into the next for a complete introduction, however, since
 
 > If this is seen to fit what is to be observed in this context, we say that to re-verrate is re-verrant, and if it is seen not to fit, we say that to re-verrate is irre-verrant (i.e. a particular truth ceases to be valid when repeated and extended into a context that is beyond its proper limits).
 
-> We see, then, that the question of truth is no longer being discussed in terms of separate and essentially static fragments. Rather, our attention is called to the general act of verration, and to its continuation in a particular context as re-verration and irreverration. (Irre-verration, i.e. the persistent holding to a truth beyond its proper limits, has evidently been one of the major sources of illusion and delusion throughout the whole of history and in every phase of life.) 
+> We see, then, that the question of truth is no longer being discussed in terms of separate and essentially static fragments. Rather, our attention is called to the general act of verration, and to its continuation in a particular context as re-verration and irreverration. (Irre-verration, i.e. the persistent holding to a truth beyond its proper limits, has evidently been one of the major sources of illusion and delusion throughout the whole of history and in every phase of life.)
 
 Verration is to be seen as a flowing movement, which merges and interpenetrates with levation, vidation, di-vidation, ordination, and indeed with all the other movements that will be indicated in the subsequent development of the rheomode.
 
@@ -93,13 +90,13 @@ Verration is to be seen as a flowing movement, which merges and interpenetrates 
 
 > Of course, we have to be careful here not to identify truth as nothing more than ‘that which works’ since, as has been seen, truth is a whole movement, going far beyond the limited domain of our consciously directed functional activities
 
->  Indeed, it does not even cover all that is meant by fact. Far more is involved in establishing the fact than merely to observe that our knowledge is re-factant, i.e. that it has generally led us successfully to achieve the goals that were originally projected in thought
+> Indeed, it does not even cover all that is meant by fact. Far more is involved in establishing the fact than merely to observe that our knowledge is re-factant, i.e. that it has generally led us successfully to achieve the goals that were originally projected in thought
 
- `to con-statate`
+`to con-statate`
 
 > In addition, the fact has to be tested continually, through further observation and experience. The primary aim of such testing is not the production of some desired result or end but, rather, it is to see whether the fact will ‘stand up’, even when the context to which it refers is observed again and again, either in essentially the same way as before, or in new ways that may have bearing on this context.
 
->  In science, such testing is carried out through experiments, which not only have to be reproducible but which also have to fit in with ‘cross-checks’ provided by other experiments that are significant in the context of interest. More generally, experience as a whole is always providing a similar sort of test, provided that we are alert and observant to see what it actually indicates.
+> In science, such testing is carried out through experiments, which not only have to be reproducible but which also have to fit in with ‘cross-checks’ provided by other experiments that are significant in the context of interest. More generally, experience as a whole is always providing a similar sort of test, provided that we are alert and observant to see what it actually indicates.
 
 > When we say ‘this is a fact’ we then imply a certain ability of the fact to ‘stand up to’ a wide range of different kinds of testing. Thus, the fact is established, i.e. it is shown to be stable, in the sense that it is not liable to collapse, or to be nullified at any moment, in a subsequent observation of the general sort that has already been carried out
 
