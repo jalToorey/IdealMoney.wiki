@@ -1,3 +1,11 @@
+https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/Various_Etc./Logic/talk.CMU/
+
+https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/Various_Etc./Logic/talk.CMU/HILdos38.txt
+
+https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/Various_Etc./Logic/talk.CMU/HIL39e.htm
+
+(note: formatted with chatGTP)
+
 # Hierarchical Introspective Logics
 
 This research was initially stimulated by the announcement in June 1993 of a proof of the FLT conjecture ("Fermat's Last Theorem"). Once again a mathematical question that might conceivably have been unanswerable was being answered by the efforts of humans to find an acceptable proof of a standing conjecture.
