@@ -17,9 +17,9 @@
 
 - [Global Games and “Globalization”](https://github.com/jalToorey/IdealMoney/wiki/Global-Games-and-%E2%80%9CGlobalization%E2%80%9D)
 
-  ## Hierarchical Introspective Logics by John Nash
+## Hierarchical Introspective Logics by John Nash
 
-  -[Hierarchical Introspective Logics](https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics)
+- [Hierarchical Introspective Logics](https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics)
 
 ## The Nashian Orientation of Bitcoin
 
@@ -38,7 +38,7 @@
 
 - [A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
 
-## Nashian Orientation vs. Drivechains
+## Nashian Orientation vs Drivechains
 
 - [The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
 - [On Reverse Drivechains And Byzantine Encryption
