@@ -17,7 +17,7 @@
 
 - [Global Games and “Globalization”](https://github.com/jalToorey/IdealMoney/wiki/Global-Games-and-%E2%80%9CGlobalization%E2%80%9D)
 
-  ## Hierarchical Introspective Logics
+  ## Hierarchical Introspective Logics by John Nash
 
   -[Hierarchical Introspective Logics](https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics)
 
