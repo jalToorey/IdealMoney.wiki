@@ -197,3 +197,4 @@ Rheomode Construction Examples
 - [The Pentagon and the 5 Ways of Attack](https://github.com/jalToorey/IdealMoney/wiki/The-Pentagon-and-the-5-Ways-of-Attack)
 - [The Nashian Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Bitcoin-Standard)
 - [Jal's Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Jal's-Equilibrium)
+- [On a Global Constitutional Framework For IdealMoney](https://github.com/jalToorey/IdealMoney/wiki/On-a-Global-Constitutional-Framework-For-IdealMoney)
