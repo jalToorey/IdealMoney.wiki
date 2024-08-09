@@ -198,3 +198,4 @@ Rheomode Construction Examples
 - [The Nashian Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Bitcoin-Standard)
 - [Jal's Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Jal's-Equilibrium)
 - [On a Global Constitutional Framework For IdealMoney](https://github.com/jalToorey/IdealMoney/wiki/On-a-Global-Constitutional-Framework-For-IdealMoney)
+- [LLMs Are Trusted Third Parties and Should Be Considered as Security Holes](https://github.com/jalToorey/IdealMoney/wiki/LLMs-Are-Trusted-Third-Parties-and-Should-Be-Considered-as-Security-Holes)
