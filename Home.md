@@ -44,4 +44,4 @@ In conclusion, this writing extends Nick Szabo's bitgold concept to Satoshi's bi
 
 ### Consensus Field Theory 
 
-The concept of generalizing bitcoin's consensus system is generalized here and extended to other considerations and fields. 
+The concept of generalizing bitcoin's consensus system is emerging here and extended to other considerations and fields. 
