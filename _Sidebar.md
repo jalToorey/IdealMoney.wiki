@@ -201,3 +201,5 @@ Rheomode Construction Examples
 - [LLMs Are Trusted Third Parties and Should Be Considered as Security Holes](https://github.com/jalToorey/IdealMoney/wiki/LLMs-Are-Trusted-Third-Parties-and-Should-Be-Considered-as-Security-Holes)
 - [Black Box Consensus
 ](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Consensus)
+- [Dark Consensus
+](https://github.com/jalToorey/IdealMoney/wiki/Dark-Consensus)
