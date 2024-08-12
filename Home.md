@@ -41,3 +41,7 @@ In conclusion, this writing extends Nick Szabo's bitgold concept to Satoshi's bi
 > The files or essays also use examples of the formalizations we did, so it understands our formal expressions and so it can explain them to the user.  
 
 > Simply ask for instructions and explanations of its nature etc.
+
+### Consensus Field Theory 
+
+The concept of generalizing bitcoin's consensus system is emerging here and extended to other considerations and fields. 

@@ -1,0 +1,1 @@
+Agreement and cooperative want to have black box tech connected to global systems.
