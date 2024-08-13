@@ -203,3 +203,4 @@ Rheomode Construction Examples
 ](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Consensus)
 - [Dark Consensus
 ](https://github.com/jalToorey/IdealMoney/wiki/Dark-Consensus)
+[relevanceSyntax](https://github.com/jalToorey/IdealMoney/wiki/relevanceSyntax)
