@@ -112,6 +112,8 @@ Rheomode Construction Examples
 - [di‐vi‐nation](https://github.com/jalToorey/IdealMoney/wiki/di%E2%80%90vi%E2%80%90nation)
 - [On the Inscriptation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Inscriptation-of-Bitcoin)
 - [On the Volitation of Bitcoin and the Quantum Extension of Such](https://github.com/jalToorey/IdealMoney/wiki/On-the-Volitation-of-Bitcoin-and-the-Quantum-Extension-of-Such)
+-[To Integrate](https://github.com/jalToorey/IdealMoney/wiki/To-Integrate)
+
 
 ---
 
@@ -130,7 +132,6 @@ Rheomode Construction Examples
 - On the Runation of Bitcoin
 - [On the Generalization and Possible Transformations of the Byzantines Generals Problem](On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem)
 - [Core and Bitcoin's Security Triad's Implicit Double Random Development Path Walk](Core-and-Bitcoins-Security-Triads-Implicit-Double-Random-Development-Path-Walk)
-
 ---
 
 # Nash Cooperation
@@ -199,7 +200,7 @@ Rheomode Construction Examples
 - [Jal's Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Jal's-Equilibrium)
 - [On a Global Constitutional Framework For IdealMoney](https://github.com/jalToorey/IdealMoney/wiki/On-a-Global-Constitutional-Framework-For-IdealMoney)
 - [LLMs Are Trusted Third Parties and Should Be Considered as Security Holes](https://github.com/jalToorey/IdealMoney/wiki/LLMs-Are-Trusted-Third-Parties-and-Should-Be-Considered-as-Security-Holes)
-- [Black Box Consensus
-](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Consensus)
-- [Dark Consensus
-](https://github.com/jalToorey/IdealMoney/wiki/Dark-Consensus)
+- [Black Box Consensus](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Consensus)
+- [Dark Consensus](https://github.com/jalToorey/IdealMoney/wiki/Dark-Consensus)
+[relevanceSyntax](https://github.com/jalToorey/IdealMoney/wiki/relevanceSyntax)
+- [Simultaneous Protocols](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
