@@ -1,4 +1,5 @@
-### **Integrate**
+## **Rheomode for `to integrate`**
+
 **Verb:** The action of consciously connecting two parts of the body with awareness between the practitioner, the client, and the client’s body. This is the foundational process of creating cohesion and alignment.
 
 ### **Re-integrate**
@@ -10,7 +11,7 @@
 ### **Irre-integrate**
 **Verb:** The act of connecting parts that should not be integrated, resulting in an undesirable or dysfunctional connection.
 
-### **On Integrative States**
+## **On Integrative States**
 
 ### **Integration**
 **Noun:** The state or process where two parts of the body are connected with mutual awareness. This concept underpins the practice of rheomodic therapy.
