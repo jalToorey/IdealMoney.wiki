@@ -1,4 +1,4 @@
-## **Rheomode for `to integrate`**
+## Rheomode for: `to integrate`
 
 **Verb:** The action of consciously connecting two parts of the body with awareness between the practitioner, the client, and the client’s body. This is the foundational process of creating cohesion and alignment.
 
