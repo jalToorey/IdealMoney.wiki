@@ -199,10 +199,7 @@ Rheomode Construction Examples
 - [Jal's Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Jal's-Equilibrium)
 - [On a Global Constitutional Framework For IdealMoney](https://github.com/jalToorey/IdealMoney/wiki/On-a-Global-Constitutional-Framework-For-IdealMoney)
 - [LLMs Are Trusted Third Parties and Should Be Considered as Security Holes](https://github.com/jalToorey/IdealMoney/wiki/LLMs-Are-Trusted-Third-Parties-and-Should-Be-Considered-as-Security-Holes)
-- [Black Box Consensus
-](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Consensus)
-- [Dark Consensus
-](https://github.com/jalToorey/IdealMoney/wiki/Dark-Consensus)
+- [Black Box Consensus](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Consensus)
+- [Dark Consensus](https://github.com/jalToorey/IdealMoney/wiki/Dark-Consensus)
 [relevanceSyntax](https://github.com/jalToorey/IdealMoney/wiki/relevanceSyntax)
-[Simultaneous Protocols
-](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
+- [Simultaneous Protocols](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
