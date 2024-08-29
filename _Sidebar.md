@@ -204,3 +204,5 @@ Rheomode Construction Examples
 - [Dark Consensus](https://github.com/jalToorey/IdealMoney/wiki/Dark-Consensus)
 [relevanceSyntax](https://github.com/jalToorey/IdealMoney/wiki/relevanceSyntax)
 - [Simultaneous Protocols](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
+- [Honesty in Dishonest Protocols](https://github.com/jalToorey/IdealMoney/wiki/Honesty-in-Dishonest-Protocols)
+- [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
