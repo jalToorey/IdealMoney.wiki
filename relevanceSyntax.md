@@ -20,3 +20,5 @@ So here we see a function that can be expanded (like the creation of money on a 
 this is x:
 
 https://x.com/NicoleShanahan/status/1821291733696852087
+
+this is x: https://x.com/TuckerCarlson/status/1828918312069128268
