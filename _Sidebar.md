@@ -206,4 +206,4 @@ Rheomode Construction Examples
 - [Simultaneous Protocols](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
 - [Honesty in Dishonest Protocols](https://github.com/jalToorey/IdealMoney/wiki/Honesty-in-Dishonest-Protocols)
 - [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
-- [Ideal Speech]https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech
+- [Ideal Speech](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech)
