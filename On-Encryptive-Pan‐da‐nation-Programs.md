@@ -65,3 +65,9 @@ In the near future, the development of encryptive pan-da-nation programs will co
 
 `re-dialogue{securing meta-data is both protection and potential weapon—citizens and governments alike must reckon with this duality if the future of encryption is to be just}`
 
+------------------------------
+
+"A Special Conjecture “Unbreakable Encryption”: John Nash's Letter to the NSA"
+https://steemit.com/bitcoin/@jokerpravis/a-special-conjecture-unbreakable-encryption-john-nash-s-letter-to-the-nsa
+
+![image](https://github.com/user-attachments/assets/4cfcb148-1402-441b-9eeb-22ae511a346b)
