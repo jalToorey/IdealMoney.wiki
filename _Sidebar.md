@@ -210,3 +210,4 @@ Rheomode Construction Examples
 - [On Encryptive Pan‐da‐nation Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
 - [Exogenous Encryption Games
 ](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
+- [Re‐mapation of Encryption and Immunology](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90mapation-of-Encryption-and-Immunology)
