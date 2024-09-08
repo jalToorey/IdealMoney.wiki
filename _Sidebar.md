@@ -208,3 +208,5 @@ Rheomode Construction Examples
 - [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
 - [Ideal Speech](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech)
 - [On Encryptive Pan‐da‐nation Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
+- [Exogenous Encryption Games
+](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
