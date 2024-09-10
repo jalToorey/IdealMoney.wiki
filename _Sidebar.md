@@ -112,7 +112,7 @@ Rheomode Construction Examples
 - [di‐vi‐nation](https://github.com/jalToorey/IdealMoney/wiki/di%E2%80%90vi%E2%80%90nation)
 - [On the Inscriptation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Inscriptation-of-Bitcoin)
 - [On the Volitation of Bitcoin and the Quantum Extension of Such](https://github.com/jalToorey/IdealMoney/wiki/On-the-Volitation-of-Bitcoin-and-the-Quantum-Extension-of-Such)
--[To Integrate](https://github.com/jalToorey/IdealMoney/wiki/To-Integrate)
+- [To Integrate](https://github.com/jalToorey/IdealMoney/wiki/To-Integrate)
 
 
 ---
@@ -202,5 +202,13 @@ Rheomode Construction Examples
 - [LLMs Are Trusted Third Parties and Should Be Considered as Security Holes](https://github.com/jalToorey/IdealMoney/wiki/LLMs-Are-Trusted-Third-Parties-and-Should-Be-Considered-as-Security-Holes)
 - [Black Box Consensus](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Consensus)
 - [Dark Consensus](https://github.com/jalToorey/IdealMoney/wiki/Dark-Consensus)
-[relevanceSyntax](https://github.com/jalToorey/IdealMoney/wiki/relevanceSyntax)
+- [relevanceSyntax](https://github.com/jalToorey/IdealMoney/wiki/relevanceSyntax)
 - [Simultaneous Protocols](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
+- [Honesty in Dishonest Protocols](https://github.com/jalToorey/IdealMoney/wiki/Honesty-in-Dishonest-Protocols)
+- [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
+- [Ideal Speech](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech)
+- [On Encryptive Pan‐da‐nation Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
+- [Exogenous Encryption Games
+](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
+- [Re‐mapation of Encryption and Immunology](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90mapation-of-Encryption-and-Immunology)
+- [Re‐Solution Irre‐Solution and Dis‐Solution: Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Solution-Irre%E2%80%90Solution-and-Dis%E2%80%90Solution:-Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
