@@ -211,3 +211,4 @@ Rheomode Construction Examples
 - [Exogenous Encryption Games
 ](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
 - [Re‐mapation of Encryption and Immunology](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90mapation-of-Encryption-and-Immunology)
+- [Re‐Solution Irre‐Solution and Dis‐Solution: Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Solution-Irre%E2%80%90Solution-and-Dis%E2%80%90Solution:-Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
