@@ -37,15 +37,11 @@ In political or social scenarios, **irre-solution** occurs when awareness misjud
 
 ### Dis-Solution: Awareness Dividing into Fragmented Parts
 
-**Dis-solution** involves the intentional or unintentional division of a whole into parts that do not immediately collapse back into coherence. Contrary to our earlier assertion, this division does indeed involve fragmentation. Awareness—whether due to nefarious motives or structural misalignments—acts as a divider, creating fragmented parts that are stable but difficult to reunify. This process often requires time, energy, or effort to decrypt and bring the parts back together in a coherent form.
+**Dis-solution** involves the intentional or unintentional division of a whole into parts that do not immediately collapse back into coherence. Awareness—whether due to nefarious motives or structural misalignments—acts as a divider, creating fragmented parts that are stable but difficult to reunify. This process often requires time, energy, or effort to decrypt and bring the parts back together in a coherent form.
 
 `deconstructor{dis-solution(awareness{division -> fragmented_parts})}`
 
 **Dis-solution** could be seen as a form of informational or social encryption. The parts are separated, not because of natural differences but because of a forced division driven by underlying motives. For example, when a political event is split into two separate headlines—each with opposing narratives—these fragmented perspectives are stable in their divisions but require conscious effort (awareness) to see through the division and reach a unified understanding. Here, awareness plays the role of decrypting these fragmented perspectives, though this process is often slow and requires energy.
-
-### Nefarious Intent and the Encryption of Dis-Solution
-
-When **dis-solution** is driven by nefarious awareness, the process of division is akin to encryption. The nefarious actor creates a fragmentation that resists immediate coherence, requiring additional energy or awareness to work through the layers of division. This obstructs natural re-solution, and any attempt at re-solution may result in **irre-solution**—a misfit that requires further effort to reconcile.
 
 `deconstructor{dis-solution(nefarious_awareness{division -> encrypted_fragments} -> resistance_to_re-solution)}`
 
