@@ -208,8 +208,7 @@ Rheomode Construction Examples
 - [On Encryptive Pan‐da‐nation Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
 - [Exogenous Encryption Games](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
 - [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
-- [On the Double Edged Nature of Program Names and Mission Statements
-]https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements
+- [On the Double Edged Nature of Program Names and Mission Statements]https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements
 
 ## Nash Program Upgrade
 
