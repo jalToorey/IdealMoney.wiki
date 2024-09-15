@@ -69,15 +69,29 @@ This happened with Bitcoin Magazine and the editors of Bitcoin magazine who ran 
 
 I wasn't consulted for this although the people involved all got their introduction to the Nashian Orientation of Bitcoin through my work and research. 
 
-I soon after came to understand that [the article I had submitted and had published by Bitcoin Magazine](https://bitcoinmagazine.com/culture/bitcoin-and-mathematician-john-nash) entitled "How Bitcoin Fits With ‘Beautiful Mind’ Mathematician John Nash’s Ideal Money" was chopped up in a strange way by the editing team as my original title "The Nashian Orientation of Bitcoin" ended up in the Chief Editors book published not longer after my submission. 
+I soon after came to understand that [the article I had submitted and had published by Bitcoin Magazine](https://bitcoinmagazine.com/culture/bitcoin-and-mathematician-john-nash) entitled "How Bitcoin Fits With ‘Beautiful Mind’ Mathematician John Nash’s Ideal Money" was chopped up in a strange way by the editing team as my original title "The Nashian Orientation of Bitcoin" ended up as a chapter title in the Chief Editors book published not longer after my submission (there is another strange occurrence with this article as well about a change a different editor had me make that I won't specify at this time). 
 
+The book by Mark Goodwin does the same thing that Bryan and Voskuil did.  It removes Jal as the originator of the insight and allows Mark to paint the orientation as something that Nash came up with thus implying no direct citation to my work and reasoning is necessary.  This apparently precludes me from complaining about plagiarism as well as countering the twisted application of Nash's work. 
 
+This effort I have no doubt backdoored the Kennedy campaign which thus bleeds into the Trump/Kennedy alliance.
 
 ## Nash Counter Program Scope
 
 The intent seems to be to obfuscate the meaning of Nash's work and therefore my work explaining it.  Each agent attempt seems to mean to re-link the insights directly to Nash removing the need to cite "Jal" directly or at all.  This alleviate the need to answers to Jal's complaint about any inconsistencies (let alone plagiarism).
 
-## Another 
+If enough author write this way then Jal can be removed and the truth of the insight be obfuscated and re-written.  
+
+## On Jon Gulson
+
+Jon Gulson is a UK person with a known history of cyber-stalking which has caused him to reduce his actions on the internet to a disguised bot.  You can see his intent on burying my work here:
+
+![image](https://github.com/user-attachments/assets/b0d11b6f-b617-4782-9920-468389c5c30a)
+
+He shows up in different groups acting as an authority on the subject of Nash's work.  His work is gibberish and if you ask him he will admit it.  He has a history of excessive drinking and lude behavior  His goal to be obnoxious and put as many nonsensically linked words between sincere inquiries of Nash's work and my insights of it as he can.
+
+He has linked with the Bitcoin Magazine counter Nash program:
+
+![image](https://github.com/user-attachments/assets/7e0e765e-da49-4d22-989f-6dde3051a6be)
 
 ## The Nashian Orientation of Bitcoin IS JAL'S Insight NOT Nash's
 
