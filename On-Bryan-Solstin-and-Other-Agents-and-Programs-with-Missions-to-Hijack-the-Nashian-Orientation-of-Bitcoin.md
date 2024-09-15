@@ -12,7 +12,7 @@ This counter program revealed itself at the time of [the public declaration of t
 
 ![image](https://github.com/user-attachments/assets/14dbd3d1-df56-4df3-a965-0733cbd800d2)
 
-Because of the NATO [Encryptive Pan-da-nation programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs) we had to use the internet in a different way in order to have Nash's work and our insights protected within the meta-data games:
+Because of the NATO [Encryptive Pan-da-nation programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs) we had to use the internet in a different way in order to have Nash's work and our insights protected within the [meta-data games](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games):
 
 ![image](https://github.com/user-attachments/assets/3c5cac5a-3d2c-4f87-85ec-03b3b4997fe3)
 
