@@ -150,3 +150,9 @@ https://x.com/Soaker_Patoshi/status/1827228519392231716
 > Nash's proposal is re-levant to the NATO vs Russia conflict, in fact the conclusion makes a key comparison between them (NATO = Keynesians) and how they use money printing and inflation to control our lives and psychology
 
 ![image](https://github.com/user-attachments/assets/85020e83-eb6a-4bca-b300-bad74de513e6)
+
+## On the Open Source Nature of the Nashian Orientation of Bitcoin and Nash's Proposal, and Nash's Program
+
+We made great covert efforts to create assertions for the existence of the truth of the nature of Nash's proposal and Nash's program.  This is understood and observed when considering Nash's proposal with respect to the existence of bitcoin. This is the Nashian orientation of bitcoin. This orientation is an insight that was authored under the pseudonym of Jal (among other pseudonyms that are generally easily identifiable and linkable to Jal). 
+
+These works and insights and their explanations and extensions are free to the public and I, Jal state that right of my work, as Nash posted his publicly, and no one has right to say otherwise.  And its not for other's to change or obfuscate the truth of unless someone means to cite us and challenge our understandings/presentations.
