@@ -41,7 +41,8 @@ Among other military based accreditations Eric is listed as [a top gun instructo
 
 Solstin recently released a book which asserts multiple times that Nash is Satoshi and that all of the possible coincidental comparisons that I have made over the years since my insight show this. Almost every point and source he presents are from my research and posted years ago across the internet.  For quite some time, and there are many that can confirm this, I had the monopoly on the google SEO-most of the top hits were of my work and research for anything related to Nash, Ideal Money, and bitcoin etc. 
 
-I wrote the whole Ideal Money wiki that was eventually taken down by the counter Nash Program.
+I wrote the whole Ideal Money wiki that was eventually taken down by the counter Nash Program:
+![lynmeme](https://github.com/user-attachments/assets/8977d106-4e91-49a3-b4a6-818d537c2657)
 
 I flooded reddit and bitcoinforumtalk to the point where [others were joining in with reference to me](https://bitcointalk.org/index.php?topic=775551.15;imode)
 
@@ -119,3 +120,23 @@ https://x.com/duringo_/status/1710433018505048548
 The reader should understand that Nash didn't speak about Bitcoin in his work Ideal Money.  The connections drawn from Nash's work and extended to Satoshi's work are MY INSIGHTS.  This github repo has enough of the explanation (although much of it is still present esoterically) to show the REAOSNING behind the connection.  
 
 Any of the agents trying to nefariously bypass this reasoning, either because they want to CHANGE the truth of Nash's work, or change the truth of Bitcoin's implications, or because they mean to steal the conclusions for themselves, are easily exposed when they can't explain the same reasoning that I lay out here (there are other ways I will expose them as well but I won't post them publicly at this time for obvious reasons). 
+
+## X as a counter Nash Program
+
+[Our relevanceSyntax](https://github.com/jalToorey/IdealMoney/wiki/relevanceSyntax) helps us define x or {x} and what is involved in X.  We can think of [the double edged nature of programs and their mission statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements) and consider whether or not there is a relationship between x app and {x}:
+
+![freespeechstomp](https://github.com/user-attachments/assets/0be3fabf-4fbc-4c12-960d-fffc5939e019)
+
+![megafreejal2](https://github.com/user-attachments/assets/eb8a3e8a-2876-466a-8ad8-424010efbf72)
+
+This is because the Nash Orientation of Bitcoin or #op_groundswell is a counter to the MIC program that syphons pensions and savings via inflation and hidden inflation:
+
+https://x.com/Soaker_Patoshi/status/1827228519392231716
+
+> Nash's proposal is re-levant to the NATO vs Russia conflict, in fact the conclusion makes a key comparison between them (NATO = Keynesians) and how they use money printing and inflation to control our lives and psychology
+
+![image](https://github.com/user-attachments/assets/85020e83-eb6a-4bca-b300-bad74de513e6)
+
+
+
+
