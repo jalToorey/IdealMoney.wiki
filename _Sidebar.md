@@ -184,10 +184,8 @@ Rheomode Construction Examples
 - [Bohrian Consensus
   ](https://github.com/jalToorey/IdealMoney/wiki/Bohrian-Consensus)
 
-# New
+# New Misc.
 
-- [On The Commutation of The Ordination of The Origination of COVID
-  ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
 - [On Bohmian Fittingness](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Fittingness)
 - [Nash’s Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Nash%E2%80%99s-Equilibrium)
 - [The Pentagon and the 5 Ways of Attack](https://github.com/jalToorey/IdealMoney/wiki/The-Pentagon-and-the-5-Ways-of-Attack)
@@ -201,15 +199,16 @@ Rheomode Construction Examples
 - [Simultaneous Protocols](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
 - [Honesty in Dishonest Protocols](https://github.com/jalToorey/IdealMoney/wiki/Honesty-in-Dishonest-Protocols)
 - [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
+
+# Programs
+- [On The Commutation of The Ordination of The Origination of COVID
+  ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
 - [Ideal Speech](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech)
+- [Re‐mapation of Encryption and Immunology](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90mapation-of-Encryption-and-Immunology)
 - [On Encryptive Pan‐da‐nation Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
 - [Exogenous Encryption Games
 ](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
-- [Re‐mapation of Encryption and Immunology](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90mapation-of-Encryption-and-Immunology)
 - [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
-
-# Programs
-
 - [On the Double Edged Nature of Program Names and Mission Statements
 ]https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements
 
