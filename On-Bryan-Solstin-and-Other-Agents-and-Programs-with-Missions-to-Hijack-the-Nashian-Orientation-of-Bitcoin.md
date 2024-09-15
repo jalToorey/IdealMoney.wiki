@@ -14,7 +14,7 @@ Because of the NATO [Encryptive Pan-da-nation programs](https://github.com/jalTo
 
 ![image](https://github.com/user-attachments/assets/3c5cac5a-3d2c-4f87-85ec-03b3b4997fe3)
 
-## Do a Barrel Roll Eric
+## Eric Voskuil aka Captain Semantics Does a Barrel Roll
 
 The counter program extended through Eric Voskuil who wrote [Ideal Money Fallacy declaring](https://github.com/libbitcoin/libbitcoin-system/wiki/Ideal-Money-Fallacy
 ):
@@ -46,9 +46,13 @@ I wrote the whole Ideal Money wiki that was eventually taken down by the counter
 
 I flooded reddit and bitcoinforumtalk to the point where [others were joining in with reference to me](https://bitcointalk.org/index.php?topic=775551.15;imode)
 
-Its quite easy then to take all the connections I had made, and the discussions others that learned of them from me were having about my insights, and then publish them as their own discoveries and declare that Nash is Satoshi and Ideal Money was about Bitcoin. 
+I flooded the internet with the insight.  There are countless examples of this. I don't need to provide them.  I meme'd the insight into every big bitcoin name I could connect to.
 
-Solstin has done this with this book Bitcoin and Nash Equilibrium.  I have a list of my complaints of plagiarism but I won't publish them so he can't prepare a defense to the truth of them. In short my work uses and repeats certain special phrases that are linkable to me and not Nash and also I make baseless assertions about Nash's work that counter agents often copy into their work. Solstin's whole book is guilty of this. 
+Its quite easy then to take all the connections I had made, and find the discussions from others that learned FROM ME of these connections and insights, and then publish them as ONE'S OWN discoveries and declare that Nash is Satoshi and Ideal Money was about Bitcoin. 
+
+Solstin has done this with his book Bitcoin and Nash Equilibrium. 
+
+I have a list of my complaints of plagiarism but I won't publish them so he can't prepare a defense to the truth of them. In short my work uses and repeats certain special phrases that are linkable to me and not Nash and also I make baseless assertions about Nash's work that _**counter agents often copy into their work**_. Solstin's whole book is guilty of this. 
 
 He stripped my work of my name and the reasoning, used the citations and stated what he superficially felt were the conclusions and thus obfuscated the truth of my insights and Nash's work.
 
@@ -62,11 +66,11 @@ My work and insight doesn't rely on Nash being Satoshi at all and doesn't try to
 
 Nonetheless although I thought it was an exciting thought in the beginning I was well aware early on that there was a group and Nick Szabo that were quite explainable as being part or whole of Satoshi.  
 
-I hid my insight in this meme and I used "I am Nash Sato Koto" with the (bat) symbol < ^ ^ > as a signature/timestamp across the internet of my insight.  
+I hid my insight in this meme and I used "I am Nash Sato Koto" with the (bat) symbol < ^ ^ > as a signature/timestamp  of my insight across the internet.  
 
 ## Bitcoin Magazine as a Counter Nash Program
 
-This happened with Bitcoin Magazine and the editors of Bitcoin magazine who ran [this propaganda campaign against our program](https://bitcoinmagazine.com/markets/introducing-rfk-jr-to-bitcoins-nashian-orientation):
+This happened with Bitcoin Magazine and the editors of Bitcoin magazine who ran [this propaganda campaign against our program](https://bitcoinmagazine.com/markets/introducing-rfk-jr-to-bitcoins-nashian-orientation) written by [Michael Finney](https://bitcoinmagazine.com/authors/michael-finney):
 
 >Introducing RFK Jr. to Bitcoin’s Nashian Orientation
 
@@ -76,15 +80,21 @@ I wasn't consulted for this although the people involved all got their introduct
 
 I soon after came to understand that [the article I had submitted and had published by Bitcoin Magazine](https://bitcoinmagazine.com/culture/bitcoin-and-mathematician-john-nash) entitled "How Bitcoin Fits With ‘Beautiful Mind’ Mathematician John Nash’s Ideal Money" was chopped up in a strange way by the editing team as my original title "The Nashian Orientation of Bitcoin" ended up as a chapter title in the Chief Editors book published not longer after my submission (there is another strange occurrence with this article as well about a change a different editor had me make that I won't specify at this time). 
 
+![bme1](https://github.com/user-attachments/assets/ed59b936-fc6f-4b58-afc8-bf3ecb4f2a63)
+
 The book by Mark Goodwin does the same thing that Bryan and Voskuil did.  It removes Jal as the originator of the insight and allows Mark to paint the orientation as something that Nash came up with thus implying no direct citation to my work and reasoning is necessary.  This apparently precludes me from complaining about plagiarism as well as countering the twisted application of Nash's work. 
 
 This effort I have no doubt backdoored the Kennedy campaign which thus bleeds into the Trump/Kennedy alliance.
 
 ## Nash Counter Program Scope
 
+> While not all of the zealots advocating for the ideas in [John Nash’s final white paper](http://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.jh.f16.rtf.doc) agree on how to interpret everything in the eight total pages, it is a short read and you are welcome to make your own conclusions about it. ~ Finney Introducing RFK Jr. to Bitcoin’s Nashian Orientation
+
 The intent seems to be to obfuscate the meaning of Nash's work and therefore my work explaining it.  Each agent attempt seems to mean to re-link the insights directly to Nash removing the need to cite "Jal" directly or at all.  This alleviates the need to answers to Jal's complaint about any inaccuracies or inconsistencies (let alone plagiarism).
 
-The intent seems to be that if enough authors write this way then Jal can be removed and the truth of the insight be obfuscated and re-written.  
+Furthermore that if enough authors write this way then Jal can be removed as the source and the truth of the insight be obfuscated and re-written.  
+
+![jaltruth](https://github.com/user-attachments/assets/0f46cfd2-24bd-499d-9907-2737b2cf7ad1)
 
 ## On Jon Gulson
 
@@ -136,7 +146,3 @@ https://x.com/Soaker_Patoshi/status/1827228519392231716
 > Nash's proposal is re-levant to the NATO vs Russia conflict, in fact the conclusion makes a key comparison between them (NATO = Keynesians) and how they use money printing and inflation to control our lives and psychology
 
 ![image](https://github.com/user-attachments/assets/85020e83-eb6a-4bca-b300-bad74de513e6)
-
-
-
-
