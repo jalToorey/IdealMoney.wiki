@@ -209,7 +209,7 @@ Rheomode Construction Examples
 - [Exogenous Encryption Games](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
 - [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
 
-## Nash Program Upgrade
+### Nash Program Upgrade
 
 - [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
 - [On The Evolving Definition of Players in the Nash Program](https://github.com/jalToorey/IdealMoney/wiki/On-The-Evolving-Definition-of-Players-in-the-Nash-Program)
