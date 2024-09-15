@@ -41,6 +41,8 @@ Among other military based accreditations Eric is listed as [a top gun instructo
 
 ![image](https://github.com/user-attachments/assets/3845881c-5bc0-4361-aa51-f5260662fbc5)
 
+![vosmeme](https://github.com/user-attachments/assets/bfc3a4af-1767-4295-8d07-dd9e3031c0db)
+
 ## Bryan Solstin
 
 Solstin recently released a book which asserts multiple times that Nash is Satoshi and that all of the possible coincidental comparisons that I have made over the years since my insight show this. Almost every point and source he presents are from my research and posted years ago across the internet.  For quite some time, and there are many that can confirm this, I had the monopoly on the google SEO-most of the top hits were of my work and research for anything related to Nash, Ideal Money, and bitcoin etc. 
