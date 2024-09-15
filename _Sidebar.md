@@ -201,9 +201,8 @@ Rheomode Construction Examples
 - [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
 
 # Programs
-- [On The Commutation of The Ordination of The Origination of COVID
-  ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
-- [Ideal Speech as a Counter to Free Speech Programs][(https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech-as-a-Counter-to-Free-Speech-Programs))
+- [On The Commutation of The Ordination of The Origination of COVID](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
+- [Ideal Speech as a Counter to Free Speech Programs](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech-as-a-Counter-to-Free-Speech-Programs)
 - [Re‐mapation of Encryption and Immunology](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90mapation-of-Encryption-and-Immunology)
 - [On Encryptive Pan‐da‐nation Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
 - [Exogenous Encryption Games](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
