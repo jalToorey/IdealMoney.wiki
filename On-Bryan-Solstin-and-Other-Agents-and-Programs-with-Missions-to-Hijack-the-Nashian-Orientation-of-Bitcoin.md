@@ -53,6 +53,10 @@ He stripped my work of my name and the reasoning, used the citations and stated 
 
 ## Nash as Satoshi is a Red-herring
 
+https://x.com/adam3us/status/1496589713297317888
+
+![image](https://github.com/user-attachments/assets/3c7e9029-3425-430a-adfc-60a562144cc2)
+
 My work and insight doesn't rely on Nash being Satoshi at all and doesn't try to prove this.  It seems there are some plausible circumstances that Nash had involvement either solely, as a group, directly, or indirectly but its actually rather more remarkable to consider the extension and synthesis of Nash's work with Szabo and Satoshi's because the conclusion and extensions are perhaps unique and an advancement.
 
 Nonetheless although I thought it was an exciting thought in the beginning I was well aware early on that there was a group and Nick Szabo that were quite explainable as being part or whole of Satoshi.  
@@ -77,17 +81,17 @@ This effort I have no doubt backdoored the Kennedy campaign which thus bleeds in
 
 ## Nash Counter Program Scope
 
-The intent seems to be to obfuscate the meaning of Nash's work and therefore my work explaining it.  Each agent attempt seems to mean to re-link the insights directly to Nash removing the need to cite "Jal" directly or at all.  This alleviate the need to answers to Jal's complaint about any inconsistencies (let alone plagiarism).
+The intent seems to be to obfuscate the meaning of Nash's work and therefore my work explaining it.  Each agent attempt seems to mean to re-link the insights directly to Nash removing the need to cite "Jal" directly or at all.  This alleviates the need to answers to Jal's complaint about any inaccuracies or inconsistencies (let alone plagiarism).
 
-If enough author write this way then Jal can be removed and the truth of the insight be obfuscated and re-written.  
+The intent seems to be that if enough authors write this way then Jal can be removed and the truth of the insight be obfuscated and re-written.  
 
 ## On Jon Gulson
 
-Jon Gulson is a UK person with a known history of cyber-stalking which has caused him to reduce his actions on the internet to a disguised bot.  You can see his intent on burying my work here:
+Jon Gulson is a UK person with a known history of cyber-stalking which has caused him to reduce his actions on the internet to a disguised bot.  You can see his intent on burying my work by searching for related key words on twitter ():
 
 ![image](https://github.com/user-attachments/assets/b0d11b6f-b617-4782-9920-468389c5c30a)
 
-He shows up in different groups acting as an authority on the subject of Nash's work.  His work is gibberish and if you ask him he will admit it.  He has a history of excessive drinking and lude behavior  His goal to be obnoxious and put as many nonsensically linked words between sincere inquiries of Nash's work and my insights of it as he can.
+He shows up in different groups acting as an authority on the subject of Nash's work.  His work is gibberish and if you ask him he will admit it.  He has a history of excessive drinking and lewd behavior  His goal to be obnoxious and put as many nonsensically linked words between sincere inquiries of Nash's work and my insights of it as he can.
 
 He has linked with the Bitcoin Magazine counter Nash program:
 
