@@ -18,6 +18,8 @@ Because of the NATO [Encryptive Pan-da-nation programs](https://github.com/jalTo
 
 ## Eric Voskuil aka Captain Semantics Does a Barrel Roll
 
+> It has been [proposed](http://sites.stat.psu.edu/~gjb6/nash/money.pdf) that the existence of an international non-[political](https://github.com/libbitcoin/libbitcoin-system/wiki/Glossary#political) (i.e. objective) "value index" will result in [people](https://github.com/libbitcoin/libbitcoin-system/wiki/Glossary#person) compelling [states](https://github.com/libbitcoin/libbitcoin-system/wiki/Glossary#state) to "value target" their monies against the index, thereby eliminating [price inflation](https://en.wikipedia.org/wiki/Inflation). It has also been suggested that Bitcoin is such an index and will precipitate this scenario. ~ Voskuil Ideal Money Fallacy
+
 The counter program extended through Eric Voskuil who wrote [Ideal Money Fallacy declaring](https://github.com/libbitcoin/libbitcoin-system/wiki/Ideal-Money-Fallacy
 ):
 
