@@ -6,11 +6,11 @@ This counter program revealed itself at the time of [the public declaration of t
 
 > So I wish to present the argument that various interest and groups, notably including PSFTFBICIADOJ has sold to the players a “quasi-doctrine” which teaches, in effect, that “less is more” or that (in other words) “raked poker is better than not raked poker”. 
 
-## Early Counter Nash Program Programs
-
-Because of the Nato 
+## On Early Counter Nash Program Programs
 
 ![image](https://github.com/user-attachments/assets/14dbd3d1-df56-4df3-a965-0733cbd800d2)
+
+Because of the NATO [Encryptive Pan-da-nation programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
 
 We had to use the internet in a different way in order to have Nash's work and our insights be protected with in the meta-data games:
 
