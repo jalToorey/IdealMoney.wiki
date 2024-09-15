@@ -91,9 +91,9 @@ Jon Gulson is a UK person with a known history of cyber-stalking which has cause
 
 ![image](https://github.com/user-attachments/assets/b0d11b6f-b617-4782-9920-468389c5c30a)
 
-He shows up in different groups acting as an authority on the subject of Nash's work.  His work is gibberish and if you ask him he will admit it.  He has a history of excessive drinking and lewd behavior  His goal to be obnoxious and put as many nonsensically linked words between sincere inquiries of Nash's work and my insights of it as he can.
+He shows up in different groups acting as an authority on the subject of Nash's work.  His work is gibberish and if you ask him he will admit it.  He has a history of excessive drinking and lewd behavior  His goal is to be obnoxious and put as many nonsensically linked words between sincere inquiries of Nash's work and my insights of it as he can.
 
-He has linked with the Bitcoin Magazine counter Nash program:
+He has also linked with the Bitcoin Magazine counter Nash program:
 
 ![image](https://github.com/user-attachments/assets/7e0e765e-da49-4d22-989f-6dde3051a6be)
 
@@ -102,20 +102,20 @@ He has linked with the Bitcoin Magazine counter Nash program:
 ![image](https://github.com/user-attachments/assets/47049410-7edd-4db6-8ede-af9a99300fa8)
 
 https://x.com/duringo_/status/1710433018505048548
-> @markgoodw_in Jal is certainly a unique personality, to put it mildly, and his style isn't for everyone, but there is no doubt that:
+>  Jal is certainly a unique personality, to put it mildly, and his style isn't for everyone, but there is no doubt that:
 
 > 1) Any link between Nash's Ideal Money and Bitcoin was originally Jal's work. I think he's been going on about this for a decade now, before anyone cared
 
-> @markgoodw_in 2) Nash never mentioned Bitcoin, besides one small clip when he was asked a question about it, so it isn't really the Nashian Orientation. It's more accurately Jal's Orientation on Nash's Ideal Money.
+>  2) Nash never mentioned Bitcoin, besides one small clip when he was asked a question about it, so it isn't really the Nashian Orientation. It's more accurately Jal's Orientation on Nash's Ideal Money.
 
 > and...
 
-> @markgoodw_in 3) Ideal Money and the link to Bitcoin require patience and maturity to understand.
+> 3) Ideal Money and the link to Bitcoin require patience and maturity to understand.
 
 > /end
 
-(duringo is our general and witness and experienced and well read on the Nashian orientation of Bitcoin as well as Nash's proposal Ideal Money)
+(duringo is our program's General (ie #op_groundswell) and witness and experienced and well read on the Nashian orientation of Bitcoin as well as Nash's proposal Ideal Money)
 
 The reader should understand that Nash didn't speak about Bitcoin in his work Ideal Money.  The connections drawn from Nash's work and extended to Satoshi's work are MY INSIGHTS.  This github repo has enough of the explanation (although much of it is still present esoterically) to show the REAOSNING behind the connection.  
 
-Any of the agents trying to nefariously bypass this reasoning, either because they want to CHANGE the truth of Nash's work, or change the truth of Bitcoin's implications, or because they mean to steal the conclusions for themselves, are easily exposed when they can't explain the same reasoning that I lay out here. 
+Any of the agents trying to nefariously bypass this reasoning, either because they want to CHANGE the truth of Nash's work, or change the truth of Bitcoin's implications, or because they mean to steal the conclusions for themselves, are easily exposed when they can't explain the same reasoning that I lay out here (there are other ways I will expose them as well but I won't post them publicly at this time for obvious reasons). 
