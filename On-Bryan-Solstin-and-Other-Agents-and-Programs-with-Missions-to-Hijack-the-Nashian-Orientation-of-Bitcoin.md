@@ -8,7 +8,7 @@ This counter program revealed itself at the time of [the public declaration of t
 
 ![image](https://github.com/user-attachments/assets/e68f7060-8e20-40f0-9058-b341ae898c5f)
 
-## On Early Counter Nash Program Programs
+## On Early Counter Nash Programs
 
 ![image](https://github.com/user-attachments/assets/14dbd3d1-df56-4df3-a965-0733cbd800d2)
 
