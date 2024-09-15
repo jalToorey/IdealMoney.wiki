@@ -6,6 +6,8 @@ This counter program revealed itself at the time of [the public declaration of t
 
 > So I wish to present the argument that various interest and groups, notably including PSFTFBICIADOJ has sold to the players a “quasi-doctrine” which teaches, in effect, that “less is more” or that (in other words) “raked poker is better than not raked poker”. 
 
+![image](https://github.com/user-attachments/assets/e68f7060-8e20-40f0-9058-b341ae898c5f)
+
 ## On Early Counter Nash Program Programs
 
 ![image](https://github.com/user-attachments/assets/14dbd3d1-df56-4df3-a965-0733cbd800d2)
@@ -92,17 +94,17 @@ This effort I have no doubt backdoored the Kennedy campaign which thus bleeds in
 
 The intent seems to be to obfuscate the meaning of Nash's work and therefore my work explaining it.  Each agent attempt seems to mean to re-link the insights directly to Nash removing the need to cite "Jal" directly or at all.  This alleviates the need to answers to Jal's complaint about any inaccuracies or inconsistencies (let alone plagiarism).
 
-Furthermore that if enough authors write this way then Jal can be removed as the source and the truth of the insight be obfuscated and re-written.  
+Furthermore that if enough authors write this way then Jal can be removed as the source and the truth of the insight can be obfuscated and re-written.  
 
 ![jaltruth](https://github.com/user-attachments/assets/0f46cfd2-24bd-499d-9907-2737b2cf7ad1)
 
 ## On Jon Gulson
 
-Jon Gulson is a UK person with a known history of cyber-stalking which has caused him to reduce his actions on the internet to a disguised bot.  You can see his intent on burying my work by searching for related key words on twitter ():
+Jon Gulson is a UK person with a known history of cyber-stalking which has caused him to reduce his actions on the internet to a disguised bot.  You can see his intent on burying my work by searching for related key words on X/twitter:
 
 ![image](https://github.com/user-attachments/assets/b0d11b6f-b617-4782-9920-468389c5c30a)
 
-He shows up in different groups acting as an authority on the subject of Nash's work.  His work is gibberish and if you ask him he will admit it.  He has a history of excessive drinking and lewd behavior  His goal is to be obnoxious and put as many nonsensically linked words between sincere inquiries of Nash's work and my insights of it as he can.
+He shows up in different groups acting as an authority on the subject of Nash's work.  His work is gibberish and if you ask him he will admit it.  He has a history of excessive drinking and lewd behavior.  His goal is to be obnoxious and put as many nonsensically linked words between sincere inquiries of Nash's work and my insights of it as he can.
 
 He has also linked with the Bitcoin Magazine counter Nash program:
 
