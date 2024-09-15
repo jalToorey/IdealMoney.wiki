@@ -173,11 +173,6 @@ Rheomode Construction Examples
 - [Noam CHOMSKY on AI, ChatGPT, Universal Grammar and Wittgenstein Practical Wisdom Interview Transcript](https://github.com/jalToorey/IdealMoney/wiki/Noam-CHOMSKY-on-AI,-ChatGPT,-Universal-Grammar-and-Wittgenstein-Practical-Wisdom-Interview)
 - [ChomskyTool](https://github.com/jalToorey/IdealMoney/wiki/ChomskyTool)
 
-# Nash Program Upgrade
-
-- [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
-- [On The Evolving Definition of Players in the Nash Program](https://github.com/jalToorey/IdealMoney/wiki/On-The-Evolving-Definition-of-Players-in-the-Nash-Program)
-- [Unsolvable Games](https://github.com/jalToorey/IdealMoney/wiki/Unsolvable-Games)
 
 # The Chomsky Primitive and It's Relevance and Significance To Bitcoin
 
@@ -212,3 +207,14 @@ Rheomode Construction Examples
 ](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
 - [Re‐mapation of Encryption and Immunology](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90mapation-of-Encryption-and-Immunology)
 - [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
+
+# Programs
+
+- [On the Double Edged Nature of Program Names and Mission Statements
+]https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements
+
+## Nash Program Upgrade
+
+- [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
+- [On The Evolving Definition of Players in the Nash Program](https://github.com/jalToorey/IdealMoney/wiki/On-The-Evolving-Definition-of-Players-in-the-Nash-Program)
+- [Unsolvable Games](https://github.com/jalToorey/IdealMoney/wiki/Unsolvable-Games)
