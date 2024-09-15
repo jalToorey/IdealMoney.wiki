@@ -129,7 +129,7 @@ Any of the agents trying to nefariously bypass this reasoning, either because th
 
 ![megafreejal2](https://github.com/user-attachments/assets/eb8a3e8a-2876-466a-8ad8-424010efbf72)
 
-This is because the Nash Orientation of Bitcoin or #op_groundswell is a counter to the MIC program that syphons pensions and savings via inflation and hidden inflation:
+This is because the Nash Orientation of Bitcoin or #op_groundswell is a counter to the MIC program that siphons pensions and savings via inflation and hidden inflation and other socialization programs:
 
 https://x.com/Soaker_Patoshi/status/1827228519392231716
 
