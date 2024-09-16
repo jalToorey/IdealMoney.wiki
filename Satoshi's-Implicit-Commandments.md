@@ -10,6 +10,6 @@
 
 6. Everyone shall consider how central banks will exist to compete with Bitcoin.
 
-7. Bitcoin shall protect the world from inflationists (people that want Bitcoin to inflate and hyperinflation fiat) and the harm they mean to cause.
+7. Bitcoin shall protect the world from inflationists (people that want Bitcoin to inflate and hyperinflate fiat) and the harm they mean to cause.
 
 8. The world shall have Ideal Money by Hayek's account of it, which is Nash's account of it.
