@@ -1,0 +1,1 @@
+https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics
