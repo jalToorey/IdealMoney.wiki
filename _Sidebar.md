@@ -173,11 +173,6 @@ Rheomode Construction Examples
 - [Noam CHOMSKY on AI, ChatGPT, Universal Grammar and Wittgenstein Practical Wisdom Interview Transcript](https://github.com/jalToorey/IdealMoney/wiki/Noam-CHOMSKY-on-AI,-ChatGPT,-Universal-Grammar-and-Wittgenstein-Practical-Wisdom-Interview)
 - [ChomskyTool](https://github.com/jalToorey/IdealMoney/wiki/ChomskyTool)
 
-# Nash Program Upgrade
-
-- [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
-- [On The Evolving Definition of Players in the Nash Program](https://github.com/jalToorey/IdealMoney/wiki/On-The-Evolving-Definition-of-Players-in-the-Nash-Program)
-- [Unsolvable Games](https://github.com/jalToorey/IdealMoney/wiki/Unsolvable-Games)
 
 # The Chomsky Primitive and It's Relevance and Significance To Bitcoin
 
@@ -189,10 +184,8 @@ Rheomode Construction Examples
 - [Bohrian Consensus
   ](https://github.com/jalToorey/IdealMoney/wiki/Bohrian-Consensus)
 
-# New
+# New Misc.
 
-- [On The Commutation of The Ordination of The Origination of COVID
-  ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
 - [On Bohmian Fittingness](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Fittingness)
 - [Nash’s Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Nash%E2%80%99s-Equilibrium)
 - [The Pentagon and the 5 Ways of Attack](https://github.com/jalToorey/IdealMoney/wiki/The-Pentagon-and-the-5-Ways-of-Attack)
@@ -206,9 +199,21 @@ Rheomode Construction Examples
 - [Simultaneous Protocols](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
 - [Honesty in Dishonest Protocols](https://github.com/jalToorey/IdealMoney/wiki/Honesty-in-Dishonest-Protocols)
 - [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
-- [Ideal Speech](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech)
-- [On Encryptive Pan‐da‐nation Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
-- [Exogenous Encryption Games
-](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
+
+# Programs
+- [On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)
+- [On The Commutation of The Ordination of The Origination of COVID](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
+- [Ideal Speech as a Counter to Free Speech Programs](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Speech-as-a-Counter-to-Free-Speech-Programs)
 - [Re‐mapation of Encryption and Immunology](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90mapation-of-Encryption-and-Immunology)
-- [Re‐Solution Irre‐Solution and Dis‐Solution: Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Solution-Irre%E2%80%90Solution-and-Dis%E2%80%90Solution:-Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
+- [On Encryptive Pan‐da‐nation Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Encryptive-Pan%E2%80%90da%E2%80%90nation-Programs)
+- [Exogenous Encryption Games](https://github.com/jalToorey/IdealMoney/wiki/Exogenous-Encryption-Games)
+- [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
+- [On Bryan Solstin and Other Agents and Programs with Missions to Hijack the Nashian Orientation of Bitcoin
+](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
+- [Einstein and the Godelian Observational Lattice](https://github.com/jalToorey/IdealMoney/wiki/Einstein-and-the-Godelian-Observational-Lattice)
+
+### Nash Program Upgrade
+
+- [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
+- [On The Evolving Definition of Players in the Nash Program](https://github.com/jalToorey/IdealMoney/wiki/On-The-Evolving-Definition-of-Players-in-the-Nash-Program)
+- [Unsolvable Games](https://github.com/jalToorey/IdealMoney/wiki/Unsolvable-Games)

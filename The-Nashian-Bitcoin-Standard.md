@@ -4,7 +4,7 @@ The Nashian Bitcoin Standard is an economic framework that runs in prefect and c
 
 The Bitcoin Standard as authored, described, and professed famously by Saifedean Ammous [relies on a series of arguments that lead it to be inconsistent with Mises, Hayek, and therefore the Austrian economic theory and school in general](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) (Mises institute is yet to comment their own inconsistent with regard to the existence of bitcoin).
 
-## The IMPORANCE and RE-LEVANCE of Nash's ICPI and its relation to Hayek's Ducat Proposal
+## The IMPORTANCE and RE-LEVANCE of Nash's ICPI and its relation to Hayek's Ducat Proposal
 
 Nash's proposal for a monetary standard, which our work wraps around bitcoin:
  

@@ -1,3 +1,5 @@
+![freespeechstomp](https://github.com/user-attachments/assets/8c77b02e-e77f-43da-ba20-916300b1735f)
+
 _The below is an example of an output for the concept of "ideal speech" which means to counter the possibility of using "free speech" as a slogan to block out truth. It would likely need refinement perhaps within dialogue etc. but the spirit should be clear nonetheless_
 
 jal: 
