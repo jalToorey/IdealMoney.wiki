@@ -1,3 +1,5 @@
+(this is just a nice Machiavellian thinking game I'll add more examples)
+
 ie 
 
 cold war/hot peace
