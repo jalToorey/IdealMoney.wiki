@@ -1,3 +1,9 @@
+
+![image](https://github.com/user-attachments/assets/cfd6a977-991d-4150-8150-be4fd1b1afbd)
+
+
+***
+
 It was apparent very early on that others would try to steal and obfuscate the insight I had about Nash's work.  
 
 This counter program revealed itself at the time of [the public declaration of the proposal Ideal Poker](https://forumserver.twoplustwo.com/showpost.php?p=39396893&postcount=1):
