@@ -9,3 +9,5 @@ fbi - foreign blackhole for evidence
 cia - the place where they make the nation dumber
 
 meta data protection/encryption program - meta data collection program
+
+dei - subversion
