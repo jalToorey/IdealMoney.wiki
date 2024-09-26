@@ -12,4 +12,4 @@ meta data protection/encryption program - meta data collection program
 
 dei - subversion
 
-collective defense pact = compulsory coordinated attack (also perhaps aka suicide pact)
+collective defense pact - compulsory coordinated attack (also perhaps aka suicide pact)
