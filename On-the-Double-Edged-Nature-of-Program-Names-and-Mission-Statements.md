@@ -18,3 +18,6 @@ Russian disinformation - NATO citizen reality
 
 Inflation and Inflation control to foster economic activity and stability - MIC funding program - Pension Program
 
+Social media app engagement farming missions - instantaneously zero knowledge extraction nuanced individual private data
+
+Meta data - nuanced individual private data
