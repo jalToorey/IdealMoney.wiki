@@ -15,3 +15,6 @@ dei - subversion
 collective defense pact - compulsory coordinated attack (also perhaps aka suicide pact)
 
 Russian disinformation - NATO citizen reality
+
+Inflation and Inflation control to foster economic activity and stability - MIC funding program - Pension Program
+
