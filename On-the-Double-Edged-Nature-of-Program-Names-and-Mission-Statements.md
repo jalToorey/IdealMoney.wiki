@@ -22,4 +22,4 @@ Social media app engagement farming missions - instantaneously zero knowledge ex
 
 Meta data - nuanced individual private data
 
-Climate change initiatives and carbon tax programs - Obfuscation of uninsurable government caused Weather control disasters
+Climate change initiatives and carbon tax programs - Obfuscation of thus uninsurable government caused weather control disasters
