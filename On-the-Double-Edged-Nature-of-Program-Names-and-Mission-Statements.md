@@ -21,3 +21,5 @@ Inflation and Inflation control to foster economic activity and stability - MIC 
 Social media app engagement farming missions - instantaneously zero knowledge extraction of nuanced individual private data
 
 Meta data - nuanced individual private data
+
+Climate change initiatives and carbon tax programs - Obfuscation of uninsurable government caused Weather control disasters
