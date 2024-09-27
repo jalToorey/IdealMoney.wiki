@@ -2,6 +2,8 @@
 
 ie 
 
+amplification of free speech slogans - drowning out truth
+
 cold war - hot peace
 
 fbi - foreign blackhole for evidence
