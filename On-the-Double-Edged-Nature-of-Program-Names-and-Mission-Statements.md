@@ -1,1 +1,27 @@
-...
+(this is just a nice Machiavellian thinking game I'll add more examples)
+
+ie 
+
+amplification of free speech slogans - drowning out truth
+
+cold war - hot peace
+
+fbi - foreign blackhole for evidence
+
+cia - the place where they make the nation dumber
+
+meta data protection/encryption program - meta data collection program
+
+dei - subversion
+
+collective defense pact - compulsory coordinated attack (also perhaps aka suicide pact)
+
+Russian disinformation - NATO citizen reality
+
+Inflation and Inflation control to foster economic activity and stability - MIC funding program - Pension Program
+
+Social media app engagement farming missions - instantaneously zero knowledge extraction of nuanced individual private data
+
+Meta data - nuanced individual private data
+
+Climate change initiatives and carbon tax programs - Obfuscation of thus uninsurable government caused weather control disasters

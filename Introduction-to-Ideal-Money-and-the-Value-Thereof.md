@@ -1,4 +1,4 @@
-**On the Relevance of John Nash's Ideal Money and Bitcoin**
+### On the Relevance of John Nash's Ideal Money and Bitcoin
  
 The significance of the works Ideal Money is observed when fitting Bitcoin as a basis for the proposal described (whereas economic philosophers may have previously come to conclusions for or against Bitcoin but without considering it in this particular role). Although an inquiry into what is money and more specifically what is ‘good’ or what is ‘bad’ money is relevant and even at some times critical to fully understanding the works, it should be understood that Nash’s proposal for Ideal Money very specifically refers to a scenario of a single monetary order as described in Ideal Money:
 
