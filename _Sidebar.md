@@ -211,6 +211,7 @@ Rheomode Construction Examples
 - [On Bryan Solstin and Other Agents and Programs with Missions to Hijack the Nashian Orientation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
 - [Einstein and the Godelian Observational Lattice](https://github.com/jalToorey/IdealMoney/wiki/Einstein-and-the-Godelian-Observational-Lattice)
+- [opGroundswell Solves x and Everything in the Set of x](https://github.com/jalToorey/IdealMoney/wiki/opGroundswell-Solves-x-and-Everything-in-the-Set-of-x)
 
 ### Nash Program Upgrade
 
