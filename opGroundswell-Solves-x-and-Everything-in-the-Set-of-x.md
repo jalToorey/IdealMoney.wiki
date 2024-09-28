@@ -1,3 +1,12 @@
+Here we can re-visit our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax): 
+> "Introducing the syntax for Szabonian deconstruction: Our framework is intricately designed to navigate and articulate the complex relationships between concepts or entities, specifically within the contexts of horizontal (transient) and vertical (traditional) intersubjective truths. Our syntax, simple in form but profound in application, employs the following structure:
+
+> wrapper{object}
+
+> This notation serves to identify and showcase how one concept or entity, the 'wrapper', encapsulates another, the 'object', thereby revealing the intersubjective truths they embody. This method is crucial for the recursive deconstruction of ideas, allowing for a layered exploration of meaning and relationship across both transient and traditional spectrum
+
+Given our construction of the [relevanceSyntax](https://github.com/jalToorey/IdealMoney/wiki/relevanceSyntax) and our "wrapperSyntax" we can build some notation for our claim and proposal.  This will just be a beginning effort which later will evolve to make sense. 
+
 To express that #op_groundswell is the solution to the set `{x}`, you can write:
 
 1. **Set Membership Notation:**
