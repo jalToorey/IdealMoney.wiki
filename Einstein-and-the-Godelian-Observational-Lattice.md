@@ -14,10 +14,15 @@ https://www.ias.edu/kurt-g%C3%B6del-and-institute
 > When we came to Trenton, we were ushered into a big room, and while normally the witnesses are questioned separately from the candidate, because of Einstein’s appearance, an exception was made and all three of us were invited to sit down together, Gödel, in the center. The examiner first asked Einstein and then me whether we thought Gödel would make a good citizen. We assured him that this would certainly be the case, that he was a distinguished man, etc.
 
 > And then he turned to Gödel and said, Now, Mr. Gödel, where do you come from?
+
 > Gödel: Where I come from? Austria.
+
 > The examiner: What kind of government did you have in Austria?
+
 > Gödel: It was a republic, but the constitution was such that it finally was changed into a dictatorship.
+
 > The examiner: Oh! This is very bad. This could not happen in this country.
+
 > Gödel: Oh, yes, I can prove it.
 
 > So of all the possible questions, just that critical one was asked by the examiner. Einstein and I were horrified during this exchange; the examiner was intelligent enough to quickly quieten Gödel and broke off the examination at this point, greatly to our relief.”
