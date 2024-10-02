@@ -28,3 +28,5 @@ https://www.ias.edu/kurt-g%C3%B6del-and-institute
 > Gödel: Oh, yes, I can prove it.
 
 > So of all the possible questions, just that critical one was asked by the examiner. Einstein and I were horrified during this exchange; the examiner was intelligent enough to quickly quieten Gödel and broke off the examination at this point, greatly to our relief.”
+
+https://x.com/DueDissidence/status/1841127773982576923
