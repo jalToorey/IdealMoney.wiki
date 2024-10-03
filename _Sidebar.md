@@ -200,6 +200,7 @@ Rheomode Construction Examples
 - [Honesty in Dishonest Protocols](https://github.com/jalToorey/IdealMoney/wiki/Honesty-in-Dishonest-Protocols)
 - [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
 - [opGroundswell Solves x and Everything in the Set of x](https://github.com/jalToorey/IdealMoney/wiki/opGroundswell-Solves-x-and-Everything-in-the-Set-of-x)
+- [InterUniversal Rights](https://github.com/jalToorey/IdealMoney/wiki/InterUniversal-Rights)
 
 # Programs
 - [On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)
