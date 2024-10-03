@@ -1,2 +1,3 @@
 ...
+
 https://github.com/jalToorey/IdealMoney/wiki/Einstein-and-the-Godelian-Observational-Lattice
