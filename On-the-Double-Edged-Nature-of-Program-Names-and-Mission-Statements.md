@@ -30,4 +30,4 @@ Battle ground - testing grounds
 
 Social programs to counter AI taking our jobs - Fallout from ending inflationary MIC programs
 
-The Russian Bot Army That Conquered Online Poker - (see Ideal Poker and theWealthofChips)
+The Russian Bot Army That Conquered Online Poker - (see Ideal Poker and theWealthofChips) https://forumserver.twoplustwo.com/29/news-views-gossip/quot-russian-bot-army-conquered-online-poker-quot-bloomberg-1841474/
