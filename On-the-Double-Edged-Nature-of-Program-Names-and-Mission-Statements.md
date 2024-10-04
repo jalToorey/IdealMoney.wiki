@@ -27,3 +27,5 @@ Meta data - nuanced individual private data
 Climate change initiatives and carbon tax programs - Obfuscation of thus uninsurable government caused weather control disasters
 
 Battle ground - testing grounds
+
+Social programs to counter AI taking our jobs - Fallout from ending inflationary MIC programs
