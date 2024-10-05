@@ -202,6 +202,7 @@ Rheomode Construction Examples
 - [Einstein and the Godelian Observational Lattice](https://github.com/jalToorey/IdealMoney/wiki/Einstein-and-the-Godelian-Observational-Lattice)
 - [opGroundswell Solves x and Everything in the Set of x](https://github.com/jalToorey/IdealMoney/wiki/opGroundswell-Solves-x-and-Everything-in-the-Set-of-x)
 - [InterUniversal Rights](https://github.com/jalToorey/IdealMoney/wiki/InterUniversal-Rights)
+- [Counter Counter Nash Program Ops](https://github.com/jalToorey/IdealMoney/wiki/Counter-Counter-Nash-Program-Ops)
 
 # Programs
 - [On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)
