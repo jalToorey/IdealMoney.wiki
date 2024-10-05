@@ -25,3 +25,9 @@ Social media app engagement farming missions - instantaneously zero knowledge ex
 Meta data - nuanced individual private data
 
 Climate change initiatives and carbon tax programs - Obfuscation of thus uninsurable government caused weather control disasters
+
+Battle ground - testing grounds
+
+Social programs to counter AI taking our jobs - Fallout from ending inflationary MIC programs
+
+The Russian Bot Army That Conquered Online Poker - (see Ideal Poker and theWealthofChips) https://forumserver.twoplustwo.com/29/news-views-gossip/quot-russian-bot-army-conquered-online-poker-quot-bloomberg-1841474/

@@ -199,6 +199,10 @@ Rheomode Construction Examples
 - [Simultaneous Protocols](https://github.com/jalToorey/IdealMoney/wiki/Simultaneous-Protocols)
 - [Honesty in Dishonest Protocols](https://github.com/jalToorey/IdealMoney/wiki/Honesty-in-Dishonest-Protocols)
 - [The Dawn of Trustworthy AI](https://github.com/jalToorey/IdealMoney/wiki/The-Dawn-of-Trustworthy-AI)
+- [Einstein and the Godelian Observational Lattice](https://github.com/jalToorey/IdealMoney/wiki/Einstein-and-the-Godelian-Observational-Lattice)
+- [opGroundswell Solves x and Everything in the Set of x](https://github.com/jalToorey/IdealMoney/wiki/opGroundswell-Solves-x-and-Everything-in-the-Set-of-x)
+- [InterUniversal Rights](https://github.com/jalToorey/IdealMoney/wiki/InterUniversal-Rights)
+- [Counter Counter Nash Program Ops](https://github.com/jalToorey/IdealMoney/wiki/Counter-Counter-Nash-Program-Ops)
 
 # Programs
 - [On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)
@@ -210,8 +214,6 @@ Rheomode Construction Examples
 - [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
 - [On Bryan Solstin and Other Agents and Programs with Missions to Hijack the Nashian Orientation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
-- [Einstein and the Godelian Observational Lattice](https://github.com/jalToorey/IdealMoney/wiki/Einstein-and-the-Godelian-Observational-Lattice)
-- [opGroundswell Solves x and Everything in the Set of x](https://github.com/jalToorey/IdealMoney/wiki/opGroundswell-Solves-x-and-Everything-in-the-Set-of-x)
 
 ### Nash Program Upgrade
 
