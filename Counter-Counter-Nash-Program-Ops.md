@@ -1,0 +1,3 @@
+> Perhaps humanity will REALLY arrive at increased wealth if we can successfully colonize lands beyond Terra, like the surfaces of Mars, the Moon, and some asteroids. (But of course we could not illogically claim ALREADY to own the whole Solar System at least, so it is clear that psychological alternatives enter here also with regard to the issue of the "true" evaluation of per capita wealth.)
+
+> Possibly the full psychological effect of human "ownership" of the surface of Mars would not be realized until that area had been divided into plots regarded as the private property of specific corporate or personal owners!
