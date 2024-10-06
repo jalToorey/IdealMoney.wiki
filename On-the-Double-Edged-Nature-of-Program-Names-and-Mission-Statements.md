@@ -35,3 +35,5 @@ The Russian Bot Army That Conquered Online Poker - (see Ideal Poker and theWealt
 non-human/llm based/initiated targeting - underground ai/human targets
 
 doomsday clock (https://thebulletin.org/doomsday-clock/timeline/) - countdown to extinction 
+
+collateral damage - cooperative civilian/infrastructure targeting
