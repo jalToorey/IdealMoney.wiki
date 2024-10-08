@@ -65,18 +65,17 @@ We recall Hayek’s outline of the problem to solve when considering constructin
 
 >  It is rather a problem of how to secure the best use of resources known to any of the members of society, for ends whose relative importance only these individuals know. Or, to put it briefly, it is a problem of the utilization of knowledge which is not given to anyone in its totality.
 
-Let us however think of this problem as an construction from Hayek’s view-but from an invalid view. It is invalid in that it structures the problem in a way that breaks axioms Hayek wants to consider not breaking, but allows us a useful demonstration (in his system he would thus never forbid us from using the construction as a device!)...
+Let us however think of this problem as a construction from Hayek’s view-but from an invalid view. It is invalid in that it structures the problem in a way that breaks axioms Hayek wants to consider not breaking, but allows us a useful demonstration (in his system he would thus never forbid us from using an invalid construction as a device!)...
 
  We want to ask how we optimally distribute the resources of the world.  And so we ask how do we coordinate relations among the Nations?
 
 These are considerations of a “Hayekian” landscape that he paints as follows:
 
-> I shall assume for the rest of this discussion that it will be possible to establish a number of institutions in various parts of the world which are free to issue notes incompetition and similarly to carry cheque accounts in their individual denominations. I shall call these institutions simply 'banks', or 'issue banks' when necessary to distinguish them from other banks that do not choose to issue notes. I shall further assume that the name or denomination a bank chooses for its issue will be protected like a brand name or trade mark against unauthorised use, and that there will be the same protection against forgery as against that of any other document. These banks will then be vying for the use of their issue by the public by making them as convenient to use as possible.
+> I shall assume for the rest of this discussion that it will be possible to establish a number of institutions in various parts of the world which are free to issue notes in competition and similarly to carry cheque accounts in their individual denominations. I shall call these institutions simply 'banks', or 'issue banks' when necessary to distinguish them from other banks that do not choose to issue notes. I shall further assume that the name or denomination a bank chooses for its issue will be protected like a brand name or trade mark against unauthorised use, and that there will be the same protection against forgery as against that of any other document. These banks will then be vying for the use of their issue by the public by making them as convenient to use as possible.
 
 ## On the Re-solution Of Private Banks and Commercial Banks
 
-There is the ability to make observations of an economic and culture kind in regard to the horizontal type of the vertical type
-This kind of observation of recursive parallels is well captured in Nash’s observations and sentiments here:
+There is the ability to make observations of an economic and culture kind in regard to the horizontal type of the vertical type. This kind of observation of recursive parallels is well captured in Nash’s observations and sentiments here:
 
 > National Money and Provincial Money
 If the money used in the central capital areas of a nation is also used in the provinces and if the provinces also have governments and local taxes then the quality of the money ordained by the Sovereign on the national level will affect the conditions for trade and investment, etc. in any province. For example we could think of the UK and of Scotland as the province. If, say, a Scot named Adam Smith has a temporary surplus of earned income over expenses then what can he do with this surplus that is both cautious and wise?
@@ -123,6 +122,8 @@ We want to consider here the missing axiom Nash highlights is in a sense the hid
 > The missing axiom is simply an accepted axiom that the money being put into circulation by the central authorities should be so handled as to maintain, over long terms of time, a stable value.
 
 ## On Embedding a Hayekian Field Into an Existing Central Banking Framework
+> Most people seem to imagine that any proposal for private agencies to be allowed to issue money means that they should be allowed to issue the same money as anybody else (in token money this would, of course, simply amount to forgery) rather than different kinds of money clearly distinguishable by different denominations among which the public could choose freely. ~ Hayek The Denationalisation of Money
+
 We want to consider how we would introduce the field of private banking in which banks are axiomized to treat all other currencies with comparative relation and caution (rather than as being intrinsically valueable such as gold can be easily thought of) versus a field in which the framework is such that there existing hierarchies of currencies that fall under a handful of major currencies.
 
 In the latter the commercial banks are axiomized on the belief that their national or major sponsor works on the quantity theory money basis as if it is gold.  
@@ -133,7 +134,7 @@ The central bank itself provides the money basis, functioning on an internationa
 
 Here call upon another clever observation.  
 
-Consider Hayek’s argument but without considerations of the internal works of the nations that otherwise represent the major economies and recall Hayek said:
+Consider Hayek’s argument but without considerations of the internal workings of the nations that otherwise represent the major economies and recall Hayek said:
 
 > The purpose of this scheme is to impose upon existing monetary and financial agencies a very much needed discipline by making it impossible for any of them, or for any length of time, to issue a kind of money substantially less reliable and useful than the money of any other
 
