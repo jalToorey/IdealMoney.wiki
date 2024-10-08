@@ -148,13 +148,13 @@ Notice again [the Triffin dilemma](https://en.wikipedia.org/wiki/Triffin_dilemma
 
 > The Triffin dilemma or Triffin paradox is the conflict of economic interests that arises between short-term domestic and long-term international objectives for countries whose currencies serve as global reserve currencies. 
 
-Isn’t it a corollary then that the local concerns of a central bank are different from the inter-nation concerts it might face?
+Isn’t it a corollary then that the local concerns of a central bank are different from the inter-nation concerns it might face?
 
 ## On Embedding a Private Banking Framework In a Central Banking Landscape
 
 How does the organization of a set of private banks under a clearing house differ, in its efforts, from a central banking that forces a monopoly on the commercial banks that serve its monopolistic currency?
 
-From an international Hayekian consideration of the organization and optimization of the major currency supplies with respect to the inter-relational stability of their prices, their internal organization is irre-levant.
+From an international Hayekian consideration of the organization and optimization of the major currency supplies with respect to the inter-relational stability of their prices, _their internal organization is irre-levant!_
 
 Another incredible release of energy-the re-solution of private and commercial banking!
 
@@ -180,7 +180,7 @@ This also maps with zero complexity distance with [Satoshi’s introduction to B
 
 > The root problem with conventional currency is all the trust that's required to make it work. The central bank must be trusted not to debase the currency, but the history of fiat currencies is full of breaches of that trust. Banks must be trusted to hold our money and transfer it electronically, but they lend it out in waves of credit bubbles with barely a fraction in reserve.
 
-## On the Satoshian View of the Intern-National Pricing System He Bestowed
+## On the Satoshian View of the Inter-National Pricing System He Bestowed
 
 Re-call again Hayek on the problem of rational social order:
 
@@ -208,13 +208,13 @@ Observe Hayek paint the SATOSHIAN landscape of the interactions of major currenc
 
 Once again our framing of the new plain of currency pricing, the efficiency of enforcing the relevance of Hayek’s axioms, allows us to observe the natural implications of Satoshi's Bitcoin as mapped by a factor of metcalfe efficiency.
 
-(The reader is probably exhausted by now because of the many times we have arranged our observations to map to Metcalfe's law. And this instance is a good example of being different to traverse the question of “didn’t we map this already?”.  Obviously then we have been building up an argument for the generalization of this).
+(The reader is probably exhausted by now because of the many times we have arranged our observations to map to Metcalfe's law. And this instance is a good example of being difficult to traverse the question of “didn’t we map this already?”.  Obviously then we have been building up an argument for the generalization of this).
 
 ## On the Re-Solution Of Free-banking and Central-banking And the Re-Cursive Inner Workings of Each
 
 Simply put it's as if we didn’t realize a simple solution to the world's problems is to add an indifferent-to-political-pressure issued ducatH. 
 
-Remember too, it’s NOT about being a finitely supplied money as the supply schedule is only PART of the problem. And even realizing the demand side is the side that needs to be deconstructed is brilliant in and of itself (this is another dig at maximalists who only know of what Saifedean teaches them is the ‘brilliance’ of a finite supply [which by ALL accounts of the work they he cite's is invalid an ideal money](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
+Remember too, it’s NOT about being a finitely supplied money as the supply schedule is only PART of the problem. And even realizing the demand side is the side that needs to be deconstructed is brilliant in and of itself (this is another dig at maximalists who only know of what Saifedean teaches them is the ‘brilliance’ of a finite supply-[which by ALL accounts of the work that he cites is invalid as ideal money](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
 
 Bitcoin fits as a ducatH money because its demand side self-regulates to match its pre-determined supply schedule.  This satisfies the properties of a ducatH, Hayek states as having a supply governing to match its demand, by tending to the demand so it matches the supply.
 
