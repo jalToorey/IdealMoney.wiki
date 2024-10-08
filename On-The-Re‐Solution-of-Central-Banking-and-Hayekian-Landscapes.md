@@ -105,7 +105,7 @@ We showed [in our previous essay](https://github.com/jalToorey/IdealMoney/wiki/O
 
 As a corollary, nations with Trilemma strategies that rely on the strict capital controls might find a new invader to their culture which only needs to have an established exchange price (tool{cantillon}) with the besieged culture’s currency.
 
-This would cause tillema considerations to begin to shake such cultures.
+This would cause trilemma considerations to begin to shake such cultures.
 
 ## On Hidden Axioms of Central Banking
 
