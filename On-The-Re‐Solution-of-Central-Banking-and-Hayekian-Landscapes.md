@@ -41,13 +41,13 @@ In other words we pulled out the source for the truth we needed in a way only co
 
 If we have been sincere and accurate in our efforts, what we have done is flip the onus of traversing complexity on the casual observer.  On the theoretically sincere voter that wants to [verify whether of not Saifedean’s wrapping of Mises](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) and Hayek is nefarious and invalid or if our deconstruction is.  
 
-It’s an obvious face that the vast majority cannot and will not traverse any of these works.
+It’s an obvious fact that the vast majority cannot and will not traverse any of these works.
 
 So then we have ‘wrapped’ our insights such that any counter arguer wraps it like so:
 
 jalsTheoriesAreShit{tool{insight}}
 
-This way the only nefarious construction that can meme is a point to the truth of the matter. They can only wrap it shallowly and so have a great risk in even initially countering our work.
+This way the only nefarious construction that can meme is a pointer to the truth of the matter. They can only wrap it shallowly and so have a great risk in even initially countering our work.
 
 We expect then the associated social sybil attacks to dissipate in response to our works.
 
