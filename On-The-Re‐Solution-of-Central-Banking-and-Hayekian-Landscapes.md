@@ -39,7 +39,7 @@ In other words we pulled out the source for the truth we needed in a way only co
 
 ## On How to Quell A Social Sybil Attack
 
-If we have been sincere and accurate in our efforts, what we have done is flip the onus of traversing complexity on the casual observer.  On the theoretically sincere voter that wants to [verify whether of not Saifedean’s wrapping of Mises](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) and Hayek is nefarious and invalid or if our deconstruction is.  
+If we have been sincere and accurate in our efforts, what we have done is flip the onus of traversing complexity on the casual observer-on the theoretically sincere voter that wants to [verify whether of not Saifedean’s wrapping of Mises](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) and Hayek is nefarious and invalid or if our deconstruction is.  
 
 It’s an obvious fact that the vast majority cannot and will not traverse any of these works.
 
