@@ -33,7 +33,7 @@ In many instances the nefarious arguments are added complexity that a culture of
 
 One of the implicit tools we used to combat the adding of complexity as a barrier to cover truth is the mixture of the construction of the unbiased objective truth of the source material mixed with the nefarious framing of a computational shortcut. 
 
-In other words we pulled out the source for the truth we needed in a way only complexly satisfactory enough to bring the causal reader along but also to satisfy the expert in the field and then we ‘wrapped’ our discovery as a ‘tool’ (ie the expert might have clarifications or caveats to add that are not fatal to our insights and were glossed over as a shortcut etc.):
+In other words we pulled out the source for the truth we needed in a way only complexly satisfactory enough to bring the causal reader along but also to satisfy the expert in the field and then we ‘wrapped’ our discovery as a ‘tool’ (ie the expert might have clarifications or caveats to add that are not fatal to our insights and were glossed over as a shortcut etc. whereas nonetheless we bring the experts along as our shortcut explained in the next section):
 
 > tool{insight}
 
