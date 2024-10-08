@@ -61,7 +61,7 @@ This is an observation that is formulated to map well to Hayek’s work:
 
 ## On a Metaphorical Level And The Language To Describe Our Formalization of Ideal Money
 
-We recall Hayek’s outline of the problem to solve when considering construction ‘a rational economic order?’
+We recall Hayek’s outline of the problem to solve when considering constructing ‘a rational economic order?’
 
 >  It is rather a problem of how to secure the best use of resources known to any of the members of society, for ends whose relative importance only these individuals know. Or, to put it briefly, it is a problem of the utilization of knowledge which is not given to anyone in its totality.
 
