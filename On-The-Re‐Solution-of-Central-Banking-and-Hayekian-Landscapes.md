@@ -124,7 +124,7 @@ We want to consider here the missing axiom Nash highlights is in a sense the hid
 ## On Embedding a Hayekian Field Into an Existing Central Banking Framework
 > Most people seem to imagine that any proposal for private agencies to be allowed to issue money means that they should be allowed to issue the same money as anybody else (in token money this would, of course, simply amount to forgery) rather than different kinds of money clearly distinguishable by different denominations among which the public could choose freely. ~ Hayek The Denationalisation of Money
 
-We want to consider how we would introduce the field of private banking in which banks are axiomized to treat all other currencies with comparative relation and caution (rather than as being intrinsically valueable such as gold can be easily thought of) versus a field in which the framework is such that there existing hierarchies of currencies that fall under a handful of major currencies.
+We want to consider how we would introduce the field of private banking in which banks are axiomized to treat all other currencies with comparative relation and caution (rather than as being intrinsically valuable such as gold can be easily thought of) versus a field in which the framework is such that there existing hierarchies of currencies that fall under a handful of major currencies.
 
 In the latter the commercial banks are axiomized on the belief that their national or major sponsor works on the quantity theory money basis as if it is gold.  
 
