@@ -37,3 +37,5 @@ non-human/llm based/initiated targeting - underground ai/human targets
 doomsday clock (https://thebulletin.org/doomsday-clock/timeline/) - countdown to extinction 
 
 collateral damage - cooperative civilian/infrastructure targeting
+
+agents of the state - libertarians
