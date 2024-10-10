@@ -10,6 +10,8 @@ https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-Asymptotically-Idea
 
 -----------------------
 
+And we can’t really logically assume that human civil-ization has found the ultimate ideal of forms of social government in the times of the twentieth century. (One can imagine a future form of government where a highly advanced automaton (or array of computers) would function like the office of a City Manager with the human input to the government passing through the analogue of a City Council.)
+
 > Perhaps humanity will REALLY arrive at increased wealth if we can successfully colonize lands beyond Terra, like the surfaces of Mars, the Moon, and some asteroids. (But of course we could not illogically claim ALREADY to own the whole Solar System at least, so it is clear that psychological alternatives enter here also with regard to the issue of the "true" evaluation of per capita wealth.)
 
 > Possibly the full psychological effect of human "ownership" of the surface of Mars would not be realized until that area had been divided into plots regarded as the private property of specific corporate or personal owners!
