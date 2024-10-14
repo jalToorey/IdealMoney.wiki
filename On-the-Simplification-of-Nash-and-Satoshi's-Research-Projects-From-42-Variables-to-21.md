@@ -1,5 +1,3 @@
-(I was sure I had a reference to Satoshi either talking about a non finite implementation of bitcoin or one that started at 42 million, when I couldn't find it I kept the title for shock and for a placeholder in case I did.)
-
 In the writing [Research Studies Approaching Cooperative Games with New Methods](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Book_Chapter_text.2012.429/) Nash explains there is a limitation in solutions plausible or approachable when two players have too strong of 'control' (here we use control as a loose reference to whatever coalition gravitates to as there could be different applications to Nash's work):
 
 > Effectively, this phenomenon of alternative modes of cooperation, for the players in a game, was noticed mathematically when the smooth graph describing the cooperative behavior of the players in a model for cooperation of three players via “agencies” and “acceptances” failed to be continuable when one or two of the coalitions having only two members became too strong in comparison with the “grand coalition” (of all three of the players in the game).
