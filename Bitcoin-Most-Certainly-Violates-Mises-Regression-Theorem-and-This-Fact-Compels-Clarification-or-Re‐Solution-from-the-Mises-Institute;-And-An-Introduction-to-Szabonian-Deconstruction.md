@@ -60,7 +60,7 @@ We also don’t need, at this time, to define what is ‘useful’ in this conte
 
 We mean to present a syntax to help the reader understand and keep track of where we are:
 
-> {xc{xc{Rothbard{Mises regression theorem}}}
+>xc{Rothbard{Mises regression theorem}}
 
 (In the programmers lexicon the { } are often referred to as ‘curly braces’ and in many of my hobby projects I use JavaScript in which curly braces denote objects.)
 
