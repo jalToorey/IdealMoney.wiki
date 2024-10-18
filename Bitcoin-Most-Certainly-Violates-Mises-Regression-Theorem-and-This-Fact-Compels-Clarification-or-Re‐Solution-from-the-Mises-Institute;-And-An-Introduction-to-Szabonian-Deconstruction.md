@@ -24,7 +24,7 @@ Already then we have seen xc proclaim their own understanding of bitcoin, as thr
 
 This provides us useful content for a proper introduction to what we call Szabonian deconstruction.
 
-Szabonian deconstruction is our construction or re-framing of something Nick Szabo wrote of:
+Szabonian deconstruction is our construction or re-framing of something Nick Szabo wrote of in his essay [Hermeneutics: An Introduction to the Interpretation of Tradition](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/hermeneutics.html):
 
 > Analyzing the deconstruction methodology of hermeneutics in terms of evolutionary epistimology is enlightening. We see that constructions are vaguely like "mutations", but far more sophisticated -- the constructions are introduced by people attempting to solve a problem, usually either of translation or application. An application is the "end use" of a traditional text, such the judge applying the law to a case, or a preacher writing a sermon based on a verse from Scripture. In construction the judge, in the process of resolving a novel case sets a precedent, and the preacher, in the process of applying a religious doctrine to a novel cotemporary moral problem, thereby change the very doctrine they apply. 
 
