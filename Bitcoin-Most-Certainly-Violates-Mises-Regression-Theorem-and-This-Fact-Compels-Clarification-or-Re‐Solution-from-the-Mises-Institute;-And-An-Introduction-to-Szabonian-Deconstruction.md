@@ -46,6 +46,8 @@ In Szabo’s [Introduction to Algorithmic Complexity theory](https://www.fon.hum
 
 > This distance measure accounts for any kind of similarity between objects. This distance also measures the shortest program that transforms x into y and y into x. The minimal amount of irreversibility required to transform string x into string y is given by
 
+> KR(x,y) = K(y|x) + K(x|y)
+
 In regard to the Szabo’s measure of complexity through distance we can say that a wrapped object is more complex than the object it wraps and thus there is a measurement of distance implied. We can note this distance only implies order since we have no measurement of it (ie we don’t know how much more complex the wrapper of a wrapped object makes it).  
 
 We should note a paragraph as simple and short as the previous has many pitfalls and thus caveats required.  For this essay we simply need the loose concept of order.  As we unwrap things we expect to call the object revealed as ‘simpler’ by some definition of complexity not given, or needed, in this essay.
