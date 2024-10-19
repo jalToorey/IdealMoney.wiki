@@ -53,8 +53,8 @@ Szabo gives us two categories and their definitions for constructions to be poss
 
 Throughout our enumerated essay's we develop [a mapation of our ideas with Szabo's framation of useful constructions](https://github.com/jalToorey/IdealMoney/wiki/Thought-Systems-As-Inputs-For-Turing-Machines%E2%80%90Our-Tool-For-Framing-Metaphors-Of-Intersubjective-Truths).  The basic suggestion comes from a softer or social interpretation of Godel's incompleteness theoreums with regard to the idea of a system's inability to assert its own completeness. 
 
-We simply note that in regard to cultural constructions it actual make sense for survivorship that a culture would assert the consistency of their axioms in the face of observable inconstancy.  
+We simply note that in regard to cultural constructions it actual make sense for survivorship that a culture would assert the consistency of their axioms in the face of observable inconsistency.  
 
-Thus we should practice hermeneutical inquiry of intersubjective truths by expecting layers of 'wrapping' or constructing axioms of consistency to inconsistent constructions.
+Thus we should practice hermeneutical inquiry of intersubjective truths by expecting layers of 'wrapping' or constructing axioms of consistency to inconsistent constructions (an example could be the resurrection of a fallen hero or a reinterpretation of a smashed idol).
 
 This practice of looking for axioms of consistency is our construction of Szabo's work we call Szabonian Deconstruction.
