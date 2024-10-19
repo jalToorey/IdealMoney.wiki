@@ -1,6 +1,6 @@
-## A Proposed Useful Construction of Nick Szabo's Synthesis of Algorithmic Information Theory and Usefully Traversing Intersubjective Truths
-
 >  The divine is a brilliant metaphor for the lack of ability of a single mind to rationally understand the functions of traditions. ~ Szabo Objective Versus Intersubjective Truth
+
+## A Proposed Useful Construction of Nick Szabo's Synthesis of Algorithmic Information Theory and Usefully Traversing Intersubjective Truths
 
 Some essays on this repo/wiki, especially those enumerated 1 to 15 [build up and exemplify](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction) a concept we refer to as "Szabonian deconstruction":
 
@@ -34,5 +34,27 @@ To represent a construction to be deconstructed by approaching complex intersubj
 An interface here loosely refers to a filter or translator which allows one to usefully view or interact with an idea, object, subject etc. Another useful metaphor for interface is a [skin](https://en.wikipedia.org/wiki/Theme_(computing)#:~:text=In%20video%20games%2C%20the%20term,more%20elaborate%20designs%20and%20costumes.):
 
 > In video games, the term "skin" is similarly used to refer to an in-game character or cosmetic options for a player's character and other in-game items, which can range from different color schemes, to more elaborate designs and costumes.
+
+## Synthetic and Biomotivated Constructions
+
+Szabo gives us two categories and their definitions for constructions to be possibly considered to be under:
+
+> Thus, the Darwinian process of selection between traditions is accompanied by a Lamarckian process of accumulation and distortion of tradition in the process of solving specific problems. We might expect some constructions to advance a political ideology, or to be biased by the sexist or racist psychology of the translator or applicator, as some of Derrida's followers would have it. However, these kinds of constructions can be subsumed under two additional constructions suggested by the evolutionary methodology: synthesis and biomotivation.
+
+> Synthetic construction consists of one or more of:
+
+> * the development of a new element that synthesizes traditions
+> * the synthesis of texts or parts of texts into new texts
+> * new texts which incorporate such syntheses
+
+> Biomotivated constructions derive primarily from biological considerations: epigenetic motivations as studied by behavioral ecology[2, 8] or environmental contingencies of the period, such as plague, drought, etc. ~ Szabo Hermeneutics: An Introduction to the Interpretation of Tradition
+
+## Thought Systems As Inputs For Turing Machines‐Our Tool For Framing Metaphors Of Intersubjective Truths
+
+Throughout our enumerated essay's we develop [a mapation of our ideas with Szabo's framation of useful constructions](https://github.com/jalToorey/IdealMoney/wiki/Thought-Systems-As-Inputs-For-Turing-Machines%E2%80%90Our-Tool-For-Framing-Metaphors-Of-Intersubjective-Truths).  The basic suggestion comes from a softer or social interpretation of Godel's incompleteness theoreums with regard to the idea of a system's inability to assert its own completeness. 
+
+We simply note that in regard to cultural constructions it actual make sense for survivorship that a culture would assert the consistency of their axioms in the face of observable inconstancy.  
+
+Thus we should practice hermeneutical inquiry of intersubjective truths by expecting layers of 'wrapping' or constructing axioms of consistency to inconsistent constructions.
 
 
