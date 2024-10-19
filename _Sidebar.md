@@ -215,6 +215,8 @@ Rheomode Construction Examples
 - [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
 - [On Bryan Solstin and Other Agents and Programs with Missions to Hijack the Nashian Orientation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
+[Re-Introducing Szabonian Deconstruction
+](https://github.com/jalToorey/IdealMoney/wiki/ReIntroducing-Szabonian-Deconstruction)
 
 ### Nash Program Upgrade
 
