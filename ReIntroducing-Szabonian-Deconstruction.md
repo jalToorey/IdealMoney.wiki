@@ -57,4 +57,4 @@ We simply note that in regard to cultural constructions it actual make sense for
 
 Thus we should practice hermeneutical inquiry of intersubjective truths by expecting layers of 'wrapping' or constructing axioms of consistency to inconsistent constructions.
 
-
+This practice of looking for axioms of consistency is our construction of Szabo's work we call Szabonian Deconstruction.
