@@ -16,3 +16,9 @@ And we can’t really logically assume that human civil-ization has found the ul
 
 > Possibly the full psychological effect of human "ownership" of the surface of Mars would not be realized until that area had been divided into plots regarded as the private property of specific corporate or personal owners!
 
+
+--------
+
+https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-Revolutionary-Reforms
+And on the other hand, in many educational institutions it has been observed that there has been a pattern of "grade inflation" which becomes a critical issue when the students are not just gentlemen acquiring culture and scholarship, or students learning religious teachings, but rather students of various types, maybe of pre-med or pre-law studies, who are critically concerned with getting into the next level of schooling on the strength of seemingly good grades at their immediate study level.
+
