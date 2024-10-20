@@ -24,7 +24,7 @@ Already then we have seen xc proclaim their own understanding of bitcoin, as thr
 
 This provides us useful content for a proper introduction to what we call Szabonian deconstruction.
 
-Szabonian deconstruction is our construction or re-framing of something Nick Szabo wrote of:
+Szabonian deconstruction is our construction or re-framing of something Nick Szabo wrote of in his essay [Hermeneutics: An Introduction to the Interpretation of Tradition](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/hermeneutics.html):
 
 > Analyzing the deconstruction methodology of hermeneutics in terms of evolutionary epistimology is enlightening. We see that constructions are vaguely like "mutations", but far more sophisticated -- the constructions are introduced by people attempting to solve a problem, usually either of translation or application. An application is the "end use" of a traditional text, such the judge applying the law to a case, or a preacher writing a sermon based on a verse from Scripture. In construction the judge, in the process of resolving a novel case sets a precedent, and the preacher, in the process of applying a religious doctrine to a novel cotemporary moral problem, thereby change the very doctrine they apply. 
 
@@ -46,6 +46,8 @@ In Szabo’s [Introduction to Algorithmic Complexity theory](https://www.fon.hum
 
 > This distance measure accounts for any kind of similarity between objects. This distance also measures the shortest program that transforms x into y and y into x. The minimal amount of irreversibility required to transform string x into string y is given by
 
+> KR(x,y) = K(y|x) + K(x|y)
+
 In regard to the Szabo’s measure of complexity through distance we can say that a wrapped object is more complex than the object it wraps and thus there is a measurement of distance implied. We can note this distance only implies order since we have no measurement of it (ie we don’t know how much more complex the wrapper of a wrapped object makes it).  
 
 We should note a paragraph as simple and short as the previous has many pitfalls and thus caveats required.  For this essay we simply need the loose concept of order.  As we unwrap things we expect to call the object revealed as ‘simpler’ by some definition of complexity not given, or needed, in this essay.
@@ -58,7 +60,7 @@ We also don’t need, at this time, to define what is ‘useful’ in this conte
 
 We mean to present a syntax to help the reader understand and keep track of where we are:
 
-> {xc{xc{Rothbard{Mises regression theorem}}}
+>xc{Rothbard{Mises regression theorem}}
 
 (In the programmers lexicon the { } are often referred to as ‘curly braces’ and in many of my hobby projects I use JavaScript in which curly braces denote objects.)
 
@@ -72,7 +74,7 @@ xc and Rothbard may not have given or used a framework to view Mises regression 
 
 Here we have an appropriate dual functioning judge on the accuracy of finding but one that is only unbiased for sure in a certain sense.
 
-That if the very proclaimed school of Mises’ work, ie the Mises Institute, that claims to follow his insights, can say that we have understood and applied Mises in a satisfactory manner, AND most especially if they agree that Bitcoin violates Mises regression theorem such that there is a revision or invalidation needed to resolve the truth of nature I think it can be confirmed at the very least that a useful Szabian Deconstruction has been made and (not necessarily dependent on that truth but truth nonetheless because of it) that a new construction needed.
+That if the very proclaimed school of Mises’ work, ie the Mises Institute, that claims to follow his insights, can say that we have understood and applied Mises in a satisfactory manner, AND most especially if they agree that Bitcoin violates Mises regression theorem such that there is a revision or invalidation needed to resolve the truth of nature I think it can be confirmed at the very least that a useful Szabonian Deconstruction has been made and (not necessarily dependent on that truth but truth nonetheless because of it) that a new construction needed.
 
 Of course if the school happened to be nefarious or self-serving (before truth and reason), or had a difficulty facing that the truth of nature was such that something in their founding doctrine is obviously invalid they could just claim in this essay we have applied an invalid construction that Mises wouldn’t have approved of. 
 
@@ -288,7 +290,7 @@ The ‘Szabonian’ aspect speaks to how the construction of our inquiry, or how
 
 Szabo gives us an explanation and some ideas for re-solving discordance of objects:
 
-> Analyzing the deconstruction methodology of hermeneutics in terms of evolutionary epistimology is enlightening. We see that constructions are vaguely like "mutations", but far more sophisticated -- the constructions are introduced by people attempting to solve a problem, usually either of translation or application. An application is the "end use" of a traditional text, such the judge applying the law to a case, or a preacher writing a sermon based on a verse from Scripture. In construction the judge, in the process of resolving a novel case sets a precedent, and the preacher, in the process of applying a religious doctrine to a novel cotemporary moral problem, thereby change the very doctrine they apply.
+> Analyzing the deconstruction methodology of hermeneutics in terms of evolutionary epistemology is enlightening. We see that constructions are vaguely like "mutations", but far more sophisticated -- the constructions are introduced by people attempting to solve a problem, usually either of translation or application. An application is the "end use" of a traditional text, such the judge applying the law to a case, or a preacher writing a sermon based on a verse from Scripture. In construction the judge, in the process of resolving a novel case sets a precedent, and the preacher, in the process of applying a religious doctrine to a novel cotemporary moral problem, thereby change the very doctrine they apply.
 
 > Thus, the Darwinian process of selection between traditions is accompanied by a Lamarckian process of accumulation and distortion of tradition in the process of solving specific problems. We might expect some constructions to advance a political ideology, or to be biased by the sexist or racist psychology of the translator or applicator, as some of Derrida's followers would have it. However, these kinds of constructions can be subsumed under two additional constructions suggested by the evolutionary methodology: synthesis and biomotivation.
 

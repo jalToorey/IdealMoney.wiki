@@ -1,6 +1,6 @@
 In [a previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems) we used the tools we had gathered along the way to show:
 
-> Thus it is quite natural to say that if we consider ‘that which is ideal money’, to be Hayek's ideal of a money that has a perfectly scheduled supply to its demand, which we correlated to governing the demand with respect to a preannounced supply schedule, which then formalizes to Szabo’s bitgold observation and arrangement
+> it is quite natural to say that if we consider ‘that which is ideal money’, to be Hayek's ideal of a money that has a perfectly scheduled supply to its demand, which we correlated to governing the demand with respect to a preannounced supply schedule, which then formalizes to Szabo’s bitgold observation and arrangement
 
 With this arrangement of the problem Hayek and Nash outline in their proposals we were able to make an implementable re-arrangement of the formula:
 
@@ -33,21 +33,21 @@ In many instances the nefarious arguments are added complexity that a culture of
 
 One of the implicit tools we used to combat the adding of complexity as a barrier to cover truth is the mixture of the construction of the unbiased objective truth of the source material mixed with the nefarious framing of a computational shortcut. 
 
-In other words we pulled out the source for the truth we needed in a way only complexly satisfactory enough to bring the causal reader along but also to satisfy the expert in the field and then we ‘wrapped’ our discovery as a ‘tool’:
+In other words we pulled out the source for the truth we needed in a way only complexly satisfactory enough to bring the causal reader along but also to satisfy the expert in the field and then we ‘wrapped’ our discovery as a ‘tool’ (ie the expert might have clarifications or caveats to add that are not fatal to our insights and were glossed over as a shortcut etc. whereas nonetheless we bring the experts along as our shortcut explained in the next section):
 
 > tool{insight}
 
 ## On How to Quell A Social Sybil Attack
 
-If we have been sincere and accurate in our efforts, what we have done is flip the onus of traversing complexity on the casual observer.  On the theoretically sincere voter that wants to [verify whether of not Saifedean’s wrapping of Mises](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) and Hayek is nefarious and invalid or if our deconstruction is.  
+If we have been sincere and accurate in our efforts, what we have done is flip the onus of traversing complexity on the casual observer-on the theoretically sincere voter that wants to [verify whether of not Saifedean’s wrapping of Mises](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard) and Hayek is nefarious and invalid or if our deconstruction is.  
 
-It’s an obvious face that the vast majority cannot and will not traverse any of these works.
+It’s an obvious fact that the vast majority cannot and will not traverse any of these works.
 
 So then we have ‘wrapped’ our insights such that any counter arguer wraps it like so:
 
 jalsTheoriesAreShit{tool{insight}}
 
-This way the only nefarious construction that can meme is a point to the truth of the matter. They can only wrap it shallowly and so have a great risk in even initially countering our work.
+This way the only nefarious construction that can meme is a pointer to the truth of the matter. They can only wrap it shallowly and so have a great risk in even initially countering our work.
 
 We expect then the associated social sybil attacks to dissipate in response to our works.
 
@@ -61,22 +61,21 @@ This is an observation that is formulated to map well to Hayek’s work:
 
 ## On a Metaphorical Level And The Language To Describe Our Formalization of Ideal Money
 
-We recall Hayek’s outline of the problem to solve when considering construction ‘a rational economic order?’
+We recall Hayek’s outline of the problem to solve when considering constructing ‘a rational economic order’:
 
 >  It is rather a problem of how to secure the best use of resources known to any of the members of society, for ends whose relative importance only these individuals know. Or, to put it briefly, it is a problem of the utilization of knowledge which is not given to anyone in its totality.
 
-Let us however think of this problem as an construction from Hayek’s view-but from an invalid view. It is invalid in that it structures the problem in a way that breaks axioms Hayek wants to consider not breaking, but allows us a useful demonstration (in his system he would thus never forbid us from using the construction as a device!)...
+Let us however think of this problem as a construction from Hayek’s view-but from an invalid view. It is invalid in that it structures the problem in a way that breaks axioms Hayek wants to consider not breaking, but allows us a useful demonstration (in his system he would thus never forbid us from using an invalid construction as a device!)...
 
  We want to ask how we optimally distribute the resources of the world.  And so we ask how do we coordinate relations among the Nations?
 
 These are considerations of a “Hayekian” landscape that he paints as follows:
 
-> I shall assume for the rest of this discussion that it will be possible to establish a number of institutions in various parts of the world which are free to issue notes incompetition and similarly to carry cheque accounts in their individual denominations. I shall call these institutions simply 'banks', or 'issue banks' when necessary to distinguish them from other banks that do not choose to issue notes. I shall further assume that the name or denomination a bank chooses for its issue will be protected like a brand name or trade mark against unauthorised use, and that there will be the same protection against forgery as against that of any other document. These banks will then be vying for the use of their issue by the public by making them as convenient to use as possible.
+> I shall assume for the rest of this discussion that it will be possible to establish a number of institutions in various parts of the world which are free to issue notes in competition and similarly to carry cheque accounts in their individual denominations. I shall call these institutions simply 'banks', or 'issue banks' when necessary to distinguish them from other banks that do not choose to issue notes. I shall further assume that the name or denomination a bank chooses for its issue will be protected like a brand name or trade mark against unauthorised use, and that there will be the same protection against forgery as against that of any other document. These banks will then be vying for the use of their issue by the public by making them as convenient to use as possible.
 
 ## On the Re-solution Of Private Banks and Commercial Banks
 
-There is the ability to make observations of an economic and culture kind in regard to the horizontal type of the vertical type
-This kind of observation of recursive parallels is well captured in Nash’s observations and sentiments here:
+There is the ability to make observations of an economic and culture kind in regard to the horizontal type of the vertical type. This kind of observation of recursive parallels is well captured in Nash’s observations and sentiments here:
 
 > National Money and Provincial Money
 If the money used in the central capital areas of a nation is also used in the provinces and if the provinces also have governments and local taxes then the quality of the money ordained by the Sovereign on the national level will affect the conditions for trade and investment, etc. in any province. For example we could think of the UK and of Scotland as the province. If, say, a Scot named Adam Smith has a temporary surplus of earned income over expenses then what can he do with this surplus that is both cautious and wise?
@@ -106,7 +105,7 @@ We showed [in our previous essay](https://github.com/jalToorey/IdealMoney/wiki/O
 
 As a corollary, nations with Trilemma strategies that rely on the strict capital controls might find a new invader to their culture which only needs to have an established exchange price (tool{cantillon}) with the besieged culture’s currency.
 
-This would cause tillema considerations to begin to shake such cultures.
+This would cause trilemma considerations to begin to shake such cultures.
 
 ## On Hidden Axioms of Central Banking
 
@@ -123,7 +122,9 @@ We want to consider here the missing axiom Nash highlights is in a sense the hid
 > The missing axiom is simply an accepted axiom that the money being put into circulation by the central authorities should be so handled as to maintain, over long terms of time, a stable value.
 
 ## On Embedding a Hayekian Field Into an Existing Central Banking Framework
-We want to consider how we would introduce the field of private banking in which banks are axiomized to treat all other currencies with comparative relation and caution (rather than as being intrinsically valueable such as gold can be easily thought of) versus a field in which the framework is such that there existing hierarchies of currencies that fall under a handful of major currencies.
+> Most people seem to imagine that any proposal for private agencies to be allowed to issue money means that they should be allowed to issue the same money as anybody else (in token money this would, of course, simply amount to forgery) rather than different kinds of money clearly distinguishable by different denominations among which the public could choose freely. ~ Hayek The Denationalisation of Money
+
+We want to consider how we would introduce the field of private banking in which banks are axiomized to treat all other currencies with comparative relation and caution (rather than as being intrinsically valuable such as gold can be easily thought of) versus a field in which the framework is such that there existing hierarchies of currencies that fall under a handful of major currencies.
 
 In the latter the commercial banks are axiomized on the belief that their national or major sponsor works on the quantity theory money basis as if it is gold.  
 
@@ -133,7 +134,7 @@ The central bank itself provides the money basis, functioning on an internationa
 
 Here call upon another clever observation.  
 
-Consider Hayek’s argument but without considerations of the internal works of the nations that otherwise represent the major economies and recall Hayek said:
+Consider Hayek’s argument but without considerations of the internal workings of the nations that otherwise represent the major economies and recall Hayek said:
 
 > The purpose of this scheme is to impose upon existing monetary and financial agencies a very much needed discipline by making it impossible for any of them, or for any length of time, to issue a kind of money substantially less reliable and useful than the money of any other
 
@@ -147,13 +148,13 @@ Notice again [the Triffin dilemma](https://en.wikipedia.org/wiki/Triffin_dilemma
 
 > The Triffin dilemma or Triffin paradox is the conflict of economic interests that arises between short-term domestic and long-term international objectives for countries whose currencies serve as global reserve currencies. 
 
-Isn’t it a corollary then that the local concerns of a central bank are different from the inter-nation concerts it might face?
+Isn’t it a corollary then that the local concerns of a central bank are different from the inter-nation concerns it might face?
 
 ## On Embedding a Private Banking Framework In a Central Banking Landscape
 
 How does the organization of a set of private banks under a clearing house differ, in its efforts, from a central banking that forces a monopoly on the commercial banks that serve its monopolistic currency?
 
-From an international Hayekian consideration of the organization and optimization of the major currency supplies with respect to the inter-relational stability of their prices, their internal organization is irre-levant.
+From an international Hayekian consideration of the organization and optimization of the major currency supplies with respect to the inter-relational stability of their prices, _their internal organization is irre-levant!_
 
 Another incredible release of energy-the re-solution of private and commercial banking!
 
@@ -179,7 +180,7 @@ This also maps with zero complexity distance with [Satoshi’s introduction to B
 
 > The root problem with conventional currency is all the trust that's required to make it work. The central bank must be trusted not to debase the currency, but the history of fiat currencies is full of breaches of that trust. Banks must be trusted to hold our money and transfer it electronically, but they lend it out in waves of credit bubbles with barely a fraction in reserve.
 
-## On the Satoshian View of the Intern-National Pricing System He Bestowed
+## On the Satoshian View of the Inter-National Pricing System He Bestowed
 
 Re-call again Hayek on the problem of rational social order:
 
@@ -207,13 +208,13 @@ Observe Hayek paint the SATOSHIAN landscape of the interactions of major currenc
 
 Once again our framing of the new plain of currency pricing, the efficiency of enforcing the relevance of Hayek’s axioms, allows us to observe the natural implications of Satoshi's Bitcoin as mapped by a factor of metcalfe efficiency.
 
-(The reader is probably exhausted by now because of the many times we have arranged our observations to map to Metcalfe's law. And this instance is a good example of being different to traverse the question of “didn’t we map this already?”.  Obviously then we have been building up an argument for the generalization of this).
+(The reader is probably exhausted by now because of the many times we have arranged our observations to map to Metcalfe's law. And this instance is a good example of being difficult to traverse the question of “didn’t we map this already?”.  Obviously then we have been building up an argument for the generalization of this).
 
 ## On the Re-Solution Of Free-banking and Central-banking And the Re-Cursive Inner Workings of Each
 
 Simply put it's as if we didn’t realize a simple solution to the world's problems is to add an indifferent-to-political-pressure issued ducatH. 
 
-Remember too, it’s NOT about being a finitely supplied money as the supply schedule is only PART of the problem. And even realizing the demand side is the side that needs to be deconstructed is brilliant in and of itself (this is another dig at maximalists who only know of what Saifedean teaches them is the ‘brilliance’ of a finite supply [which by ALL accounts of the work they he cite's is invalid an ideal money](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
+Remember too, it’s NOT about being a finitely supplied money as the supply schedule is only PART of the problem. And even realizing the demand side is the side that needs to be deconstructed is brilliant in and of itself (this is another dig at maximalists who only know of what Saifedean teaches them is the ‘brilliance’ of a finite supply-[which by ALL accounts of the work that he cites is invalid as ideal money](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
 
 Bitcoin fits as a ducatH money because its demand side self-regulates to match its pre-determined supply schedule.  This satisfies the properties of a ducatH, Hayek states as having a supply governing to match its demand, by tending to the demand so it matches the supply.
 

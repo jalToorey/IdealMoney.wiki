@@ -10,7 +10,15 @@ https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-Asymptotically-Idea
 
 -----------------------
 
+And we can’t really logically assume that human civil-ization has found the ultimate ideal of forms of social government in the times of the twentieth century. (One can imagine a future form of government where a highly advanced automaton (or array of computers) would function like the office of a City Manager with the human input to the government passing through the analogue of a City Council.)
+
 > Perhaps humanity will REALLY arrive at increased wealth if we can successfully colonize lands beyond Terra, like the surfaces of Mars, the Moon, and some asteroids. (But of course we could not illogically claim ALREADY to own the whole Solar System at least, so it is clear that psychological alternatives enter here also with regard to the issue of the "true" evaluation of per capita wealth.)
 
 > Possibly the full psychological effect of human "ownership" of the surface of Mars would not be realized until that area had been divided into plots regarded as the private property of specific corporate or personal owners!
+
+
+--------
+
+https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-Revolutionary-Reforms
+And on the other hand, in many educational institutions it has been observed that there has been a pattern of "grade inflation" which becomes a critical issue when the students are not just gentlemen acquiring culture and scholarship, or students learning religious teachings, but rather students of various types, maybe of pre-med or pre-law studies, who are critically concerned with getting into the next level of schooling on the strength of seemingly good grades at their immediate study level.
 

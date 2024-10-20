@@ -1,10 +1,12 @@
 ## On the Rheomode `to frame`
 
-We need a word to call attention, to the framing of a content, which in effect changes the nature or observations of the content (that is to say, using the word will in-and-of-itself change our observations of the content)
+(This section which serves to create the rheomode 're-framation' which is used in other essays has now been updated as the wording was incorrect from its original intention, and so across other essays etc there may need to be related updating)
 
-From bohm's rheomodes: re-framing (the dash denotes the rheomode)
+We need a word/Rheomode to call attention, to the framing of a content, which in effect changes the nature or observations of the content.
 
-So to ‘re-frame’ something, is to change the nature of the observations of content, by calling attention to the way it's framed. 
+In the spirit of Bohm's rheomodes we can think of 'framation' as to change the nature of the observations of content, by calling attention to the way it's framed. 
+
+And thus 're-framation' can be to call attention or awareness to a previous framation to change the nature of the framated content (ie 'to framate again'). 
 
 ## Nash Pro-cooperative 3 Players Games
 
