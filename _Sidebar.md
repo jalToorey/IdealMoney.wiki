@@ -204,6 +204,8 @@ Rheomode Construction Examples
 - [InterUniversal Rights](https://github.com/jalToorey/IdealMoney/wiki/InterUniversal-Rights)
 - [Counter Counter Nash Program Ops](https://github.com/jalToorey/IdealMoney/wiki/Counter-Counter-Nash-Program-Ops)
 - [On The Machiavellian Perspective](https://github.com/jalToorey/IdealMoney/wiki/On-The-Machiavellian-Perspective)
+- [Re-Introducing Szabonian Deconstruction
+](https://github.com/jalToorey/IdealMoney/wiki/ReIntroducing-Szabonian-Deconstruction)
 
 # Programs
 - [On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)
@@ -215,8 +217,6 @@ Rheomode Construction Examples
 - [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
 - [On Bryan Solstin and Other Agents and Programs with Missions to Hijack the Nashian Orientation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
-[Re-Introducing Szabonian Deconstruction
-](https://github.com/jalToorey/IdealMoney/wiki/ReIntroducing-Szabonian-Deconstruction)
 
 ### Nash Program Upgrade
 
