@@ -74,7 +74,7 @@ xc and Rothbard may not have given or used a framework to view Mises regression 
 
 Here we have an appropriate dual functioning judge on the accuracy of our finding but one that is only unbiased for sure in a certain sense.
 
-That if the very proclaimed school of Mises’ work, ie the Mises Institute, that claims to follow his insights, can say that we have understood and applied Mises in a satisfactory manner, AND most especially if they agree that Bitcoin violates Mises regression theorem such that there is a revision or invalidation needed to re-solve (ie to bring resolution with) the truth of nature I think it can be confirmed at the very least that a useful Szabonian Deconstruction has been made and that a new construction is/was needed.
+That if the very proclaimed school of Mises’ work, ie the Mises Institute, that claims to follow his insights, can say that we have understood and applied Mises in a satisfactory manner, AND most especially if they agree that Bitcoin violates Mises regression theorem such that there is a revision or invalidation needed to re-solve (ie to bring resolution with) the truth of nature I think it can be confirmed at the very least that a useful Szabonian Deconstruction has been made and that a new construction is/was needed (regardless of the outcome of a Mises Institutes clarification).
 
 Of course if the school happened to be nefarious or self-serving (before truth and reason), or had a difficulty facing that the truth of nature was such that something in their founding doctrine is obviously invalid they could just claim in this essay we have applied an invalid construction that Mises wouldn’t have approved of. 
 
@@ -102,13 +102,13 @@ We know that we want to satisfy the general reader, Mises, and the Mises Institu
 
 How we know there is this shortcut is the author's efforts (observing others efforts) not presented in this essay. But it is our conjecture that we can start at a place that will satisfy most importantly, the present day authority on the subject, the Mises institute, by invoking and explaining this quote:
 
-If all the exchange ratios of the past were erased from human memory, the process of market-price determination might certainly become more difficult, because everybody would have to construct a new scale of valuations for himself; but it would not become impossible. In fact, people the whole world over are engaged daily and hourly in the operation from which all prices result: the decision as to the relative significance enjoyed by specific quantities of goods as conditions for the satisfaction of wants.
+> If all the exchange ratios of the past were erased from human memory, the process of market-price determination might certainly become more difficult, because everybody would have to construct a new scale of valuations for himself; but it would not become impossible. In fact, people the whole world over are engaged daily and hourly in the operation from which all prices result: the decision as to the relative significance enjoyed by specific quantities of goods as conditions for the satisfaction of wants.
 
 Here it is our wrapper to suggest that Mises was previously building up an argument that he summarizes here which suggests that a market can rebuild its prices from scratch because he is later going to make a contrast to this point in regard to money.  A wrapper we feel our 3 important judges would approve of (and find useful). 
 
 Later Mises begins to expound on the idea that the ‘objective exchange value of money’ or what the general reader might better understand as purchasing power (hopefully the Mises institute agrees with the comparison of phrases):
 
-The objective exchange value of money is determined in the market where money is exchanged for commodities and commodities for money. 
+> The objective exchange value of money is determined in the market where money is exchanged for commodities and commodities for money. 
 
 It is our wrapper to suggest that Mises extends the marginal utility theory to point out and eventually re-solve an apparent problem of circularity that arises.  First we present the quote and then we will summarize (thus the general reader can trust our summary to the judgment of the Mises institute as a computational shortcut to traversing the difficult wording of Mises’ work):
 
@@ -185,7 +185,7 @@ ChatGPT{Lock{quantityTheoryofMoney}} refers to acknowledging that the amount of 
 
 From a certain context, or with a certain wrapper, it might make sense to observe the nature of money or a money medium with the lexicon that suggests ‘that which is money has no use-value’.  
 
-Fortunately for us such a venture is not useful for our inquiry but it further exemplifies our framework and properly invites the Locheans along with the Miseans to make relevant fatal complaints to our inquiry. 
+Fortunately for us such a venture is not useful for our inquiry but it further exemplifies our framework and properly invites the Lockeans along with the Miseans to make relevant fatal complaints to our inquiry. 
 
 ### On The Misean Wrapping of Menger and the Origins of Money
 
@@ -207,9 +207,9 @@ Thus the 3 judges (admittedly we can only really consult Mises as a judge throug
 
 The logic behind the theorem is very well and succinctly captured in this paragraph (an assertion statement is to be judged):
 
-If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use.
+> If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use.
 
-Mises feels its self supported that the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other goods because otherwise individuals would not be in a position to estimate the value of the money
+Mises feels its self supported that the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other goods because otherwise individuals would not be in a position to estimate the value of the money.
 
 He deduces an object cannot be used as money, unless it already has such a value. It seems fair to say then that Mises believed this framework logically asserts: 
 
@@ -329,7 +329,7 @@ He gave a very good and clear answer that he believes a medium with no non-monet
 
 Now we can begin to use our wrapper framework to compress previous inquiries into whether or not Bitcoin violates Mises Regression theorem and judge whether or not they are valid and useful wrappers.
 
-First we look at the account of Jefrey Tucker and again our framework provides us with some shortcuts to the computation.  Tucker says of the inquiry of whether or not Bitcoin violates Mises regression theorem:
+First we look at [the account of Jeffrey Tucker](https://fee.org/articles/what-gave-bitcoin-its-value/) and again our framework provides us with some shortcuts to the computation.  Tucker says of the inquiry of whether or not Bitcoin violates Mises regression theorem:
 
 > At first glance, bitcoin would seem to be an exception. You can’t use a bitcoin for anything other than money. It can’t be worn as jewelry. You can’t make a machine out of it. You can’t wear it, eat it, or even decorate with it. Its value is only realized as a unit that facilitates indirect exchange. And yet, bitcoin already is money. It’s used every day. You can see the exchanges in real time. It’s not a myth. It’s the real deal.
 
@@ -351,7 +351,7 @@ Nonetheless we see an attempt to resolve the apparent violation.
 
 ### Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
-Daniel Krawisz, mentioned by Tucker, addressed this inquiry and also made observations on the others that Tucker mentioned.  Krawisz frames the regression theorem in a familiar way:
+Daniel Krawisz, mentioned by Tucker, [addressed this inquiry and also made observations](https://nakamotoinstitute.org/mempool/the-original-value-of-bitcoins/) on the others that Tucker mentioned.  Krawisz frames the regression theorem in a familiar way:
 
 > To recap, the regression theorem says that:
 
