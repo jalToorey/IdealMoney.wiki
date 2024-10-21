@@ -422,7 +422,7 @@ Davidson/Block continue:
 
 ### The Conclusion of Our Dual Purpose Essay
 
-It is for the general audience and the Mises institute to decide whether or not Davidson has made a proper deconstruction or rather has wrapped Mises original intention of the regression theorem in her own interface. 
+It is for the general audience and the Mises institute to decide whether or not Davidson/Block have made a proper deconstruction or rather have wrapped Mises original intention of the regression theorem in her own interface. 
 
 But now we have laid grounds to consider a comparison and relevance to the system or school of Misean thought with the concepts of godel consistency and completeness.  
 
@@ -435,15 +435,15 @@ In such a scenario we would expect to see humans in real time ‘defend their go
 > * the synthesis of texts or parts of texts into new texts
 > * new texts which incorporate such syntheses
 
-Whereas Davidson might argue she made a proper Szbonian deconstruction, our argument is that she has rather made an interpretation Mises wouldn’t so readily go along with and the Misean school also won’t find definitive consensus on.  Our deconstruction suggests that Davidsons deconstruction is a disguised construction.  
+Whereas Davidson/Block might argue they made a proper Szbonian deconstruction, our argument is that they have rather made an interpretation Mises wouldn’t so readily go along with and the Misean school also won’t find definitive consensus on.  Our deconstruction suggests that Davidson/Blocks's deconstruction is a disguised construction.  
 
-She has added something to re-solve the issue.  
+They have ADDED something to re-solve the issue.  
 
 But this is more for the judges to decide. 
 
 The dual nature of this essay, or the second useful aspect of it (other than pointing out any reasonable objective inquiry into Mises’ regression theorem and the relevant points he makes would conclude the respective school needs to make a clarifying revision in the face of Bitcoin-whatever that revision clarification might be.), is to point out that humans should have a curious nature and thus history of attempting to find salvation of their religions or systems of thought by adding axioms that otherwise proved them undeniably inconsistent.
 
-That is to say, that by Szabo’s account which we have not explained here, we should expect to find useful deconstructions out of the assumption that humans probably did this constantly throughout humanity and DESPITE the fact that we later proved it to be incapable of making an inconsistent system consistent. 
+That is to say, that by Szabo’s account which we have not explained here, we should expect to find useful deconstructions out of the assumption that humans probably did this constantly throughout humanity and DESPITE the fact that we (ie Godel) later proved it to be incapable of making an inconsistent system consistent. 
 
 In fact, the Austrian school is in complete disarray because of it.  Ask them.
  
