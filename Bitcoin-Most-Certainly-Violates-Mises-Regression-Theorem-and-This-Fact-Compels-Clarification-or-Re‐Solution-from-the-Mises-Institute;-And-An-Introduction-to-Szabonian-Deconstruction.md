@@ -374,15 +374,15 @@ Although he doesn’t really re-solve the regression theorem he shortcuts us fro
 
 ### Deconstructing Laura Davidson’s Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
-Laura Davidson gives us her wrapper to a familiar explanation of the issue in the abstract of her writing “Bitcoin, the Regression Theorem, and the Emergence of a New Medium of Exchange”:
+Laura Davidson and Laura Davidson and Walter Block gives us there wrapper to a familiar explanation of the issue in the abstract of her writing [“Bitcoin, the Regression Theorem, and the Emergence of a New Medium of Exchange”](https://mises.org/quarterly-journal-austrian-economics/bitcoin-regression-theorem-and-emergence-new-medium-exchange):
 
 > A recent controversy has brewed over whether or not the emergence of bitcoin, as a new medium of exchange, is in accordance with Mises’s regression theorem. The main question in the debate seems to be, is bitcoin valued in direct use? The present paper contends that with respect to the regression theorem, this issue has no bearing on bitcoin’s genesis, because it is relevant only when a new medium of exchange arises out of a pure barter economy. The debate is therefore predicated on a misinterpretation of the theorem. However, the issue of bitcoin’s direct-use value, if it has one, does have relevance in assessing the likelihood it will become a generally-accepted medium of exchange—i.e., money.
 
-More specifically Davidson contends: 
+More specifically they contend: 
 
 > …this issue has no bearing on bitcoin’s genesis, because it is relevant only when a new medium of exchange arises out of a pure barter economy.
 
-Without first going into the reasoning of Davidson we can say (and expect the general reader to follow) we take issue with this assertion for reason and examples such as Mises exact English wording: 
+Without first going into the reasoning we can say (and expect the general reader to follow) we take issue with this assertion for reason and examples such as Mises exact English wording: 
 
 > If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins…
 
@@ -402,23 +402,23 @@ Nonetheless he does stop to specifically make this point about what he calls fia
 
 The condition being that, ‘at the moment when its use as money begins, it already possesses an objective exchange value based on some other use.’
 
-Davidson claims, ‘the debate is therefore predicated on a misinterpretation of the theorem’ and we can note that at the time of the writing she doesn’t believe that Bitcoin is money:
+Davidson and Block claim, ‘the debate is therefore predicated on a misinterpretation of the theorem’ and we can note that at the time of the writing they didn't believe that Bitcoin is money:
 
 > However, the issue of bitcoin’s direct-use value, if it has one, does have relevance in assessing the likelihood it will become a generally-accepted medium of exchange—i.e., money.
 
-For the relevant context of the definition of money she provides what she wraps as Mises’s wrapping Menger:
+For the relevant context of the definition of money they provide what they wrap as Mises’s wrapping Menger:
 
 > Menger (2009, p. 11) defines money as the “universal medium of exchange,” meaning it must be accepted by everyone, while Mises (1998, p. 398) more reasonably maintains it must be “generally-accepted and commonly-used,” leaving some room for the possibility that not everyone need be willing to accept it. But no matter which definitional version one chooses, it seems fairly clear that bitcoin has not yet reached the threshold of either of them.
 
-Here we find what Davidson claims to be her deconstruction of others constructions of she parses:
+Here we find what they claim to be their deconstruction of others constructions they parse:
 
 > It is important to emphasize that what Mises refers to in this passage is the origin of a new money—de novo—i.e. from a pure state of barter, where there are no existing money prices. To that end, the second part of the regression theorem only explains the genesis of a new money where none existed before.
 
-Davidson continues:
+Davidson/Block continue:
 
 > After The Theory of Money and Credit was published, a number of economists criticized Mises on the grounds that the theory failed to explain how entirely new paper currencies can replace existing fiat monetary regimes.
 
-But these criticisms of Mises were misplaced, because they were founded on a misinterpretation of the regression theorem. That theorem does not contend that a new or subsequent money must arise out of a state of barter. Nor does it attempt to explain why new monies that have not arisen from barter replace existing ones. It merely implies that in order for the new money to be used in economic calculation, there must be an existing price system in place upon which the new money can be superimposed, which was clearly the case with the Rentenmark.
+> But these criticisms of Mises were misplaced, because they were founded on a misinterpretation of the regression theorem. That theorem does not contend that a new or subsequent money must arise out of a state of barter. Nor does it attempt to explain why new monies that have not arisen from barter replace existing ones. It merely implies that in order for the new money to be used in economic calculation, there must be an existing price system in place upon which the new money can be superimposed, which was clearly the case with the Rentenmark.
 
 ### The Conclusion of Our Dual Purpose Essay
 
