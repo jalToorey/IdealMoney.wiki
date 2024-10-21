@@ -68,13 +68,13 @@ Through Szabonian deconstruction, we unwrap from Mises regression theorem xc’s
 
 ### On Satisfying the Mises Institutes Judgment of Mises Original Intention
 
-Although we can claim a perfectly impartial (unwrapped) view we want to understand Mises regression theorem by Mises’ sincere intent of it.  We want Mises, if he were here today, to approve of our application of his idea in regard to our inquiry into whether or not bitcoin violates the principle he explains.  
+Although we can't claim a perfectly impartial (unwrapped) view we want to understand Mises regression theorem by Mises’ sincere intent of it.  We want Mises, if he were here today, to approve of our application of his idea in regard to our inquiry into whether or not bitcoin violates the principle he explains.  
 
-xc and Rothbard may not have given or used a framework to view Mises regression theorem that mises would approve of and we so have to take great caution in how we tease out Mises intentions from his texts.  
+xc and Rothbard may not have given or used a framework to view Mises regression theorem that Mises would approve of and we so have to take great caution in how we tease out Mises intentions from his texts.  
 
-Here we have an appropriate dual functioning judge on the accuracy of finding but one that is only unbiased for sure in a certain sense.
+Here we have an appropriate dual functioning judge on the accuracy of our finding but one that is only unbiased for sure in a certain sense.
 
-That if the very proclaimed school of Mises’ work, ie the Mises Institute, that claims to follow his insights, can say that we have understood and applied Mises in a satisfactory manner, AND most especially if they agree that Bitcoin violates Mises regression theorem such that there is a revision or invalidation needed to resolve the truth of nature I think it can be confirmed at the very least that a useful Szabonian Deconstruction has been made and (not necessarily dependent on that truth but truth nonetheless because of it) that a new construction needed.
+That if the very proclaimed school of Mises’ work, ie the Mises Institute, that claims to follow his insights, can say that we have understood and applied Mises in a satisfactory manner, AND most especially if they agree that Bitcoin violates Mises regression theorem such that there is a revision or invalidation needed to re-solve the truth of nature I think it can be confirmed at the very least that a useful Szabonian Deconstruction has been made and (not necessarily dependent on that truth but truth nonetheless because of it) that a new construction is/was needed.
 
 Of course if the school happened to be nefarious or self-serving (before truth and reason), or had a difficulty facing that the truth of nature was such that something in their founding doctrine is obviously invalid they could just claim in this essay we have applied an invalid construction that Mises wouldn’t have approved of. 
 
