@@ -374,7 +374,7 @@ Although he doesn’t really re-solve the regression theorem he shortcuts us fro
 
 ### Deconstructing Laura Davidson’s Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
-Laura Davidson and Laura Davidson and Walter Block gives us there wrapper to a familiar explanation of the issue in the abstract of her writing [“Bitcoin, the Regression Theorem, and the Emergence of a New Medium of Exchange”](https://mises.org/quarterly-journal-austrian-economics/bitcoin-regression-theorem-and-emergence-new-medium-exchange):
+Laura Davidson and Walter Block gives us there wrapper to a familiar explanation of the issue in the abstract of her writing [“Bitcoin, the Regression Theorem, and the Emergence of a New Medium of Exchange”](https://mises.org/quarterly-journal-austrian-economics/bitcoin-regression-theorem-and-emergence-new-medium-exchange):
 
 > A recent controversy has brewed over whether or not the emergence of bitcoin, as a new medium of exchange, is in accordance with Mises’s regression theorem. The main question in the debate seems to be, is bitcoin valued in direct use? The present paper contends that with respect to the regression theorem, this issue has no bearing on bitcoin’s genesis, because it is relevant only when a new medium of exchange arises out of a pure barter economy. The debate is therefore predicated on a misinterpretation of the theorem. However, the issue of bitcoin’s direct-use value, if it has one, does have relevance in assessing the likelihood it will become a generally-accepted medium of exchange—i.e., money.
 
