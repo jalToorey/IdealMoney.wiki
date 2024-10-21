@@ -372,7 +372,7 @@ Since Krawisz begins the essay by declaring ‘Bitcoin is not and never has been
 
 Although he doesn’t really re-solve the regression theorem he shortcuts us from having to look at Surda and Graf. 
 
-### Deconstructing Laura Davidson’s Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
+### Deconstructing Laura Davidson and Walter Block's Deconstructing Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
 Laura Davidson and Walter Block gives us there wrapper to a familiar explanation of the issue in the abstract of her writing [“Bitcoin, the Regression Theorem, and the Emergence of a New Medium of Exchange”](https://mises.org/quarterly-journal-austrian-economics/bitcoin-regression-theorem-and-emergence-new-medium-exchange):
 
