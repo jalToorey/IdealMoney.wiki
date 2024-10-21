@@ -396,11 +396,23 @@ As well as this statement:
 
 Perhaps there is room to argue that in some areas of his writing Mises didn’t mean to assert ANY and ALL money must have a non-monetary origin based market valuation,  but rather for just the initial origins of it in general.  
 
-Nonetheless he does stop to specifically make this point about what he calls fiat and credit money:
+He does stop to specifically make this point about what he calls fiat and credit money:
 
 > This link with a preexisting exchange value is necessary not only for commodity money, but equally for credit money and fiat money.5 No fiat money could ever come into existence if it did not satisfy this condition. 
 
-The condition being that, ‘at the moment when its use as money begins, it already possesses an objective exchange value based on some other use.’
+However his explanation doesn't really suggest a general acceptance of un-useful mediums for that which can become what Mises defines as money:
+
+> No fiat money could ever come into existence if it did not satisfy this condition. Let us suppose that, among those ancient and modern kinds of money about which it may be doubtful whether they should be reckoned as credit money or fiat money, there have actually been representatives of pure fiat money. Such money must have come into existence in one of two ways. **It may have come into existence because money substitutes already in circulation, that is, claims payable in money on demand, were deprived of their character as claims, and yet still used in commerce as media of exchange.** In this case, the starting point for their valuation lay in the objective exchange value that they had at the moment when they were deprived of their character as claims. **The other possible case is that in which coins that once circulated as commodity money are transformed into fiat money by cessation of free coinage** (either because there was no further minting at all or because minting was continued only on behalf of the Treasury), no obligation of conversion being de jure or de facto assumed by anybody, and nobody having any grounds for hoping that such an obligation ever would be assumed by anybody. Here the starting point for the valuation lies in the objective exchange value of the coins at the time of the cessation of free coinage.
+
+Of credit and fiat money Mises has said they become money either by:
+
+> 1) It may have come into existence because money substitutes already in circulation, that is, claims payable in money on demand, were deprived of their character as claims, and yet still used in commerce as media of exchange.
+
+or 
+
+> 2) The other possible case is that in which coins that once circulated as commodity money are transformed into fiat money by cessation of free coinage
+
+Neither of which seem to speak to the origin of Bitcoin.
 
 Davidson and Block claim, ‘the debate is therefore predicated on a misinterpretation of the theorem’ and we can note that at the time of the writing they didn't believe that Bitcoin is money:
 
