@@ -9,7 +9,7 @@ Early in Bitcoin’s history, on the forum where the early bootstrapping develop
 
 We say this as ‘made the claim’ not because we mean to scrutinize xc’s claim but because later we want to understand Mises and the regression theorem xc referred to and we mean to understand the concept  in its' ‘steel manned’’ version (as opposed to a weak put together straw man version).
 
-This will be the spirit of this essay and the nature of it. This essay has a dual function. We will attempt to explore and validate whether or not bitcoin does or does not in fact violate Mises regression theorem but specifically we will do this through a (fairly short) process of what we refer to as Szabonian deconstruction.
+This will be the spirit of this essay and the nature of it. This essay has a dual function. We will attempt to explore and validate whether or not bitcoin does or does not in fact violate Mises regression theorem but specifically we will do this through a (fairly short) process of what we refer to as [Szabonian deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Introducing-Szabonian-Deconstruction).
 
 ### On Frameworks and Szabonian Distance Complexity
 
