@@ -74,7 +74,7 @@ xc and Rothbard may not have given or used a framework to view Mises regression 
 
 Here we have an appropriate dual functioning judge on the accuracy of our finding but one that is only unbiased for sure in a certain sense.
 
-That if the very proclaimed school of Mises’ work, ie the Mises Institute, that claims to follow his insights, can say that we have understood and applied Mises in a satisfactory manner, AND most especially if they agree that Bitcoin violates Mises regression theorem such that there is a revision or invalidation needed to re-solve (ie to bring resolution with) the truth of nature I think it can be confirmed at the very least that a useful Szabonian Deconstruction has been made and that a new construction is/was needed (regardless of the outcome of a Mises Institutes clarification).
+That if the very proclaimed school of Mises’ work, ie the Mises Institute, that claims to follow his insights, can say that we have understood and applied Mises in a satisfactory manner, AND most especially if they agree that Bitcoin violates Mises regression theorem such that there is a revision or invalidation needed to re-solve (ie to bring resolution with) the truth of nature I think it can be confirmed at the very least that a useful Szabonian Deconstruction has been made and that a new construction is/was needed (regardless of the outcome of a Mises Institute clarification).
 
 Of course if the school happened to be nefarious or self-serving (before truth and reason), or had a difficulty facing that the truth of nature was such that something in their founding doctrine is obviously invalid they could just claim in this essay we have applied an invalid construction that Mises wouldn’t have approved of. 
 
