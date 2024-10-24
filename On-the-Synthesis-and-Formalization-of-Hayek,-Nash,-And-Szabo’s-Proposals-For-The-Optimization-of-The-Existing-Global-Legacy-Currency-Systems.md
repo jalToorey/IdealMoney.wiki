@@ -86,9 +86,9 @@ We know that in the face of inconsistency of a system we can understand and obse
 
 This is WHOLLY different than adding an axiom of consistency simply for the sake of survivability in the face of changing nature.
 
-Here rather than simply add an axiom of ‘this system is consistent’ we want to move to an external framework and try to see the trilemma considerations from a higher order.
+Here rather than simply add an axiom of ‘this system is consistent’ we want to move to an external framework and try to see the trilemma/dilemma considerations from a higher order.
 
-We will make a Szabonian construct by imagining ourselves in the position then not of a central bank-but the omnipotent aka Satoshi.
+We will consider a Szabonian construct by imagining ourselves in the position then not of a central bank-but the omnipotent aka Satoshi.
 
 ## As We Enter Into Satoshi’s View
 
@@ -142,7 +142,7 @@ Satoshi can’t use option 1 as he has no programmatic access to prices.
 
 Our task in Satoshi's perspective of designing Bitcoin is to formulate the implementation of option 3
 
-## On the Free Capital Movement as A Derived Assumption of Bitcoin
+## On the Free Capital Movement As A Derived Assumption of Bitcoin
 
 How do we derive the formalized truth or axiom that bitcoin implies the free flow of capital movement?
 
@@ -152,7 +152,7 @@ Recall we derived a tool from  this Cantilon observation which is the corollary 
 
 > Circulation always consists of the large sums the farmer receives from Further reflection on the circulation of money the sale of his products that are broken up for sale at the retail level, and then collected again to make large payments. This money may be considered as constituting the circulation between the city and the countryside, irrespective of whether some of it leaves the city or remains entirely there. All of the circulation is carried out between the state’s inhabitants, and all of them are fed and maintained in every respect through the land’s produce and the raw materials of the countryside. For example, it is true that the wool drawn from the countryside, when made into cloth in the city, is worth four times more than its previous value. But this increase in value, which is the price of the city’s workers and manufacturers, is exchanged again for the countryside’s produce, which serves to maintain these workers.
 
-Our point here is shockingly simple yet significant.  From a Satoshian perspective of implementing a ducatH electronic money the assumption 'free capital movement' maps agreeably or in other words:
+Our point here is simple yet significant.  From a Satoshian perspective of implementing a ducatH electronic money the assumption 'free capital movement' maps agreeably or in other words:
 
 > The mere fact that there is one price for any commodity—or rather that local prices are connected in a manner determined by the cost of transport, etc.—brings about the solution which (it is just conceptually possible) might have been arrived at by one single mind possessing all the information which is in fact dispersed among all the people involved in the process.
 
