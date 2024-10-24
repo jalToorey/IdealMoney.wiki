@@ -6,7 +6,7 @@ Of his theoretical and useful device the ICPI Nash said:
 
 ## On the Esoteric DucatH Nature of Bitcoin
 
-Then why should have Satoshi introduced to the world Hayekian ductH money, perfectly well supplied in relation to the demand?
+Then why shouldn't have Satoshi introduced to the world Hayekian ductH money, perfectly well supplied in relation to the demand?
 
 ## The Szabonian Deconstruction of Apparent Trilemma
 
