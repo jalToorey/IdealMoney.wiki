@@ -97,9 +97,9 @@ However, there is an apparent impasse in regard to the comparison of banks of th
 It is as if the commercial banks in the central-banking world function on the axiom that their base currency has quantity theory of money assumptions (that for all intents and purposes the local banks can treat their national currency as if like gold) in contrast to the private banking thought experiment in which the private banks specifically tend to the concept that NO such 
 currencies have this principle intrinsically (they must rather convince the markets to demand them in respect to their issuance in a private banking field!).
 
-## On the Satoshi View of The Limitations of the Impossibility Trilemma
+## On the Satoshi View of The Limitations of the Triffin Dilemma
 
-We showed [in our previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems) that Satoshi wasn’t restricted by the Trilemma as he wasn’t an actual nation with an economy to govern and so on the plain of currency exchange prices’ Bitcoin’s capital flowed freely, its exchange prices were managed, and Satoshi was able to establish a monetary order.
+We showed [in our previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems) that Satoshi wasn’t restricted by the Dilemma as he wasn’t serving an actual nation with an economy to govern.
 
 ## On Nations That Rely On Trilemma Strategies With Strict Currency Controls
 
