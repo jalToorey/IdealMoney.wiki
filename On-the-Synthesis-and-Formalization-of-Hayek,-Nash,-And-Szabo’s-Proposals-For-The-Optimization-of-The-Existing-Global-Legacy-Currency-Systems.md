@@ -30,7 +30,7 @@ And so we are grateful to have Szabo’s useful tools:
 
 > God as a metaphor for cultural evolution accounts for some of the theological divine traits. 
 
-Perhaps then from a Hermeneutic inquiry into metaphors of intersubjective truths and our tools that look for axioms of consistency added to inconsistency arguments we wonder if we see the unresolvable trilemma itself as the added axiom and ask if people maybe should simply not wrestle with such trilemma of Epicurean Paradox in the first place (ie don't look at the world through the lens of a paradox and don't accept the authority that forces you to!).
+Perhaps then from a Hermeneutic inquiry into metaphors of intersubjective truths and our tools that look for axioms of consistency added to inconsistency arguments we wonder if we should view the unresolvable trilemma itself as the added axiom and ask if people maybe should simply not wrestle with such trilemma of Epicurean Paradox in the first place (ie don't look at the world through the lens of a paradox and don't accept the authority that forces you to!).
 ## On the Intersubjective Considerations of The impossible trinity 
 
 Let us consider in the same way the impossible trinity: 
