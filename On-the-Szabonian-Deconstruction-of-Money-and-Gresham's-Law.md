@@ -50,7 +50,7 @@ To reduce the complexity distance with other fields such as our representation o
 
 Then it's suggested that our inability to inquire into the history of money, as a wrapped capacitor, would preclude us from understanding the nature of it and the origins of it (for a better understanding of this we suggest a thorough read of [Nick Szabo’s entire works](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/index.html) and especially [Shelling Out: The Origins of Money](https://nakamotoinstitute.org/shelling-out/), probably take some time to philosophize about the related subjects, and then go back to Shelling Out etc.
 
-## On Institutions as the Evolutionary Result of the Customs of Created From the Evolution of Games
+## On Institutions as the Evolutionary Result of the Customs Created From the Evolution of Games
 
 Our framework considers institutions as wrappers of markets which are wrappers of games:
 
