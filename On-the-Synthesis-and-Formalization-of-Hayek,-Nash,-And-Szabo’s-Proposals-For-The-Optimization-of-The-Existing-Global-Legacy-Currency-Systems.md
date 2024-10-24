@@ -207,7 +207,7 @@ Nash explains it the same:
 
 Hayek stated of the exchange value of his Ducat something that we feel is tripping the chatGTP LLM into undecidability:
 
-> The only legal obligation I would assume would be to redeem these notes and deposits on demand with, at the option of the holder, either 5 Swiss francs or 5 D-marks or 2 dollars per ducat. This redemption value would however be intended only as a floor belo\tv which the value of the unit could not fall because I would announce at the same time my intention to regulate the quantity of the ducats so as to keep their (precisely defined) purchasing power as nearly as possible constant.
+> The only legal obligation I would assume would be to redeem these notes and deposits on demand with, at the option of the holder, either 5 Swiss francs or 5 D-marks or 2 dollars per ducat. This redemption value would however be intended only as a floor below which the value of the unit could not fall because I would announce at the same time my intention to regulate the quantity of the ducats so as to keep their (precisely defined) purchasing power as nearly as possible constant.
 
 Why does Hayek have to make things probabilistically difficult for us?
 
