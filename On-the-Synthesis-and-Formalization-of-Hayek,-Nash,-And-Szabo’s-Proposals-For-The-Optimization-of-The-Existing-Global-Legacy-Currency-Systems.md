@@ -129,7 +129,7 @@ It's a clever corollary of Hayek's implementation of a ducatH:
 
 satoshi{ducat}
 
-(It's also a re-synthesis of the quantity and subject theories of money; finite in supply and yet elastically adjusted in regard to its demand)
+(It's also a re-synthesis of the quantity and subjective theories of money; finite in supply and yet elastically adjusted in regard to its demand)
 
 ## On Satoshi’s Considerations of the Demand Management of a Statically (Pre-announced) Supplied Currency
 
