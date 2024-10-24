@@ -75,9 +75,9 @@ It seems the system can’t handle the trilemma.
 
 But on which level?
 
-In fact chatGTP tells us Hayek's example breaks the trilemma. Is our inquiry bias?  
+In fact chatGTP tells us Hayek's example breaks the trilemma. Is our inquiry biased?  
 
-If its not bias, we claim if Hayek's example is inconsistent by the trilemma account then we cannot show necessarily show to the to reader the truth of this.
+If its not biased, we claim if Hayek's example is inconsistent by the trilemma account then we cannot show necessarily show to the to reader the truth of this.
 
 (We will later maybe have  to modify our argument but proceed nonetheless)
 
