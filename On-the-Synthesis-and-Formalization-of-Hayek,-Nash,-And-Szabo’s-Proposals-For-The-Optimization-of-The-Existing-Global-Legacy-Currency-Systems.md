@@ -254,7 +254,8 @@ But achieving Hayek's intent.
 
 ## Bitcoin as a Demand Side Stabilizing DucatH Money
 
-We wil show Bitcoin has this property to be ducat+/- money, NOT because its supply is elastic to its demand, but that in reverse but as an equitable and derivable corollary, and that its demand factor is elastically regulated to its pre-stated supply.
+Bitcoin has the property to be ducatH money, NOT because its supply is elastic to its demand, but that in reverse but as a derivable corollary-that its demand factor is elastically regulated to its pre-stated supply.
+
 ## On the Computational Short-Cut to the Cleverness of the Demand Function For Bitcoin
 
 In [a previous essay](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money) we showed how to derive this from each of Szabo and Nash’s work.  
@@ -311,7 +312,7 @@ Thus with regard to Szabo’s bitgold, we consider a predetermined supply schedu
 
 Notice Szabo doesn’t assume a finite supply nor is our formalization bound by it (nor was the ducatH contrary to Saifedean’s lies).  
 
-For each period then, we want to adjust the computation factor offset in response to the  total efforts of the architecture. Satoshi that introduced metaphors of mining for gold (this is a hermeneutic statement rather than of the history and etymology)-we want to find out how we can adjust the proof of work function to counter the changes mining power. 
+For each period then, we want to adjust the computation factor offset in response to the  total efforts of the architecture. Satoshi introduced metaphors of mining for gold (this is a hermeneutic statement rather than of the history and etymology)-we want to find out how we can adjust the proof of work function to counter the changes mining power. 
 
  We have found the impasse from Szabo:
 
