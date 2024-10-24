@@ -30,7 +30,7 @@ Szabo suggests we observe the interplay between the evolution of a culture and i
 
 > A good rule of thumb for rational interpretation of theological justification: map the objective fact of cultural evolution to the intersubjective truth of God.
 
-The following is a slightly awkward suggestion.  It means, in order to reduce the complexity distance and enter into the perspective of the individuals of a culture, we should treat culturally held truths and religions as artifacts of stored complexity:
+The following is a slightly awkward suggestion.  It means (perhaps), in order to reduce the complexity distance and enter into the perspective of the individuals of a culture, we should treat culturally held truths and religions as artifacts of stored complexity:
 
 > In other words, treat God or the gods as a metaphor for our modern insights into cultural evolution
 
