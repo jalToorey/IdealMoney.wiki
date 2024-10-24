@@ -44,20 +44,10 @@ Let us consider in the same way the impossible trinity:
 
 > an independent monetary policy
 
-## Propriety, the Impossible Trinity, and the DucatH
+## The Impossible Trinity, and the DucatH
 
-As a computationally verifiable short-cut of our time we submit to the reader a chatGTP prompt:
+Hayek's ducat had no capital controls, and traded an independent monetary policy for a fixed exchange:
 
->The impossible trinity (also known as the impossible trilemma, the monetary trilemma or the Unholy Trinity) is a concept in international economics and international political economy which states that it is impossible to have all three of the following at the same time:
-
-> 1) a fixed foreign exchange rate
-
-> 2) free capital movement (absence of capital controls)
-
-> 3) an independent monetary policy
-
-> a monetary policy can only choose TWO of these.  Which of these principles does the following  policy NOT have. answer with only 2 numbers no chars.
-> 
 >  I would announce the issue of non-interest bearing certificates or notes, and the readiness to open current cheque accounts, in terms of a unit with a distinct registered trade name such as 'ducat'. The only legal obligation I would assume would be to redeem these notes and deposits on demand with, at the option of the holder, either 5 Swiss francs or 5 D-marks or 2 dollars per ducat. This redemption value would however be intended only as a floor below which the value of the unit could not fall because I would announce at the same time my intention to regulate the quantity of the ducats so as to keep their (precisely defined) purchasing power as nearly as possible constant
 
 > I would announce that I proposed from time to time to state the precise commodity equivalent in terms of which I intended to keep the value of the ducat constant, but that I reserved the right, after announcement, to alter the composition of the commodity standard as [46] experience and the revealed preferences of the public suggested
@@ -66,36 +56,43 @@ As a computationally verifiable short-cut of our time we submit to the reader a 
 
 >  In most respects, indeed, the proposed system should prove a more practicable method of achieving all that was hoped from a commodity reserve standard or some other form of 'tabular standard.' At the same time it would remove the necessity of making it fully automatic by taking the control from a monopolistic authority and entrusting it to private concerns. The threat of the speedy loss of their whole business if they failed to meet expectations (and how any government organisation would be certain to abuse the opportunity to play with raw material prices!) would provide a much stronger safeguard than any that could be devised against a government monopoly. 
 
-## On the Probabilistic Nature of the Decidability of the Validation of Whether or Not Hayek’s System Broke the Impossibility Trilemma
 
-Our attempts with this prompts keep returning a response that sometimes answers 1,3 sometimes answers 2,3. 
+## On the Political Instability of the Triffin Dilemma as Represented By Competing Trilemma Strategies
 
+> The only legal obligation I would assume would be to redeem these notes and deposits on demand with, at the option of the holder, either 5 Swiss francs or 5 D-marks or 2 dollars per ducat
 
-It seems the system can’t handle the trilemma. 
+Notice for example if the ducatH exists in a Hayekian lanscape of competing currencies another bank can hold duacatH’s and issue their own currency against it.  With the assumption ducatH’s function as if like USD today the competing banks could then rely the on ducatH’s sound monetary policy and use it to provide the type currency it needs to BACK its own currency thus freeing its own currency from the part of the burden of the consideration and constant adjustment required in regard to a chosen and announced basket of commodities or prices. 
 
-But on which level?
+> The main advantage of the proposed scheme, in other words, is that it would prevent governments from 'protecting' the currencies they issue against the harmful consequences of their own pleasures, and therefore prevent them from further employing these harmful tools.
 
-In fact chatGTP tells us Hayek's example breaks the trilemma. Is our inquiry biased?  
+In economics [this is the called the Triffin dilemma](https://en.wikipedia.org/wiki/Triffin_dilemma).  
 
-If its not biased, we claim if Hayek's example is inconsistent by the trilemma account then we cannot show necessarily show to the to reader the truth of this.
+The observation of the comparison of the short-term domestic trilemma strategy versus the long-term international wants of the rest of the users of the reserve currency:
 
-(We will later maybe have  to modify our argument but proceed nonetheless)
+> The Triffin dilemma or Triffin paradox is the conflict of economic interests that arises between short-term domestic and long-term international objectives for countries whose currencies serve as global reserve currencies. 
+> 
+It is the problem when one major nation’s currency becomes favored as the foundation for other currencies such that it is implied that the foundational currency has a certain trilemma strategy versus those that use it as a foundational basis (and therefore they have a differing trilemma strategy which thus by defintion don't resolve).
+
+It should concern the world, Triffin warned, the competing wants demand something impossible.
+
+Our observation here is of the long term instability of  political pressure implied:
+
+>This dilemma was identified in the 1960s by Belgian-American economist Robert Triffin, who pointed out that the country whose currency, being the global reserve currency, foreign nations wish to hold, must be willing to supply the world with an extra supply of its currency to fulfill world demand for these foreign exchange reserves, leading to a trade deficit.[1]
+>The use of a national currency, such as the U.S. dollar, as global reserve currency leads to tension between its national and global monetary policy.
 
 ## On a Higher Order of Ducat Observation
 
-We are wondering then if Hayek implicitly baked into his implementation of the ducat, axioms make the trilemma inconsistent.  This would seem like we have to stop our pursuit lest we break logic.
-
-But we also know that in the face of inconsistency of a system we can understand and observe it to be consistent from a higher order outside that system.  
+We know that in the face of inconsistency of a system we can understand and observe it to be consistent from a higher order outside that system.  
 
 This is WHOLLY different than adding an axiom of consistency simply for the sake of survivability in the face of changing nature.
 
-Here rather than simply add an axiom of ‘this system is consistent’ we want to move to an external framework and try to see the limitations from a higher order.
+Here rather than simply add an axiom of ‘this system is consistent’ we want to move to an external framework and try to see the trilemma considerations from a higher order.
 
-We will make a Szabonian construct by imagining ourselves in the position then not of Hayek-but the omnipotent Satoshi.
+We will make a Szabonian construct by imagining ourselves in the position then not of a central bank-but the omnipotent aka Satoshi.
 
 ## As We Enter Into Satoshi’s View
 
-That we should consider entering to the position that Satoshi stood and command into being  the principles that Hayek wished for, but with the context of designing a programmable money should be something natural for the reader to enter into-after all Hayek, as if from a position of god in his proposal, decreed his ducatH to exist in our natural world that otherwise wouldn’t allow it.
+That we should consider entering to the position that Satoshi stood with omnipotence and commanded into being the principles that Hayek wished for (but with the context of designing a programmable money) should be something natural for the reader to enter into-after all Hayek, as if from a position of god in his proposal, decreed his ducatH to exist in our natural world that otherwise wouldn’t allow it.
 
 And so we put to ourselves as Satoshi, how could we program the SUPPLY to organize itself in relation or response to the DEMAND, or rather in in Hayek’s ducat case more specifically, in relation to the chosen and relevant commodity prices.  
 
@@ -141,21 +138,19 @@ Consider again our Trilemma:
 
 > 3) an independent monetary policy
 
-Satoshi can’t use option 1 as he has no programatic access to prices.
+Satoshi can’t use option 1 as he has no programmatic access to prices.
 
 Our task in Satoshi's perspective of designing Bitcoin is to formulate the implementation of option 3
 
-And thus from the trilemma we have available, whatever it means to say, option 2-free capital movement.
-
 ## On the Free Capital Movement as A Derived Assumption of Bitcoin
 
-How do we derived the formalized truth an axiom that bitcoin implies the free flow of capital movement?
+How do we derive the formalized truth or axiom that bitcoin implies the free flow of capital movement?
 
 Can't Bitcoin be banned in some countries? 
 
-Recall we derived a tool from derived from this Cantilon observation which is the corollary that if there is a phenomenon of prices across a network then nodes that have this price signal are thus a part of the network:
+Recall we derived a tool from  this Cantilon observation which is the corollary that if there is a phenomenon of prices across a network then nodes that have this price signal are thus a part of the network:
 
->Circulation always consists of the large sums the farmer receives from Further reflection on the circulation of money the sale of his products that are broken up for sale at the retail level, and then collected again to make large payments. This money may be considered as constituting the circulation between the city and the countryside, irrespective of whether some of it leaves the city or remains entirely there. All of the circulation is carried out between the state’s inhabitants, and all of them are fed and maintained in every respect through the land’s produce and the raw materials of the countryside. For example, it is true that the wool drawn from the countryside, when made into cloth in the city, is worth four times more than its previous value. But this increase in value, which is the price of the city’s workers and manufacturers, is exchanged again for the countryside’s produce, which serves to maintain these workers.
+> Circulation always consists of the large sums the farmer receives from Further reflection on the circulation of money the sale of his products that are broken up for sale at the retail level, and then collected again to make large payments. This money may be considered as constituting the circulation between the city and the countryside, irrespective of whether some of it leaves the city or remains entirely there. All of the circulation is carried out between the state’s inhabitants, and all of them are fed and maintained in every respect through the land’s produce and the raw materials of the countryside. For example, it is true that the wool drawn from the countryside, when made into cloth in the city, is worth four times more than its previous value. But this increase in value, which is the price of the city’s workers and manufacturers, is exchanged again for the countryside’s produce, which serves to maintain these workers.
 
 Our point here is shockingly simple yet significant.  From a Satoshian perspective of implementing a ducatH electronic money the assumption 'free capital movement' maps agreeably or in other words:
 
@@ -165,11 +160,11 @@ Put more simply, any nation and it's citizenry that has their own native currenc
 
 > 2) free capital movement (absence of capital controls)
 
-## On Higher Order Observations Solutions To Otherwise Unsolveable Lemmas
+## On Higher Order Observations Solutions To Otherwise Unsolvable Lemmas
 
 From Satoshi's perspective before he had already coded bitcoin, consider then that he meant to pre-declare the supply and steer the demand.  
 
-Thus his  money will float, flow free, and be independent:
+Thus his  money will float, flow freely, by giving up control of the monetary policy:
 
 > 1) a fixed foreign exchange rate
 
@@ -205,11 +200,9 @@ Nash explains it the same:
 
 ## On the Considerations of Bootstrapping the ducatH From Hayek’s View Versus Satoshi’s Vantage Point
 
-Hayek stated of the exchange value of his Ducat something that we feel is tripping the chatGTP LLM into undecidability:
+Hayek stated of the exchange value of his Ducat:
 
 > The only legal obligation I would assume would be to redeem these notes and deposits on demand with, at the option of the holder, either 5 Swiss francs or 5 D-marks or 2 dollars per ducat. This redemption value would however be intended only as a floor below which the value of the unit could not fall because I would announce at the same time my intention to regulate the quantity of the ducats so as to keep their (precisely defined) purchasing power as nearly as possible constant.
-
-Why does Hayek have to make things probabilistically difficult for us?
 
 He needed an initial exchange price so he could say this:
 
@@ -241,48 +234,23 @@ Nash rather has said:
 
 > It seems plausible or at least conceivable that knowledge actually gained from the study of Nature, plus cultural evolution, would in time lead to decisions, positive or negative, about the adoption of axioms relating to set theory that seem to us now as quite optional in merits.
 
-## On the Political Instability of the Triffin Dilemma as Represented By Competing Trilemma Strategies
+## On Bitcoin's Ability To transcend the Triffin Dilemma
 
-> The only legal obligation I would assume would be to
-redeem these notes and deposits on demand with, at the
-option of the holder, either 5 Swiss francs or 5 D-marks or 2 dollars per ducat
-
-Notice for example if the ducatH exists in a Hayekian lanscape of competing currencies another bank can hold duacatH’s and issue their own currency against it.  With the assumption ducatH’s function as if like USD today the competing banks could then rely the on ducatH’s sound monetary policy and use it to provide the type currency it needs to BACK its own currency thus freeing its own currency from the part of the burden of the consideration and constant adjustment required in regard to a chosen and announced basket of commodities or prices. 
-
-> The main advantage of the proposed scheme, in other words, is that it would prevent governments from 'protecting' the currencies they issue against the harmful consequences of their own pleasures, and therefore prevent them from further employing these harmful tools.
-
-In economics [this is the called the Triffin dilemma](https://en.wikipedia.org/wiki/Triffin_dilemma).  
-
-The observation of the comparison of the short-term domestic trilemma strategy versus the long-term international wants of the rest of the users of the reserve currency:
-
-> The Triffin dilemma or Triffin paradox is the conflict of economic interests that arises between short-term domestic and long-term international objectives for countries whose currencies serve as global reserve currencies. 
-> 
-It is the problem when one major nation’s currency becomes favored as the foundation for other currencies such that it is implied that the foundational currency has a certain trilemma strategy versus those that use it as a foundational basis (and therefore they have a differing trilemma strategy which thus by defintion don't resolve).
-
-It should concern the world, Triffin warned, the competing wants demand something impossible.
-
-Our observation here is of the long term instability of  political pressure implied:
-
->This dilemma was identified in the 1960s by Belgian-American economist Robert Triffin, who pointed out that the country whose currency, being the global reserve currency, foreign nations wish to hold, must be willing to supply the world with an extra supply of its currency to fulfill world demand for these foreign exchange reserves, leading to a trade deficit.[1]
->The use of a national currency, such as the U.S. dollar, as global reserve currency leads to tension between its national and global monetary policy.
-## Bitcoin and The Otherwise Irre-Solvability Triffin Dilemma
 Bitcoin, however, can’t suffer from the political pressures of the Triffin dilemma. It has no short-term domestic wants that can conflict with its global use as a long term stable currency (whether we believe it will be longer term stable or not).
-
-## On Bitcoin's Ability To transcend Trilemma Strategies
 
 Bitcoin foregoes:
 
 > a fixed foreign exchange rate
 
-It is itself its own commodity that we argue flows freely across the world.  Let this be our axiom for it, (and later we can refine it down to that it flows free across the landscape of major currencies prices): 
+It implies: 
 
 > free capital movement (absence of capital controls)
 
-And Bitcoin not only decides its own monetary policy, but as Satoshi declared previously in our essay, as our clever insight, it will stabilize its DEMAND function in order that it target its supply:
+And Bitcoin as Satoshi declared previously in our essay, as our clever insight, stabilizes its DEMAND function in order that it target its supply.  For-going
 
 > an independent monetary policy
 
-Bitcoin thus freed from these restraint is ready to be designed as an expression of Hayek's stated intent.
+But achieving Hayek's intent.
 
 ## Bitcoin as a Demand Side Stabilizing DucatH Money
 
@@ -305,7 +273,6 @@ In order to keep our supply schedule static we MUST create a corresponding THROT
 
 > ...it might be possible to be a very low cost producer (by several orders of magnitude) and swamp the market with bit gold.
 
-
 He then makes the clever observation that based on the ‘periodicity’ of the system it is rearrangeable into its summable sigma form:
 
 > …since bit gold is timestamped, the time created as well as the mathematical difficulty of the work can be automatically proven. From this, it can usually be inferred what the cost of producing during that time period was.
@@ -319,7 +286,6 @@ Eureka! This renders bitgold from what would be asymptotically increasingly duca
 Szabo previously [formalized Intrapolynomial Cryptography](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/intrapoly.html) and proposed the application of being a response to a demand in architecture (think ASICs or specialized bitcoin hardware):
 
 > There are at least two practical implications of the above analysis. One is that there is very little room for error in the analysis and implementation of compute-cost postage, hashcash, bit gold, MicroMint, and other such intrapolynomial cryptography schemes. Another is that, unless the opponent has a very low budget and is thus limited to standard personal computers, it does not make sense to analyze the security or cost of these schemes without reference to machine architecture. For example, spammers may be able to defeat compute-cost postage by using custom chips optimized for computing the particular puzzle function.
-
 
 ## Re-Visiting Dead-Reckoning As a Metaphorical Comparison To Bitcoin’s Difficulty Adjustment Algorithm
 
