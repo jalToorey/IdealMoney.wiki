@@ -160,25 +160,19 @@ Put more simply, any nation and it's citizenry that has their own native currenc
 
 > 2) free capital movement (absence of capital controls)
 
-## On Higher Order Observations Solutions To Otherwise Unsolvable Lemmas
+## On Higher Order Observations As Solutions To Otherwise Un-Re-solvable Lemmas
 
 From Satoshi's perspective before he had already coded bitcoin, consider then that he meant to pre-declare the supply and steer the demand.  
 
-Thus his  money will float, flow freely, by giving up control of the monetary policy:
-
-> 1) a fixed foreign exchange rate
-
-> 2) free capital movement (absence of capital controls)
-
-> 3) an independent monetary policy
+Thus his  money will float and flow freely by giving up control of the monetary policy.
 
 ## On the Nature and Design of Demand Stabilized ducatH
 
 Hayek means to solve our problems by the periodic correction of the supply of in relation to its demand.  
  
- Then let us consider the equivalent in which a stated supply is periodically approached by making adjustments based on its demand (the language here that is key is that we are not necessarily claiming to adjust the demand but instead making adjustments based on our measure of the demand albeit that we have not revealed yet).
+Then let us consider the equivalent in which a stated supply is periodically approached by making adjustments based on its demand (the language here that is key is that we are not necessarily claiming to adjust the demand but instead making adjustments based on our measure of the demand albeit that we have not revealed yet).
 
-Such a brilliant derivation of Hayek's intent has zero complexity distance from this statement of Nash’s: 
+Such a derivation of Hayek's intent has zero complexity distance from this statement of Nash’s: 
 
 > The ultimately launched concept of "Ideal Money" became possible when I conceived of a practical basis for a standardization of the comparison of the value of the currency with an appropriate standard or ideal. And the key to that was the idea of an ICPI or (international) "Industrial Consumption Price Index".
 
@@ -236,7 +230,7 @@ Nash rather has said:
 
 ## On Bitcoin's Ability To transcend the Triffin Dilemma
 
-Bitcoin, however, can’t suffer from the political pressures of the Triffin dilemma. It has no short-term domestic wants that can conflict with its global use as a long term stable currency (whether we believe it will be longer term stable or not).
+Bitcoin doesn't suffer from the political pressures of the Triffin dilemma. It has no short-term domestic wants that can conflict with its global use as a long term stable currency (whether we believe it will be longer term stable or not).
 
 Bitcoin foregoes:
 
@@ -246,11 +240,11 @@ It implies:
 
 > free capital movement (absence of capital controls)
 
-And Bitcoin as Satoshi declared previously in our essay, as our clever insight, stabilizes its DEMAND function in order that it target its supply.  For-going
+And Bitcoin as Satoshi declared previously in our essay, as our clever insight/observation, stabilizes its DEMAND function in order that it targets its supply effectively foregoing:
 
 > an independent monetary policy
 
-But achieving Hayek's intent.
+Achieving Hayek's intent.
 
 ## Bitcoin as a Demand Side Stabilizing DucatH Money
 
