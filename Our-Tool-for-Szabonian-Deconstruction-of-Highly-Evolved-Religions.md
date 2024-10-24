@@ -18,7 +18,7 @@ We can have horizontal (transient) or vertical (traditional) intersubjective tru
 
 We could consider the highly evolved tradition of prices. Perhaps we should think of prices as traditional and transient in this sense. 
 
-Szabo suggest we consider the deconstruction of highly evolved tradition with his proposed framework for traversing it:
+Szabo suggests we consider the deconstruction of highly evolved tradition with his proposed framework for traversing it:
 
 > I argue that we should think of highly evolved tradition, what Gadamer calls "hermeneutical truths", in the same way.
 
