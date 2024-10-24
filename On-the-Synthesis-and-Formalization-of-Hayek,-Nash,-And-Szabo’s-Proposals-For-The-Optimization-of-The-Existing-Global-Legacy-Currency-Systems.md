@@ -83,7 +83,7 @@ If its not biased, we claim if Hayek's example is inconsistent by the trilemma a
 
 ## On a Higher Order of Ducat Observation
 
-We are wondering then if Hayek implicitly baked into his implementation of the ducat, axioms make the dilemma inconsistent.  This would seem like we have to stop our pursuit lest we break logic.
+We are wondering then if Hayek implicitly baked into his implementation of the ducat, axioms make the trilemma inconsistent.  This would seem like we have to stop our pursuit lest we break logic.
 
 But we also know that in the face of inconsistency of a system we can understand and observe it to be consistent from a higher order outside that system.  
 
