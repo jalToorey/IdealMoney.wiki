@@ -1,4 +1,4 @@
-1. Our final tool is that we don’t need to bring Hayek or Nash’s proposal with us entirely.  
+Our final tool is that we don’t need to bring Hayek or Nash’s proposal with us entirely.  
 
 Of his theoretical and useful device the ICPI Nash said:
 
