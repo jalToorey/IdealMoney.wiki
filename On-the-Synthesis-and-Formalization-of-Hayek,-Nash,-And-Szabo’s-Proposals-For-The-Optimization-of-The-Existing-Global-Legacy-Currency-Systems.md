@@ -248,7 +248,7 @@ Achieving Hayek's intent.
 
 ## Bitcoin as a Demand Side Stabilizing DucatH Money
 
-Bitcoin has the property to be ducatH money, NOT because its supply is elastic to its demand, but that in reverse but as a derivable corollary-that its demand factor is elastically regulated to its pre-stated supply.
+Bitcoin has the property to be ducatH money, NOT because its supply is elastic to its demand, but that in reverse as a derivable corollary-its demand factor is elastically regulated to its pre-stated supply.
 
 ## On the Computational Short-Cut to the Cleverness of the Demand Function For Bitcoin
 
