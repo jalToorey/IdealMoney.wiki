@@ -138,7 +138,7 @@ Consider Hayek’s argument but without considerations of the internal workings 
 
 > The purpose of this scheme is to impose upon existing monetary and financial agencies a very much needed discipline by making it impossible for any of them, or for any length of time, to issue a kind of money substantially less reliable and useful than the money of any other
 
-What central banking is now in the position to do because of Bitcoin’s implications to their trilemma strategies, and because a Hayekian landscape alleviates the problem of the Triffin Dilemma is what Hayek describes as the intentions of his proposal:
+What central banks are now in the position to do because of Bitcoin’s implications to their trilemma strategies, and because a Hayekian landscape alleviates the problem of the Triffin Dilemma is what Hayek describes as the intentions of his proposal:
 
 >The main advantage of the proposed scheme, in other words, is that it would prevent governments from 'protecting' the currencies they issue against the harmful consequences of their own pleasures, and therefore prevent them from further employing these harmful tools.
 
