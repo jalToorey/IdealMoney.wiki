@@ -84,7 +84,34 @@ That is to say solutions to problems that were far out of individual based reaso
 
 A simple example could be children creating collectible driven games with shells that are waste from eating. 
 
-### Humans as Pyramid Builders and Blockchainers
+### Humans as Pyramid Builders
 
+In ["Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html)" Szabo asks: 
+
+> What are the proper methods for critiquing traditions related to interpersonal behavior?
+
+Here we mean to frame our inquiry into the apparent human nature of pyramid building to tease out a useful comparison with Bitcoin and the concept of the Blockchain.  It's said all over the world throughout our history there are examples of humans leaving pyramids as artifacts of great civilizations. We mean to paint pyramid building as an extension of the creation of shell money from collectible shell games basically showing the ocean to be the common factor.  
+
+We want to suggest that pyramids provide social scalability by linking economies through a single pricing system, thus amortizing value into the otherwise pure costly production of pyramid blocks. Then if we can provide a reasonable path for the non-cooperative evolution of pyramids as a evolved institution of reciprocal altruism we feel we have a reasonable theory for investigation that might propagate help us understood our own past and future evolution. 
+
+### Pyramids Wrapping Proto-Pyramids and Other Capacitive Institutions
+
+[We previously invoked the concept of 'wrapping'](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Deconstruction-of-Money-and-Gresham's-Law) (and provided syntax for it) to metaphorically represent complexity distance between intersubjective truths or institutions:
+
+> That humans create stockpiles of whatever they used to survive on a cooperative level is fully founded. The issue is why and how money arose, and also when and how markets arose, and what relationship each of the two have in their respective inquiries.
+
+> Metaphorically at least, to birth money by wrapping a silo of grain, is to create a credit system using numbers based on the rice stored.
+
+Wrapping in this sense allows the concept of tangential transformation of stored social energy.  Imagine for example a religious meme held by a peoples that thus believe they MUST protect a special religious cite, who therefore gain by the scaling solution such a consensus would provide.
+
+This concept of wrapping purposefully maps well also to the idea of preserving a previous and archaic pyramid attempt with another perhaps more secure and/or useful pyramid or building.
+
+## Humans as Blockchainers
+
+Although these concepts don't necessarily usefully compare we feel its useful to consider the concept of a blockchain with respect to the laying of pyramid blocks. Consider Satoshi's explanation/introduction of Bitcoin's blockchain:
+
+>  ...we implement the proof-of-work by incrementing a nonce in the block until a value is found that gives the block's hash the required zero bits. Once the CPU effort has been expended to make it satisfy the proof-of-work, the block cannot be changed without redoing the work. As later blocks are chained after it, the work to change the block would include redoing all the blocks after it.
+
+This concept resonates with our present day amazement of the fittingess of pyramid blocks around the world, however, from our Szabonian inquire we are noting the VALUE of the implementation of 'the next block must fit to the previous block' from non-efficient scalability providing technology (as opposed to most peoples' attempt to assert and concentrate on the apparently  lost stone cutting technology).
 
 Pyramid's and blockchains
