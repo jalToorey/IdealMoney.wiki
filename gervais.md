@@ -120,9 +120,19 @@ By Szabo's account of the usefulness of the production of (the perhaps) otherwis
 
 ## On Mean Reliability of The Production of Bitcoin Blocks
 
-[In a previous essay](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money) we noted the reliability of blocktime production Satoshi's implementation as a basis for the valuation of the costs units of Bitcoin implicitly amortize:
+[In a previous essay](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money) we noted the reliability of blocktime production from Satoshi's implementation as a basis for the valuation and amortization of production cost of Bitcoin units (this allowed us to map and declare them as Nash's definition of Ideal Money):
 
 > Bitgold with a process control solution does render Bitgold to have a similar characteristic that Bitcoin has with the difficulty adjustment algorithm. Bitcoin has much more complex stages of evolution, however, here we mean to call attention to the concept of mean block time that is the effect of the difficulty adjustment algorithm that Satoshi implemented with Bitcoin.
 
 > We have already noted that Bitcoin as a low cost settlement medium would imply convergence of competitive valuation of major currencies should Bitcoin become a significant player on the global scale. Furthermore and finally, we make the observation, ergo, units of Bitcoin as an extension of, or produced in relation to, the asymptotically Ideal and constant supply rate of blocks, are then and thus themselves by Nash’s definition, Ideal Money.
+
+However we can think about the useful of the reliability of a mean block time in a different sense, allowing Bitcoin to be viewed as a byproduct of blocked time reliability: 
+
+> Our view is that if it is viewed scientifically and rationally (which is psychologically difficult!) that money should have the function of a standard of measurement and thus that it should become comparable to the watt or the hour or a degree of temperature. And money, as an efficient practical means of transferring utility, naturally links directly with the game theoretic idea of “TU games” (games with transferable utility).
+
+> In connection with this particular version of the text of our lecture/paper on ideal values in connection with money (or currencies) we would like to remark on an analogy relevant to science, technology, and culture on a global level. Consider "the metric system", with its headquarters located in a suburb of Paris. This plays a big role in facilitating the precise definition of measures for electronic hardware components and also for medical measures of various types. (In the USA we can still get along well with MPH velocities and comfortably measure temperatures more finely with Fahrenheit.) What I want to REMARK UPON, in relation to the units of this system is that "inflation is NOT in fashion". Thus, in terms of our use of physical measures, we DO NOT want that the “length of the king’s foot” should shrink, from one reign to another, etc., etc.
+
+> A concept that we thought of later than at the time of developing our first ideas about Ideal Money is that of the importance of the comparative quality of the money used in an economic society to the possible precision, as an indicator of quality, of the contracts for performances of future contractual obligations.
+
+> Here, evidently, politicians in control of the authority behind standards COULD corrupt the continuity of a good standard, but depending on how things were fundamentally arranged, the probabilities of serious damage through "political corruption" might become as small as the probabilities that the values of the standard meter and kilogram will be corrupted through the actions of politicians.
 
