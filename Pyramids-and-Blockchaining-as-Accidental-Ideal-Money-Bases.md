@@ -72,7 +72,7 @@ This is done in effect by the same template in which the first 'intermediate com
 
 We argue that Bitcoin will catalyze the market valuation of the major global currencies to converge to a single pricing field in the same manner an intermediate commodity does.
 
-## On Supra-Rationality and Humanities Apparent Pyramid Building Nature
+## On Supra-Rationality and Humanity's Apparent Pyramid Building Nature
 
 This framing with respect to Szabo's suggestions on how to traverse intersubjective truths (to tease out their value) provides what we feel is a useful perspective for understanding humans apparent pyramid building nature.  It is useful not only for understanding how humanity evolved but for also considering how it should continue to evolve.  This type of reasoning marks quite a technological advance for mankind as we begin to extrapolate from natural and unconceived implementations to perhaps then re-design and implement using reason.  
 
