@@ -1,4 +1,4 @@
-### Re-visiting the Value of Religions as Highly Evolved Institutions 
+##   Re-visiting the Value of Religions as Highly Evolved Institutions 
 
 Ricky Gervais gives what he feels is a/the rational basis for the validity of science versus the invalidity of religion:
 
@@ -12,7 +12,7 @@ Prices are an example of a technological evolution that carry information that i
 
 > I argue that we should think of highly evolved tradition, what Gadamer calls "hermeneutical truths", in the same way. In one sense, they constitute a kind of "truth", since they can incorporate predictive models of the intersubjective world that are, in principle, achievable from rational thought, but in practice the rational computations and empirical observations would take longer than humans have available. In this sense it is accurate to call highly evolved tradition "truth"
 
-### God As a Metaphorical Computational Shortcut
+## God As a Metaphorical Computational Shortcut
 
 > Lacking local rational justification for particular traditions, we need to develop the kind of awe and respect for highly evolved structures that was once held for God. ~ Szabo, Objective Versus Intersubjective Truth
 
@@ -42,6 +42,30 @@ Institutions involving phenomenon such as tribute, law, marriage, property right
 
 These highly evolved institutions carry intersubjective truths in which the value can be understood in hindsight ([with proper and careful perspective](https://github.com/jalToorey/IdealMoney/wiki/Our-Tool-for-Szabonian-Deconstruction-of-Highly-Evolved-Religions)) even though they weren't designed with rational based foresight.
 
-Humans as blockchainers
+## On the Amortization of the Cost to Produce Otherwise Useless Artifacts
+
+Szabo extends Mengers concept of an "intermediate commodity", what Szabo call "collectibles", could naturally arise from non-cooperative barter vastly scaling the concept of reciprocal altruism between otherwise competing humans:
+
+> Indeed, collectibles provided a fundamental improvement to the workings of reciprocal altruism, allowing humans to cooperate in ways unavailable to other species. For them, reciprocal altruism is severely limited by unreliable memory. Some other species have large brains, build their own homes, or make and use tools. No other species has produced such an improvement to the workings of reciprocal altruism.
+
+Szabo presents the theory that when commodities serve as collectibles their (perhaps otherwise wasteful) production can evolve to be at pure cost paid by the amortized value of the transactions they provide: 
+
+> At first, the production of a commodity simply because it is costly seems quite wasteful. However, the unforgeably costly commodity repeatedly adds value by enabling beneficial wealth transfers. More of the cost is recouped every time a transaction is made possible or made less expensive. The cost, initially a complete waste, is amortized over many transactions. 
+
+## Re-visiting Blockchains and Social Scalability
+
+In Szabo's piece[ Money, Blockchains, and Social Scalability](https://nakamotoinstitute.org/library/money-blockchains-and-social-scalability/) Szabo explains that Bitcoin's value is not found in the efficiency of its design:
+
+> The secret to Bitcoin’s success is certainly not its computational efficiency or its scalability in the consumption of resources. Specialized Bitcoin hardware is designed by highly paid experts to perform only one particular function—to repetitively solve a very specific and intentionally very expensive kind of computational puzzle. 
+
+Instead he argues that Bitcoin's computational INNEFICIENCY provides another example, like proto-money collectibles, of social scalability:
+
+> Instead, the secret to Bitcoin’s success is that its prolific resource consumption and poor computational scalability is buying something even more valuable: social scalability. 
+
+
+
+### Humans as Pyramid Builders and Blockchainers
+
+
 
 Pyramid's and blockchains
