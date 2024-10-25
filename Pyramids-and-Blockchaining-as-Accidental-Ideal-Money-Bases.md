@@ -90,9 +90,9 @@ In ["Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Cour
 
 > What are the proper methods for critiquing traditions related to interpersonal behavior?
 
-Here we mean to frame our inquiry into the apparent human nature of pyramid building to tease out a useful comparison with Bitcoin and the concept of it's blockchain.  It's said all over the world throughout our history there are examples of humans leaving pyramids as artifacts of great civilizations. We mean to paint pyramid building as an extension of the creation of shell money from collectible shell game (ie that shell money as much as pyramids are a common factor to large scale social scalability).  
+Here we mean to frame our inquiry into the apparent human nature of pyramid building to tease out a useful comparison with Bitcoin and the concept of it's blockchain.  It's said all over the world throughout our history there are examples of humans leaving pyramids as artifacts of great civilizations. We mean to paint pyramid building as an extension of the creation of shell money from collectible shell game.  
 
-We want to suggest that pyramids provide social scalability by linking economies through a single pricing system, thus amortizing value into the otherwise pure costly production of pyramid blocks. Then if we can provide a reasonable path for the non-cooperative evolution of pyramids as a evolved institution of reciprocal altruism we feel we have a reasonable theory for investigation that might propagate and help us understood our own past and future evolution. 
+We want to suggest that pyramids provide social scalability by linking economies through a single pricing system, thus amortizing value into the otherwise pure costly production of pyramid blocks. Then if we can provide a reasonable path for the non-cooperative evolution of pyramids as an evolved institution of reciprocal altruism we feel we have a reasonable theory for investigation that might propagate and help us understood our own past and future evolution.
 
 ## Pyramids Wrapping Proto-Pyramids and Other Capacitive Institutions
 
@@ -102,13 +102,13 @@ We want to suggest that pyramids provide social scalability by linking economies
 
 > Metaphorically at least, to birth money by wrapping a silo of grain, is to create a credit system using numbers based on the rice stored.
 
-Wrapping in this sense allows the concept of tangential transformation of stored social energy.  Imagine for example a religious meme held by a peoples that thus believe they MUST protect a special religious cite, who therefore gain by the scaling solution such a consensus would provide.
+Wrapping in this sense allows the concept of tangential transformation of stored social energy.  Imagine for example a religious meme held by a peoples that thus believe they MUST protect a special religious site, who therefore gain by the scaling solution such a consensus would provide.
 
 This concept of wrapping purposefully maps well also to the idea of preserving a previous and archaic pyramid attempt with another perhaps more secure and/or useful pyramid or building.
 
 ## Humans as Blockchainers
 
-Although these concepts don't necessarily usefully compare we feel its useful to consider the concept of a blockchain with respect to the laying of pyramid blocks. Consider Satoshi's explanation/introduction of Bitcoin's blockchain:
+Although these concepts don't NECESSARILY usefully compare we feel its useful to consider the concept of a blockchain with respect to the laying of pyramid blocks. Consider Satoshi's explanation/introduction of Bitcoin's blockchain:
 
 >  ...we implement the proof-of-work by incrementing a nonce in the block until a value is found that gives the block's hash the required zero bits. Once the CPU effort has been expended to make it satisfy the proof-of-work, the block cannot be changed without redoing the work. As later blocks are chained after it, the work to change the block would include redoing all the blocks after it.
 
@@ -126,7 +126,7 @@ By Szabo's account of the usefulness of the production of (the perhaps) otherwis
 
 > We have already noted that Bitcoin as a low cost settlement medium would imply convergence of competitive valuation of major currencies should Bitcoin become a significant player on the global scale. Furthermore and finally, we make the observation, ergo, units of Bitcoin as an extension of, or produced in relation to, the asymptotically Ideal and constant supply rate of blocks, are then and thus themselves by Nash’s definition, Ideal Money.
 
-However we can think about the useful of the reliability of a mean block time in a different sense, allowing Bitcoin to be viewed as a byproduct of block time reliability: 
+However we can think about the usefulness of the reliability of a mean block time in a different sense, allowing Bitcoin to be viewed as a byproduct of block time reliability: 
 
 > Our view is that if it is viewed scientifically and rationally (which is psychologically difficult!) that money should have the function of a standard of measurement and thus that it should become comparable to the watt or the hour or a degree of temperature. And money, as an efficient practical means of transferring utility, naturally links directly with the game theoretic idea of “TU games” (games with transferable utility).
 
