@@ -60,7 +60,7 @@ But Hayek didn’t have the vantage point we have today. So he had to use theore
 
 That Bitcoin exists would change the nature and framing of Hayek’s argument and special interest Bitcoiners having been arguing that it replaces the needs for much of his argument (and citing Hayek to boot!). We will take Bitcoin with us as we traverse Hayek to test this claim.  And we will do it in a clever way.
 
-## The Ducat as Hayek's Theoretical Device an Our Clever and Helpful Evolution of It
+## The Ducat as Hayek's Theoretical Device and Our Clever and Helpful Evolution of It
 
 One of Hayek’s notions, one that has some relevance and similarity to Bitcoin in the usefulness of Hayek’s essay, is the ‘ducat’.
 
