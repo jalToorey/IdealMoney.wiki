@@ -148,4 +148,4 @@ pyramids{generator/motor{effeciencyInsitution}}
 
 We can now view the scalability of the consensus provided by pyramid building separately from the direct economic cost involved in the production of their blocks and sperate from any concepts of proximal foresight or reason for their usefulness.  From this viewpoint the intricacies and precision involved are as much derived from the scalability and consensus they provide as would be thought to be the other way around and their existence so many years later a product of these advancements rather than intention.
 
-This observation provides contrast to Gervais-to view highly evolved and survived intersubjective truths ie religion as yet to be decoded irreplaceable useful information which could be lost and unfortunately only brute force replaced over time ie not derivable from experimental confirmation. 
+This observation provides contrast to Gervais-to view highly evolved and survived intersubjective truths ie religion as yet to be decoded irreplaceable useful information which could be lost and unfortunately only brute force replaced over time ie not derivable from reason and/or experiment. 
