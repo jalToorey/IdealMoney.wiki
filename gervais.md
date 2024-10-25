@@ -30,11 +30,13 @@ The idea is to map the concept of god metaphorically and treat is as a culturall
 
 > The vast majority of these recipients are kin. Out of 110 such regurgitations witnessed by the strong-stomached biologist G.S. Wilkinson, 77 were cases of mothers feeding their children, and most of the other cases also involved genetic kin. There were, however, a small number that could not be explained by kin altruism. To demonstrate these were cases of reciprocal altruism, Wilkinson combined the populations of bats from two different groups. Bats, with very rare exceptions, only fed old friends from their original group.[[D89]](https://nakamotoinstitute.org/library/shelling-out/#fnD89) Such cooperation requires building a long-term relationship, where partners interact often, recognize each other, and keep track of each other’s behavior. The bat cave helps constrain the bats into long-term relationships where such bonds can form.
 
-This is a curious behavior that requires explanation especially when found between different species, because on the surface it breaks the implications of the nature result of non-cooperative (aka survival of the fittest) gene propagation. Almost on a passing comment Dawkins makes a comparison of this phenomenon to money and Szabo means to extend that framing:
+This is a curious behavior that requires explanation especially when found between different species, because on the surface it breaks the implications of the natural result of non-cooperative (aka survival of the fittest) gene propagation. Almost on a passing comment Dawkins makes a comparison of this phenomenon to money and Szabo means to extend that framing:
 
 > We will see that some humans, too, chose highly risky and discontinuous prey items, and shared the resulting surpluses with non-kin. Indeed, they accomplished this to a far greater extent than the vampire bat. How they did so is the main subject of our essay. Dawkins suggests, “money is a formal token of delayed reciprocal altruism”, but then pursues this fascinating idea no further. We will.
 
+Szabo goes on to explore different institutions that provided 'intersubjective' based solutions to scaling problems humans were able to overcome through 'reciprocal altruism' between non-cooperative players that existed because of proto-money. This provides a theory and rational as to how money came to exist as a natural non-cooperative phenomenon well before humans were able to organize and reason about something like credit in an altruistic/cooperative fashion. 
 
+Institutions involving phenomenon such as tribute, law, marriage, property rights, inheritance etc. each exemplify the value of the evolution of 'delayed reciprocal altruism' which Szabo lays out an argument for their evolutions from proto-money based protocols. 
 
 Humans as blockchainers
 
