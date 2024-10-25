@@ -70,8 +70,21 @@ This is done in effect by the same template in which the first 'intermediate com
 
 > A related problem is that, as engineers would say, barter “doesn’t scale”. Barter works well at small volumes but becomes increasingly costly at large volumes, until it becomes too costly to be worth the effort. If there are n goods and services to be traded, a barter market requires n^2 prices. Five products would require twenty-five prices, which is not too bad, but 500 products would require 250,000 prices, which is far beyond what is practical for one person to keep track of. With money, there are only n prices – 500 products, 500 prices. Money for this purpose can work either as a medium of exchange or simply as a standard of value – as long as the number of money prices themselves do not grow too large to memorize or change too often
 
-### Humans as Pyramid Builders and Blockchainers
+We argue that Bitcoin will catalyze the market valuation of the major global currencies to converge to a single pricing field in the same manner an intermediate commodity does.
 
+## On Supra-Rationality and Humanities Apparent Pyramid Building Nature
+
+This framing with respect to Szabo's suggestions on how to traverse intersubjective truths (to tease out their value) provides what we feel is a useful perspective for understanding humans apparent pyramid building nature.  It is useful not only for understanding how humanity evolved but for also considering how it should continue to evolve.  This type of reasoning marks quite a technological advance for mankind as we begin to extrapolate from natural and unconceived implementations to perhaps then re-design and implement using reason.  
+
+That is to say solutions to problems that were far out of individual based reasoning can now be compartmentalized into useful tools and information for the present and future. 
+
+## On Accidental Production of Valuable Otherwise Useless Collectibles  
+
+[Our extension of Mises Regression Theorem with Games as Pre-Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators) provides the possibility of the natural selection of 'collectibles' via the existence of otherwise un-useful commodity as biproducts or waste of production of otherwise useful commodities. 
+
+A simple example could be children creating collectible driven games with shells that are waste from eating. 
+
+### Humans as Pyramid Builders and Blockchainers
 
 
 Pyramid's and blockchains
