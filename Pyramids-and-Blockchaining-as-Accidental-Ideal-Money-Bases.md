@@ -44,7 +44,7 @@ These highly evolved institutions carry intersubjective truths in which the valu
 
 ## On the Amortization of the Cost to Produce Otherwise Useless Artifacts
 
-Szabo extends Mengers concept of an "intermediate commodity" (what Szabo call "collectibles") naturally arise from non-cooperative barter and explains how proto-money vastly scaled the concept of reciprocal altruism between otherwise competing humans:
+Szabo extends Menger's concept of an "intermediate commodity" (what Szabo call "collectibles") which is reasoned by Menger to naturally arise from non-cooperative barter and explains how proto-money vastly scaled the concept of reciprocal altruism between otherwise competing humans:
 
 > Indeed, collectibles provided a fundamental improvement to the workings of reciprocal altruism, allowing humans to cooperate in ways unavailable to other species. For them, reciprocal altruism is severely limited by unreliable memory. Some other species have large brains, build their own homes, or make and use tools. No other species has produced such an improvement to the workings of reciprocal altruism.
 
@@ -62,7 +62,7 @@ Instead he argues that Bitcoin's computational INNEFICIENCY provides another exa
 
 > Instead, the secret to Bitcoin’s success is that its prolific resource consumption and poor computational scalability is buying something even more valuable: social scalability. 
 
-[Our work attempts to extend such a claim](https://github.com/jalToorey/IdealMoney/wiki/Introduction-to-Ideal-Money-and-the-Value-Thereof) and show that [Bitcoin re-solves the different prices plains among currency areas](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes) thus capturing the value in Nash's observation that:
+[Our work attempts to extend such a claim](https://github.com/jalToorey/IdealMoney/wiki/Introduction-to-Ideal-Money-and-the-Value-Thereof) and show that [Bitcoin re-solves the different prices planes among currency areas](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes) thus capturing the value in Nash's observation that:
 
 > there is a tremendous value in simply having prices quoted conveniently.
 
@@ -74,13 +74,13 @@ We argue that Bitcoin will catalyze the market valuation of the major global cur
 
 ## On Supra-Rationality and Humanity's Apparent Pyramid Building Nature
 
-This framing with respect to Szabo's suggestions on how to traverse intersubjective truths (to tease out their value) provides what we feel is a useful perspective for understanding humans apparent pyramid building nature.  It is useful not only for understanding how humanity evolved but for also considering how it should continue to evolve.  This type of reasoning marks quite a technological advance for mankind as we begin to extrapolate from natural and unconceived implementations to perhaps then re-design and implement using reason.  
+This framing with respect to Szabo's suggestions on how to traverse intersubjective truths (to tease out their value) provides what we feel is a useful perspective for understanding humans apparent pyramid building nature.  It is useful not only for understanding how humanity evolved but for also considering how it should continue to evolve.  This type of reasoning marks quite a technological advance for mankind as we begin to extrapolate from natural and unconceived implementations to perhaps then re-implementations such designs using reason.  
 
 That is to say solutions to problems that were far out of individual based reasoning can now be compartmentalized into useful tools and information for the present and future. 
 
-## On Accidental Production of Valuable But Otherwise Useless Collectibles  
+## On Accidental Production of Valuable (But Otherwise Useless) Collectibles  
 
-[Our extension of Mises Regression Theorem with Games as Pre-Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators) provides the possibility of the natural selection of 'collectibles' via the existence of otherwise un-useful commodity as biproducts or waste of production of otherwise useful commodities. 
+[Our extension of Mises Regression Theorem with Games as Pre-Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators) provides the possibility of the natural selection of 'collectibles' via the existence of an otherwise un-useful commodity as biproducts or waste of production of otherwise useful commodities. 
 
 A simple example could be children creating collectible driven games with shells that are waste from eating. 
 
@@ -90,7 +90,7 @@ In ["Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Cour
 
 > What are the proper methods for critiquing traditions related to interpersonal behavior?
 
-Here we mean to frame our inquiry into the apparent human nature of pyramid building to tease out a useful comparison with Bitcoin and the concept of the Blockchain.  It's said all over the world throughout our history there are examples of humans leaving pyramids as artifacts of great civilizations. We mean to paint pyramid building as an extension of the creation of shell money from collectible shell games basically showing the ocean to be the common factor.  
+Here we mean to frame our inquiry into the apparent human nature of pyramid building to tease out a useful comparison with Bitcoin and the concept of it's blockchain.  It's said all over the world throughout our history there are examples of humans leaving pyramids as artifacts of great civilizations. We mean to paint pyramid building as an extension of the creation of shell money from collectible shell games basically showing the ocean to be the common factor (ie that the vastness of the ocean is a factor of shell money as much as pyramids are a common factor to large scale social scalability).  
 
 We want to suggest that pyramids provide social scalability by linking economies through a single pricing system, thus amortizing value into the otherwise pure costly production of pyramid blocks. Then if we can provide a reasonable path for the non-cooperative evolution of pyramids as a evolved institution of reciprocal altruism we feel we have a reasonable theory for investigation that might propagate help us understood our own past and future evolution. 
 
