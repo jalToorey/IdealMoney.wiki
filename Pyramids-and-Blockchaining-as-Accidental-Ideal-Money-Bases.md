@@ -146,5 +146,7 @@ Sometimes people like to suggest the great pyramids were some kind of advanced t
 
 pyramids{generator/motor{effeciencyInsitution}}
 
+We can now view the scalability of the consensus provided by pyramid building separately from the direct economic cost involved in the production of their blocks and sperate from any concepts of proximal foresight or reason for their usefulness.  From this viewpoint the intricacies and precision involved are as much derived from the scalability and consensus they provide as would be thought to be the other way around and their existence so many years later a product of these advancements rather than intention.
+
 Lastly we note that Szabo's view runs in contrast to Gervais and rather means to view highly evolved and survived intersubjective truths ie religion as yet to be decoded irreplaceable useful information which could be lost and only brute forced replaced over time ie not derivable from nature. 
 
