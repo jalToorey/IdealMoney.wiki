@@ -34,9 +34,11 @@ This is a curious behavior that requires explanation especially when found betwe
 
 > We will see that some humans, too, chose highly risky and discontinuous prey items, and shared the resulting surpluses with non-kin. Indeed, they accomplished this to a far greater extent than the vampire bat. How they did so is the main subject of our essay. Dawkins suggests, “money is a formal token of delayed reciprocal altruism”, but then pursues this fascinating idea no further. We will.
 
-Szabo goes on to explore different institutions that provided 'intersubjective' based solutions to scaling problems humans were able to overcome through 'reciprocal altruism' between non-cooperative players that existed because of proto-money. This provides a theory and rational as to how money came to exist as a natural non-cooperative phenomenon well before humans were able to organize and reason about something like credit in an altruistic/cooperative fashion. 
+Szabo goes on to explore different institutions that provided '[intersubjective](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html)' based solutions to scaling problems humans were able to overcome through 'reciprocal altruism' between non-cooperative players that existed because of proto-money. This provides a theory and rational as to how money came to exist as a natural non-cooperative phenomenon well before humans were able to organize and reason about something like credit in an altruistic/cooperative fashion. 
 
 Institutions involving phenomenon such as tribute, law, marriage, property rights, inheritance etc. each exemplify the value of the evolution of 'delayed reciprocal altruism' which Szabo lays out an argument for their evolutions from proto-money based protocols. 
+
+These highly evolved institutions carry intersubjective truths in which the value can be understood in hindsight ([with proper and careful perspective](https://github.com/jalToorey/IdealMoney/wiki/Our-Tool-for-Szabonian-Deconstruction-of-Highly-Evolved-Religions)) even though they weren't designed with rational based foresight.
 
 Humans as blockchainers
 
