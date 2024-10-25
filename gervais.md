@@ -112,6 +112,17 @@ Although these concepts don't necessarily usefully compare we feel its useful to
 
 >  ...we implement the proof-of-work by incrementing a nonce in the block until a value is found that gives the block's hash the required zero bits. Once the CPU effort has been expended to make it satisfy the proof-of-work, the block cannot be changed without redoing the work. As later blocks are chained after it, the work to change the block would include redoing all the blocks after it.
 
-This concept resonates with our present day amazement of the fittingess of pyramid blocks around the world, however, from our Szabonian inquire we are noting the VALUE of the implementation of 'the next block must fit to the previous block' from non-efficient scalability providing technology (as opposed to most peoples' attempt to assert and concentrate on the apparently  lost stone cutting technology).
+This concept resonates with our present day amazement of the fittingess of pyramid blocks around the world, however, from our Szabonian inquiry we are noting the VALUE of the implementation of 'the next block must fit to the previous block' from non-efficient scalability providing technology (as opposed to most peoples' attempt to assert and concentrate on the apparently lost stone cutting technology).
 
-Pyramid's and blockchains
+## On The Amortization of Otherwise Inefficient and Wasteful Bitcoin Block Production
+
+By Szabo's account of the usefulness of the production of (the perhaps) otherwise not useful collectible commodities we see that unit's of bitcoin capture the value of the transactional efficiency the network provides its users. 
+
+## On Mean Reliability of The Production of Bitcoin Blocks
+
+[In a previous essay](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money) we noted the reliability of blocktime production Satoshi's implementation as a basis for the valuation of the costs units of Bitcoin implicitly amortize:
+
+> Bitgold with a process control solution does render Bitgold to have a similar characteristic that Bitcoin has with the difficulty adjustment algorithm. Bitcoin has much more complex stages of evolution, however, here we mean to call attention to the concept of mean block time that is the effect of the difficulty adjustment algorithm that Satoshi implemented with Bitcoin.
+
+> We have already noted that Bitcoin as a low cost settlement medium would imply convergence of competitive valuation of major currencies should Bitcoin become a significant player on the global scale. Furthermore and finally, we make the observation, ergo, units of Bitcoin as an extension of, or produced in relation to, the asymptotically Ideal and constant supply rate of blocks, are then and thus themselves by Nash’s definition, Ideal Money.
+
