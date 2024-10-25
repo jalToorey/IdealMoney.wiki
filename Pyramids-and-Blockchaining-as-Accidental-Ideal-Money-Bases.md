@@ -44,11 +44,11 @@ These highly evolved institutions carry intersubjective truths in which the valu
 
 ## On the Amortization of the Cost to Produce Otherwise Useless Artifacts
 
-Szabo extends Mengers concept of an "intermediate commodity", what Szabo call "collectibles", could naturally arise from non-cooperative barter vastly scaling the concept of reciprocal altruism between otherwise competing humans:
+Szabo extends Mengers concept of an "intermediate commodity", what Szabo call "collectibles", what could naturally arise from non-cooperative barter vastly scaling the concept of reciprocal altruism between otherwise competing humans:
 
 > Indeed, collectibles provided a fundamental improvement to the workings of reciprocal altruism, allowing humans to cooperate in ways unavailable to other species. For them, reciprocal altruism is severely limited by unreliable memory. Some other species have large brains, build their own homes, or make and use tools. No other species has produced such an improvement to the workings of reciprocal altruism.
 
-Szabo presents the theory that when commodities serve as collectibles their (perhaps otherwise wasteful) production can evolve to be at pure cost paid by the amortized value of the transactions they provide: 
+He presents the theory that when commodities serve as collectibles their (perhaps otherwise wasteful) production can evolve to be at pure cost paid by the amortized value of the transactions they provide: 
 
 > At first, the production of a commodity simply because it is costly seems quite wasteful. However, the unforgeably costly commodity repeatedly adds value by enabling beneficial wealth transfers. More of the cost is recouped every time a transaction is made possible or made less expensive. The cost, initially a complete waste, is amortized over many transactions. 
 
