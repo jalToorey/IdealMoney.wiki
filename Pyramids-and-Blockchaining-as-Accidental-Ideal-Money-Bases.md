@@ -84,7 +84,7 @@ That is to say solutions to problems that were far out of individual based reaso
 
 A simple example could be children creating collectible driven games with shells that are waste from eating. 
 
-### Humans as Pyramid Builders
+## Humans as Pyramid Builders
 
 In ["Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html)" Szabo asks: 
 
@@ -94,7 +94,7 @@ Here we mean to frame our inquiry into the apparent human nature of pyramid buil
 
 We want to suggest that pyramids provide social scalability by linking economies through a single pricing system, thus amortizing value into the otherwise pure costly production of pyramid blocks. Then if we can provide a reasonable path for the non-cooperative evolution of pyramids as a evolved institution of reciprocal altruism we feel we have a reasonable theory for investigation that might propagate help us understood our own past and future evolution. 
 
-### Pyramids Wrapping Proto-Pyramids and Other Capacitive Institutions
+## Pyramids Wrapping Proto-Pyramids and Other Capacitive Institutions
 
 [We previously invoked the concept of 'wrapping'](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Deconstruction-of-Money-and-Gresham's-Law) (and provided syntax for it) to metaphorically represent complexity distance between intersubjective truths or institutions:
 
