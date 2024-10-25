@@ -44,7 +44,7 @@ These highly evolved institutions carry intersubjective truths in which the valu
 
 ## On the Amortization of the Cost to Produce Otherwise Useless Artifacts
 
-Szabo extends Mengers concept of an "intermediate commodity", what Szabo call "collectibles", what could naturally arise from non-cooperative barter vastly scaling the concept of reciprocal altruism between otherwise competing humans:
+Szabo extends Mengers concept of an "intermediate commodity" (what Szabo call "collectibles") naturally arise from non-cooperative barter and explains how proto-money vastly scaled the concept of reciprocal altruism between otherwise competing humans:
 
 > Indeed, collectibles provided a fundamental improvement to the workings of reciprocal altruism, allowing humans to cooperate in ways unavailable to other species. For them, reciprocal altruism is severely limited by unreliable memory. Some other species have large brains, build their own homes, or make and use tools. No other species has produced such an improvement to the workings of reciprocal altruism.
 
