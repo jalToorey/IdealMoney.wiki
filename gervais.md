@@ -1,3 +1,5 @@
+### Re-visiting the Value of Religions as Highly Evolved Institutions 
+
 Ricky Gervais gives what he feels is a/the rational basis for the validity of science versus the invalidity of religion:
 
 >...science is constantly being proven over time. If we took something like any fiction, any holy book, or any other work of fiction and destroyed it, it wouldn’t come back just as it was in a thousand years. However, if we took every science book and every fact and destroyed them all, in a thousand years, they’d all be back because all the same tests would yield the same results. ~ Ricky Gervais to Stephen Colbert on Science vs. Religion https://www.youtube.com/watch?v=P5ZOwNK6n9U
@@ -10,7 +12,7 @@ Prices are an example of a technological evolution that carry information that i
 
 > I argue that we should think of highly evolved tradition, what Gadamer calls "hermeneutical truths", in the same way. In one sense, they constitute a kind of "truth", since they can incorporate predictive models of the intersubjective world that are, in principle, achievable from rational thought, but in practice the rational computations and empirical observations would take longer than humans have available. In this sense it is accurate to call highly evolved tradition "truth"
 
-### God
+### God As a Metaphorical Computational Shortcut
 
 > Lacking local rational justification for particular traditions, we need to develop the kind of awe and respect for highly evolved structures that was once held for God. ~ Szabo, Objective Versus Intersubjective Truth
 
