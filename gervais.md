@@ -118,7 +118,7 @@ This concept resonates with our present day amazement of the fittingess of pyram
 
 By Szabo's account of the usefulness of the production of (the perhaps) otherwise not useful collectible commodities we see that unit's of bitcoin capture the value of the transactional efficiency the network provides its users. 
 
-## On Mean Reliability of The Production of Bitcoin Blocks
+## On the Reliability of The Mean Production of Bitcoin Blocks
 
 [In a previous essay](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money) we noted the reliability of blocktime production from Satoshi's implementation as a basis for the valuation and amortization of production cost of Bitcoin units (this allowed us to map and declare them as Nash's definition of Ideal Money):
 
