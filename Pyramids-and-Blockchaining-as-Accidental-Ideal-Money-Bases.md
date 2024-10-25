@@ -78,7 +78,7 @@ This framing with respect to Szabo's suggestions on how to traverse intersubject
 
 That is to say solutions to problems that were far out of individual based reasoning can now be compartmentalized into useful tools and information for the present and future. 
 
-## On Accidental Production of Valuable Otherwise Useless Collectibles  
+## On Accidental Production of Valuable But Otherwise Useless Collectibles  
 
 [Our extension of Mises Regression Theorem with Games as Pre-Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators) provides the possibility of the natural selection of 'collectibles' via the existence of otherwise un-useful commodity as biproducts or waste of production of otherwise useful commodities. 
 
