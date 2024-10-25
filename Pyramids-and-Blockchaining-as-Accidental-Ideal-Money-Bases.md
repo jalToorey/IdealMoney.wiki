@@ -90,9 +90,9 @@ In ["Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Cour
 
 > What are the proper methods for critiquing traditions related to interpersonal behavior?
 
-Here we mean to frame our inquiry into the apparent human nature of pyramid building to tease out a useful comparison with Bitcoin and the concept of it's blockchain.  It's said all over the world throughout our history there are examples of humans leaving pyramids as artifacts of great civilizations. We mean to paint pyramid building as an extension of the creation of shell money from collectible shell games basically showing the ocean to be the common factor (ie that the vastness of the ocean is a factor of shell money as much as pyramids are a common factor to large scale social scalability).  
+Here we mean to frame our inquiry into the apparent human nature of pyramid building to tease out a useful comparison with Bitcoin and the concept of it's blockchain.  It's said all over the world throughout our history there are examples of humans leaving pyramids as artifacts of great civilizations. We mean to paint pyramid building as an extension of the creation of shell money from collectible shell game (ie that shell money as much as pyramids are a common factor to large scale social scalability).  
 
-We want to suggest that pyramids provide social scalability by linking economies through a single pricing system, thus amortizing value into the otherwise pure costly production of pyramid blocks. Then if we can provide a reasonable path for the non-cooperative evolution of pyramids as a evolved institution of reciprocal altruism we feel we have a reasonable theory for investigation that might propagate help us understood our own past and future evolution. 
+We want to suggest that pyramids provide social scalability by linking economies through a single pricing system, thus amortizing value into the otherwise pure costly production of pyramid blocks. Then if we can provide a reasonable path for the non-cooperative evolution of pyramids as a evolved institution of reciprocal altruism we feel we have a reasonable theory for investigation that might propagate and help us understood our own past and future evolution. 
 
 ## Pyramids Wrapping Proto-Pyramids and Other Capacitive Institutions
 
