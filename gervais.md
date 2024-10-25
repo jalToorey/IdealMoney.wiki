@@ -136,4 +136,14 @@ However we can think about the useful of the reliability of a mean block time in
 
 > A concept that we thought of later than at the time of developing our first ideas about Ideal Money is that of the importance of the comparative quality of the money used in an economic society to the possible precision, as an indicator of quality, of the contracts for performances of future contractual obligations.
 
+## Our Observation
+
+This framing of the relationship of reliable mean block production (aka highly evolved human customs for competitive block production etc) suggests that Ideal Money could have been produced as an accidental byproduct to mining for other reasons. Thus giving a possible explanation as to how gold became a highly prized money but without asserting a non-monetary usefuless as the reason to produce or mine blocks for it. 
+
+This framing also suggests what the long lost technology was or rather suggests that pyramids were a scaling technology built without our understanding of their usefulness from a rational/proximal perspective.
+
+Sometimes people like to suggest the great pyramids were some kind of advanced technology such as an engine or an electrical generation machine.  Here we find then our wrapping framework and syntax works well to express Szabo's work and theories to pyramid building and we leave as an example:
+
+pyramids{generator/motor{effeciencyInsitution}}
+
 
