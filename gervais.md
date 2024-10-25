@@ -62,7 +62,13 @@ Instead he argues that Bitcoin's computational INNEFICIENCY provides another exa
 
 > Instead, the secret to Bitcoin’s success is that its prolific resource consumption and poor computational scalability is buying something even more valuable: social scalability. 
 
+[Our work attempts to extend such a claim](https://github.com/jalToorey/IdealMoney/wiki/Introduction-to-Ideal-Money-and-the-Value-Thereof) and show that [Bitcoin re-solves the different prices plains among currency areas](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes) thus capturing the value in Nash's observation that:
 
+> there is a tremendous value in simply having prices quoted conveniently.
+
+This is done in effect by the same template in which the first 'intermediate commodities' provided [Metcalfe factor](https://github.com/jalToorey/IdealMoney/wiki/On-Mapping-Factors-of-Metcalfe-Potential) scaling solutions to prices as Szabo describes here (from Shelling Out):
+
+> A related problem is that, as engineers would say, barter “doesn’t scale”. Barter works well at small volumes but becomes increasingly costly at large volumes, until it becomes too costly to be worth the effort. If there are n goods and services to be traded, a barter market requires n^2 prices. Five products would require twenty-five prices, which is not too bad, but 500 products would require 250,000 prices, which is far beyond what is practical for one person to keep track of. With money, there are only n prices – 500 products, 500 prices. Money for this purpose can work either as a medium of exchange or simply as a standard of value – as long as the number of money prices themselves do not grow too large to memorize or change too often
 
 ### Humans as Pyramid Builders and Blockchainers
 
