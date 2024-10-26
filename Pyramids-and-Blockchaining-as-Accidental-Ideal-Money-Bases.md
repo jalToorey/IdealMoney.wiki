@@ -74,7 +74,7 @@ We argue that Bitcoin will catalyze the market valuation of the major global cur
 
 ## On Supra-Rationality and Humanity's Apparent Pyramid Building Nature
 
-This framing with respect to Szabo's suggestions on how to traverse intersubjective truths (to tease out their value) provides what we feel is a useful perspective for understanding humans apparent pyramid building nature.  It is useful not only for understanding how humanity evolved but for also considering how it should continue to evolve.  This type of reasoning marks quite a technological advance for mankind as we begin to extrapolate from natural and unconceived implementations to perhaps then re-implementations such designs using reason.  
+This framing with respect to Szabo's suggestions on how to traverse intersubjective truths (to tease out their value) provides what we feel is a useful perspective for understanding humans apparent pyramid building nature.  It is useful not only for understanding how humanity evolved but for also considering how it should continue to evolve.  This type of reasoning marks quite a technological advance for mankind as we begin to extrapolate from natural and unconceived implementations to perhaps then reimplement such designs using reason.  
 
 That is to say solutions to problems that were far out of individual based reasoning can now be compartmentalized into useful tools and information for the present and future. 
 
