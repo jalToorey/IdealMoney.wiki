@@ -126,7 +126,7 @@ By Szabo's account of the usefulness of the production of (the perhaps) otherwis
 
 > We have already noted that Bitcoin as a low cost settlement medium would imply convergence of competitive valuation of major currencies should Bitcoin become a significant player on the global scale. Furthermore and finally, we make the observation, ergo, units of Bitcoin as an extension of, or produced in relation to, the asymptotically Ideal and constant supply rate of blocks, are then and thus themselves by Nash’s definition, Ideal Money.
 
-However we can think about the usefulness of the reliability of a mean block time in a different sense, allowing Bitcoin to be viewed as a byproduct of block time reliability: 
+However we can think about the usefulness of the reliability of a mean block time in a different sense, allowing Bitcoin to be viewed as a byproduct of block time reliability (the following are from Ideal Money): 
 
 > Our view is that if it is viewed scientifically and rationally (which is psychologically difficult!) that money should have the function of a standard of measurement and thus that it should become comparable to the watt or the hour or a degree of temperature. And money, as an efficient practical means of transferring utility, naturally links directly with the game theoretic idea of “TU games” (games with transferable utility).
 
