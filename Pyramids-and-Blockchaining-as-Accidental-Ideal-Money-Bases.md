@@ -148,7 +148,7 @@ This framing of the relationship of reliable mean block production (aka highly e
 
 This framing also suggests what the long lost technology was or rather suggests that pyramids were a scaling technology built without our understanding of their usefulness from a rational/proximal perspective.
 
-Sometimes people like to suggest the great pyramids were some kind of advanced technology such as an engine or an electrical generation machine.  Here we find then our wrapping framework and syntax works well to express Szabo's work and theories to pyramid building and we leave as an example:
+Sometimes people like to suggest the great pyramids were some kind of advanced technology such as an engine or an electrical generation machine.  Here we find then our wrapping framework and syntax works well to express Szabo's work and extend his theories to pyramid building and we leave as an example:
 
 generators/motors{pyramidsAndBlockchains{socialScalabilityInstitutions}}
 
