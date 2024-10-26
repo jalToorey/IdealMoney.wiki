@@ -6,4 +6,4 @@ Its with regard to the halting/decidability problem but rather whether or not a 
 
 What games are solvable, what games are not solvable and what is the range of obfuscation available etc. 
 
-(I THINK thats it, I'll re-visit this)
+(I THINK thats it, I'll re-visit this) 
