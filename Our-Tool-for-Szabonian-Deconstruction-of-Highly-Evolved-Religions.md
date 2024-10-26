@@ -18,19 +18,19 @@ We can have horizontal (transient) or vertical (traditional) intersubjective tru
 
 We could consider the highly evolved tradition of prices. Perhaps we should think of prices as traditional and transient in this sense. 
 
-Szabo suggest we consider the deconstruction of highly evolved tradition with his proposed framework for traversing it:
+Szabo suggests we consider the deconstruction of highly evolved tradition with his proposed framework for traversing it:
 
 > I argue that we should think of highly evolved tradition, what Gadamer calls "hermeneutical truths", in the same way.
 
-Szabo gives us three ideas for deconstructing highly evolved tradition, whether or when it flourished or faded, whether and when it was more or less prosperous, and of it’s knowledge and command of nature:
+Szabo gives us three ideas for deconstructing highly evolved tradition:
 
 > Due both to the truth/value intertwining and evolutionary contingency, traditional forms cannot usually be easily reverse engineered. However, due to the depth of multi-generational traditions, we may expect reverse engineering to be somewhat easier than invention or replacement from scratch, if we can come up with the proper methodologies for deconstructing tradition: to tease out truth from value, to determine cultural niches in which traditions flourish and fade, are more valuable or less, are more true or less (three different but related measures), and so on.
 
-Szabo suggests we observe the interplay between the evolution of a culture and its religion:
+And suggests we observe the interplay between the evolution of a culture and its religion:
 
 > A good rule of thumb for rational interpretation of theological justification: map the objective fact of cultural evolution to the intersubjective truth of God.
 
-The following is a slightly awkward suggestion.  It means, in order to reduce the complexity distance and enter into the perspective of the individuals of a culture, we should treat culturally held truths and religions as artifacts of stored complexity:
+The following is a slightly awkward suggestion.  It means (perhaps), in order to reduce the complexity distance and enter into the perspective of the individuals of a culture, we should treat culturally held truths and religions as artifacts of stored complexity:
 
 > In other words, treat God or the gods as a metaphor for our modern insights into cultural evolution
 
@@ -43,7 +43,7 @@ Szabo notes the problem of subjectively observed objective information and the p
 
 ## Coda: Ad Hominem and Argument From Authority
 
-Szabo makes an interesting stop.
+Here he makes an interesting stop.
 
 Of ad hominem and argument from authority he notes their usefulness in traversing complexity distance:
 > From an immediately rational point of view, these are always invalid methods of debate. However, we are computationally limited creatures, often not capable of anything even approaching full rationality, and so these thinking processes in practice have their place.

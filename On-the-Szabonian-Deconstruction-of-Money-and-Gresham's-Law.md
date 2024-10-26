@@ -50,7 +50,7 @@ To reduce the complexity distance with other fields such as our representation o
 
 Then it's suggested that our inability to inquire into the history of money, as a wrapped capacitor, would preclude us from understanding the nature of it and the origins of it (for a better understanding of this we suggest a thorough read of [Nick Szabo’s entire works](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/index.html) and especially [Shelling Out: The Origins of Money](https://nakamotoinstitute.org/shelling-out/), probably take some time to philosophize about the related subjects, and then go back to Shelling Out etc.
 
-## On Institutions as the Evolutionary Result of the Customs of Created From the Evolution of Games
+## On Institutions as the Evolutionary Result of the Customs Created From the Evolution of Games
 
 Our framework considers institutions as wrappers of markets which are wrappers of games:
 
@@ -120,6 +120,7 @@ Consider [Gresham’s Law](https://en.wikipedia.org/wiki/Gresham's_law) as a wra
 From the same wiki page George Selgin says of Gresham’s Law:
 
 > As for Gresham himself, he observed "that good and bad coin cannot circulate together" in a letter written to Queen Elizabeth on the occasion of her accession in 1558. The statement was part of Gresham's explanation for the "unexampled state of badness" that England's coinage had been left in following the "Great Debasements" of Henry VIII and [Edward VI](https://en.wikipedia.org/wiki/Edward_VI_of_England), which reduced the metallic value of English silver coins to a small fraction of what it had been at the time of Henry VII. Owing to these debasements, Gresham observed to the Queen, that "all your fine gold was convayed out of this your realm".[[21]](https://en.wikipedia.org/wiki/Gresham's_law#cite_note-eh.net-21)
+
 But these are wrappers because they are not the letter from Gresham.
 
 ## On Gresham’s Law and Wrapping Money as Capacitance

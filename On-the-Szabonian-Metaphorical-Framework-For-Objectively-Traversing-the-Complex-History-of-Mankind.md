@@ -41,8 +41,7 @@ Within the system of the Great Eagle there is the concept of the Dove and the Ha
 
 From a Hermeneutic Perspective we can think Nash's observation of Newton's signal of the gold standard and the relevance of the King:
 
-...its value pegged to gold in 1717 by Isaac Newton who was then Master of the Mint. (Of course it was not irrelevant that George II, the king then, was an early
-Hanoverian and also ruled territories in Germany.)
+> ...its value pegged to gold in 1717 by Isaac Newton who was then Master of the Mint. (Of course it was not irrelevant that George II, the king then, was an earlyHanoverian and also ruled territories in Germany.)
 
 ## On Games and Their Comparison to Metaphors
 

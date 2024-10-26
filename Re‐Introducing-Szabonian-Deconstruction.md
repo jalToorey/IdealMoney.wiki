@@ -58,3 +58,32 @@ We simply note that in regard to cultural constructions it actual make sense for
 Thus we should practice hermeneutical inquiry of intersubjective truths by expecting layers of 'wrapping' or constructing axioms of consistency to inconsistent constructions (an example could be the resurrection of a fallen hero or a reinterpretation of a smashed idol).
 
 This practice of looking for axioms of consistency is our construction of Szabo's work we call Szabonian Deconstruction.
+
+## Re-visiting the Asymmetry/Symmetry of English/Japanese
+
+From [an earlier writing](https://github.com/jalToorey/IdealMoney/wiki/recursiveEnumerationWrapsNashLinterSyntax) we can see an example of our 
+Szabonian deconstruction syntax and how it might simplify our expressions when comparing complexity regarding intersubjective truths:
+
+***
+
+Chomsky explains English and Japanese, as complexly different as they appear, are actually symmetrical on a principal level: 
+
+> ...for example in some languages like English, it's called a head first language.  The verb precedes the object, then the preposition precedes the object to preposition and so on other languages like say Japanese is almost a mirror image the verb follows the object being post positions not prepositions and so on. 
+
+The ordering is part of the training set in the environment:
+
+> ...the languages are virtually mirror images of each other. And you have to set the parameters-the child has to set the parameters to say am I talking English or Am I talking Japanese. 
+
+## On Chomskian Simplicity and Bohmian Ordination
+
+The idea is that we can relate the mathematical similarity with the APPERENT observable irreversibility as having some form a distance complexity with our syntax.  
+***
+
+Our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax) is meant to capture higher order (inter-culture) inter-subjective truths and so we feel it represents Chomsky's distinction about the simplicity and complexity (symmetrical complexity) of language well: 
+
+> `english{japanese} || japanese{english}`
+
+(probably only one of the pair is necessary to show Chomskian simplicity/complexity etc.)
+
+Furthermore, the ordering maps well with [the concept of Bohmian Order.](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
+
