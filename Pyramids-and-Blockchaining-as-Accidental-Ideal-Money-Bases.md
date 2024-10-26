@@ -144,7 +144,7 @@ This framing also suggests what the long lost technology was or rather suggests 
 
 Sometimes people like to suggest the great pyramids were some kind of advanced technology such as an engine or an electrical generation machine.  Here we find then our wrapping framework and syntax works well to express Szabo's work and theories to pyramid building and we leave as an example:
 
-pyramids{generator/motor{effeciencyInsitution}}
+pyramids{generator/motor{socialScalabilityInstitution}}
 
 We can now view the scalability of the consensus provided by pyramid building separately from the direct economic cost involved in the production of their blocks and sperate from any concepts of proximal foresight or reason for their usefulness.  From this viewpoint the intricacies and precision involved are as much derived from the scalability and consensus they provide as would be thought to be the other way around and their existence so many years later a product of these advancements rather than intention.
 
