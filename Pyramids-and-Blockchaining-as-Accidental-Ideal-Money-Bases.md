@@ -102,7 +102,13 @@ We want to suggest that pyramids provide social scalability by linking economies
 
 > Metaphorically at least, to birth money by wrapping a silo of grain, is to create a credit system using numbers based on the rice stored.
 
-Wrapping in this sense allows the concept of tangential transformation of stored social energy.  Imagine for example a religious meme held by a peoples that thus believe they MUST protect a special religious site, who therefore gain by the scaling solution such a consensus would provide.
+Wrapping in this sense allows the concept of tangential transformation of stored social energy:
+
+> newCreditSystem{previouslystoredCommodity}
+
+  Imagine for example a religious meme held by a peoples that thus believe they MUST protect a special religious site, who therefore gain by the scaling solution such a consensus would provide:
+
+newConcensusBasedOnPreservingOldSystem{oldSystem}
 
 This concept of wrapping purposefully maps well also to the idea of preserving a previous and archaic pyramid attempt with another perhaps more secure and/or useful pyramid or building.
 
