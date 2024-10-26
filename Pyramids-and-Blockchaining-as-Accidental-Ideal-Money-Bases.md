@@ -108,7 +108,7 @@ Wrapping in this sense allows the concept of tangential transformation of stored
 
   Imagine for example a religious meme held by a peoples that thus believe they MUST protect a special religious site, who therefore gain by the scaling solution such a consensus would provide:
 
-newConcensusBasedOnPreservingOldSystem{oldSystem}
+> newConcensusBasedOnPreservingOldSystem{oldSystem}
 
 This concept of wrapping purposefully maps well also to the idea of preserving a previous and archaic pyramid attempt with another perhaps more secure and/or useful pyramid or building.
 
