@@ -51,7 +51,7 @@ In our esoteric writing [Encrypted Social Fragmentation and Decryptive Awareness
 
 Here we mean to bring awareness to the type of complexity or proof-of-work (ie unforeable costliness) involved in re-solving otherwise fragmented views. 
 
-## Humans as 1 CPU 1 Vote Nodes On A Consensus Field For Determining
+## Humans as 1 CPU 1 Vote Nodes On A Consensus Field For Determining Reality
 
 [Re-consider](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin) the concept of a [Sybil attack](https://en.wikipedia.org/wiki/Sybil_attack):
 
