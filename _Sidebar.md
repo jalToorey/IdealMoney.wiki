@@ -207,6 +207,8 @@ Rheomode Construction Examples
 - [Re-Introducing Szabonian Deconstruction
 ](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Introducing-Szabonian-Deconstruction)
 - [Pyramids and Blockchaining as Accidental Ideal Money Bases](https://github.com/jalToorey/IdealMoney/wiki/Pyramids-and-Blockchaining-as-Accidental-Ideal-Money-Bases)
+- [On Concordance Among Otherwise Discordant or Fragmented Realities](https://github.com/jalToorey/IdealMoney/wiki/On-Concordance-Among-Otherwise-Discordant-or-Fragmented-Realities)
+
 
 # Programs
 - [On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)
@@ -218,7 +220,6 @@ Rheomode Construction Examples
 - [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
 - [On Bryan Solstin and Other Agents and Programs with Missions to Hijack the Nashian Orientation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
-[On Concordance Among Otherwise Discordant or Fragmented Realities](https://github.com/jalToorey/IdealMoney/wiki/On-Concordance-Among-Otherwise-Discordant-or-Fragmented-Realities)
 
 ### Nash Program Upgrade
 
