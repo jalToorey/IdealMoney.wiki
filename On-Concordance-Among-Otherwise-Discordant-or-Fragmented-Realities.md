@@ -35,7 +35,11 @@ The assumption of an untrustworthy network is a premise for the relevance of the
 
 > A block-chain computer, in sharp contrast to a web server, is shared across many such traditional computers controlled by dozens to thousands of people. By its very design each computer checks each other's work, and thus a block chain computer reliably and securely executes our instructions up to the security limits of block chain technology, which is known formally as anonymous and probabilistic Byzantine consensus (sometimes also called Nakamoto  consensus). ~ probabilistic Byzantine consensus
 
-Here we are thinking of the concept of 'untrustworthiness" in a special fashion where nodes could simply find the information "bad" because its disagreeable with other perceived consensus etc. 
+## Unagreeable Reality As Untrustworthy Information Or Messengers
+
+> In this sense we can consider the communication network as a field and consider corruption of the communication lines, the messengers, the messengers, and the players or nodes (as well as the nodes being made up of a multiple of voting lieutenants etc.) ~ On the Generalization and Possible Transformations of the Byzantine Generals Problem
+
+Here we are thinking of the concept of 'untrustworthiness" in a special fashion where nodes could simply find the information "bad" because its disagreeable with other perceived consensus etc.: 
 
 ## Bitcoin As a Coordinator For a Single Pricing System
 
@@ -45,11 +49,13 @@ Here we are thinking of the concept of 'untrustworthiness" in a special fashion 
 
 In our esoteric writing [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness) we begin to develop a rheomodes to express awareness of the concept of social fragmentation (and how awareness and re-solve the fragmentation to restore wholeness/completeness). 
 
+Here we mean to bring awareness to the type of complexity or proof-of-work (ie unforeable costliness) involved in re-solving otherwise fragmented views. 
+
 ## Humans as 1 CPU 1 Vote Nodes On A Consensus Field For Determining
 
 [Re-consider](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin) the concept of a [Sybil attack](https://en.wikipedia.org/wiki/Sybil_attack):
 
-A Sybil attack is a type of attack on a computer [network service](https://en.wikipedia.org/wiki/Network_service) in which an attacker subverts the service's reputation system by creating a large number of [pseudonymous](https://en.wikipedia.org/wiki/Pseudonymity) identities and uses them to gain a disproportionately large influence. It is named after the subject of the book [Sybil](https://en.wikipedia.org/wiki/Sybil_(Schreiber_book)), a case study of a woman diagnosed with [dissociative identity disorder](https://en.wikipedia.org/wiki/Dissociative_identity_disorder).[[1]](https://en.wikipedia.org/wiki/Sybil_attack#cite_note-1)
+> A Sybil attack is a type of attack on a computer [network service](https://en.wikipedia.org/wiki/Network_service) in which an attacker subverts the service's reputation system by creating a large number of [pseudonymous](https://en.wikipedia.org/wiki/Pseudonymity) identities and uses them to gain a disproportionately large influence. It is named after the subject of the book [Sybil](https://en.wikipedia.org/wiki/Sybil_(Schreiber_book)), a case study of a woman diagnosed with [dissociative identity disorder](https://en.wikipedia.org/wiki/Dissociative_identity_disorder).[[1]](https://en.wikipedia.org/wiki/Sybil_attack#cite_note-1)
 
 Satoshi created a system that utilized proof-of-work as a solution to the problem of spoofing multiple identities: 
 
@@ -67,4 +73,4 @@ Here we are thinking of the concept of 'intersubjective' reality as a culminatio
 
 ## Objective Subjective Reality and Intersubjective Reality 
 
-Then we can work towards the concept that the consensus of subjective realities implies intersubjective reality that approaches objective reality.
+Then we can work towards the concept that the consensus among subjective realities implies intersubjective reality (and which approaches objective reality).
