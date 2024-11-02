@@ -17,7 +17,7 @@ He explains the complexity of the problem (in a sense comparable to wave particl
 
 ## Prices As A Solution to the Lack of Simultaneous Information
 
-Prices are a technology that solves the problem of space/time separated information: 
+Hayek shows prices are a technology that solves the problem of space/time separated information: 
 
 > Fundamentally, in a system in which the knowledge of the relevant facts is dispersed among many people, prices can act to coördinate the separate actions of different people in the same way as subjective values help the individual to coördinate the parts of his plan. It is worth contemplating for a moment a very simple and commonplace instance of the action of the price system to see what precisely it accomplishes
 
