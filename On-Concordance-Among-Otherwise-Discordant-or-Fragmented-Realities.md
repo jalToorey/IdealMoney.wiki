@@ -1,0 +1,38 @@
+## Re-visiting Hayek and the Problem of Culminating Real-Time Information Over Space
+
+Re-call our observations from [Understanding Hayek Via Our Szabonian Deconstruction of Cantillon
+](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon)...
+
+In [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html) Hayek Asks:
+
+> What is the problem we wish to solve when we try to construct a rational economic order?
+
+According to him the problem of economics is one of the optimal distribution of scarce resources which deconstructs down to problem of utilizing knowledge:
+
+> It is rather a problem of how to secure the best use of resources known to any of the members of society, for ends whose relative importance only these individuals know. Or, to put it briefly, it is a problem of the utilization of knowledge which is not given to anyone in its totality.
+
+He explains the complexity of the problem (in a sense comparable to wave particle/duality) is that the knowledge we are concerned about, is knowledge held by each individual in their own space at a certain time:
+
+> There is beyond question a body of very important but unorganized knowledge which cannot possibly be called scientific in the sense of knowledge of general rules: the knowledge of the particular circumstances of time and place.
+
+## Prices A Solution to the Lack of Simultaneous Information
+
+Prices are a technology that solves the problem of space/time separated information: 
+
+> Fundamentally, in a system in which the knowledge of the relevant facts is dispersed among many people, prices can act to coördinate the separate actions of different people in the same way as subjective values help the individual to coördinate the parts of his plan. It is worth contemplating for a moment a very simple and commonplace instance of the action of the price system to see what precisely it accomplishes
+
+## Re-Visiting Generalizations and Possible Transformations of the Byzantine Generals Problem
+ 
+In our writing [On the Generalization and Possible Transformations of the Byzantine Generals Problem](https://github.com/jalToorey/IdealMoney/wiki/On-the-Generalization-and-Possible-Transformations-of-the-Byzantine-Generals-Problem) we noted: 
+
+> In a network where messages can be broadcasted near simultaneously and reliably to everyone the byzantine considerations are unnecessary. Its only when there is the introduction of corruption of a sorts that there is the need to study the fault tolerance of the communication network.
+
+This was a derivation from the [An Optimal Probabilistic Protocol to Synchronous Byzantine agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/An%20Optimal%20Probabilistic%20Algorithm%20for%20Byzantine%20Agreement.pdf):
+
+> Broadcasting guarantees the recipient of a message that everyone else has received the same message. This guarantee no longer exists in a setting in which all communication is person-to-person and some of the people involved are untrustworthy: though he may claim to send the same message to everyone. an untrustworthy sender may send different messages to different people. In such a setting, Byzantine agreement offers the "best alternative" to broadcasting.
+
+The asumption of an untrustworthy network is the premise for the relevance of the  "Nakamoto Concensus" 
+
+> A block-chain computer, in sharp contrast to a web server, is shared across many such traditional computers controlled by dozens to thousands of people. By its very design each computer checks each other's work, and thus a block chain computer reliably and securely executes our instructions up to the security limits of block chain technology, which is known formally as anonymous and probabilistic Byzantine consensus (sometimes also called Nakamoto  consensus). ~ probabilistic Byzantine consensus
+
+
