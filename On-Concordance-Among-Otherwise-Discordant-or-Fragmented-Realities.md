@@ -15,7 +15,7 @@ He explains the complexity of the problem (in a sense comparable to wave particl
 
 > There is beyond question a body of very important but unorganized knowledge which cannot possibly be called scientific in the sense of knowledge of general rules: the knowledge of the particular circumstances of time and place.
 
-## Prices A Solution to the Lack of Simultaneous Information
+## Prices As A Solution to the Lack of Simultaneous Information
 
 Prices are a technology that solves the problem of space/time separated information: 
 
@@ -34,6 +34,8 @@ This was a derivation from the [An Optimal Probabilistic Protocol to Synchronous
 The assumption of an untrustworthy network is a premise for the relevance of the probabilistic Byzantine consensus to implementing a security payment system which Szabo terms as the "Nakamoto Consensus" 
 
 > A block-chain computer, in sharp contrast to a web server, is shared across many such traditional computers controlled by dozens to thousands of people. By its very design each computer checks each other's work, and thus a block chain computer reliably and securely executes our instructions up to the security limits of block chain technology, which is known formally as anonymous and probabilistic Byzantine consensus (sometimes also called Nakamoto  consensus). ~ probabilistic Byzantine consensus
+
+Here we are thinking of the concept of 'untrustworthiness" in a special fashion where nodes could simply find the information "bad" because its disagreeable with other perceived consensus etc. 
 
 ## Bitcoin As a Coordinator For a Single Pricing System
 
