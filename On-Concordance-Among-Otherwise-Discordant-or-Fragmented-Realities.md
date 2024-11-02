@@ -74,3 +74,7 @@ Here we are thinking of the concept of 'intersubjective' reality as a culminatio
 ## Objective Subjective Reality and Intersubjective Reality 
 
 Then we can work towards the concept that the consensus among subjective realities implies intersubjective reality (and which approaches objective reality).
+
+## Future Dialogue
+
+How do you get humanity to converge on intersubjective reality?
