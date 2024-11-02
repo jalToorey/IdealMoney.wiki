@@ -77,4 +77,4 @@ Then we can work towards the concept that the consensus among subjective realiti
 
 ## Future Dialogue
 
-How do you get humanity to converge on intersubjective reality?
+How do you get humanity to converge on an intersubjective reality?
