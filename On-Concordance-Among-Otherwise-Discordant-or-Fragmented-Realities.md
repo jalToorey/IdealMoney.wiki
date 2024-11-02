@@ -78,7 +78,7 @@ Then we can work towards the concept that the consensus among subjective realiti
 ## Re-Visiting The Nash Program
 
 In our [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
- we point out Nash noted the relevant of the study of experimental (pro-cooperative aka consensus games) to the concept of  “the ultimate truth”:
+ we point out Nash noted the relevance of the study of experimental (pro-cooperative aka consensus games) to the concept of  “the ultimate truth”:
 
 > 'I feel, personally, that the study of experimental games is the proper route of travel for finding “the ultimate truth” in relation to games as played by human players.
 
