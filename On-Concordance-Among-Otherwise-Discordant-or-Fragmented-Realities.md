@@ -31,8 +31,18 @@ This was a derivation from the [An Optimal Probabilistic Protocol to Synchronous
 
 > Broadcasting guarantees the recipient of a message that everyone else has received the same message. This guarantee no longer exists in a setting in which all communication is person-to-person and some of the people involved are untrustworthy: though he may claim to send the same message to everyone. an untrustworthy sender may send different messages to different people. In such a setting, Byzantine agreement offers the "best alternative" to broadcasting.
 
-The asumption of an untrustworthy network is the premise for the relevance of the  "Nakamoto Concensus" 
+The assumption of an untrustworthy network is a premise for the relevance of the probabilistic Byzantine consensus to implementing a security payment system which Szabo terms as the "Nakamoto Consensus" 
 
 > A block-chain computer, in sharp contrast to a web server, is shared across many such traditional computers controlled by dozens to thousands of people. By its very design each computer checks each other's work, and thus a block chain computer reliably and securely executes our instructions up to the security limits of block chain technology, which is known formally as anonymous and probabilistic Byzantine consensus (sometimes also called Nakamoto  consensus). ~ probabilistic Byzantine consensus
+
+## Bitcoin As a Coordinator For a Single Pricing System
+
+[Our work synthesizes Nash's, Hayek, Szabo, Satoshi etc.](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes) to show that Bitcoin is a catalyst towards a single global pricing system.
+
+## Re-visiting Social Fragmentation
+
+In our esoteric writing [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness) we begin to develop a rheomodes to express awareness to the concept of social fragmentation.  
+
+
 
 
