@@ -41,8 +41,28 @@ The assumption of an untrustworthy network is a premise for the relevance of the
 
 ## Re-visiting Social Fragmentation
 
-In our esoteric writing [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness) we begin to develop a rheomodes to express awareness to the concept of social fragmentation.  
+In our esoteric writing [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness) we begin to develop a rheomodes to express awareness of the concept of social fragmentation (and how awareness and re-solve the fragmentation to restore wholeness/completeness). 
 
+## Humans as 1 CPU 1 Vote Nodes On A Consensus Field For Determining
 
+[Re-consider](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin) the concept of a [Sybil attack](https://en.wikipedia.org/wiki/Sybil_attack):
 
+A Sybil attack is a type of attack on a computer [network service](https://en.wikipedia.org/wiki/Network_service) in which an attacker subverts the service's reputation system by creating a large number of [pseudonymous](https://en.wikipedia.org/wiki/Pseudonymity) identities and uses them to gain a disproportionately large influence. It is named after the subject of the book [Sybil](https://en.wikipedia.org/wiki/Sybil_(Schreiber_book)), a case study of a woman diagnosed with [dissociative identity disorder](https://en.wikipedia.org/wiki/Dissociative_identity_disorder).[[1]](https://en.wikipedia.org/wiki/Sybil_attack#cite_note-1)
 
+Satoshi created a system that utilized proof-of-work as a solution to the problem of spoofing multiple identities: 
+
+> Proof-of-work is essentially one-CPU-one-vote. ~ Satoshi Bitcoin Whitepaper
+
+## Prices an Intersubjective Truth
+
+> Hayek's canonical example of a transient intersubjective truth is a market price.   ~ Szabo, Objective Versus Intersubjective Truth
+
+## On Intersubjective Truth of an Intersubjective Reality
+
+> How are hermeneutic, or intersubjective "truth" and objective truth different?  ~ Szabo, Objective Versus Intersubjective Truth
+
+Here we are thinking of the concept of 'intersubjective' reality as a culmination of individual subjective perspectives of reality.  
+
+## Objective Subjective Reality and Intersubjective Reality 
+
+Then we can work towards the concept that the consensus of subjective realities implies intersubjective reality that approaches objective reality.
