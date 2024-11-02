@@ -75,6 +75,17 @@ Here we are thinking of the concept of 'intersubjective' reality as a culminatio
 
 Then we can work towards the concept that the consensus among subjective realities implies intersubjective reality (and which approaches objective reality).
 
+## Re-Visiting The Nash Program
+
+In our [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
+ we point out Nash noted the relevant of the study of experimental (pro-cooperative aka consensus games) to the concept of  “the ultimate truth”:
+
+> 'I feel, personally, that the study of experimental games is the proper route of travel for finding “the ultimate truth” in relation to games as played by human players.
+
+Our observations here map what was thus quite formalized experimental study to the Szabonian concept of intersubjective truth with specific respect to reality (aka nature): 
+
+> In terms of the design of the experiments, the players of a game, as experimental subjects, were not told how they must or should react to the observed behavior of the other players with whom they were interacting repeatedly in the plays of the experimental repeated games. Of course the design idea was that, analogously to a repeated game derived from a stage game of “Prisoners’ Dilemma” form, it would be possible for the experimental player-subjects to interact among themselves, in the repeated play, so that each player would tend to encourage cooperativeness by rewarding behavior (of a reactive sort) that would have comparably cooperative values.
+
 ## Future Dialogue
 
 How do you get humanity to converge on an intersubjective reality?
