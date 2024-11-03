@@ -1,8 +1,6 @@
 > A good rule of thumb for rational interpretation of theological justification: map the objective fact of cultural evolution to the intersubjective truth of God. 
 
-~ Szabo Objective Versus Intersubjective Truth
-
-https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html
+~ Szabo [Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html)
 
 1. Let there be no government monopoly on the issuance of currencies.
 
