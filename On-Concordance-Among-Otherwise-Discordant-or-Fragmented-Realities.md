@@ -77,7 +77,7 @@ Here we are thinking of the concept of 'intersubjective' reality as a culminatio
 
 >  A good rule of thumb for rational interpretation of theological justification: map the objective fact of cultural evolution to the intersubjective truth of God. ~ Szabo [Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html)
 
-Then we can work towards the concept that the consensus among subjective realities implies intersubjective reality (and which approaches objective reality which most people refer to as 'what only god could know' or in short 'god').
+Then we can work towards the concept that the consensus among subjective realities implies intersubjective reality which approaches objective reality (what most people refer to as 'what only god could know' or in short 'god').
 
 ## Re-Visiting The Nash Program
 
