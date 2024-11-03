@@ -92,4 +92,4 @@ Our observations here map what was thus quite formalized experimental study to t
 
 ## Future Dialogue
 
-How do you get humanity to converge on intersubjective reality?
+How could/should humanity converge on intersubjective reality?
