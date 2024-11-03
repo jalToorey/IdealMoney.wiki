@@ -63,7 +63,7 @@ Satoshi created a system that utilized proof-of-work as a solution to the proble
 
 > Proof-of-work is essentially one-CPU-one-vote. ~ Satoshi Bitcoin Whitepaper
 
-## Prices an Intersubjective Truth
+## Prices as an Intersubjective Truth
 
 > Hayek's canonical example of a transient intersubjective truth is a market price.   ~ Szabo, Objective Versus Intersubjective Truth
 
