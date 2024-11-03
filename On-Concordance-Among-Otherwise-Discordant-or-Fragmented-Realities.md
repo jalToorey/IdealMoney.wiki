@@ -67,13 +67,13 @@ Satoshi created a system that utilized proof-of-work as a solution to the proble
 
 > Hayek's canonical example of a transient intersubjective truth is a market price.   ~ Szabo, Objective Versus Intersubjective Truth
 
-## On Intersubjective Truth of an Intersubjective Reality
+## Intersubjective Reality as an Intersubjective Truth
 
 > How are hermeneutic, or intersubjective "truth" and objective truth different?  ~ Szabo, [Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html)
 
 Here we are thinking of the concept of 'intersubjective' reality as a culmination of individual subjective perspectives of reality.  
 
-## Objective Subjective Reality and Intersubjective Reality 
+##  Subjective Reality, Intersubjective Reality, and Objective Reality
 
 >  A good rule of thumb for rational interpretation of theological justification: map the objective fact of cultural evolution to the intersubjective truth of God. ~ Szabo [Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html)
 
