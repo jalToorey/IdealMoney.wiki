@@ -92,6 +92,12 @@ Our observations here map what was thus quite formalized experimental study to t
 
 > In terms of the design of the experiments, the players of a game, as experimental subjects, were not told how they must or should react to the observed behavior of the other players with whom they were interacting repeatedly in the plays of the experimental repeated games. Of course the design idea was that, analogously to a repeated game derived from a stage game of “Prisoners’ Dilemma” form, it would be possible for the experimental player-subjects to interact among themselves, in the repeated play, so that each player would tend to encourage cooperativeness by rewarding behavior (of a reactive sort) that would have comparably cooperative values.
 
+## Nodes and Agency
+
+> ...the famous classical "Gresham’s Law" also reveals the intrinsic difficulty. Thus "good money" will not naturally supplant and replace "bad money" by a simple Darwinian superiority of competitive species. Rather than that, it must be that the good things are established by the voluntary choice of human agencies. And these resp-onsible agencies, being naturally of the domain of polit-ically derived authorities, would need to make appropriate efforts to achieve such a goal and to pay the costs that are entailed before their societies can benefit. And the benefits would come from the improvement in the quality of this public utility (money) which serves to facilitate the game-theoretic function of "the transfer of utility". ~ John Nash Ideal Money
+
+The concept in Bitcoin of deferring to a 'trusted node' (ie storing one's coins at an exchange) versus running one's own node maps well to the concept of agency (ie to give agency) in game theoretical studies of pro-cooperative games aka games of coalitional formation aka consensus games.
+
 ## Future Dialogue
 
 How could/should humanity converge on intersubjective reality?
