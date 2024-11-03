@@ -1,4 +1,6 @@
-> Your basic question is, isn't it, how are you to live in this world? Before you find out let us first see what this world is. The world is not only all that surrounds us, it is also our relationship to all these things and people, to ourselves, to ideas. That is, our relationship to property, to people, to concepts - in fact our relationship to the stream of events which we call life. This is the world. We see division into nationalities, into religious, economic, political, social and ethnical groups; the whole world is broken up and is as fragmented outwardly as its human beings are inwardly. In fact, this outer fragmentation is the manifestation of the human being's inner division. ~ J. Krishnamurti, The Urgency of Change
+> Your basic question is, isn't it, how are you to live in this world? Before you find out let us first see what this world is. The world is not only all that surrounds us, it is also our relationship to all these things and people, to ourselves, to ideas. That is, our relationship to property, to people, to concepts - in fact our relationship to the stream of events which we call life. This is the world. We see division into nationalities, into religious, economic, political, social and ethnical groups; the whole world is broken up and is as fragmented outwardly as its human beings are inwardly. In fact, this outer fragmentation is the manifestation of the human being's inner division.
+
+> ~ J. Krishnamurti, The Urgency of Change
 
 ## Re-visiting Hayek and the Problem of Culminating Real-Time Information Over Space
 
