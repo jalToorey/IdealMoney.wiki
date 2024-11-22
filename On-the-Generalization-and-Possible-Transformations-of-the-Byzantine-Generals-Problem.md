@@ -150,7 +150,7 @@ So we are asking if we received the message properly, and we realize that messag
 A similar concept is explored, and this maps to the further extension of the BGP papers, if we consider some probabilistic or determined but unknown ratio or error in the messaging system or messages sent and received.  And of course this is akin to having unreliable or untrustworthy messengers.
  ## On the Generalization of a Broadcast Field and Probabilistic Or Game Theory Corruption
 
-Consider the introduction to the BGP problem form the OPP solution of it: 
+Consider the introduction to the BGP problem from the OPP solution of it: 
 
 >  Broadcasting guarantees the recipient of a message that everyone else has received the same message. This guarantee no longer exists in a setting in which all communication is person-to-person and some of the people involved are untrustworthy: though he may claim to send the same message to everyone. an untrustworthy sender may send different messages to different people. In such a setting, Byzantine agreement offers the "best alternative" to broadcasting.
 

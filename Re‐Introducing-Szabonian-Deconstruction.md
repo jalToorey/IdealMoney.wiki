@@ -1,6 +1,7 @@
 >  The divine is a brilliant metaphor for the lack of ability of a single mind to rationally understand the functions of traditions. ~ Szabo Objective Versus Intersubjective Truth
 
 ## A Proposed Useful Construction of Nick Szabo's Synthesis of Algorithmic Information Theory and Usefully Traversing Intersubjective Truths
+![image](https://github.com/user-attachments/assets/02679e88-1d37-4f97-952f-c32bcd0663eb)
 
 Some essays on this repo/wiki, especially those enumerated 1 to 15 [build up and exemplify](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction) a concept we refer to as "Szabonian deconstruction":
 
