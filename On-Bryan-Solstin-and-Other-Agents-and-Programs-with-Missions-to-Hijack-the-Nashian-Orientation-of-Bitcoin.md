@@ -1,6 +1,8 @@
 
 ![image](https://github.com/user-attachments/assets/cfd6a977-991d-4150-8150-be4fd1b1afbd)
 
+![image](https://github.com/user-attachments/assets/b92b70cd-c3c1-45f3-b1c1-fc75a4d9ce7a)
+(grok lists Mark Goodwin as the originator of the Nashian Orientation of Bitcoin and then cites Jals work as the source/reason)
 
 ***
 
