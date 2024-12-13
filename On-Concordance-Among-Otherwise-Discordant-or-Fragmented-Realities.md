@@ -53,7 +53,7 @@ Here we are thinking of the concept of 'untrustworthiness" in a special fashion 
 
 In our esoteric writing [Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness) we begin to develop a rheomode to express awareness of the concept of social fragmentation (and how awareness can re-solve the fragmentation to restore wholeness/completeness). 
 
-Here we mean to bring awareness to the type of complexity or proof-of-work (ie unforeable costliness) involved in re-solving otherwise fragmented views. 
+Here we mean to bring awareness to the type of complexity or proof-of-work (ie unforgeable costliness) involved in re-solving otherwise fragmented views. 
 
 ## Humans as 1 CPU 1 Vote Nodes On A Consensus Field For Determining Reality
 
