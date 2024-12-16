@@ -320,7 +320,7 @@ We find the answer as a process control solution:
 
 >  By using the approximate "miss" of the last period’s ducat ratio with respect to its PREDICTED target.
 
-## On Mapping Szabo’s Bitgold to Nash’s Proposal for Ideal Money and Hayek’s Proposal For Bitgold
+## On Mapping Szabo’s Bitgold to Nash’s Proposal for Ideal Money and Hayek’s Ducat Proposal
 
 Here are able to borrow from a special framing from Nash’s proposal or rather the concept of Idealness as a higher order implementation of Hayek’s ducat. Consider what we suggested was Szabo’s eureka observation:
 

@@ -30,7 +30,7 @@ Interestingly our entrance to poker came as a result of [the 08-09 housing crisi
 
 # A short And Long Lesson On Different Levels And Styles of Cryptograpy and Cryptophraphers
 
-## Deconstructive a Szabonian Construction
+## Deconstructing a Szabonian Construction
 
 [Szabo’s unbelievable works](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/index.html) reveals more of its origin and intent.
 
