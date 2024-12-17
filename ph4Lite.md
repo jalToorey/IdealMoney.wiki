@@ -14,4 +14,4 @@ And So Nash said:
 
 > What I have to suggest is not appropriate for the world empire context.
 
-And then lights shone on ALL the existing global legacy currencies.
+And then Lights shone on ALL the existing global legacy currencies.
