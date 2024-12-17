@@ -1,4 +1,4 @@
-_This writing like two earlier writings (On Russia's Special Military Operations In Ukraine, [On the Myth and Legend of the Shadow-Blockchain](https://medium.com/p/f7edb49bb4da)) is meant to open the Overton window wide from a citizenry point of view. We can use a fanciful type inquiry to do this and not worry about stating or implying wrong conclusions._
+_This writing like two earlier writings ([On Russia's Special Military Operations In Ukraine](https://rextar4444.medium.com/on-russias-special-military-operations-in-ukraine-ac6d2c572f8b), [On the Myth and Legend of the Shadow-Blockchain](https://medium.com/p/f7edb49bb4da)) is meant to open the Overton window wide from a citizenry point of view. We can use a fanciful type inquiry to do this and not worry about stating or implying wrong conclusions._
 
 ## On Scaling MK-Ultra And Other Such Programs
 Here we are thinking of the concept of the want of those that were running programs such as the [MK-Ultra program](https://en.wikipedia.org/wiki/MKUltra) and their implicit want to test and scale such programs as widely as possible.
