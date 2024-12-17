@@ -222,6 +222,7 @@ Rheomode Construction Examples
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
 - [Hidden Programs]()
 - [Global Censorship Games]()
+- [Operation Retard Nations](https://github.com/jalToorey/IdealMoney/wiki/Operation-Retard-Nations)
 
 ### Nash Program Upgrade
 
