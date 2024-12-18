@@ -1,6 +1,6 @@
 _In regard to [the retardation of nations](https://rextar4444.medium.com/operation-retard-nations-e51c3248709f) we can consider the modern day programs that would be useful to transition society through the panopticonic technological advance necessary to continue the retardation programs._
 
-_I think I will write about this briefly and thus slight esoterically but enough that a casual reader should be able to understand the critical observation._
+_I think I will write about this briefly and thus slightly esoterically but enough that a casual reader should be able to understand the critical observation._
 
 In a retarded society the universities will have been stripped of their evolution of logic. High level thinking will have been classified long ago. This is something Marc Andreesen said he was confronted with by the US Gov: 
 
@@ -18,7 +18,7 @@ Imagine then a society that is run this way. Extremely top heavy production beca
 
 We can think of [the double edged nature of program names and mission statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements) and consider how such a program that at first was a security mission to secure the meta data for future AI programs would then turn into a consideration of HOW to deal with the lack of productivity from the lower and working classes (who don't know they are comparatively absolutely unproductive). 
 
-This would start out with unproductive but government funded programs (thats not grammatical error to say 'unproductive but government funded') as a program to deal with (obfuscate) the otherwise lack of comparative productivity. If the scaling of such program got out of control however there would be an obvious need to create programs to transition to a state where such government funded programs were cut completely. 
+This would start out with unproductive but government funded programs (that's not a grammatical error to say 'unproductive but government funded') as a program to deal with (obfuscate) the otherwise lack of comparative productivity. If the scaling of such a program got out of control, however, there would be an obvious need to create programs to transition to a state where such government funded programs were cut completely. 
 This would be a program to combat a state of full blown marxist revolution where the upper class has all of the productivity tools and the lower class, the proletariat, is decades behind in understanding this. 
 
 ## On the Department of Government Efficiency
