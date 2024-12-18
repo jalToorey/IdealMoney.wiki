@@ -28,7 +28,7 @@ I see the DOGE as an extension of such a program and its popularity an effect of
 ## On the Effects of Mass Unemployment On Monetary Policies
 
 It's understood that under normal working economies that inflation counterbalances unemployment. If there are many workers unemployed the employer can be selective and frugal with pay. If unemployment is low then the workers are in high demand and so their wages are higher and they can spend more etc. 
-There can also be stagflation which is supposedly and unexpected phenomenon where there is both high inflation and high unemployment. However, this wouldn't be so unexpected if society were to face and end the retardation programs in an instant with truth transparency. 
+There can also be stagflation which is supposedly and unexpected phenomenon where there is both high inflation and high unemployment. However, this wouldn't be so unexpected if society were to face and end the retardation programs in an instant with truth and transparency. 
 
 ## On Possible Names For This Program
 
