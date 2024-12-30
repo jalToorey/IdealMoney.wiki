@@ -24,6 +24,8 @@ Here we are thinking of the concept of the want of those that were running progr
 ## On the Double Edged Nature of Program Names and Mission Statements
 In our module ‘[On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)’ we consider that sometimes what seems like conflict between nations could really actually be a form of ‘hot peace’ where there is military exchange which cooperatively targets civilian infrastructure which a government couldn’t otherwise authorize.
 
+For this we consider "Operation Retard Nation" in parallel and contrast to the nominal implication of "Operation Warp Speed".
+
 ## Future Dystopia And Szabonian Deconstruction of the Past From a Possible Dystopian Framing
 Our work introduces [the concept or tool we call “Szabonian Deconstruction”](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Introducing-Szabonian-Deconstruction) which gives a useful framework for traversing complex intersubjective truths (ie ancient cultures) and pulling out useful insights.
 
