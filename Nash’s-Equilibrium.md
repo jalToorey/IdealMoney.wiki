@@ -4,3 +4,4 @@
 
 It provides the basis for us to move to a single, stable, politically neutral, monetary order (not a single currency).
 
+Note that neither the scale of the axes nor the position (of the y axis most notably) matter for the presentation of the concept here.
