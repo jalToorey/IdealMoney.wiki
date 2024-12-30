@@ -209,7 +209,6 @@ Rheomode Construction Examples
 - [Pyramids and Blockchaining as Accidental Ideal Money Bases](https://github.com/jalToorey/IdealMoney/wiki/Pyramids-and-Blockchaining-as-Accidental-Ideal-Money-Bases)
 - [On Concordance Among Otherwise Discordant or Fragmented Realities](https://github.com/jalToorey/IdealMoney/wiki/On-Concordance-Among-Otherwise-Discordant-or-Fragmented-Realities)
 
-
 # Programs
 - [On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)
 - [On The Commutation of The Ordination of The Origination of COVID](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
@@ -224,6 +223,7 @@ Rheomode Construction Examples
 - [Global Censorship Games]()
 - [Operation Retard Nations](https://github.com/jalToorey/IdealMoney/wiki/Operation-Retard-Nations)]
 - [Operation Red Shift](https://github.com/jalToorey/IdealMoney/wiki/Operation-Red%C2%A0Shift)
+- [On X Phase Power Systems As a Metaphor For Multi-National Funded Programs](https://github.com/jalToorey/IdealMoney/wiki/On-X-Phase-Power-Systems-As-a-Metaphor-For-Multi%E2%80%90National-Funded-Programs)
 
 ### Nash Program Upgrade
 
