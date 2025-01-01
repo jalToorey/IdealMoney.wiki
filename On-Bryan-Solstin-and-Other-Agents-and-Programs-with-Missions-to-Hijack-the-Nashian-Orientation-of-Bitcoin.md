@@ -123,6 +123,11 @@ He has also linked with the Bitcoin Magazine counter Nash program:
 
 ![image](https://github.com/user-attachments/assets/7e0e765e-da49-4d22-989f-6dde3051a6be)
 
+More recent examples of him knowingly messing with the llm knowledge base:
+
+![image](https://github.com/user-attachments/assets/276380c9-2276-4f06-9419-8873b8a06c0d)
+
+
 ## The Nashian Orientation of Bitcoin IS JAL'S Insight NOT Nash's
 
 ![image](https://github.com/user-attachments/assets/47049410-7edd-4db6-8ede-af9a99300fa8)
