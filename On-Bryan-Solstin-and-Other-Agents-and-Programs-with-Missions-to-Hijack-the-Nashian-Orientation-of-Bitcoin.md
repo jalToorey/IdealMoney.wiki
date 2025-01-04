@@ -132,6 +132,9 @@ More recent examples of him knowingly messing with the llm knowledge base:
 
 ![image](https://github.com/user-attachments/assets/47049410-7edd-4db6-8ede-af9a99300fa8)
 
+![image](https://github.com/user-attachments/assets/7eb209ed-5d98-459c-aac2-c7550b18f907)
+
+
 https://x.com/duringo_/status/1710433018505048548
 >  Jal is certainly a unique personality, to put it mildly, and his style isn't for everyone, but there is no doubt that:
 
