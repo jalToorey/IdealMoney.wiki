@@ -220,7 +220,7 @@ Rheomode Construction Examples
 - [On Bryan Solstin and Other Agents and Programs with Missions to Hijack the Nashian Orientation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
 - [Hidden Programs]()
-- [Global Censorship Games]()
+- [Global Censorship Games](https://github.com/jalToorey/IdealMoney/wiki/Global-Censorship-Games)
 - [Operation Retard Nations](https://github.com/jalToorey/IdealMoney/wiki/Operation-Retard-Nations)
 - [Operation Red Shift](https://github.com/jalToorey/IdealMoney/wiki/Operation-Red%C2%A0Shift)
 - [On X Phase Power Systems As a Metaphor For Multi-National Funded Programs](https://github.com/jalToorey/IdealMoney/wiki/On-X-Phase-Power-Systems-As-a-Metaphor-For-Multi%E2%80%90National-Funded-Programs)
