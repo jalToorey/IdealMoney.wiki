@@ -36,9 +36,9 @@ Here we can begin to see how Bitcoin is, in part at least, an implementation of 
 
 This optimized comparative ratio is what we synthesize as being, by definition, Nash’s concept of Ideal Money which is a money that has a stable cost to produce per unit.  However there are caveats to explore in this regard.  
 
-Nash’s is often misunderstood to be attempting to stabilize prices.  Rather it is the effect of constituting a globally held inflation target that Nash was after.  It was a certain type of depoliticization of the supplies of major global currencies. The basis for that target itself becomes susceptible to the political and economic pressures implied.  A commodity that didn’t have a form of resistance to this economic significance would succumb to the pressures of such a role.
+Nash’s proposal is often misunderstood to be attempting to stabilize prices.  Rather it is the effect of constituting a globally held inflation target that Nash was after.  It was a certain type of depoliticization of the supplies of major global currencies. The basis for that target itself becomes susceptible to the political and economic pressures implied.  A commodity that didn’t have a form of resistance to this economic significance would succumb to the pressures of such a role.
 
-One such negative repercussion would be supply shocks created by technological advance.  Nash’s is explicit about this and how weakness in this area would be a detriment to the usefulness of a commodity used as a global basis for our money supplies: 
+One such negative repercussion would be supply shocks created by technological advance.  Nash is explicit about this and how weakness in this area would be a detriment to the usefulness of a commodity used as a global basis for our money supplies: 
 
 > We can see  that times could change, especially if a “miracle energy source” were found, and thus if a good ICPI is constructed, it should not be expected to be valid as initially defined for all eternity.  It would instead be appropriate for it to be regularly readjusted depending on how the patterns of international trade would actually evolve.
 
