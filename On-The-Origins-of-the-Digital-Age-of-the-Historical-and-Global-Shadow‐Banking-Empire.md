@@ -1,6 +1,6 @@
 ## On theWealthOfChips
 
-We have a website called [theWeathOfChips](https://thewealthofchips.wordpress.com/) in which we traverse the history of gambling in relegation to money and law as it unfolded. The dissertation shows the relationship between these things and technological advances. There are many rough and unorganized insights there as well as collections on the history of the legal advancement in regard to online poker.
+We have a website called [theWeathOfChips](https://thewealthofchips.wordpress.com/) in which we traverse the history of gambling in relation to money and law as it unfolded. The dissertation shows the relationship between these things and technological advances. There are many rough and unorganized insights there as well as collections on the history of the legal advancement in regard to online poker.
 
 We find it relevant to now go over a brief legal history and consider our framework from our monetary works and tools.
 
