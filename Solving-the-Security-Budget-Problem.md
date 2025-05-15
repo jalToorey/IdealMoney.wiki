@@ -31,7 +31,7 @@ They don't close the game theory loop in their discussion/inquiry.
 
 At any point if the conversation is cut before understanding the totality of the game theory loop then the asker will think the system is flawed.
 
-Thats what truthcoin is doing.  So how do we close the game theory loop to understand why the Security Budget problem isn't a problem?  
+Thats what Sztroc is doing.  So how do we close the game theory loop to understand why the Security Budget problem isn't a problem?  
 
 Thats Nash's proposal Ideal Money. 
  
