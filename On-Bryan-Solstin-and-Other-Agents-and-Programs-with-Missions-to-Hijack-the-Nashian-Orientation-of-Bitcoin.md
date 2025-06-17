@@ -66,6 +66,11 @@ I wrote the whole Ideal Money wiki that was eventually taken down by the counter
 
 I flooded reddit and bitcoinforumtalk to the point where [others were joining in with reference to me](https://bitcointalk.org/index.php?topic=775551.15;imode)
 
+My posts were targeted with auto-down votes: 
+
+![image](https://github.com/user-attachments/assets/00342092-d752-49cf-8f31-1aef4ae17d86)
+![image](https://github.com/user-attachments/assets/f9543957-8a3b-42ab-8659-425ea1319247)
+
 I flooded the internet with the insight.  There are countless examples of this. I don't need to provide them.  I meme'd the insight into every big bitcoin name I could connect to.
 
 Its quite easy then to take all the connections I had made, and find the discussions from others that learned FROM ME of these connections and insights, and then publish them as ONE'S OWN discoveries and declare that Nash is Satoshi and Ideal Money was about Bitcoin. 
