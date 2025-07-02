@@ -1,4 +1,4 @@
-> The math here might need fixing, but the idea presented is the correct direction to think.
+_The math here might need fixing, but the idea presented is the correct direction to think._
 
 Satoshi Nakamoto stated, “Bitcoin is an implementation… Nick Szabo’s Bitgold proposal”  Here we want to explore the relationship between the two projects from a generalized view of Bitgold and in relation to Nash’s Ideal Money. 
 
