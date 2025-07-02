@@ -1,6 +1,6 @@
 ### Menger on the Origins of Money and the Relevant Definition of It
 
-In his time, Menger, inspired by newly emerging (but not yet matured) insights about the origin of man and the progress of knowledge (i.e. natural selection and the principle of falsifiability), attempted to lay out a theory of the origin of money.  It must be immediately noted, and perhaps it is not so much a coincidental phenomenon, it is often ignored that there is no perfectly objective or set definition for what is money to use to inquire into the nature of the origins of it.
+In his time, Menger, inspired by newly emerging (but not yet matured) insights about the origin of man and the progress of knowledge (i.e. natural selection and the principle of falsifiability), attempted to lay out a theory of [The Origins of Money](https://cdn.mises.org/On%20the%20Origins%20of%20Money_5.pdf).  It must be immediately noted, and perhaps it is not so much a coincidental phenomenon, it is often ignored that there is no perfectly objective or set definition for what is money to use to inquire into the nature of the origins of it.
 
 To this end however, Menger is really concerned not with the evolved variants of money per se, whatever they might be agreed upon to be, but rather the origin of the phenomenon in the first place, whatever medium that may have been: 
 
@@ -22,7 +22,7 @@ Thus the reasoned conclusion theorized is that money originated as the most sale
 
 ### Mises Extension of Menger’s Theory of the Origin of Money
 
-Notable Austrian economist Ludwig von Mises acknowledged and extended Menger’s theory in his work The Theory of Money and Credit:
+Notable Austrian economist Ludwig von Mises acknowledged and extended Menger’s theory in his works [The Theory of Money and Credit](https://mises.org/library/book/theory-money-and-credit):
 
 > The investigations of Menger have placed the theory on a new basis. But till now one thing has been neglected.
 
