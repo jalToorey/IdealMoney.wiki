@@ -165,13 +165,13 @@ Bitcoin then is predicted to end central banking, as we know it today, through t
 
 ### The Ideal Money Fallacy
 
-Eric Voskuil, co-creator and maintainer of libbitcoin implementation of Bitcoin’s consensus rules has a supporting works that purports to extend, with corrections, the austrian school of economics.  Here we accept Voskuils arguments as valid based on the premise he calls the Axiom of Resistance. 
+Eric Voskuil, co-creator and maintainer of libbitcoin implementation of Bitcoin’s consensus rules has a supporting works that purports to extend, with corrections, the Austrian school of economics.  Here we accept Voskuils arguments as valid based on the premise he calls the [Axiom of Resistance](https://github.com/libbitcoin/libbitcoin-system/wiki/Axiom-of-Resistance). 
 
 With regard to the cost necessary to secure the network Voskuil concludes:
 
 > It cannot be shown that the economy will generate sufficient fees to overpower a censor. Similarly, it cannot be shown that a censor will be willing and able to subsidize operations at any given level. It is therefore not possible to prove censorship resistance. This is why resistance to state control is axiomatic.
 
-Eric attempts to give a proper critique of John Nash’s Ideal Money however we wish to make our Selginian distinction about the want to peg major currencies to a basket of prices: 
+Eric attempts to give a proper [critique of John Nash’s Ideal Money](https://github.com/libbitcoin/libbitcoin-system/wiki/Ideal-Money-Fallacy) however we wish to make our Selginian distinction about the want to peg major currencies to a basket of prices: 
 
 > It has been proposed that the existence of an international non-political (i.e. objective) "value index" will result in people compelling states to "value target" their monies against the index, thereby eliminating price inflation. It has also been suggested that Bitcoin is such an index and will precipitate this scenario.
 
