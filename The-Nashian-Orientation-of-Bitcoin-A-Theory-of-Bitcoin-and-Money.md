@@ -143,7 +143,7 @@ It’s a strange way that Nash puts it, “confession”, but nonetheless a very
 
 Here we can think about central banks as players in a non-cooperative game of survival (if instead they worked for a cooperative end there would be no problem to solve in how to create a single global pricing trend), as institutions that arose out of our advancement of reciprocal altruism.  If it can ever be said that banks are to be put in a position to either offer a money of a favorable quality or not favorable to its customers then it has to be said that a self-interested central bank would choose the former rather than to allow itself to fade out of relevance and existence. 
 
-This is the crux of the opposition to the argument for Hyperbitcoinization, an argument for the future implication of the existence of Bitcoin which foretells of , “...a voluntary transition from an inferior currency to a superior one…”.  In this theory Daniel Krawisz suggests:
+This is the crux of the opposition to the argument for Hyperbitcoinization, an argument for the future implication of the existence of Bitcoin which foretells of , “...a voluntary transition from an inferior currency to a superior one…”.  In this theory [Daniel Krawisz suggests](https://nakamotoinstitute.org/mempool/hyperbitcoinization/):
 
 > If this happens, the currency will rapidly lose value as Bitcoin supplants it
 
