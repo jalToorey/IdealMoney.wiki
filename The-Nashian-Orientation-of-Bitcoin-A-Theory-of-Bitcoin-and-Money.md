@@ -147,7 +147,7 @@ This is the crux of the opposition to the argument for Hyperbitcoinization, an a
 
 > If this happens, the currency will rapidly lose value as Bitcoin supplants it
 
-The hyperbitcoinization theory believes that Bitcoin will induce a self perpetuating process much like an unwinding of the origin of money in regard to the market participants feelings about it essentially causing ‘fiat’ or traditional major currencies to hyperinflation out of relevance and existence.  Ironically and coincidentally this type of induced inflation has been referred to formally as “Nash Inflation”. 
+The hyperbitcoinization theory believes that Bitcoin will induce a self perpetuating process much like an unwinding of the origin of money in regard to the market participants feelings about it essentially causing ‘fiat’ or traditional major currencies to hyperinflation out of relevance and existence.  Ironically and coincidentally this type of induced inflation has been referred to formally as “[Nash Inflation](https://www.jstor.org/stable/2695951)”. 
 
 But if central banks are capable of controlling the value of their currencies, which is commonly held in mainstream economics (isn’t it?), and we expect them to act in their own self preservation then we should expect them to at least try to match the superior qualities that Bitcoin might have that customers would leave their central banked money for in droves. 
 
