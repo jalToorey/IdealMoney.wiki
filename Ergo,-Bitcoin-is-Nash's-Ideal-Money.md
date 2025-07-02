@@ -64,7 +64,7 @@ But consider a generalized formula or rather the rearranged verbal implication o
 
 This leads to the realization of the limitation that we can never predict the current/next period’s total computational efforts in order to prepare the proper difficulty adjustment. 
 
-Then then we have a simple process control problem.  We can simply set the new or next difficulty to the last period’s total mining efforts in order to re-adjust the new period to the target.
+Then then we have a simple process control problem and thus we can simply set the new or next difficulty to the last period’s total mining efforts in order to re-adjust the new period to the target!
 
 This process control solution then, if we are allowed to call Szabo’s intent to “re-group” different period’s supplies of bitgold in an optimized fashion an effort to ‘idealize’ the units, would be referable as ‘asymptotically’ Ideal Money.  In such a scenario the cost to produce the units would constantly be behind the optimized goal but always re-averaging to ‘try’ to catch up to it the next period.  For Szabo’s end it would be evermore so Ideal; for Nash’s end it would have the special stress resistance characteristic needed for use an Ideal basis.
 
