@@ -161,7 +161,7 @@ It should be noted that to witness a single global pricing system it could be ei
 
 Hyperbitcoinization my not be game theoretically sound as an event however in a long run view when all the major central banked currencies do in fact trend together, and the population is learned enough to demand the constitution of this trend, it can be understood that there might no longer be a need for such national based currency provisions (or their ability to manipulate inflation) and so are then gradually phased out (and perhaps ironically or not fade into a more primitive type collectable form). 
 
-Bitcoin then is predicted to end central banking through the Nashian orientation of it as opposed to via a hyperbitcoinization/hyperinflation event.
+Bitcoin then is predicted to end central banking, as we know it today, through the Nashian orientation of it as opposed to via a hyperbitcoinization/hyperinflation event.
 
 ### The Ideal Money Fallacy
 
