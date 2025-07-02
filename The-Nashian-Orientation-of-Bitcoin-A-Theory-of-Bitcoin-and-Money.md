@@ -46,7 +46,7 @@ Put another way, we want to understand how a market participant might value mone
 
 Nick Szabo is widely believed to be either Satoshi Nakamoto himself or part of the group that made up Satoshi Nakamoto.  Even so most bitcoin enthusiasts haven’t taken the time to dive into Nick Szabo’s works to really understand why he is such a prime candidate.  Here we expose just one such work of many that comprise a very broad understanding of our emerging knowledge of the history of our evolution and the cosmos as well as a projection of the evolution of technology and our society.  More specifically Szabo offers some theories based on his expertise and studies notably which include computer science and law.  
 
-It is not at this time so widely pointed out or discussed but in his essay Shelling Out: The Origins of Money Nick Szabo proposes a theory that extends from Mises and Menger’s theories. 
+It is not at this time so widely pointed out or discussed but in his essay [Shelling Out: The Origins of Money](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/shell.html) Nick Szabo proposes a theory that extends from Mises and Menger’s theories. 
 
 Here we must digress because since Mises and Mengers time the darwinian theory of evolution has been upgraded to consider survival of the fittest on the level of the gene such that we now expect natural order to imply genes as an artifact of evolutionary stable survival strategies.  The relevant observation Szabo draws from Dawkin’s work is the biological ability to act altruistically as an organism, or survival machine for genes as Dawkin’s calls them and us, even though altruism is otherwise seen as an evolutionary unstable strategy.  
 
