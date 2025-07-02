@@ -191,7 +191,7 @@ We have already inquired into a comparison between the nature of Ruritania versu
 
 ### Selgin’s Synthetic Commodity Money
 
-Here we turn to a more recent work from Selgin to understand a concept he calls "synthetic commodity money”.  Seglin notes the two characteristics of money being scarce and having non-monetary usefulness are unnecessarily seen as a trade-off because of our current day paradigm of money:
+Here we turn to a more recent work from Selgin to understand a concept he calls "[Synthetic Commodity Money](https://www.cato.org/sites/cato.org/files/articles/synthetic-commodity-money.pdf)”.  Selgin notes the two characteristics of money being scarce and having non-monetary usefulness are unnecessarily seen as a trade-off because of our current day paradigm of money:
 
 > The inadequacy of the standard fiat-money commodity-money dichotomy becomes evident upon considering how the conventional definitions of each sort of money actually refer to not one but two distinct characteristics: a commodity money has nonmonetary use value and is naturally or inevitably scarce; a fiat money has no nonmonetary use value and is scarce only by design.
 
