@@ -333,7 +333,7 @@ In '[Menger’s theory of money: some experimental evidence](https://www.taylorf
 
 The agents query the market and receive a probabilistic return based on the percentage of adoption of each commodity as the most saleable and update their preferences accordingly thus affecting the totality of the market.
 
-We defer to the paper for details but here we note that John Nash has a research program and history of modeling the formation of  agencies and coalitions in the context cooperative games and we think it would be useful to consider a transmutation and generalization of Selgin and Kliens efforts with respect to Nash’s work. 
+We defer to the paper for details but here we note that John Nash has [a research program and history of modeling the formation of  agencies and coalitions in the context cooperative games](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf) and we think it would be useful to consider a transmutation and generalization of Selgin and Kliens efforts with respect to Nash’s work. 
 
 Nash’s work is an exploration of the forming of agencies with the ultimate formation being a grand coalition.  We see this as analogous to the agreement implied in the adoption of a currency.  Furthermore, and with respect to Bitcoin we see the choice of node implementation as a form of agency.  Thus Nash’s research work may prove useful in both respects.
 
