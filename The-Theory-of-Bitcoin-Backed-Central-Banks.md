@@ -329,7 +329,7 @@ With scaling limits bitcoin would not serve as a high functioning currency but i
 
 ### Notes On Modeling The Acceptance Of New Currencies And Agency
 
-In 'Menger’s theory of money: some experimental evidence' Seglin and Klien puts forth a set of rules for a game which is meant to represent Carl Mengers origins of money scenario in order to test the extent of the market needed for a commodity to be work its way to become accepted by virtually all agents as the most saleable good.  
+In '[Menger’s theory of money: some experimental evidence](https://www.taylorfrancis.com/chapters/edit/10.4324/9780203072691-15/menger-theory-money-experimental-evidence-peter-klein-george-selgin)' Seglin and Klein puts forth a set of rules for a game which is meant to represent Carl Mengers origins of money scenario in order to test the extent of the market needed for a commodity to be work its way to become accepted by virtually all agents as the most saleable good.  
 
 The agents query the market and receive a probabilistic return based on the percentage of adoption of each commodity as the most saleable and update their preferences accordingly thus affecting the totality of the market.
 
