@@ -339,7 +339,7 @@ Nash’s work is an exploration of the forming of agencies with the ultimate for
 
 ### Conclusion
 
-In an early post Satoshi declares Bitcoin is an implementation of Wei Dai's b-money proposal and Nick Szabo's Bitgold proposal The scaling debate grew out of considerations of the implications of tade-offs with respect to the future real world economy and global financial system.  These considerations are documented dialogues from the cypherpunk era which include discussions and papers from Hal Finney, Nick Szabo, George Selgin, Wei Dai (who Satoshi cited).
+In an early post Satoshi declares Bitcoin is an implementation of Wei Dai's b-money proposal and Nick Szabo's Bitgold proposal. The scaling debate grew out of considerations of the implications of trade-offs with respect to the future real world economy and global financial system.  These considerations are documented dialogues from the cypherpunk era which include discussions and papers from Hal Finney, Nick Szabo, George Selgin, Wei Dai (who Satoshi cited).
 
 We can now ask if Bitcoin’s transactional throughput limitations were considered acceptable provided they did not limit Bitcoin’s ability to serve the role of a Selginian commodity, what kind of qualities would we want to preserve?  
 
