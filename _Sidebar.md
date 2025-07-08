@@ -224,8 +224,8 @@ Rheomode Construction Examples
 - [Operation Retard Nations](https://github.com/jalToorey/IdealMoney/wiki/Operation-Retard-Nations)
 - [Operation Red Shift](https://github.com/jalToorey/IdealMoney/wiki/Operation-Red%C2%A0Shift)
 - [On X Phase Power Systems As a Metaphor For Multi-National Funded Programs](https://github.com/jalToorey/IdealMoney/wiki/On-X-Phase-Power-Systems-As-a-Metaphor-For-Multi%E2%80%90National-Funded-Programs)
-- [Open Source Intelligence
-](https://github.com/jalToorey/IdealMoney/wiki/Open-Source-Intelligence)
+- [On Decentralized Open Source Intelligence
+](https://github.com/jalToorey/IdealMoney/wiki/On-Decentralized-Open-Source-Intelligence)
 
 ### Nash Program Upgrade
 
