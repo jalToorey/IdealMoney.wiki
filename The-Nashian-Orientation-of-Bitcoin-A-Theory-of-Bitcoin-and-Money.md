@@ -1,6 +1,6 @@
 ### Menger on the Origins of Money and the Relevant Definition of It
 
-In his time, Menger, inspired by newly emerging (but not yet matured) insights about the origin of man and the progress of knowledge (i.e. natural selection and the principle of falsifiability), attempted to lay out a theory of the origin of money.  It must be immediately noted, and perhaps it is not so much a coincidental phenomenon, it is often ignored that there is no perfectly objective or set definition for what is money to use to inquire into the nature of the origins of it.
+In his time, Menger, inspired by newly emerging (but not yet matured) insights about the origin of man and the progress of knowledge (i.e. natural selection and the principle of falsifiability), attempted to lay out a theory of [The Origins of Money](https://cdn.mises.org/On%20the%20Origins%20of%20Money_5.pdf).  It must be immediately noted, and perhaps it is not so much a coincidental phenomenon, it is often ignored that there is no perfectly objective or set definition for what is money to use to inquire into the nature of the origins of it.
 
 To this end however, Menger is really concerned not with the evolved variants of money per se, whatever they might be agreed upon to be, but rather the origin of the phenomenon in the first place, whatever medium that may have been: 
 
@@ -22,7 +22,7 @@ Thus the reasoned conclusion theorized is that money originated as the most sale
 
 ### Mises Extension of Menger’s Theory of the Origin of Money
 
-Notable Austrian economist Ludwig von Mises acknowledged and extended Menger’s theory in his work The Theory of Money and Credit:
+Notable Austrian economist Ludwig von Mises acknowledged and extended Menger’s theory in his works [The Theory of Money and Credit](https://mises.org/library/book/theory-money-and-credit):
 
 > The investigations of Menger have placed the theory on a new basis. But till now one thing has been neglected.
 
@@ -46,7 +46,7 @@ Put another way, we want to understand how a market participant might value mone
 
 Nick Szabo is widely believed to be either Satoshi Nakamoto himself or part of the group that made up Satoshi Nakamoto.  Even so most bitcoin enthusiasts haven’t taken the time to dive into Nick Szabo’s works to really understand why he is such a prime candidate.  Here we expose just one such work of many that comprise a very broad understanding of our emerging knowledge of the history of our evolution and the cosmos as well as a projection of the evolution of technology and our society.  More specifically Szabo offers some theories based on his expertise and studies notably which include computer science and law.  
 
-It is not at this time so widely pointed out or discussed but in his essay Shelling Out: The Origins of Money Nick Szabo proposes a theory that extends from Mises and Menger’s theories. 
+It is not at this time so widely pointed out or discussed but in his essay [Shelling Out: The Origins of Money](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/shell.html) Nick Szabo proposes a theory that extends from Mises and Menger’s theories. 
 
 Here we must digress because since Mises and Mengers time the darwinian theory of evolution has been upgraded to consider survival of the fittest on the level of the gene such that we now expect natural order to imply genes as an artifact of evolutionary stable survival strategies.  The relevant observation Szabo draws from Dawkin’s work is the biological ability to act altruistically as an organism, or survival machine for genes as Dawkin’s calls them and us, even though altruism is otherwise seen as an evolutionary unstable strategy.  
 
@@ -143,11 +143,11 @@ It’s a strange way that Nash puts it, “confession”, but nonetheless a very
 
 Here we can think about central banks as players in a non-cooperative game of survival (if instead they worked for a cooperative end there would be no problem to solve in how to create a single global pricing trend), as institutions that arose out of our advancement of reciprocal altruism.  If it can ever be said that banks are to be put in a position to either offer a money of a favorable quality or not favorable to its customers then it has to be said that a self-interested central bank would choose the former rather than to allow itself to fade out of relevance and existence. 
 
-This is the crux of the opposition to the argument for Hyperbitcoinization, an argument for the future implication of the existence of Bitcoin which foretells of , “...a voluntary transition from an inferior currency to a superior one…”.  In this theory Daniel Krawisz suggests:
+This is the crux of the opposition to the argument for Hyperbitcoinization, an argument for the future implication of the existence of Bitcoin which foretells of , “...a voluntary transition from an inferior currency to a superior one…”.  In this theory [Daniel Krawisz suggests](https://nakamotoinstitute.org/mempool/hyperbitcoinization/):
 
 > If this happens, the currency will rapidly lose value as Bitcoin supplants it
 
-The hyperbitcoinization theory believes that Bitcoin will induce a self perpetuating process much like an unwinding of the origin of money in regard to the market participants feelings about it essentially causing ‘fiat’ or traditional major currencies to hyperinflation out of relevance and existence.  Ironically and coincidentally this type of induced inflation has been referred to formally as “Nash Inflation”. 
+The hyperbitcoinization theory believes that Bitcoin will induce a self perpetuating process much like an unwinding of the origin of money in regard to the market participants feelings about it essentially causing ‘fiat’ or traditional major currencies to hyperinflation out of relevance and existence.  Ironically and coincidentally this type of induced inflation has been referred to formally as “[Nash Inflation](https://www.jstor.org/stable/2695951)”. 
 
 But if central banks are capable of controlling the value of their currencies, which is commonly held in mainstream economics (isn’t it?), and we expect them to act in their own self preservation then we should expect them to at least try to match the superior qualities that Bitcoin might have that customers would leave their central banked money for in droves. 
 
@@ -161,17 +161,17 @@ It should be noted that to witness a single global pricing system it could be ei
 
 Hyperbitcoinization my not be game theoretically sound as an event however in a long run view when all the major central banked currencies do in fact trend together, and the population is learned enough to demand the constitution of this trend, it can be understood that there might no longer be a need for such national based currency provisions (or their ability to manipulate inflation) and so are then gradually phased out (and perhaps ironically or not fade into a more primitive type collectable form). 
 
-Bitcoin then is predicted to end central banking through the Nashian orientation of it as opposed to via a hyperbitcoinization/hyperinflation event.
+Bitcoin then is predicted to end central banking, as we know it today, through the Nashian orientation of it as opposed to via a hyperbitcoinization/hyperinflation event.
 
 ### The Ideal Money Fallacy
 
-Eric Voskuil, co-creator and maintainer of libbitcoin implementation of Bitcoin’s consensus rules has a supporting works that purports to extend, with corrections, the austrian school of economics.  Here we accept Voskuils arguments as valid based on the premise he calls the Axiom of Resistance. 
+Eric Voskuil, co-creator and maintainer of libbitcoin implementation of Bitcoin’s consensus rules has a supporting works that purports to extend, with corrections, the Austrian school of economics.  Here we accept Voskuils arguments as valid based on the premise he calls the [Axiom of Resistance](https://github.com/libbitcoin/libbitcoin-system/wiki/Axiom-of-Resistance). 
 
 With regard to the cost necessary to secure the network Voskuil concludes:
 
 > It cannot be shown that the economy will generate sufficient fees to overpower a censor. Similarly, it cannot be shown that a censor will be willing and able to subsidize operations at any given level. It is therefore not possible to prove censorship resistance. This is why resistance to state control is axiomatic.
 
-Eric attempts to give a proper critique of John Nash’s Ideal Money however we wish to make our Selginian distinction about the want to peg major currencies to a basket of prices: 
+Eric attempts to give a proper [critique of John Nash’s Ideal Money](https://github.com/libbitcoin/libbitcoin-system/wiki/Ideal-Money-Fallacy) however we wish to make our Selginian distinction about the want to peg major currencies to a basket of prices: 
 
 > It has been proposed that the existence of an international non-political (i.e. objective) "value index" will result in people compelling states to "value target" their monies against the index, thereby eliminating price inflation. It has also been suggested that Bitcoin is such an index and will precipitate this scenario.
 

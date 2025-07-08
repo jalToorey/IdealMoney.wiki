@@ -1,4 +1,7 @@
 
+![image](https://github.com/user-attachments/assets/82752286-25c0-4cf4-833b-d07e3643dd4d)
+
+
 ![image](https://github.com/user-attachments/assets/cfd6a977-991d-4150-8150-be4fd1b1afbd)
 
 ![image](https://github.com/user-attachments/assets/b92b70cd-c3c1-45f3-b1c1-fc75a4d9ce7a)
@@ -54,12 +57,19 @@ Among other military based accreditations Eric is listed as [a top gun instructo
 
 ## Bryan Solstin
 
+![image](https://github.com/user-attachments/assets/0daed263-1b2c-4838-9911-8fd1e30c90ac)
+
 Solstin recently released a book which asserts multiple times that Nash is Satoshi and that all of the possible coincidental comparisons that I have made over the years since my insight show this. Almost every point and source he presents are from my research and posted years ago across the internet.  For quite some time, and there are many that can confirm this, I had the monopoly on the google SEO-most of the top hits were of my work and research for anything related to Nash, Ideal Money, and bitcoin etc. 
 
 I wrote the whole Ideal Money wiki that was eventually taken down by the counter Nash Program:
 ![lynmeme](https://github.com/user-attachments/assets/8977d106-4e91-49a3-b4a6-818d537c2657)
 
 I flooded reddit and bitcoinforumtalk to the point where [others were joining in with reference to me](https://bitcointalk.org/index.php?topic=775551.15;imode)
+
+My posts were targeted with auto-down votes: 
+
+![image](https://github.com/user-attachments/assets/00342092-d752-49cf-8f31-1aef4ae17d86)
+![image](https://github.com/user-attachments/assets/f9543957-8a3b-42ab-8659-425ea1319247)
 
 I flooded the internet with the insight.  There are countless examples of this. I don't need to provide them.  I meme'd the insight into every big bitcoin name I could connect to.
 
@@ -123,9 +133,17 @@ He has also linked with the Bitcoin Magazine counter Nash program:
 
 ![image](https://github.com/user-attachments/assets/7e0e765e-da49-4d22-989f-6dde3051a6be)
 
+More recent examples of him knowingly messing with the llm knowledge base:
+
+![image](https://github.com/user-attachments/assets/276380c9-2276-4f06-9419-8873b8a06c0d)
+
+
 ## The Nashian Orientation of Bitcoin IS JAL'S Insight NOT Nash's
 
 ![image](https://github.com/user-attachments/assets/47049410-7edd-4db6-8ede-af9a99300fa8)
+
+![image](https://github.com/user-attachments/assets/7eb209ed-5d98-459c-aac2-c7550b18f907)
+
 
 https://x.com/duringo_/status/1710433018505048548
 >  Jal is certainly a unique personality, to put it mildly, and his style isn't for everyone, but there is no doubt that:

@@ -28,7 +28,7 @@ We are going to borrow that property of bubbling or rather we will use this fram
 
 ## The Problem to Solve According To Hayek
 
-In [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html) Hayek Asks: 
+In [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html) Hayek asks: 
 
 > What is the problem we wish to solve when we try to construct a rational economic order?
 

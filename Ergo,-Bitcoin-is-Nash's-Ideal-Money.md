@@ -1,8 +1,8 @@
-> The math here might need fixing, but the idea presented is the correct direction to think.
+_The math here might need fixing, but the idea presented is the correct direction to think._
 
 Satoshi Nakamoto stated, “Bitcoin is an implementation… Nick Szabo’s Bitgold proposal”  Here we want to explore the relationship between the two projects from a generalized view of Bitgold and in relation to Nash’s Ideal Money. 
 
-Bitgold is an extension of Hal Finney’s proof of work from a writing by Nick Szabo.  Hal Finney’s Reusable Proof of Work allowed for the validation and transfer of proof of work tokens (as an extension of Adam Back’s Hash Cash idea/proposal).  In a revision of Bitgold Szabo explains the crux of Finney’s implementation as well as the limitations of it: 
+[Bitgold](https://unenumerated.blogspot.com/2005/12/bit-gold.html) by Nick Szabo is an extension of Hal Finney’s [Reusable Proof of Work](https://nakamotoinstitute.org/finney/rpow/).  Hal Finney’s Reusable Proof of Work allowed for the validation and transfer of proof of work tokens (as an extension of Adam Back’s [Hash Cash](http://www.hashcash.org/papers/hashcash.pdf)).  In a revision of Bitgold Szabo explains the crux of Finney’s implementation as well as the limitations of it: 
 
 > Hal Finney has implemented a variant of bit gold called RPOW (Reusable Proofs of Work). This relies on publishing the computer code for the "mint," which runs on a remote tamper-evident computer. The purchaser of bit gold can then use remote attestation, which Finney calls the transparent server technique, to verify that a particular number of cycles were actually performed.
 
@@ -36,9 +36,9 @@ Here we can begin to see how Bitcoin is, in part at least, an implementation of 
 
 This optimized comparative ratio is what we synthesize as being, by definition, Nash’s concept of Ideal Money which is a money that has a stable cost to produce per unit.  However there are caveats to explore in this regard.  
 
-Nash’s is often misunderstood to be attempting to stabilize prices.  Rather it is the effect of constituting a globally held inflation target that Nash was after.  It was a certain type of depoliticization of the supplies of major global currencies. The basis for that target itself becomes susceptible to the political and economic pressures implied.  A commodity that didn’t have a form of resistance to this economic significance would succumb to the pressures of such a role.
+Nash’s proposal is often misunderstood to be attempting to stabilize prices.  Rather it is the effect of constituting a globally held inflation target that Nash was after.  It was a certain type of depoliticization of the supplies of major global currencies. The basis for that target itself becomes susceptible to the political and economic pressures implied.  A commodity that didn’t have a form of resistance to this economic significance would succumb to the pressures of such a role.
 
-One such negative repercussion would be supply shocks created by technological advance.  Nash’s is explicit about this and how weakness in this area would be a detriment to the usefulness of a commodity used as a global basis for our money supplies: 
+One such negative repercussion would be supply shocks created by technological advance.  Nash is explicit about this and how weakness in this area would be a detriment to the usefulness of a commodity used as a global basis for our money supplies: 
 
 > We can see  that times could change, especially if a “miracle energy source” were found, and thus if a good ICPI is constructed, it should not be expected to be valid as initially defined for all eternity.  It would instead be appropriate for it to be regularly readjusted depending on how the patterns of international trade would actually evolve.
 
@@ -64,7 +64,7 @@ But consider a generalized formula or rather the rearranged verbal implication o
 
 This leads to the realization of the limitation that we can never predict the current/next period’s total computational efforts in order to prepare the proper difficulty adjustment. 
 
-Then then we have, I am told, a simple process control problem.  We can simply set the new or next difficulty to the last period’s total mining efforts in order to re-adjust the new period to the target.
+Then then we have a simple process control problem and thus we can simply set the new or next difficulty to the last period’s total mining efforts in order to re-adjust the new period to the target!
 
 This process control solution then, if we are allowed to call Szabo’s intent to “re-group” different period’s supplies of bitgold in an optimized fashion an effort to ‘idealize’ the units, would be referable as ‘asymptotically’ Ideal Money.  In such a scenario the cost to produce the units would constantly be behind the optimized goal but always re-averaging to ‘try’ to catch up to it the next period.  For Szabo’s end it would be evermore so Ideal; for Nash’s end it would have the special stress resistance characteristic needed for use an Ideal basis.
 
@@ -134,4 +134,4 @@ Notice we haven’t limited the supply but only governed quality of units from t
 
 Bitgold with a process control solution does render Bitgold to have a similar characteristic that Bitcoin has with the difficulty adjustment algorithm.  Bitcoin has much more complex stages of evolution, however, here we mean to call attention to the concept of mean block time that is the effect of the difficulty adjustment algorithm that Satoshi implemented with Bitcoin.  
 
-We have already noted that Bitcoin as a low cost settlement medium would imply convergence of competitive valuation of major currencies should Bitcoin become a significant player on the global scale. Furthermore and finally, we make the observation, ergo, units of Bitcoin as an extension of, or produced in relation to, the asymptotically Ideal and constant supply rate of blocks, are then and thus themselves by Nash’s definition, Ideal Money.
+We have already noted that Bitcoin as a low cost settlement medium would imply convergence of competitive valuation of major currencies should Bitcoin become a significant player on the global scale. Furthermore and finally, we make the observation, ergo, units of Bitcoin as an extension of, or produced in relation to, the asymptotically Ideal and constant supply rate of blocks, are then and thus themselves by Nash’s definition, ideal money (lower case).

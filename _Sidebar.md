@@ -111,7 +111,7 @@ Rheomode Construction Examples
 - [On the Runation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Runation-of-Bitcoin)
 - [di‐vi‐nation](https://github.com/jalToorey/IdealMoney/wiki/di%E2%80%90vi%E2%80%90nation)
 - [On the Inscriptation of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Inscriptation-of-Bitcoin)
-- [On the Volitation of Bitcoin and the Quantum Extension of Such](https://github.com/jalToorey/IdealMoney/wiki/On-the-Volitation-of-Bitcoin-and-the-Quantum-Extension-of-Such)
+- [On the Vaultation of Bitcoin and the Quantum Extension of Such](https://github.com/jalToorey/IdealMoney/wiki/On-the-Vaultation-of-Bitcoin-and-the-Quantum-Extension-of-Such)
 - [To Integrate](https://github.com/jalToorey/IdealMoney/wiki/To-Integrate)
 
 
@@ -209,7 +209,6 @@ Rheomode Construction Examples
 - [Pyramids and Blockchaining as Accidental Ideal Money Bases](https://github.com/jalToorey/IdealMoney/wiki/Pyramids-and-Blockchaining-as-Accidental-Ideal-Money-Bases)
 - [On Concordance Among Otherwise Discordant or Fragmented Realities](https://github.com/jalToorey/IdealMoney/wiki/On-Concordance-Among-Otherwise-Discordant-or-Fragmented-Realities)
 
-
 # Programs
 - [On the Double Edged Nature of Program Names and Mission Statements](https://github.com/jalToorey/IdealMoney/wiki/On-the-Double-Edged-Nature-of-Program-Names-and-Mission-Statements)
 - [On The Commutation of The Ordination of The Origination of COVID](https://github.com/jalToorey/IdealMoney/wiki/On-The-Commutation-of-The-Ordination-of-The-Origination-of-COVID)
@@ -221,9 +220,12 @@ Rheomode Construction Examples
 - [On Bryan Solstin and Other Agents and Programs with Missions to Hijack the Nashian Orientation of Bitcoin
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Bryan-Solstin-and-Other-Agents-and-Programs-with-Missions-to-Hijack-the-Nashian-Orientation-of-Bitcoin)
 - [Hidden Programs]()
-- [Global Censorship Games]()
-- [Operation Retard Nations](https://github.com/jalToorey/IdealMoney/wiki/Operation-Retard-Nations)]
+- [Global Censorship Games](https://github.com/jalToorey/IdealMoney/wiki/Global-Censorship-Games)
+- [Operation Retard Nations](https://github.com/jalToorey/IdealMoney/wiki/Operation-Retard-Nations)
 - [Operation Red Shift](https://github.com/jalToorey/IdealMoney/wiki/Operation-Red%C2%A0Shift)
+- [On X Phase Power Systems As a Metaphor For Multi-National Funded Programs](https://github.com/jalToorey/IdealMoney/wiki/On-X-Phase-Power-Systems-As-a-Metaphor-For-Multi%E2%80%90National-Funded-Programs)
+- [On Decentralized Open Source Intelligence
+](https://github.com/jalToorey/IdealMoney/wiki/On-Decentralized-Open-Source-Intelligence)
 
 ### Nash Program Upgrade
 

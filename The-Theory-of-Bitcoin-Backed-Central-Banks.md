@@ -191,11 +191,11 @@ We have already inquired into a comparison between the nature of Ruritania versu
 
 ### Selgin’s Synthetic Commodity Money
 
-Here we turn to a more recent work from Selgin to understand a concept he calls "synthetic commodity money”.  Seglin notes the two characteristics of money being scarce and having non-monetary usefulness are unnecessarily seen as a trade-off because of our current day paradigm of money:
+Here we turn to a more recent work from Selgin to understand a concept he calls "[Synthetic Commodity Money](https://www.cato.org/sites/cato.org/files/articles/synthetic-commodity-money.pdf)”.  Selgin notes the two characteristics of money being scarce and having non-monetary usefulness are unnecessarily seen as a trade-off because of our current day paradigm of money:
 
 > The inadequacy of the standard fiat-money commodity-money dichotomy becomes evident upon considering how the conventional definitions of each sort of money actually refer to not one but two distinct characteristics: a commodity money has nonmonetary use value and is naturally or inevitably scarce; a fiat money has no nonmonetary use value and is scarce only by design.
 
-Thus Selgin takes these traits of money and extends them out as a matrix to illuminate a hidden type of money he calls ‘synthetic commodity money’-money that is scarce and has no monetary use. This type of money by definition has the scarcity properties of a commodity like gold but has no other non-monetary use case.  The relevance of course is that such a money COULD serve as the commodity money for Ruritania but it is not well understood how it could arise to be a money in the first place if it doesn’t gain its market valuation from the gauntlet of trading in the market. More formally stated:
+Thus Selgin takes these traits of money and extends them out as a matrix to illuminate a hidden type of money he calls ‘synthetic commodity money’. This type of money has the scarcity properties of a commodity like gold but has no non-monetary use case.  The relevance of course is that such a money COULD serve as the commodity money for Ruritania but it is not well understood how it could arise to be a money in the first place if it doesn’t gain its market valuation from the gauntlet of trading in the market. More formally stated:
 
 > Such money consists of objects or units which, though lacking nonmonetary value, are absolutely rather than contingently scarce. More generally a synthetic commodity money is money that lacks nonmonetary value but is nevertheless reproducible only at a positive and rising marginal production cost, if indeed it can be reproduced at any cost at all.
 
@@ -215,7 +215,7 @@ Here we make a step towards a more formal consideration of the type of backwards
 
 In the above example in an initial context what was issued as a central banked fiat money, because the issuer was at some point literally unable to issue more prints, the money was picked up by a later evolving economy as if it were scarce and thus (synthetic) commodity money.  Thus we have the transmutation of a currency's roles depending on its context. This is an important point going forward but also an important consideration in regard to the history of money and requires further inquiry.
 
-Here we note it should be explored the concept of Szabo’s closed loop economic cycles (we now call Kula Rings) in comparison with electrical induction to describe the transfer of ‘economic’ energy from one Kula Ring to an emerging one where one type of money or commodity from one system might provide a different type of money for a different system even though it's the same medium. The implied increase of efficiency then can be modeled as if the commoditization of a new energy source.  We also mean for transmutation to be applied to the biological realm implying this theory to be unifying.  
+Here we note it should be explored the concept of Szabo’s closed loop economic cycles (we now call Kula Rings) described in his essay [Shelling Out](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/shell.html) in comparison with electrical induction to describe the transfer of ‘economic’ energy from one Kula Ring to an emerging one where one type of money or commodity from one system might provide a different type of money for a different system even though it's the same medium. The implied increase of efficiency then can be modeled as if the commoditization of a new energy source.  We also mean for transmutation to be applied to the biological realm implying this theory to be unifying.  
 
 ### The Transmutation of the Global Financial System
 
@@ -271,11 +271,11 @@ At the extreme of the scaling debate we can consider the idea of Bitcoin somehow
 
 One such theory proposed is colloquially known as Hyperbitcoinization where, “...any hapless currency that stands in Bitcoin's path of total world domination. If this happens, the currency will rapidly lose value as Bitcoin supplants it."
 
-Hyperbitcoinization is contrasted with a hyperinflation event where the former causes devaluation and dissolution of competing currencies regardless of their issuance: 
+[Hyperbitcoinization](https://nakamotoinstitute.org/mempool/hyperbitcoinization/) as defined by Daniel Krawisz is contrasted with a hyperinflation event where the former causes devaluation and dissolution of competing currencies regardless of their issuance: 
 
 > There are two essential differences between hyperinflation and hyperbitcoinization. The first is that a currency hyperinflates with restricted competition from other currencies, whereas hyperbitcoinization happens because of competition with Bitcoin. This is because capital controls are much more effective on other fiat currencies than on Bitcoin, so it is easy for Bitcoin to cross borders and compete with anything.
 
-> The second is that in a hyperinflation, the government expands the money supply to outpace people's inflation expectations. Demonetization occurs as a result of their destructive interaction. Whereas a hyperbitcoinization event need not be accompanied by any change in the supply of either currency.~https://nakamotoinstitute.org/mempool/hyperbitcoinization/
+> The second is that in a hyperinflation, the government expands the money supply to outpace people's inflation expectations. Demonetization occurs as a result of their destructive interaction. Whereas a hyperbitcoinization event need not be accompanied by any change in the supply of either currency.
 
 ### A Gold Like Bitcoin Standard
 
@@ -329,17 +329,17 @@ With scaling limits bitcoin would not serve as a high functioning currency but i
 
 ### Notes On Modeling The Acceptance Of New Currencies And Agency
 
-In 'Menger’s theory of money: some experimental evidence' Seglin and Klien puts forth a set of rules for a game which is meant to represent Carl Mengers origins of money scenario in order to test the extent of the market needed for a commodity to be work its way to become accepted by virtually all agents as the most saleable good.  
+In '[Menger’s theory of money: some experimental evidence](https://www.taylorfrancis.com/chapters/edit/10.4324/9780203072691-15/menger-theory-money-experimental-evidence-peter-klein-george-selgin)' Seglin and Klein puts forth a set of rules for a game which is meant to represent Carl Mengers origins of money scenario in order to test the extent of the market needed for a commodity to be work its way to become accepted by virtually all agents as the most saleable good.  
 
 The agents query the market and receive a probabilistic return based on the percentage of adoption of each commodity as the most saleable and update their preferences accordingly thus affecting the totality of the market.
 
-We defer to the paper for details but here we note that John Nash has a research program and history of modeling the formation of  agencies and coalitions in the context cooperative games and we think it would be useful to consider a transmutation and generalization of Selgin and Kliens efforts with respect to Nash’s work. 
+We defer to the paper for details but here we note that John Nash has [a research program and history of modeling the formation of  agencies and coalitions in the context cooperative games](https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/AGENCIES_and_COOPERATIVE_GAMES/Summer.Meetings.2010.r.710/Berlin.short.316.study/Nash2008.AK.pdf) and we think it would be useful to consider a transmutation and generalization of Selgin and Kleins efforts with respect to Nash’s work. 
 
 Nash’s work is an exploration of the forming of agencies with the ultimate formation being a grand coalition.  We see this as analogous to the agreement implied in the adoption of a currency.  Furthermore, and with respect to Bitcoin we see the choice of node implementation as a form of agency.  Thus Nash’s research work may prove useful in both respects.
 
 ### Conclusion
 
-In an early post Satoshi declares Bitcoin is an implementation of Wei Dai's b-money proposal and Nick Szabo's Bitgold proposal The scaling debate grew out of considerations of the implications of tade-offs with respect to the future real world economy and global financial system.  These considerations are documented dialogues from the cypherpunk era which include discussions and papers from Hal Finney, Nick Szabo, George Selgin, Wei Dai (who Satoshi cited).
+In an early post Satoshi declares Bitcoin is an implementation of Wei Dai's b-money proposal and Nick Szabo's Bitgold proposal. The scaling debate grew out of considerations of the implications of trade-offs with respect to the future real world economy and global financial system.  These considerations are documented dialogues from the cypherpunk era which include discussions and papers from Hal Finney, Nick Szabo, George Selgin, Wei Dai (who Satoshi cited).
 
 We can now ask if Bitcoin’s transactional throughput limitations were considered acceptable provided they did not limit Bitcoin’s ability to serve the role of a Selginian commodity, what kind of qualities would we want to preserve?  
 
