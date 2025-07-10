@@ -157,7 +157,7 @@ He attaches this citation to the word ‘valueless’ in this sentence of the pr
 
 Here, we can attempt to make a Szabonian deconstruction of Mises{Locke{money}} that our 3 judges would hopefully approve of.  Although we are probably running into computational limits or in other words we might be worried that Locke will send us on more deconstruction efforts in order to understand his points to our 3 judges satisfaction (and also to Locke’s satisfaction and his schools’ satisfaction etc). 
 
-It seems maybe Mises is referring to this sentiment of Locke’s (we expected to be corrected  by our judges otherwise):
+It seems maybe Mises is referring to this sentiment of Locke’s (we expect to be corrected  by our judges otherwise):
 
 > ....For Mankind, having consented to put an imaginary Value upon Gold and
 Silver by reason of their Durableness, Scarcity, and not being very liable to be
