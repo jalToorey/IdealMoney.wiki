@@ -116,7 +116,7 @@ It is our wrapper to suggest that Mises extends the marginal utility theory to p
 
 Mises is responding to the observation that:
 
-1.  Money is subject to the same universal laws as other market goods, and
+1. Money is subject to the same universal laws as other market goods, and
 2. Our want of money comes from the amount of market goods it buys,
 
 But how does money attract our want for it if we don’t know the amount of goods it buys beforehand?
