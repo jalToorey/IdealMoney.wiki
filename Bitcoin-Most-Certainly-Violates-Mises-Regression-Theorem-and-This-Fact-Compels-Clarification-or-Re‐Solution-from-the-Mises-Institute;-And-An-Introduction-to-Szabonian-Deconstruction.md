@@ -125,7 +125,7 @@ It is Mises Regression Theorem that addresses and re-solve this ‘apparent’ c
 
 > Those who have realized the significance of historically transmitted values in the determination of the objective exchange value of money will not find great difficulty in escaping from this apparently circular argument.
 
-To do this in his he puts forth the concept of the continuity of prices from the time when a money was a commodity to whenever the time of observation of them is:
+To explain this, he introduces the concept of price continuity—from the time a money functioned as a commodity to the point at which it is observed as money:
 
 > Once an exchange ratio between money and commodities has been established in the market, it continues to exercise an influence beyond the period during which it is maintained; it provides the basis for the further valuation of money. Thus the past objective exchange value of money has a certain significance for its present and future valuation. The money prices of today are linked with those of yesterday and before, and with those of tomorrow and after.
 
