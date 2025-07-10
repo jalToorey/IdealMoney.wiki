@@ -469,6 +469,6 @@ Mises Theory of Human Action explains that his school of thought is an extension
 
 In a sense it can be viewed as if it’s a system that evolved to state its own consistency. We find that interesting, however, in sincere defense Mises means to say he means to expound on a system based on logic, such that if done correctly, no empirical observations could disprove it.  
 
-If this is still unpalatable just consider the caution that witnessing a phenomenon is only proof so far as a magician can fool an audience. Mises system means to caution against this, or against making historically based deductions and assert them as economic laws. 
+If this is still unpalatable just consider the caution that witnessing a phenomenon is only proof so far as a magician can fool an audience. Mises system means to caution against this, or against making historically based deductions and asserting them as economic laws. 
 
 For this it's interesting to consider and very important that Mises would perhaps point out that if the regression theorem has been invalidated it's not because of the existence of Bitcoin-you don’t invalidate reason with empirical evidence.  But yet we can see how in this context it's still important we have it as an apparent natural counter-example.
