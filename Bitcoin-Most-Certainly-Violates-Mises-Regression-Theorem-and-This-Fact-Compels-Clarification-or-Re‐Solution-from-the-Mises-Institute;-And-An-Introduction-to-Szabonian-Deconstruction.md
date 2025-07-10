@@ -70,7 +70,7 @@ Through Szabonian deconstruction, we unwrap from Mises regression theorem xc’s
 
 Although we can't claim a perfectly impartial (unwrapped) view we want to understand Mises regression theorem by MISES’ sincere intent of it.  We want Mises, if he were here today, to approve of our application of his idea in regard to our inquiry into whether or not bitcoin violates the principle he explains.  
 
-xc and Rothbard may not have given or used a framework to view Mises regression theorem that Mises would approve of and we so have to take great caution in how we tease out Mises intentions from his texts.  
+xc and Rothbard may not have given or used a framework to view Mises regression theorem that Mises would approve of and so we have to take great caution in how we tease out Mises intentions from his texts.  
 
 Here we have an appropriate dual functioning judge on the accuracy of our finding but one that is only unbiased for sure in a certain sense.
 
