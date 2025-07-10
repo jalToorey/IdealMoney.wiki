@@ -286,7 +286,7 @@ Left undefended Bitcoin will have defeated it.
 
 Szabo got the idea of construction/deconstruction we are referring to from objects he wrapped. Our phrase “Szabonian construction” is our wrapper or our interpretation, evolution, and useful application of his ideas in this regard.
 
-The ‘Szabonian’ aspect speaks to how the construction of our inquiry, or how the presentation of the argument of this essay, aligns with Szabo’s work. But in this essay this is more done by example rather than explaining how or why the examples are relevant. 
+The ‘Szabonian’ aspect speaks to how the construction of our inquiry or how the presentation of the argument of this essay aligns with Szabo’s work. But in this essay this is more done by example rather than explaining how or why the examples are relevant. 
 
 Szabo gives us an explanation and some ideas for re-solving discordance of objects:
 
