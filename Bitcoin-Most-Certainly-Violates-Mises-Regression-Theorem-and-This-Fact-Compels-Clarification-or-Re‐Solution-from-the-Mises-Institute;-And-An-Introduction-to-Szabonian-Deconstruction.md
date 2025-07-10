@@ -30,7 +30,7 @@ Szabonian deconstruction is our construction or re-framing of something Nick Sza
 
 Our example of xc gives us a good starting point for how we can use language to carefully highlight different ‘lenses’ from which a presenter is meaning to induce their viewership to view and consider something from and the exploration of Bitcoin’s potential violation of Mises regression theorem gives us a very good case study of the usefulness of Szabonian deconstruction. 
 
-Here I think it is also helpful if we refer to each source of explanation as ‘wrapping’ the phenomenon in question in an intentionally helpful ‘interface’.  To deconstruct such an ‘interface’, to separate the presenter’s contribution, opinions, biases etc, from the source material that they (the presenter) referrers to (also called their ‘object’) then is in some way to unwrap it.  
+Here I think it is also helpful if we refer to each source of explanation as ‘wrapping’ the phenomenon in question in an intentionally helpful ‘interface’.  To deconstruct such an ‘interface’, to separate the presenter’s contribution, opinions, biases etc, from the source material that they (the presenter) refers to (also called their ‘object’) then is in some way to unwrap it.  
 
 Objects, wrappers, wrapping, interfaces are computer science lingo. We are purposefully mixing computer science into the lexicon of this essay and purposefully being loose and informal while doing so as part of our inquiry and experiment.
 
