@@ -54,7 +54,7 @@ We should note a paragraph as simple and short as the previous has many pitfalls
 
 Conversely if we wrap something in an explanation, we expect, especially if we made it more useful, that we added complexity.  
 
-We also don’t need, at this time, to define what is ‘useful’ in this context, but no doubt later in proceeding essays it will be conducive with ‘that which more people use’ etc.
+We also don’t need, at this time, to define what is ‘useful’ in this context, but no doubt later in subsequent essays it will be conducive with ‘that which more people use’ etc.
 
 ### Possible Agreeable Lexicon and Symbols
 
@@ -227,7 +227,7 @@ Moreover if Bitcoin isn’t a money, that you CAN buy things with it, and that i
 
 How well would the argument sit with the general audience that Bitcoin simply MUST have a non-monetary use case but that no one can show what it is and it seems easier to argue that it doesn’t? How did such a use case create a market value for market participants if no one knows what that use case was?
 
-At the root and heart of Misean theory, based in praxeology (a word we will explore later), you cannot prove that Bitcoin is a money, simply because ‘it has a price regardless that the Miseans can’t come up with a non-money based use case’. However, we also suggest it would be really hard to convince an impartial observer that Bitcoin isn’t money by the Misean schools definition, if they spent any amount of time with Mises’ works (note: we mean to Szabonian deconstruct money in a proceeding essay and include an inquiry into the Misean definition of it).
+At the root and heart of Misean theory, based in praxeology (a word we will explore later), you cannot prove that Bitcoin is a money, simply because ‘it has a price regardless that the Miseans can’t come up with a non-money based use case’. However, we also suggest it would be really hard to convince an impartial observer that Bitcoin isn’t money by the Misean schools definition, if they spent any amount of time with Mises’ works (note: we mean to Szabonian deconstruct money in a subsequent essay and include an inquiry into the Misean definition of it).
 
 Although such effort is not likely to be expended, it's not necessary anyways.  
 
