@@ -205,7 +205,7 @@ Thus the 3 judges (admittedly we can only really consult Mises as a judge throug
 
 ### Our Wrapped Representation of Mises Regression Theorem Or The Satisfactory Representation of It
 
-The logic behind the theorem is very well and succinctly captured in this paragraph (an assertion statement is to be judged):
+The logic behind the theorem is very well and succinctly captured in this paragraph (an assertion to be judged):
 
 > If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use.
 
