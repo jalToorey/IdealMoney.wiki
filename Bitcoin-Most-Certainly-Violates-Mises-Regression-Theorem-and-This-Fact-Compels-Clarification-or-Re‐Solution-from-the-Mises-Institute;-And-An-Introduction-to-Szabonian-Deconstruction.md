@@ -323,7 +323,7 @@ Obviously Satoshi’s authority and opinion should have no bearing on reason but
 
 Perhaps too judges can take note how under the scrutiny of the leadup arguments of this essay it appear even more so (than to the otherwise average and impartial reader that hadn’t traversed this essay) of Satoshi’s sentiments that Satoshi was in fact PROPERLY speaking to the question and problem of whether or not Bitcoin satisfies or breaks the intention of mises regression theorem explanation.
 
-He gave a very good and clear answer that he believes a medium with no non-monetary usefulness can become money, and at least by the way he explains (ie as a szabonian collectible).
+He gave a very good and clear answer that he believes a medium with no non-monetary usefulness can become money, and at least by the way he explains (ie as a [Szabonian collectible](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/shell.html)).
 
 ### Previous Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
