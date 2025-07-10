@@ -82,7 +82,7 @@ Here however truth and justice to reason do not go unguarded, because they have 
 
 ### In Mises Own Words (But Translated Into English (But While He Was Alive and After he Revised))
 
-Obviously we want to refer to Mises' own words however we must note that not only are we traversing the contexts of culture and time but Mises originally wrote the Theory of Money and Credit in German and it was translated into English.  Although Mises was alive made later revisions such that it seems he was able to supervise the translation to the extent that he did.  
+Obviously we want to refer to Mises' own words however we must note that not only are we traversing the contexts of culture and time but Mises originally wrote the Theory of Money and Credit in German and it was translated into English.  Although Mises was alive and made later revisions such that it seems he was able to supervise the translation to the extent that he did.  
 
 In this essay we feel we make a case satisfactory to the general reader and the Mises institute,  that the translation component doesn’t affect our ability to understand Mises regression theory.
 
