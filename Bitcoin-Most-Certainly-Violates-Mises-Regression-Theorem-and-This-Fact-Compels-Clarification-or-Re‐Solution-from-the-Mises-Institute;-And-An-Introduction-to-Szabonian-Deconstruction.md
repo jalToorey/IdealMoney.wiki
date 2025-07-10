@@ -434,7 +434,7 @@ Davidson/Block continue:
 
 ### The Conclusion of Our Dual Purpose Essay
 
-It is for the general audience and the Mises institute to decide whether or not Davidson/Block have made a proper deconstruction or rather have wrapped Mises original intention of the regression theorem in her own interface. 
+It is for the general audience and the Mises institute to decide whether or not Davidson/Block have made a proper deconstruction or rather have wrapped Mises original intention of the regression theorem in their own interface. 
 
 But now we have laid grounds to consider a comparison and relevance to the system or school of Misean thought with the concepts of godel consistency and completeness.  
 
