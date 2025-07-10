@@ -384,7 +384,7 @@ More specifically they contend:
 
 Without first going into the reasoning we can say (and expect the general reader to follow) we take issue with this assertion for reason and examples such as Mises exact English wording: 
 
-> If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins…
+> If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins it already possesses an objective exchange value based on some other use.
 
 And this comes from a section entitled: 
 
