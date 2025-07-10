@@ -436,7 +436,7 @@ Davidson/Block continue:
 
 It is for the general audience and the Mises institute to decide whether or not Davidson/Block have made a proper deconstruction or rather have wrapped Mises original intention of the regression theorem in their own interface. 
 
-But now we have laid grounds to consider a comparison and relevance to the system or school of Misean thought with the concepts of godel consistency and completeness.  
+But now we have laid grounds to consider a comparison and the relevance to the system or school of Misean thought with the concepts of godel consistency and completeness.  
 
 In the situation Bitcoin has put the Misean school in it is as if they (the school supporters) had asserted their consistency and ran into a contradiction that although started in nature ended up allegedly and apparently corrupting the consistency of the system itself. 
 In such a scenario we would expect to see humans in real time ‘defend their gods’ so to speak.  We can think of such responses in regard to Szabo’s possible synthetic (ie merging ideas) based responses:
