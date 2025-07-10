@@ -114,7 +114,7 @@ It is our wrapper to suggest that Mises extends the marginal utility theory to p
 
 > …the marginal-utility theory attempts to base the exchange value of goods on the degree of their utility to the individual, the degree of utility of money to the individual quite obviously depends on its exchange value, since money can have utility only if it has exchange value, and the degree of the utility is determined by the level of the exchange value. Money is valued subjectively according to the amount of consumable goods that can be obtained in exchange for it, or according to what other goods have to be given in order to obtain the money needed for making payments. The marginal utility of money to any individual, that is, the marginal utility derivable from the goods that can be obtained with the given quantity of money or that must be surrendered for the required money, presupposes a certain exchange value of the money; so the latter cannot be derived from the former. 
 
-Mises is responding to the observation that if:
+Mises is responding to the observation that:
 
 1.  Money is subject to the same universal laws as other market goods, and
 2. Our want of money comes from the amount of market goods it buys,
