@@ -278,7 +278,7 @@ In order to extend Szabo’s concept of deconstruction and the formalization of 
 
 ### Re-visiting The Propriety of Action
 
-This charge to be defended ignites an interesting experiment to observe as the Misean school struggles to re-solve the apparent discordance that the general reader will no doubt see.  If left unresolved, then the general reader cannot sympathize with the school and its uselessness, as opposed to a general usefulness,  will cause it to fall out of favor and history.
+This charge to be defended ignites an interesting experiment to observe as the Misean school struggles to re-solve the apparent discordance that the general reader will no doubt see.  If left unresolved, then the general reader cannot sympathize with the school and its uselessness, as opposed to a general usefulness, and this will cause it to fall out of favor and history.
 
 Left undefended Bitcoin will have defeated it.
 
