@@ -172,18 +172,17 @@ After wasting so much time expounding on the supporting historical evidence to h
 
 Saifedean leaves the Mises system behind.
 
-## On the Saifdeanian Construct of the Nature and Causes of the Wealth of Nations
+## On the Saifedeanian Construct of the Nature and Causes of the Wealth of Nations
 
 Saifedean seems to have forgotten he claims to be from the Austrian school making such bold assertions to suggest caution implies correlation:
 
-Human civilization flourished in times and places where sound money was widely adopted, while unsound money all too frequently coincided with civilizational decline and societal collapse.
+> Human civilization flourished in times and places where sound money was widely adopted, while unsound money all too frequently coincided with civilizational decline and societal collapse.
 
-
-More likely he and his readership are engaged in careless cooperation where one can make baseless assertion such as the following as if they are proper and valid deductions of reason:
+More likely he and his readership are engaged in careless cooperation where one can make baseless assertions such as the following as if they are proper and valid deductions of reason:
 
 > Whether in Rome, Constantinople, Florence, or Venice, history shows that a sound monetary standard is a necessary prerequisite for human flourishing, without which society stands on the precipice of barbarism and destruction.
 
-These are rather statements that would get one kicked out of MIses school.  And it would be a travesty of logic to try to resolve the discordance by denying the very division between the praxeological and non-praxeological schools of economics.
+These are rather statements that would get one kicked out of Mises school.  And it would be a travesty of logic to try to resolve the discordance by denying the very division between the praxeological and non-praxeological schools of economics.
 
  “My axioms aren’t inconsistent with yours” as a newly adopted axiom to deal with such obvious inconsistency isn’t likely to meme.
 
