@@ -282,7 +282,7 @@ Saifdean references a broader view of the global monetary system via a citation 
 
 > A truly International Monetary System would be one where the whole world possessed a homogeneous currency such as obtains within separate countries and where its flow between regions was left to be determined by the results of the action of all individuals.5 
 
-Never again would gold return to being the world's homogeneous currency, with central banks' monopoly position and restrictions on gold ownership forcing people to use national government moneys. The introduction of bitcoin, as a currency native to the Internet superseding national borders and outside the realm of governmental control, offers an intriguing possibility for the emergence
+> Never again would gold return to being the world's homogeneous currency, with central banks' monopoly position and restrictions on gold ownership forcing people to use national government moneys. The introduction of bitcoin, as a currency native to the Internet superseding national borders and outside the realm of governmental control, offers an intriguing possibility for the emergence
 
 He then referencing the Bretton Woods conference outcome noting it to be so bad it makes Keynes look not so unhinged (this is because Keynes proposal was NOT chosen for new monetary order as result of the conference): 
 
