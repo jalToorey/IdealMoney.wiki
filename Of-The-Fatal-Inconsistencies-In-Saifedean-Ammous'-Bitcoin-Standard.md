@@ -97,18 +97,17 @@ We believe that Mises would agree and we believe the Mises Institute will loudly
 
 As Saifedean continues down the path of implying that historical examples lay support to the arguments he extends we notice something about how he paints the concepts of what is hard money and easy money, or good money and bad money etc:
 
-
-Other ancient forms of money include cattle, cherished for their nutritional value, as they were one of the most prized possessions anyone could own and were also salable across space due to their mobility. Cattle continue to play a monetary role today, with many societies using them for payments, especially for dowries. Being bulky and not easily divisible, however, meant cattle were not very useful to solve the problems of divisibility across scales, and so another form of money coexisted along with cattle, and that was salt.
+> Other ancient forms of money include cattle, cherished for their nutritional value, as they were one of the most prized possessions anyone could own and were also salable across space due to their mobility. Cattle continue to play a monetary role today, with many societies using them for payments, especially for dowries. Being bulky and not easily divisible, however, meant cattle were not very useful to solve the problems of divisibility across scales, and so another form of money coexisted along with cattle, and that was salt.
 
 Up until now it seems the general Bitcoiner and Saifedeanian as well as anyone from the Austrian schools that should take contention has missed the aforementioned inconsistency in his presentation.  But furthermore we present the argument that the way Saifedean explains and draws out the concept of money would leave Mises in shock and horror. 
 
 The idea that ‘cows are good money because they can walk’ and that they were not easily divisible thus meant  other money existed etc. is absolutely an unfounded argument in the realm of praxeology.  
 
-Whether the general reader or Saifedeanians or Saifeadean agree or not the real relevant just is the school he claims to represent.  
+Whether the general reader or Saifedeanians or Saifeadean agree or not the real relevant judge is the school he claims to represent.  
 
 In fact his entire book is a historical account  to support the nature of money he describes in order that he might finally conclude that Bitcoin has all of the ultimate features of the ideal money.
 
-We assert in regard to our claim about Mises regression theorem that Mises would argue everything Saifedean argues makes good a good money is in fact what makes it impossible to become and thus be a money.
+We assert in regard to our claim about Mises regression theorem that Mises would argue everything Saifedean argues makes a good a good money is in fact what makes it impossible to become and thus be a money.
 
 Then from here on out we assume that Saifedean will assert the axiom that ‘this system doesn’t rely on praxeology’. And so we will use praxeology also to help defeat it.
 
