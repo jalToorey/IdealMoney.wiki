@@ -39,15 +39,15 @@ To understand Mises clearly, if you are not experienced with Praxeology, underst
 
 If Mises made a mistake with logic and reason he wouldn’t consider that a failure of his system. 
 
-However it's still a poetic experience to consider that a natural phenomenon, Bitcoin, forces praxeology to be updated, regardless that Mises meant to claim that such a thing can’t heppen.
+However it's still a poetic experience to consider that a natural phenomenon, Bitcoin, forces praxeology to be updated, regardless that Mises meant to claim that such a thing can’t happen.
 
 ## On the Nature of Praxeology
 
 The Misean school then and any school that extends praxeology, by Mises account means to extend their argument by reason alone and doesn't believe that empirical evidence or natural observations can validate or invalidate their arguments. 
 
-To some this would seem illogical, or unscientific (in a sense it is the later but we mean to explain how it is is not) since all science seems to confirm or deny its hypotheses with natural observations and experiments.  
+To some this would seem illogical, or unscientific (in a sense it is the latter but we mean to explain how it is is not) since all science seems to confirm or deny its hypotheses with natural observations and experiments.  
 
-But it's simply the extension or a different way of observing which equally views the statements that proper reason can be broken by observing a phenomenon.  
+But it's simply the extension or a different way of observing which equally views statements that proper reason can be broken by observing a phenomenon as invalid.  
 
 Our simple assertion here then is that to extend Mises and praxeology by empirical based reason is to leave the school behind and your argument unsupported by it.
 
@@ -59,13 +59,13 @@ Furthermore he has wrapped the history of money in a lens that is inconsistent w
 
 Lastly we show that Saifedean  has wrapped Szabo’s work in a nefarious attempt to convince Bitcoiners to subscribe to his system. Thankfully with our deconstruction the brilliance of Szabo’s work can begin to shine through and perhaps attract people that mean to spend proper time understanding it.
 
-## Re-visiting Our Notation for Szabonian De-construction
+## Re-visiting Our Notation for Szabonian Deconstruction
 
-Here we re-vist our notation from our previous essay with an example showing what we mean to inquire into:
+Here we revisit our notation from our previous essay with an example showing what we mean to inquire into:
 
 > Saifedean{praxeology}
 
-We want to reveal what we feel Saifedean wrapped praxeology (Mises system) with in order to make his argument so it can be shown what praxeology is, without Saifedean’s wrapper, to those that are accustomed to see praxeology through his lens. 
+We want to reveal what we feel Saifedean wrapped praxeology (Mises system) with in order to make his argument so it can be shown what praxeology is, without Saifedean’s wrapper to those that are accustomed to see praxeology through his lens. 
 
 We meant to show the following to be invalid:
 
@@ -78,7 +78,7 @@ Saifedean claims to be of the Austrian school of thought, and references Mises o
 
 > Seashells are another monetary medium that was widely used in many places around the world, from North America to Africa and Asia. Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily
 
-By examining the history of the tools and materials that have been employed in the role of money throughout history, we are able to discern the characteristics that make for good money and the ones that make for bad money. Only with this background in place can we then move on to understand how Bitcoin functions and what its role as a monetary medium is.
+> By examining the history of the tools and materials that have been employed in the role of money throughout history, we are able to discern the characteristics that make for good money and the ones that make for bad money. Only with this background in place can we then move on to understand how Bitcoin functions and what its role as a monetary medium is.
 
 
 ## Resolving Saifedean Construction of Praxeology With The Apparent Discordance of His Construction with Praxeology With the Addition of the Axiom of Consistency
