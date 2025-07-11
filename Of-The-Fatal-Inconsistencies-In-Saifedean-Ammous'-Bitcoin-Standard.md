@@ -334,9 +334,9 @@ What is it about cattle that makes them money and simply not commodities for tra
 
 It can’t be because people make payments with them. That's not a money only quality. To say ‘something you make a payment with is therefore money’ is a semantic fallacy of reasoning.
 
-Are cattle money because people keep them for later as an intermediate commodity to sell on the market for goods they want after first buying it with some other goods?  And what of the milk they produce and the land they need and the food they eat.  Is this really an intermediate commodity, a medium of exchange, or the product of land and labor and a commodity the cattle owner brings to the market or gifts to another?
+Are cattle money because people keep them for later as an intermediate commodity to sell on the market for goods they want after first buying them with some other goods?  And what of the milk they produce and the land they need and the food they eat.  Is this really an intermediate commodity, a medium of exchange, or the product of land and labor and a commodity the cattle owner brings to the market or gifts to another?
 
-Is it because cattle can be used to buy anything on the market aka they are the most saleable good (although no doubt for much of mankind the one of largest most indivisible goods or money of the market commodities available)?
+Is it because cattle can be used to buy anything on the market aka they are the most saleable good (although no doubt for much of mankind one of largest most indivisible goods or money of the market commodities available)?
 
 None of these things, no doubt to the surprise of Saifedeanians, are points of cattle being used as a money rather than a commodity.
 
@@ -348,7 +348,7 @@ And Saifedean claims in this we have a dual purpose, that coincidentally this re
 
 > Note that this quality is a monetary quality: divisibility.
 
-What is the problem of declaring salt is a money for Saifedean argument?
+What is the problem of declaring salt is a money for Saifedean's argument?
 
 Shouldn’t then bread, ale, wheat, eggs, food, all count as money, depending if the laborer either saves some or takes them to the market?  
 
@@ -376,11 +376,11 @@ We note here the use of the qualifier of divisible ‘enough’ and point out ho
 
 This leads us to ask how divisible are cows in this sense?
 
-With an entirely cherrypicked reframing of history, to support the extension of his claimed Austrian school roots, with an argument that breaks the axioms of one of its leading founders he cites over 50 times, and and argument that runs antithetical to anthropological views of historical evidence,  Saifedean declares the deduction of what is the theoretical ideal money, which HAPPENS to fit Bitcoin and in his view only Bitcoin:
+With an entirely cherrypicked reframing of history, to support the extension of his claimed Austrian school roots, with an argument that breaks the axioms of one of its leading founders he cites over 50 times, and an argument that runs antithetical to anthropological views of historical evidence,  Saifedean declares the deduction of what is the theoretical ideal money, which HAPPENS to fit Bitcoin and in his view only Bitcoin:
 
-A theoretically ideal money would be one whose supply is fixed, meaning nobody could produce more of it.
+> A theoretically ideal money would be one whose supply is fixed, meaning nobody could produce more of it.
 
-Does Saifedean Know What He Has Done In Regard To Attempting to Extend the Austrian School With a Praxeologically Invalid Argument?
+Does Saifedean know what he has done in regard to attempting to extend the Austrian school with a praxeologically invalid argument?
 
 Here we ask if Saifedean is not a professor at the Austrian school then what is he a professor of?  Certainly not logic.
 
