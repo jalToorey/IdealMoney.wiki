@@ -160,13 +160,11 @@ He continues and asserts the trend happens by the way of a trend of ‘inflation
 
 > Under the reign of Caracalla (AD 211–217), the gold content was further reduced to 6.5 grams, and under Diocletian (AD 284–305) it was further reduced to 5.5g, before he introduced a replacement coin called the solidus, with only 4.5 grams of gold. On Diocletian's watch, the denarius only had traces of silver to cover its bronze core, and the silver would disappear quite quickly with wear and tear, ending the denarius as a silver coin. As inflationism intensified in the third and fourth centuries, with it came the misguided attempts of the emperors to hide their inflation by placing price controls on basic goods. 
 
-
-
 Saifedean always takes careful pains to makes sure that he blames a Keynesian doctrine of money devaluation which ruins the economic prosperity of the civilization the money serves:
 
 > With this fall in the value of its money, the long process of terminal decline of the empire resulted in a cycle that might appear familiar to modern readers: coin clipping reduced the aureus's real value, increasing the money supply, allowing the emperor to continue imprudent overspending, but eventually resulting in inflation and economic crises, which the misguided emperors would attempt to ameliorate via further coin clipping. Ferdinand Lips summarizes this process with a lesson to modern readers: It should be of interest to modern Keynesian economists, as well as to the present generation of investors, that although the emperors of Rome frantically tried to “manage” their economies, they only succeeded in making matters worse. Price and wage controls and legal tender laws were passed, but it was like trying to hold back the tides. Rioting, corruption, lawlessness and a mindless mania for speculation and gambling engulfed the empire like a plague.
 
-But none of this is supportive of the praxeological viewpoint.  By claiming to extend the Austrian school it is strange then to ask the question of why Saifdean spent so much time expounding on points that don’t support his argument by the Austrian school.  In fact it is Mises point that it's an error to think one can do so. 
+But none of this is supportive of the praxeological viewpoint.  By claiming to extend the Austrian school it is strange then to ask the question of why Saifedean spent so much time expounding on points that don’t support his argument by the Austrian school.  In fact it is Mises point that it's an error to think one can do so. 
 
 Does Saifedean dare say ‘Sure these aren’t supporting points to my argument, but they don’t hurt it….’
 
