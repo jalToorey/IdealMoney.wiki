@@ -71,7 +71,7 @@ We meant to show the following to be invalid:
 
 > saifedean{praxeology{bitcoin}} 
 
-Examples of Points that Don’t Support a Praxeological Based Argument
+## Examples of Points that Don’t Support a Praxeological Based Argument
 
 Saifedean claims to be of the Austrian school of thought, and references Mises often, however his entire argument is empirical based:
 
