@@ -1,3 +1,4 @@
+(A video here of me reading this essay aloud with annotations: https://x.com/Soaker_Patoshi/status/1943494471431393671)
 
 ### Bitcoin and An Existential Question For The Misean School of Economics
 
