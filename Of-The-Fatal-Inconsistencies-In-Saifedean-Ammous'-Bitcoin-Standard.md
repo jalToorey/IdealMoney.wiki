@@ -81,15 +81,15 @@ Saifedean claims to be of the Austrian school of thought, and references Mises o
 > By examining the history of the tools and materials that have been employed in the role of money throughout history, we are able to discern the characteristics that make for good money and the ones that make for bad money. Only with this background in place can we then move on to understand how Bitcoin functions and what its role as a monetary medium is.
 
 
-## Resolving Saifedean Construction of Praxeology With The Apparent Discordance of His Construction with Praxeology With the Addition of the Axiom of Consistency
+## Resolving Saifedean's Construction of Praxeology With The Apparent Discordance of His Construction with Praxeology With the Addition of the Axiom of Consistency
 
-We can sympathize with the unsuspecting Saifedean student, who doesn't themselves understand or know of Mises or Praxeology, and what Mises explains as the basis and nature of it.  They might have felt that every historical example is quite obviously supportive of the reason that Saifedean extends. 
+We can sympathize with the unsuspecting Saifedeanian student, who doesn't themselves understand or know of Mises or Praxeology, and what Mises explains as the basis and nature of it.  They might have felt that every historical example is quite obviously supportive of the reason that Saifedean extends. 
 
 But it's certainly a mistake to assert and thus it's a construction to do so.  
 
 That Mises plainly states that praxeology cannot be supported or disproved with empirical evidence or facts, cannot be resolved by asserting  ‘BUT the facts make everything seem so logical’. 
 
-To add such a wrapper is not only to defile it with incositency, but to trick its followers very nefariously and deceptively.  
+To add such a wrapper is not only to defile it with inconsistency, but to trick its followers very nefariously and deceptively.  
 
 We believe that Mises would agree and we believe the Mises Institute will loudly and decisively agree when asked to judge so.
 
