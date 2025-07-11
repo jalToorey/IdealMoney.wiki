@@ -15,7 +15,7 @@ While Davidson means to argue that a proper understanding of Mises would show hi
 
 While Davidson means to argue her explanation is the true intention of Mises with all bias and misinterpretation removed we argue that Davidson has instead added her own interpretation or wrapper not present in Mises work.
 
-One might think this would be a pointless never ending ‘crusade’ to try to find who’s argument would win it (and given the vast amount of relevant supporting literature recursively cited one couldn’t tell if such a conflict would ever have a hope of ‘halting’) however, the observation or suggestion from our point of view is that the school will now have forked between those that believe Mises didn’t intend what Davidson qualifies as his intention.
+One might think this would be a pointless never ending ‘crusade’ to try to find who’s argument would win it (and given the vast amount of relevant supporting literature recursively cited one couldn’t tell if such a conflict would ever have a hope of ‘halting’) however, the observation or suggestion from our point of view is that the school will now have forked between those who believe Mises didn’t intend what Davidson qualifies as his intention, and those who do.
 
 From our view Davidson’s construction, disguised as a deconstruction, will not convince the wisdom in the Institute, thus at best it can only fork its energy else they synthesize, in strong consensus,  with the reality of Bitcoin’s existence.
 
@@ -23,20 +23,19 @@ In the meantime…
 
 ## On Addressing Inconsistent Systems With New Axioms
 
-Here we are reminded of Godel's discovery of the limits of a system’s ability to state its own consistency and considering this concept as a survivability tool for cultures or systems of thought or belief etc.
+Here we are reminded of Godel's discovery of the limits of a system’s ability to state its own consistency and considering this concept as a survivability tool for cultures or systems of thoughts or beliefs etc.
 
 We want to begin to frame cultures and systems of belief of what is true and false in a context of Turing computers that might decide these things.
 
 This is what we refer to as Szabonian deconstruction.  We mean to explain historical phenomena in such a way that we are more able to see the object in a useful Turing-framework.  
 
-With that is mind, and with a quote of Mises from our previous essay, we note the curious nature of his assertion of the strength of his system:
-
+With that in mind, and with a quote of Mises from our previous essay, we note the curious nature of his assertion of the strength of his system:
 
 > Its statements and propositions are not derived from experience. They are, like those of logic and mathematics, a priori. They are not subject to verification or falsification on the ground of experience and facts. 
 
 And we said in our previous essay that Mises doesn’t mean to add an axiom to his system here, but rather he’s trying to express the notion that, praxeology, to which his system extends from, means to extend logic and reason, therefore IF DONE PROPERLY, one could make the assertion that even nature couldn’t break the reasoning. 
 
-To understand MIses clearly, if you are not experienced with Praxeology, understand he’s simply pointing to the nature of logic and reason, not how well he put it together.  
+To understand Mises clearly, if you are not experienced with Praxeology, understand he’s simply pointing to the nature of logic and reason, not how well he put his arguments together.  
 
 If Mises made a mistake with logic and reason he wouldn’t consider that a failure of his system. 
 
