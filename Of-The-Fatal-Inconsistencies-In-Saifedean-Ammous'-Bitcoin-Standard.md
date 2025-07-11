@@ -192,7 +192,7 @@ As Saifedean is always on the historical look out for the things that have the q
 
 > …instead of individuals having to carry gold and silver coins for large and small transactions, respectively, they could now store their wealth in gold in banks while using paper receipts, bills, and checks to make payments of any size. The holders of paper receipts could just use them to make payment themselves; bills were discounted by banks and used for clearance and checks could be cashed from the banks that issued them. 
 
-What is strange here is he seems partial to gold, in that as it passes its role to paper that represent it, gold still remains the best monetary medium, even though struggles in that it can’t walk like cows or paper:
+What is strange here is he seems partial to gold, in that as it passes its role to the paper that represents it, gold still remains the best monetary medium, even though it struggles in that it can’t walk like cows or paper:
 
 > This solved the problem of gold's salability across scales, making gold the best monetary medium—for as long as the banks hoarding people's gold would not increase the supply of papers they issued as receipts. 
 
@@ -214,7 +214,7 @@ Although Saifedeanians might count on the labor involved in understanding this p
 
 Saifedean explains away the entire endeavor of Mises to fix the problem of Menger’s otherwise circular argument. Saifedean, like Mises,  wants us to understand it's not an issue in the first place and he will explain why.
 
-## On the Misean Reluctance to Spend the Energy to Chastise Saifedean Perversion of Praxeology
+## On the Misean Reluctance to Spend the Energy to Chastise Saifedean's Perversion of Praxeology
 
 Our Szabonian deconstruction then allows us to suggest that the convenience of having people subscribe to Saifedean’s synthetic construction of Bitcoin and the Austrian school was convenient since not only did it seem to sufficiently (although with invalid reasoning that the public doesn’t realize is invalid) defend their school against the problem of Bitcoin’s discordance with Mises regression theorem but if it was ever discovered how invalid and ridiculous it was then they could just disband from him anyways (and likewise him from them).
 
