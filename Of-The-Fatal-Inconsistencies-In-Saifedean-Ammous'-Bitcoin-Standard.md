@@ -284,7 +284,7 @@ Saifdean references a broader view of the global monetary system via a citation 
 
 > Never again would gold return to being the world's homogeneous currency, with central banks' monopoly position and restrictions on gold ownership forcing people to use national government moneys. The introduction of bitcoin, as a currency native to the Internet superseding national borders and outside the realm of governmental control, offers an intriguing possibility for the emergence
 
-He then referencing the Bretton Woods conference outcome noting it to be so bad it makes Keynes look not so unhinged (this is because Keynes proposal was NOT chosen for new monetary order as result of the conference): 
+He then references the Bretton Woods conference outcome noting it to be so bad it makes Keynes look not so unhinged (this is because Keynes proposal was NOT chosen for new monetary order as result of the conference): 
 
 > In the battle for centrally planned global monetary orders, White was to emerge victorious with a plan that even made Keynes's look not entirely unhinged.
 
@@ -304,7 +304,7 @@ Keynes' proposal for the new economy being decided at Bretton Woods was effectiv
 
 This ascribes to the same role that Saifedean ascribes to Bitcoin.  Although Saifedean won’t admit it, we will show it later in our essays.
 
-It’s important then that Saifedeanians learn, from their messenger Saifedean, that Keyensian is the devil and his name shall only be brought up in vain.  It makes sense then that he brings up Keynes lifestyle choices and points out his homosexuality and alleges a pedaphiliac nature.
+It’s important then that Saifedeanians learn, from their messenger Saifedean, that Keynes is the devil and his name shall only be brought up in vain.  It makes sense then that he brings up Keynes lifestyle choices and points out his homosexuality and alleges a pedaphiliac nature.
 
 As if a perfect synthetic construction of Machiavelli and Smith's Theory of Moral Sentiments.
 
