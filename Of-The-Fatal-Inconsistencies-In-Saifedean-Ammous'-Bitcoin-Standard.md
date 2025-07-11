@@ -125,7 +125,7 @@ Walton means to deconstruct:
 
 > pastAuthorsMostAustianAndNonAustrianEconomicSchools{raiStoneHistory}
 
-We assert that Waltons would agree that their deconstruction shows that Saifedean’s argument isn’t in accord with anthropology.  Not only is his argument not supported by the economic school of thought he cites (because it functions on the axiom that his type of argument is not validly supported in their line of reasoning) furthermore the wrapper he puts on his historical observations make them invalid from an anthropological standpoint.
+We assert that Walton would agree that their deconstruction shows that Saifedean’s argument isn’t in accord with anthropology.  Not only is his argument not supported by the economic school of thought he cites (because it functions on the axiom that his type of argument is not validly supported in their line of reasoning) furthermore the wrapper he puts on his historical observations make them invalid from an anthropological standpoint.
 
 The careful and clever reader, especially of the Misean kind, would notice here we have effectively provided an example that would be satisfactory to Mises as to WHY one cannot support praxeological based arguments with empirical observations, and bonus points for understanding that (by the system of praxeology’s own rules) it doesn't matter if the anthropologist arguments are valid or not.
 
@@ -134,13 +134,13 @@ Note Saifedean's citation for the Rai Stones example:
 
 ## Possible Saifedeanian Constructions to Save Face
 
-Because so many “Bitcoiners” or “Bitcoin Maximalists” or others support and tout the system that Saifedean expounds on we should expect, from the natural attempt to survive, construction to arise that means to re-solve the discordance between Saifedean’s work and the school of thought it purports to extend (one such added axiom would be that Saifedean means to extend Hayek only, and not Mises whom he refers to over 50 times, however, this is equally as problematic as we will sure later in this essay).  
+Because so many “Bitcoiners” or “Bitcoin Maximalists” or others support and tout the system that Saifedean expounds on we should expect, from the natural attempt to survive, construction to arise that means to re-solve the discordance between Saifedean’s work and the school of thought it purports to extend (one such added axiom would be that Saifedean means to extend Hayek only, and not Mises whom he refers to over 50 times, however, this is equally as problematic as we will show later in this essay).  
 
-We should find many people in this group find actionable discomfort in this deconstruction we make (only in the sense of urgency and immediacy of the final eruption of Pomeii’s last view of an eruption inspired).  
+We should find many people in this group find actionable discomfort in this deconstruction we make (only in the sense of urgency and immediacy the final eruption of Pomeii’s last view of an eruption inspired).  
 
 In this view and in the spirit of Szabonian deconstruction it is if the Saifedeanian’s are left without a founding doctrine from which their religion extends.  Their idol, their core axiom, has been smashed.  
 
-Like civilizations before they are left to either attempt to adopt a superficial intersubjective truth that effectively only serves to hold order together by denying the truth of the natural phenomenon that proved the inconsistency or to move on from their religion altogether-which is absolutely observably throughout history not our nature at all (remember we aren’t ourselves praxeologist that deny a usefulness of historical evidence).
+Like civilizations before they are left to either attempt to adopt a superficial intersubjective truth that effectively only serves to hold order together by denying the truth of the natural phenomenon that proved the inconsistency or to move on from their religion altogether-which is absolutely observably throughout history not our nature at all (remember we aren’t ourselves praxeologists that deny a usefulness of historical evidence).
 
 ## On the Historically Observed Metal Quality of Money as Support of The Saifedean Argument of Good Money And Its Praxeological Failure
 
