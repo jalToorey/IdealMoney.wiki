@@ -142,7 +142,7 @@ In this view and in the spirit of Szabonian deconstruction it is if the Saifedea
 
 Like civilizations before they are left to either attempt to adopt a superficial intersubjective truth that effectively only serves to hold order together by denying the truth of the natural phenomenon that proved the inconsistency or to move on from their religion altogether-which is absolutely observably throughout history not our nature at all (remember we aren’t ourselves praxeologists that deny a usefulness of historical evidence).
 
-## On the Historically Observed Metal Quality of Money as Support of The Saifedean Argument of Good Money And Its Praxeological Failure
+## On the Historically Observed Metal Quality of Money as Support of The Saifedeanian Argument of Good Money And Its Praxeological Failure
 
 Notice Saifedean’s historical account of the soundness of money:
 
