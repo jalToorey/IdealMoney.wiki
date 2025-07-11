@@ -125,9 +125,9 @@ Walton means to deconstruct:
 
 > pastAuthorsMostAustianAndNonAustrianEconomicSchools{raiStoneHistory}
 
-We assert that Waltons would agree that their deconstruction shows that Saifedean’s argument isn’t in accord with anthropology.  Not only is his argument not supported by the economic school of thought he cites, because it functions on the axiom that his type of argument is not validly supported in their line of reasoning, and furthermore that the wrapper he puts on his historical observations make them invalid from an anthropological standpoint.
+We assert that Waltons would agree that their deconstruction shows that Saifedean’s argument isn’t in accord with anthropology.  Not only is his argument not supported by the economic school of thought he cites (because it functions on the axiom that his type of argument is not validly supported in their line of reasoning) furthermore the wrapper he puts on his historical observations make them invalid from an anthropological standpoint.
 
-The careful and clever reader, especially of the Misean kind, would notice here we have effectively provide an example that would be satisfactory to Mises as to WHY one cannot support praxeological based arguments with empirical observations, and bonus points for understanding that (by the system of praxeology’s own rules) it doesn't matter if the anthropologist arguments are valid or not.
+The careful and clever reader, especially of the Misean kind, would notice here we have effectively provided an example that would be satisfactory to Mises as to WHY one cannot support praxeological based arguments with empirical observations, and bonus points for understanding that (by the system of praxeology’s own rules) it doesn't matter if the anthropologist arguments are valid or not.
 
 Note Saifedean's citation for the Rai Stones example:
 > 1The story of O’Keefe inspired the writing of a novel named His Majesty O’Keefe by Laurence Klingman and Gerald Green in 1952, which was made into a Hollywood blockbuster by the same name starring Burt Lancaster in 1954.
