@@ -328,7 +328,7 @@ Cherry Picking the history of money for qualities of mediums that support one's 
 
 ## On The Nature of Cows as Money Above and Beyond Simply a Commodity of Trade
 
-It’s for the Saifedeanian student to explain without synthetic construction, how and when cows become money and then not money again and when and where (at least then we could ask how).  Saifedean says, ‘Cattle continue to play a monetary role today, with many societies using them for payments, especially for dowries.’ Does this mean they are money? That they are used to payments in dowries?  All such objects used as dowries are money? Land is money?
+It’s for the Saifedeanian student to explain without synthetic construction, how and when cows become money and then not money again and when and where (at least then we could ask how).  Saifedean says, ‘Cattle continue to play a monetary role today, with many societies using them for payments, especially for dowries.’ Does this mean they are money? That they are used for payments in dowries?  All such objects used as dowries are money? Land is money?
 
 What is it about cattle that makes them money and simply not commodities for trade? 
 
@@ -354,9 +354,9 @@ Shouldn’t then bread, ale, wheat, eggs, food, all count as money, depending if
 
 But they don’t have divisibility like a cow. 
 
-Saifdean would say all are of course good monies not only because they are divisible but edible as well.
+Saifedean would say all are of course good monies not only because they are divisible but edible as well.
 
-Eggs too are good money because you can use them to lay and hatch more money (although we will learn in the next section no doubt Saifdean would say, of eggs as money, soon emperors would destroy their empires by over-laying and hatching them).
+Chickens too are good money because you can use them to lay and hatch more money and perhaps eggs (although we will learn in the next section no doubt Saifedean would say, of chickens as money, soon emperors would destroy their empires by over-laying and hatching them).
 
 ## On Blaming Monetary Policy For The Fall of Empires
 
