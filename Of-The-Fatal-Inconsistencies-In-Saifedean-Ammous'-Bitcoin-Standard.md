@@ -274,7 +274,7 @@ Here we can think of  the complexity distance between the above Saifedeanian wra
 
 ## Saifedeanian Wrapping of the Bretton Woods Outcome by Wrapping Keynes
 
-Saifdean references a broader view of the global monetary system via a citation to Hayek:
+Saifedean references a broader view of the global monetary system via a citation to Hayek:
 
 > ….a monetary system which Hayek named Monetary Nationalism, in a brilliant short book of the same name:
 
@@ -402,15 +402,15 @@ Saleability is a key concept to Saifedean’s arguments.  Throughout his argumen
 
 > From examining such human choices in market situations, Carl Menger, the father of the Austrian school of economics and founder of marginal analysis in economics, came up with an understanding of the key property that leads to a good being adopted freely as money on the market, and that is salability—the ease with which a good can be sold on the market whenever its holder desires, with the least loss in its price.
 
-The relative salability of goods can be assessed in terms of how well they address the three facets of the problem of the lack of coincidence of wants mentioned earlier: their salability across scales, across space, and across time
+> The relative salability of goods can be assessed in terms of how well they address the three facets of the problem of the lack of coincidence of wants mentioned earlier: their salability across scales, across space, and across time
 
-A decent simile for Saleabiltiy for the general reader of today’s time is: liquidity and idealness of transport and storage properties (low cost to transport and doesn’t decay).
+A decent simile for salability for the general reader of today’s time is: liquidity and idealness of transport and storage properties (low cost to transport and doesn’t decay).
 
-Saifdean points to the salability across time as equivalent to storing value:
+Saifedean points to the salability across time as equivalent to storing value:
 
 > It is the third element, salability across time, which is the most crucial. A good’s salability across time refers to its ability to hold value into the future, allowing the holder to store wealth in it, which is the second function of money: store of value
 
-And then notes that a not to drastic rate of supply if necessary for that value:
+And then notes that a not too drastic rate of supply is necessary for that value:
 
 > For the good to maintain its value, it is also necessary that the supply of the good not increase too drastically during the period during which the holder owns it.
 
@@ -418,11 +418,11 @@ What he means to do and will continue to do in his argument is argue that each m
 
 What he can’t do is claim that Bitcoin is the most saleable good because it has been valued as being so above all other goods.  This would be nonsensical by Menger’s account.
 
-Bitcoin Saifedean must argue, is the ideal money, because it has all of the same properties that the most saleable goods historically had, like divisibility, even though bitcoin itself is very not saleable (we will go into this).
+Bitcoin, Saifedean must argue, is the ideal money, because it has all of the same properties that the most saleable goods historically had, like divisibility, even though bitcoin itself is very not saleable (we will go into this).
 
 ## Re-visiting Mises Construction of Menger
 
-How far must we traverse Menger in order to validate or invalidate Saifedean?  No distance.  Menger’s concept of saleability is measurement of a commodities mony-ness but in regard to the origins of money BEFORE money and money based prices can exist. 
+How far must we traverse Menger in order to validate or invalidate Saifedean?  No distance.  Menger’s concept of saleability is measurement of a commodity's mony-ness but in regard to the origins of money BEFORE money and money based prices can exist. 
 
 Consider Mises Regression theorem as an earlier synthetic construct by Mises to resolve the problem of how a money inherits its saleability based commodity valuation (to consider it a construct is our addition, that he explores how money inherits its ability to serve as a medium of exchange from its commodity based saleability scoring is commonly accepted). 
 
@@ -488,7 +488,7 @@ What we are alluding to and discovering at this point is the problem with observ
 
 Consider that over the history of man we haven’t had until recently much evidence to go on to see the EVOLUTION of money in relation to the EVOLUTION of the changing circumstance of its corresponding time (nor time for the great thinkers to re-evaulate their works past a single lifetime). 
 
-Our suggestion here is that authors would have been more careful to first define nature AND the context of the money they wish to observe and philosophize about with their readers.  Such a deconstruction might be represented like this:
+Our suggestion here is that authors would have been more careful to first define the nature AND the context of the money they wish to observe and philosophize about with their readers.  Such a deconstruction might be represented like this:
 
 > historyOfMoney{money}
 
