@@ -613,7 +613,7 @@ It’s not a coincidence Saifedean would say, Satoshi was obviously an Austrian 
 
 We disagree.  We believe Satoshi deconstructed the Austrian School.
 
-And of course Bitcoin doesn’t have all of the perfectly ideal qualities of all of the things that were none of the history of money.  And Satoshi never implied it.
+And of course Bitcoin doesn’t have all of the perfectly ideal qualities of all of the things that were known of the history of money.  And Satoshi never implied it.
 
 Many people custody it for these reasons.  Many people avoid it because of the way the law treats it.  It’s costly to send. It’s value is not very reliable (ie stable). It’s only socially scarce. It requires electricity to exist etc. 
 
