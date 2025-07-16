@@ -504,7 +504,7 @@ We feel this method, although more complex and involving more effort, will proba
 
 That in some sense we can think of similar money scenarios or mediums as having different wrappers but parallel or horizontal functions.  Or that we can think of some circumstance in which wrapping money of a time is necessary for it to serve some culture evolution and see this as a vertical difference. These are loose ideas of which we are taking the opportunity presented in this essay to briefly present before we fully expound on them in later writings.
 
-By recursive we mean to suggest that as we traverse the vertical depth of historyOfMoney{money} we should find wrapper upon wrapper of useful evolutions of it. Of course the distinctions we call ‘wrappers’ are subjective ascribed, but we will eventually have given a strongly defined framework constructed from a synthesis with Szabo’s work in order tease the most properly useful wrappers of money out.
+By recursive we mean to suggest that as we traverse the vertical depth of historyOfMoney{money} we should find wrapper upon wrapper of useful evolutions of it. Of course the distinctions we call ‘wrappers’ are subjectively ascribed, but we will eventually have given a strongly defined framework constructed from a synthesis with Szabo’s work in order tease the most properly useful wrappers of money out.
 
 ## In Regard to the Saleability of Shells and Referencing Nick Szabo’s Shelling Out As Confirmation
 
@@ -532,7 +532,7 @@ Szabo is deconstructing Menger:
 > Menger{money}
 
 Saifedean is constructing a construction of Szabo: 
->saifedean{saifean{Szabo{Menger{money}}
+>saifedean{saifedean{Szabo{Menger{money}}
 
 Szabo is speaking to the apparent failure of the Austrian school of economics to consider how a medium or object that hasn’t had a previous market based value might be instilled with such a value.  That is to say Szabo’s argument precludes the necessity of the Mises regression theorem as a re-solving synthesis to Menger’s work and emerging economic theories.
 
@@ -540,13 +540,13 @@ Saifedean is trying to extend Menger and skipping the regression paradox by wrap
 
 But Szabo deconstructed Menger.  Saifedean’s construction falls apart.
 
-Szabo shows scarcity is an outcome of our culture habits and institution (the reader is invited to test the idea that money is an artifact of practical usefulness); Saifedeans argument rather relies on our want for scarcity to be the cause of our culture and habits.
+Szabo shows scarcity is an outcome of our culture habits and institution (the reader is invited to test the idea that money is an artifact of practical usefulness); Saifedean's argument rather relies on our want for scarcity to be the cause of our culture and habits.
 
 He can’t cite Szabo for this with consistency. Ask Szabo.
 
 ## On the Idea of Markets Participants In Historical Civilizations Ordering Shells By Saleability
 
-Saifeans readership is no doubt fooled by the concept of a pre-money price.  Imagine a market where there is no mony of the time, no unit of account.  How does a trader in the fervor of a marketplace of many goods and many types of shells (for whatever reason they are valued in the market we don’t know but are curious about) decide that one shell over another will fetch the economic price of its time more so than another shell?
+Saifedean's readership is no doubt fooled by the concept of a pre-money price.  Imagine a market where there is no mony of the time, no unit of account.  How does a trader in the fervor of a marketplace of many goods and many types of shells (for whatever reason they are valued in the market we don’t know but are curious about) decide that one shell over another will fetch the economic price of its time more so than another shell?
 
 Economic price here means to be able to trade the shells for what they are worth, in the goods you are trading them for, at any time you want to trade them.   
 
@@ -588,7 +588,7 @@ An anthropologically inconsistent construction-his readers can’t vet it and he
 
 ## Saifedean’s Construction of Bitcoin as the Most Saleable Good
 
-Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily.3
+> Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily.3
 
 Saifedean’s account of the history of salability of different goods is an attempt to build an argument that Bitcoin is the most saleable good because it has all of the properties that all of the most saleable goods have (minus a reason to have a commodity price in the first place):
 
@@ -615,7 +615,7 @@ We disagree.  We believe Satoshi deconstructed the Austrian School.
 
 And of course Bitcoin doesn’t have all of the perfectly ideal qualities of all of the things that were none of the history of money.  And Satoshi never implied it.
 
-Many people custody it for these reasons.  Many people avoid it because of the way the law treats it.  It’s costly to send. It’s value it’s very reliable. It’s only socially scarce. It requires electricity to exist etc. 
+Many people custody it for these reasons.  Many people avoid it because of the way the law treats it.  It’s costly to send. It’s value is not very reliable (ie stable). It’s only socially scarce. It requires electricity to exist etc. 
 
 It’s very interesting.  It's very valuable.  But it's also limited in many ways as money.
 
@@ -633,7 +633,7 @@ Szabo has a different idea for what is the usefulness of Bitcoin:
 
 > Instead, the secret to Bitcoin’s success is that its prolific resource consumption and poor computational scalability is buying something even more valuable: social scalability.
 
-Szabo highlights not only the existence of the limitations of Bitcoin but the importance of the acceptance of them. He calls it the observation of Satoshi’s brilliant tradeoff (effectively computational inefficiency for social scalability):
+Szabo highlights not only the existence of the limitations of Bitcoin but the importance of the acceptance of them. He calls it the observation of Satoshi’s brilliant tradeoff (effectively trading computational inefficiency for social scalability):
 
 > In computer science there are fundamental security versus performance tradeoffs. 
 
