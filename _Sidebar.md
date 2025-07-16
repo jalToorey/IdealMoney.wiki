@@ -226,6 +226,8 @@ Rheomode Construction Examples
 - [On X Phase Power Systems As a Metaphor For Multi-National Funded Programs](https://github.com/jalToorey/IdealMoney/wiki/On-X-Phase-Power-Systems-As-a-Metaphor-For-Multi%E2%80%90National-Funded-Programs)
 - [On Decentralized Open Source Intelligence
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Decentralized-Open-Source-Intelligence)
+[Declassifying Otherwise Classified Programs]()
+[Extraterrestrials As Assets]()
 
 ### Nash Program Upgrade
 
