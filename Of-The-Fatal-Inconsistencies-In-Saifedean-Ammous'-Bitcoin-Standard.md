@@ -639,7 +639,7 @@ Szabo highlights not only the existence of the limitations of Bitcoin but the im
 
 > These necessary tradeoffs, sacrificing performance in order to achieve the security necessary for independent, seamlessly global, and automated integrity, mean that the Bitcoin blockchain itself cannot possibly come anywhere near Visa transaction-per-second numbers and maintain the automated integrity that creates its distinctive advantages versus these traditional financial systems. 
 
- That is Satoshi’s brilliant tradeoff. 
+> That is Satoshi’s brilliant tradeoff. 
 
 Szabo notes the weaknesses Bitcoin has that Saifedean means to deny:
 
