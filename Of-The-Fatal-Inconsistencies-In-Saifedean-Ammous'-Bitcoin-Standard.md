@@ -683,9 +683,9 @@ That the general individual doesn’t seem concerned about 2% inflation isn’t 
 
 This highlights a motivation for a call to take action by the Saifedeanians.  A crusade to educate and purify the world of unholy falsehoods claiming to be truths.
 
-## On the Low Time Preference of Stakes and Type of Time Preference Saifedean’s Expensive Courses Are
+## On the Low Time Preference of Steaks and Type of Time Preference Saifedean’s Expensive Courses Are
 
-The concern is that Saifedean is wrapping the idea of expensive stake as the concept of ‘low time preference’ choice but really while convincing his audience that their investment into an inconsistent (and anthropologically/historically unsound) system of economics is a low preference choice he’s really just taking money from unfortunate, downtrodden, unsuspecting persons and using it to make fiat based investments his system couldn’t possible support without again breaking its own consistency.
+The concern is that Saifedean is wrapping the idea of expensive steak as the concept of ‘low time preference’ choice but really while convincing his audience that their investment into an inconsistent (and anthropologically/historically unsound) system of economics is a low preference choice he’s really just taking money from unfortunate, downtrodden, unsuspecting persons and using it to make fiat based investments his system couldn’t possible support without again breaking its own consistency.
 
 ## Stock-To-Flow and PlanB as Plan B
 
