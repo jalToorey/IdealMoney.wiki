@@ -248,7 +248,7 @@ From experience and intuition we caution the general reader that Saifedean may t
 
 One natural and obvious view of the apparent correlation between money standards by the Saifedeanian measure and the economic harmony of the time is to consider the quality of the money as a ratio of the savings of the economy.  
 
-So that in times of strife the people of the currency use inflation to socialize their own welfare.  While the libertarian sees this as a type of theft and a tax it would well explain the correlation but without any unjust power given to the sovereign to fix, or want to fix, the problem through the intention of the money standard. 
+So that in times of strife the people of the currency use inflation to socialize their own welfare.  While the libertarian sees this as a type of theft and a tax it would well explain the correlation but without any unjust power given to the sovereign to fix, or want to fix, the problem through the inflation of the money standard. 
 
 In such a scenario the people would be unable to feed themselves if they couldn’t inflate their money to do so.  
 
