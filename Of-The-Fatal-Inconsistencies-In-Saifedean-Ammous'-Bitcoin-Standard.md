@@ -358,7 +358,7 @@ But they don’t have divisibility like a cow.
 
 Saifedean would say all are of course good monies not only because they are divisible but edible as well.
 
-Chickens too are good money because you can use them to lay and hatch more money and perhaps eggs (although we will learn in the next section no doubt Saifedean would say, of chickens as money, soon emperors would destroy their empires by over-laying and hatching them).
+Chickens too are good money because you can use them to lay and hatch more money and perhaps eggs (although we will learn in the next section no doubt Saifedean would say, of chickens as money, 'soon emperors would destroy their empires by over-laying and hatching them').
 
 ## On Blaming Monetary Policy For The Fall of Empires
 
