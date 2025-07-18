@@ -510,7 +510,7 @@ By recursive we mean to suggest that as we traverse the vertical depth of histor
 
 ## In Regard to the Saleability of Shells and Referencing Nick Szabo’s Shelling Out As Confirmation
 
-Saifedean cites Szabo and makes the assertion that Seashells, being used as money around the world throughout history, are an example that scarcity and being difficult to find cause the most saleable seashells to rise to the top of the saleability gauntlet become money:
+Saifedean cites Szabo and makes the assertion that Seashells, being used as money around the world throughout history, are an example that scarcity and being difficult to find cause the most saleable seashells to rise to the top of the saleability gauntlet to become money:
 
 > Seashells are another monetary medium that was widely used in many places around the world, from North America to Africa and Asia. Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily.3
 
