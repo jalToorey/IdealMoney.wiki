@@ -448,7 +448,7 @@ Saleability relies on the ability to exchange the good in question at the ‘eco
 
 The general reader is no doubt confused because in this observation and scenario there is not yet money for market prices to be evaluated. This matters not however since what we want to call attention to is the saleability of Bitcoin, as an already established post Menger-Origin-of-Money world when the cost to transact Bitcoin renders every day coffee type transactions absurd as well as the observation that there is hardly market price for Bitcoin almost anywhere today and its illegal in many ways, in many counties.  
 
-To be clear, the author supports the view that Bitcoin is likely to be a boon society.  But at this time it’s saleability is not ideal and optimal. 
+To be clear, the author supports the view that Bitcoin is likely to be a boon for society but at this time it’s saleability is not ideal and optimal. 
 
 In fact by these points and Mengers definition Bitcoin isn’t very saleable at all. Consider that political implications matter: 
 
