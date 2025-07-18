@@ -322,7 +322,7 @@ It’s not a stretch to the common reader to suggest salt is money, nor cows, as
 
 Here we argue Saifedean is reaching into the general reader's imagination to fill in the reasoning behind cows being money on the one hand because of their mobility and salt being money on the other hand simply because it fulfills the qualities of money that cows don’t have.
 
-Put another way its as if Saifedean is simply listing of historically accounts of things we have called money, whether at their time, or as a construction looking back on their time, and calling things that support his argument good money, and those that don’t less than good money on a scale that helps him make his argument. 
+Put another way its as if Saifedean is simply listing historically accounts of things we have called money, whether at their time, or as a construction looking back on their time, and calling things that support his argument good money, and those that don’t less than good money on a scale that helps him make his argument. 
 
 One could jokingly assume that Saifedean might argue birds were at one time good money because they can fly, but then not so good because they don’t drown as well as Rai stones.
 
