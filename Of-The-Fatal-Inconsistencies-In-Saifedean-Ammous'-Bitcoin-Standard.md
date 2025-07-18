@@ -594,7 +594,7 @@ An anthropologically inconsistent construction-his readers can’t vet it and he
 
 Saifedean’s account of the history of salability of different goods is an attempt to build an argument that Bitcoin is the most saleable good because it has all of the properties that all of the most saleable goods have (minus a reason to have a commodity price in the first place):
 
-> saifedeadean{Bitcoin}
+> saifedean{Bitcoin}
 
 Saifedean wraps Bitcoin with his own wrapping of Menger by saying that Bitcoin is to be the most saleable good because it has all of the same properties that all of the most saleable goods of the past had.
 
