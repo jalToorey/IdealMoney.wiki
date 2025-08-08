@@ -1,3 +1,5 @@
+(A video here of me reading this essay aloud with annotations:https://x.com/Soaker_Patoshi/status/1946010492167933959)
+
 ![hayekfoolsaife](https://github.com/user-attachments/assets/a9c8f83d-50a5-4071-bb7d-6bd2215b8dae)
 ![saifehayek](https://github.com/user-attachments/assets/1ca70dea-adde-4542-8692-ad50c60ebeb5)
 
@@ -15,7 +17,7 @@ While Davidson means to argue that a proper understanding of Mises would show hi
 
 While Davidson means to argue her explanation is the true intention of Mises with all bias and misinterpretation removed we argue that Davidson has instead added her own interpretation or wrapper not present in Mises work.
 
-One might think this would be a pointless never ending ‘crusade’ to try to find who’s argument would win it (and given the vast amount of relevant supporting literature recursively cited one couldn’t tell if such a conflict would ever have a hope of ‘halting’) however, the observation or suggestion from our point of view is that the school will now have forked between those that believe Mises didn’t intend what Davidson qualifies as his intention.
+One might think this would be a pointless never ending ‘crusade’ to try to find who’s argument would win it (and given the vast amount of relevant supporting literature recursively cited one couldn’t tell if such a conflict would ever have a hope of ‘halting’) however, the observation or suggestion from our point of view is that the school will now have forked between those who believe Mises didn’t intend what Davidson qualifies as his intention, and those who do.
 
 From our view Davidson’s construction, disguised as a deconstruction, will not convince the wisdom in the Institute, thus at best it can only fork its energy else they synthesize, in strong consensus,  with the reality of Bitcoin’s existence.
 
@@ -23,32 +25,31 @@ In the meantime…
 
 ## On Addressing Inconsistent Systems With New Axioms
 
-Here we are reminded of Godel's discovery of the limits of a system’s ability to state its own consistency and considering this concept as a survivability tool for cultures or systems of thought or belief etc.
+Here we are reminded of Godel's discovery of the limits of a system’s ability to state its own consistency and considering this concept as a survivability tool for cultures or systems of thoughts or beliefs etc.
 
 We want to begin to frame cultures and systems of belief of what is true and false in a context of Turing computers that might decide these things.
 
 This is what we refer to as Szabonian deconstruction.  We mean to explain historical phenomena in such a way that we are more able to see the object in a useful Turing-framework.  
 
-With that is mind, and with a quote of Mises from our previous essay, we note the curious nature of his assertion of the strength of his system:
-
+With that in mind, and with a quote of Mises from our previous essay, we note the curious nature of his assertion of the strength of his system:
 
 > Its statements and propositions are not derived from experience. They are, like those of logic and mathematics, a priori. They are not subject to verification or falsification on the ground of experience and facts. 
 
 And we said in our previous essay that Mises doesn’t mean to add an axiom to his system here, but rather he’s trying to express the notion that, praxeology, to which his system extends from, means to extend logic and reason, therefore IF DONE PROPERLY, one could make the assertion that even nature couldn’t break the reasoning. 
 
-To understand MIses clearly, if you are not experienced with Praxeology, understand he’s simply pointing to the nature of logic and reason, not how well he put it together.  
+To understand Mises clearly, if you are not experienced with Praxeology, understand he’s simply pointing to the nature of logic and reason, not how well he put his arguments together.  
 
 If Mises made a mistake with logic and reason he wouldn’t consider that a failure of his system. 
 
-However it's still a poetic experience to consider that a natural phenomenon, Bitcoin, forces praxeology to be updated, regardless that Mises meant to claim that such a thing can’t heppen.
+However it's still a poetic experience to consider that a natural phenomenon, Bitcoin, forces praxeology to be updated, regardless that Mises meant to claim that such a thing can’t happen.
 
 ## On the Nature of Praxeology
 
 The Misean school then and any school that extends praxeology, by Mises account means to extend their argument by reason alone and doesn't believe that empirical evidence or natural observations can validate or invalidate their arguments. 
 
-To some this would seem illogical, or unscientific (in a sense it is the later but we mean to explain how it is is not) since all science seems to confirm or deny its hypotheses with natural observations and experiments.  
+To some this would seem illogical, or unscientific (in a sense it is the latter but we mean to explain how it is is not) since all science seems to confirm or deny its hypotheses with natural observations and experiments.  
 
-But it's simply the extension or a different way of observing which equally views the statements that proper reason can be broken by observing a phenomenon.  
+But it's simply the extension or a different way of observing which equally views statements that proper reason can be broken by observing a phenomenon as invalid.  
 
 Our simple assertion here then is that to extend Mises and praxeology by empirical based reason is to leave the school behind and your argument unsupported by it.
 
@@ -60,37 +61,37 @@ Furthermore he has wrapped the history of money in a lens that is inconsistent w
 
 Lastly we show that Saifedean  has wrapped Szabo’s work in a nefarious attempt to convince Bitcoiners to subscribe to his system. Thankfully with our deconstruction the brilliance of Szabo’s work can begin to shine through and perhaps attract people that mean to spend proper time understanding it.
 
-## Re-visiting Our Notation for Szabonian De-construction
+## Re-visiting Our Notation for Szabonian Deconstruction
 
-Here we re-vist our notation from our previous essay with an example showing what we mean to inquire into:
+Here we revisit our notation from our previous essay with an example showing what we mean to inquire into:
 
 > Saifedean{praxeology}
 
-We want to reveal what we feel Saifedean wrapped praxeology (Mises system) with in order to make his argument so it can be shown what praxeology is, without Saifedean’s wrapper, to those that are accustomed to see praxeology through his lens. 
+We want to reveal what we feel Saifedean wrapped praxeology (Mises system) with in order to make his argument so it can be shown what praxeology is, without Saifedean’s wrapper to those that are accustomed to see praxeology through his lens. 
 
 We meant to show the following to be invalid:
 
 > saifedean{praxeology{bitcoin}} 
 
-Examples of Points that Don’t Support a Praxeological Based Argument
+## Examples of Points that Don’t Support a Praxeological Based Argument
 
 Saifedean claims to be of the Austrian school of thought, and references Mises often, however his entire argument is empirical based:
 
 
 > Seashells are another monetary medium that was widely used in many places around the world, from North America to Africa and Asia. Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily
 
-By examining the history of the tools and materials that have been employed in the role of money throughout history, we are able to discern the characteristics that make for good money and the ones that make for bad money. Only with this background in place can we then move on to understand how Bitcoin functions and what its role as a monetary medium is.
+> By examining the history of the tools and materials that have been employed in the role of money throughout history, we are able to discern the characteristics that make for good money and the ones that make for bad money. Only with this background in place can we then move on to understand how Bitcoin functions and what its role as a monetary medium is.
 
 
-## Resolving Saifedean Construction of Praxeology With The Apparent Discordance of His Construction with Praxeology With the Addition of the Axiom of Consistency
+## Resolving Saifedean's Construction of Praxeology With The Apparent Discordance of His Construction with Praxeology With the Addition of the Axiom of Consistency
 
-We can sympathize with the unsuspecting Saifedean student, who doesn't themselves understand or know of Mises or Praxeology, and what Mises explains as the basis and nature of it.  They might have felt that every historical example is quite obviously supportive of the reason that Saifedean extends. 
+We can sympathize with the unsuspecting Saifedeanian student, who doesn't themselves understand or know of Mises or Praxeology, and what Mises explains as the basis and nature of it.  They might have felt that every historical example is quite obviously supportive of the reason that Saifedean extends. 
 
 But it's certainly a mistake to assert and thus it's a construction to do so.  
 
 That Mises plainly states that praxeology cannot be supported or disproved with empirical evidence or facts, cannot be resolved by asserting  ‘BUT the facts make everything seem so logical’. 
 
-To add such a wrapper is not only to defile it with incositency, but to trick its followers very nefariously and deceptively.  
+To add such a wrapper is not only to defile it with inconsistency, but to trick its followers very nefariously and deceptively.  
 
 We believe that Mises would agree and we believe the Mises Institute will loudly and decisively agree when asked to judge so.
 
@@ -98,18 +99,17 @@ We believe that Mises would agree and we believe the Mises Institute will loudly
 
 As Saifedean continues down the path of implying that historical examples lay support to the arguments he extends we notice something about how he paints the concepts of what is hard money and easy money, or good money and bad money etc:
 
-
-Other ancient forms of money include cattle, cherished for their nutritional value, as they were one of the most prized possessions anyone could own and were also salable across space due to their mobility. Cattle continue to play a monetary role today, with many societies using them for payments, especially for dowries. Being bulky and not easily divisible, however, meant cattle were not very useful to solve the problems of divisibility across scales, and so another form of money coexisted along with cattle, and that was salt.
+> Other ancient forms of money include cattle, cherished for their nutritional value, as they were one of the most prized possessions anyone could own and were also salable across space due to their mobility. Cattle continue to play a monetary role today, with many societies using them for payments, especially for dowries. Being bulky and not easily divisible, however, meant cattle were not very useful to solve the problems of divisibility across scales, and so another form of money coexisted along with cattle, and that was salt.
 
 Up until now it seems the general Bitcoiner and Saifedeanian as well as anyone from the Austrian schools that should take contention has missed the aforementioned inconsistency in his presentation.  But furthermore we present the argument that the way Saifedean explains and draws out the concept of money would leave Mises in shock and horror. 
 
 The idea that ‘cows are good money because they can walk’ and that they were not easily divisible thus meant  other money existed etc. is absolutely an unfounded argument in the realm of praxeology.  
 
-Whether the general reader or Saifedeanians or Saifeadean agree or not the real relevant just is the school he claims to represent.  
+Whether the general reader or Saifedeanians or Saifeadean agree or not the real relevant judge is the school he claims to represent.  
 
 In fact his entire book is a historical account  to support the nature of money he describes in order that he might finally conclude that Bitcoin has all of the ultimate features of the ideal money.
 
-We assert in regard to our claim about Mises regression theorem that Mises would argue everything Saifedean argues makes good a good money is in fact what makes it impossible to become and thus be a money.
+We assert in regard to our claim about Mises regression theorem that Mises would argue everything Saifedean argues makes a good a good money is in fact what makes it impossible to become and thus be a money.
 
 Then from here on out we assume that Saifedean will assert the axiom that ‘this system doesn’t rely on praxeology’. And so we will use praxeology also to help defeat it.
 
@@ -127,24 +127,24 @@ Walton means to deconstruct:
 
 > pastAuthorsMostAustianAndNonAustrianEconomicSchools{raiStoneHistory}
 
-We assert that Waltons would agree that their deconstruction shows that Saifedean’s argument isn’t in accord with anthropology.  Not only is his argument not supported by the economic school of thought he cites, because it functions on the axiom that his type of argument is not validly supported in their line of reasoning, and furthermore that the wrapper he puts on his historical observations make them invalid from an anthropological standpoint.
+We assert that Walton would agree that their deconstruction shows that Saifedean’s argument isn’t in accord with anthropology.  Not only is his argument not supported by the economic school of thought he cites (because it functions on the axiom that his type of argument is not validly supported in their line of reasoning) furthermore the wrapper he puts on his historical observations make them invalid from an anthropological standpoint.
 
-The careful and clever reader, especially of the Misean kind, would notice here we have effectively provide an example that would be satisfactory to Mises as to WHY one cannot support praxeological based arguments with empirical observations, and bonus points for understanding that (by the system of praxeology’s own rules) it doesn't matter if the anthropologist arguments are valid or not.
+The careful and clever reader, especially of the Misean kind, would notice here we have effectively provided an example that would be satisfactory to Mises as to WHY one cannot support praxeological based arguments with empirical observations, and bonus points for understanding that (by the system of praxeology’s own rules) it doesn't matter if the anthropologist arguments are valid or not.
 
 Note Saifedean's citation for the Rai Stones example:
 > 1The story of O’Keefe inspired the writing of a novel named His Majesty O’Keefe by Laurence Klingman and Gerald Green in 1952, which was made into a Hollywood blockbuster by the same name starring Burt Lancaster in 1954.
 
 ## Possible Saifedeanian Constructions to Save Face
 
-Because so many “Bitcoiners” or “Bitcoin Maximalists” or others support and tout the system that Saifedean expounds on we should expect, from the natural attempt to survive, construction to arise that means to re-solve the discordance between Saifedean’s work and the school of thought it purports to extend (one such added axiom would be that Saifedean means to extend Hayek only, and not Mises whom he refers to over 50 times, however, this is equally as problematic as we will sure later in this essay).  
+Because so many “Bitcoiners” or “Bitcoin Maximalists” or others support and tout the system that Saifedean expounds on we should expect, from the natural attempt to survive, construction to arise that means to re-solve the discordance between Saifedean’s work and the school of thought it purports to extend (one such added axiom would be that Saifedean means to extend Hayek only, and not Mises whom he refers to over 50 times, however, this is equally as problematic as we will show later in this essay).  
 
-We should find many people in this group find actionable discomfort in this deconstruction we make (only in the sense of urgency and immediacy of the final eruption of Pomeii’s last view of an eruption inspired).  
+We should find many people in this group find actionable discomfort in this deconstruction we make (only in the sense of urgency and immediacy the final eruption of Pomeii’s last view of an eruption inspired).  
 
 In this view and in the spirit of Szabonian deconstruction it is if the Saifedeanian’s are left without a founding doctrine from which their religion extends.  Their idol, their core axiom, has been smashed.  
 
-Like civilizations before they are left to either attempt to adopt a superficial intersubjective truth that effectively only serves to hold order together by denying the truth of the natural phenomenon that proved the inconsistency or to move on from their religion altogether-which is absolutely observably throughout history not our nature at all (remember we aren’t ourselves praxeologist that deny a usefulness of historical evidence).
+Like civilizations before they are left to either attempt to adopt a superficial intersubjective truth that effectively only serves to hold order together by denying the truth of the natural phenomenon that proved the inconsistency or to move on from their religion altogether-which is absolutely observably throughout history not our nature at all (remember we aren’t ourselves praxeologists that deny a usefulness of historical evidence).
 
-## On the Historically Observed Metal Quality of Money as Support of The Saifedean Argument of Good Money And Its Praxeological Failure
+## On the Historically Observed Metal Quality of Money as Support of The Saifedeanian Argument of Good Money And Its Praxeological Failure
 
 Notice Saifedean’s historical account of the soundness of money:
 
@@ -162,13 +162,11 @@ He continues and asserts the trend happens by the way of a trend of ‘inflation
 
 > Under the reign of Caracalla (AD 211–217), the gold content was further reduced to 6.5 grams, and under Diocletian (AD 284–305) it was further reduced to 5.5g, before he introduced a replacement coin called the solidus, with only 4.5 grams of gold. On Diocletian's watch, the denarius only had traces of silver to cover its bronze core, and the silver would disappear quite quickly with wear and tear, ending the denarius as a silver coin. As inflationism intensified in the third and fourth centuries, with it came the misguided attempts of the emperors to hide their inflation by placing price controls on basic goods. 
 
-
-
 Saifedean always takes careful pains to makes sure that he blames a Keynesian doctrine of money devaluation which ruins the economic prosperity of the civilization the money serves:
 
 > With this fall in the value of its money, the long process of terminal decline of the empire resulted in a cycle that might appear familiar to modern readers: coin clipping reduced the aureus's real value, increasing the money supply, allowing the emperor to continue imprudent overspending, but eventually resulting in inflation and economic crises, which the misguided emperors would attempt to ameliorate via further coin clipping. Ferdinand Lips summarizes this process with a lesson to modern readers: It should be of interest to modern Keynesian economists, as well as to the present generation of investors, that although the emperors of Rome frantically tried to “manage” their economies, they only succeeded in making matters worse. Price and wage controls and legal tender laws were passed, but it was like trying to hold back the tides. Rioting, corruption, lawlessness and a mindless mania for speculation and gambling engulfed the empire like a plague.
 
-But none of this is supportive of the praxeological viewpoint.  By claiming to extend the Austrian school it is strange then to ask the question of why Saifdean spent so much time expounding on points that don’t support his argument by the Austrian school.  In fact it is Mises point that it's an error to think one can do so. 
+But none of this is supportive of the praxeological viewpoint.  By claiming to extend the Austrian school it is strange then to ask the question of why Saifedean spent so much time expounding on points that don’t support his argument by the Austrian school.  In fact it is Mises point that it's an error to think one can do so. 
 
 Does Saifedean dare say ‘Sure these aren’t supporting points to my argument, but they don’t hurt it….’
 
@@ -176,18 +174,17 @@ After wasting so much time expounding on the supporting historical evidence to h
 
 Saifedean leaves the Mises system behind.
 
-## On the Saifdeanian Construct of the Nature and Causes of the Wealth of Nations
+## On the Saifedeanian Construct of the Nature and Causes of the Wealth of Nations
 
 Saifedean seems to have forgotten he claims to be from the Austrian school making such bold assertions to suggest caution implies correlation:
 
-Human civilization flourished in times and places where sound money was widely adopted, while unsound money all too frequently coincided with civilizational decline and societal collapse.
+> Human civilization flourished in times and places where sound money was widely adopted, while unsound money all too frequently coincided with civilizational decline and societal collapse.
 
-
-More likely he and his readership are engaged in careless cooperation where one can make baseless assertion such as the following as if they are proper and valid deductions of reason:
+More likely he and his readership are engaged in careless cooperation where one can make baseless assertions such as the following as if they are proper and valid deductions of reason:
 
 > Whether in Rome, Constantinople, Florence, or Venice, history shows that a sound monetary standard is a necessary prerequisite for human flourishing, without which society stands on the precipice of barbarism and destruction.
 
-These are rather statements that would get one kicked out of MIses school.  And it would be a travesty of logic to try to resolve the discordance by denying the very division between the praxeological and non-praxeological schools of economics.
+These are rather statements that would get one kicked out of Mises school.  And it would be a travesty of logic to try to resolve the discordance by denying the very division between the praxeological and non-praxeological schools of economics.
 
  “My axioms aren’t inconsistent with yours” as a newly adopted axiom to deal with such obvious inconsistency isn’t likely to meme.
 
@@ -197,7 +194,7 @@ As Saifedean is always on the historical look out for the things that have the q
 
 > …instead of individuals having to carry gold and silver coins for large and small transactions, respectively, they could now store their wealth in gold in banks while using paper receipts, bills, and checks to make payments of any size. The holders of paper receipts could just use them to make payment themselves; bills were discounted by banks and used for clearance and checks could be cashed from the banks that issued them. 
 
-What is strange here is he seems partial to gold, in that as it passes its role to paper that represent it, gold still remains the best monetary medium, even though struggles in that it can’t walk like cows or paper:
+What is strange here is he seems partial to gold, in that as it passes its role to the paper that represents it, gold still remains the best monetary medium, even though it struggles in that it can’t walk like cows or paper:
 
 > This solved the problem of gold's salability across scales, making gold the best monetary medium—for as long as the banks hoarding people's gold would not increase the supply of papers they issued as receipts. 
 
@@ -219,7 +216,7 @@ Although Saifedeanians might count on the labor involved in understanding this p
 
 Saifedean explains away the entire endeavor of Mises to fix the problem of Menger’s otherwise circular argument. Saifedean, like Mises,  wants us to understand it's not an issue in the first place and he will explain why.
 
-## On the Misean Reluctance to Spend the Energy to Chastise Saifedean Perversion of Praxeology
+## On the Misean Reluctance to Spend the Energy to Chastise Saifedean's Perversion of Praxeology
 
 Our Szabonian deconstruction then allows us to suggest that the convenience of having people subscribe to Saifedean’s synthetic construction of Bitcoin and the Austrian school was convenient since not only did it seem to sufficiently (although with invalid reasoning that the public doesn’t realize is invalid) defend their school against the problem of Bitcoin’s discordance with Mises regression theorem but if it was ever discovered how invalid and ridiculous it was then they could just disband from him anyways (and likewise him from them).
 
@@ -251,7 +248,7 @@ From experience and intuition we caution the general reader that Saifedean may t
 
 One natural and obvious view of the apparent correlation between money standards by the Saifedeanian measure and the economic harmony of the time is to consider the quality of the money as a ratio of the savings of the economy.  
 
-So that in times of strife the people of the currency use inflation to socialize their own welfare.  While the libertarian sees this as a type of theft and a tax it would well explain the correlation but without any unjust power given to the sovereign to fix, or want to fix, the problem through the intention of the money standard. 
+So that in times of strife the people of the currency use inflation to socialize their own welfare.  While the libertarian sees this as a type of theft and a tax it would well explain the correlation but without any unjust power given to the sovereign to fix, or want to fix, the problem through the inflation of the money standard. 
 
 In such a scenario the people would be unable to feed themselves if they couldn’t inflate their money to do so.  
 
@@ -279,7 +276,7 @@ Here we can think of  the complexity distance between the above Saifedeanian wra
 
 ## Saifedeanian Wrapping of the Bretton Woods Outcome by Wrapping Keynes
 
-Saifdean references a broader view of the global monetary system via a citation to Hayek:
+Saifedean references a broader view of the global monetary system via a citation to Hayek:
 
 > ….a monetary system which Hayek named Monetary Nationalism, in a brilliant short book of the same name:
 
@@ -287,9 +284,9 @@ Saifdean references a broader view of the global monetary system via a citation 
 
 > A truly International Monetary System would be one where the whole world possessed a homogeneous currency such as obtains within separate countries and where its flow between regions was left to be determined by the results of the action of all individuals.5 
 
-Never again would gold return to being the world's homogeneous currency, with central banks' monopoly position and restrictions on gold ownership forcing people to use national government moneys. The introduction of bitcoin, as a currency native to the Internet superseding national borders and outside the realm of governmental control, offers an intriguing possibility for the emergence
+> Never again would gold return to being the world's homogeneous currency, with central banks' monopoly position and restrictions on gold ownership forcing people to use national government moneys. The introduction of bitcoin, as a currency native to the Internet superseding national borders and outside the realm of governmental control, offers an intriguing possibility for the emergence
 
-He then referencing the Bretton Woods conference outcome noting it to be so bad it makes Keynes look not so unhinged (this is because Keynes proposal was NOT chosen for new monetary order as result of the conference): 
+He then references the Bretton Woods conference outcome noting it to be so bad it makes Keynes look not so unhinged (this is because Keynes proposal was NOT chosen for new monetary order as result of the conference): 
 
 > In the battle for centrally planned global monetary orders, White was to emerge victorious with a plan that even made Keynes's look not entirely unhinged.
 
@@ -309,7 +306,7 @@ Keynes' proposal for the new economy being decided at Bretton Woods was effectiv
 
 This ascribes to the same role that Saifedean ascribes to Bitcoin.  Although Saifedean won’t admit it, we will show it later in our essays.
 
-It’s important then that Saifedeanians learn, from their messenger Saifedean, that Keyensian is the devil and his name shall only be brought up in vain.  It makes sense then that he brings up Keynes lifestyle choices and points out his homosexuality and alleges a pedaphiliac nature.
+It’s important then that Saifedeanians learn, from their messenger Saifedean, that Keynes is the devil and his name shall only be brought up in vain.  It makes sense then that he brings up Keynes lifestyle choices and points out his homosexuality and alleges a pedaphiliac nature.
 
 As if a perfect synthetic construction of Machiavelli and Smith's Theory of Moral Sentiments.
 
@@ -325,7 +322,7 @@ It’s not a stretch to the common reader to suggest salt is money, nor cows, as
 
 Here we argue Saifedean is reaching into the general reader's imagination to fill in the reasoning behind cows being money on the one hand because of their mobility and salt being money on the other hand simply because it fulfills the qualities of money that cows don’t have.
 
-Put another way its as if Saifedean is simply listing of historically accounts of things we have called money, whether at their time, or as a construction looking back on their time, and calling things that support his argument good money, and those that don’t less than good money on a scale that helps him make his argument. 
+Put another way its as if Saifedean is simply listing historically accounts of things we have called money, whether at their time, or as a construction looking back on their time, and calling things that support his argument good money, and those that don’t less than good money on a scale that helps him make his argument. 
 
 One could jokingly assume that Saifedean might argue birds were at one time good money because they can fly, but then not so good because they don’t drown as well as Rai stones.
 
@@ -333,15 +330,15 @@ Cherry Picking the history of money for qualities of mediums that support one's 
 
 ## On The Nature of Cows as Money Above and Beyond Simply a Commodity of Trade
 
-It’s for the Saifedeanian student to explain without synthetic construction, how and when cows become money and then not money again and when and where (at least then we could ask how).  Saifedean says, ‘Cattle continue to play a monetary role today, with many societies using them for payments, especially for dowries.’ Does this mean they are money? That they are used to payments in dowries?  All such objects used as dowries are money? Land is money?
+It’s for the Saifedeanian student to explain without synthetic construction, how and when cows become money and then not money again and when and where (at least then we could ask how).  Saifedean says, ‘Cattle continue to play a monetary role today, with many societies using them for payments, especially for dowries.’ Does this mean they are money? That they are used for payments in dowries?  All such objects used as dowries are money? Land is money?
 
 What is it about cattle that makes them money and simply not commodities for trade? 
 
 It can’t be because people make payments with them. That's not a money only quality. To say ‘something you make a payment with is therefore money’ is a semantic fallacy of reasoning.
 
-Are cattle money because people keep them for later as an intermediate commodity to sell on the market for goods they want after first buying it with some other goods?  And what of the milk they produce and the land they need and the food they eat.  Is this really an intermediate commodity, a medium of exchange, or the product of land and labor and a commodity the cattle owner brings to the market or gifts to another?
+Are cattle money because people keep them for later as an intermediate commodity to sell on the market for goods they want after first buying them with some other goods?  And what of the milk they produce and the land they need and the food they eat.  Is this really an intermediate commodity, a medium of exchange, or the product of land and labor and a commodity the cattle owner brings to the market or gifts to another?
 
-Is it because cattle can be used to buy anything on the market aka they are the most saleable good (although no doubt for much of mankind the one of largest most indivisible goods or money of the market commodities available)?
+Is it because cattle can be used to buy anything on the market aka they are the most saleable good (although no doubt for much of mankind one of largest most indivisible goods or money of the market commodities available)?
 
 None of these things, no doubt to the surprise of Saifedeanians, are points of cattle being used as a money rather than a commodity.
 
@@ -353,15 +350,15 @@ And Saifedean claims in this we have a dual purpose, that coincidentally this re
 
 > Note that this quality is a monetary quality: divisibility.
 
-What is the problem of declaring salt is a money for Saifedean argument?
+What is the problem of declaring salt is a money for Saifedean's argument?
 
 Shouldn’t then bread, ale, wheat, eggs, food, all count as money, depending if the laborer either saves some or takes them to the market?  
 
 But they don’t have divisibility like a cow. 
 
-Saifdean would say all are of course good monies not only because they are divisible but edible as well.
+Saifedean would say all are of course good monies not only because they are divisible but edible as well.
 
-Eggs too are good money because you can use them to lay and hatch more money (although we will learn in the next section no doubt Saifdean would say, of eggs as money, soon emperors would destroy their empires by over-laying and hatching them).
+Chickens too are good money because you can use them to lay and hatch more money and perhaps eggs (although we will learn in the next section no doubt Saifedean would say, of chickens as money, 'soon emperors would destroy their empires by over-laying and hatching them').
 
 ## On Blaming Monetary Policy For The Fall of Empires
 
@@ -381,11 +378,11 @@ We note here the use of the qualifier of divisible ‘enough’ and point out ho
 
 This leads us to ask how divisible are cows in this sense?
 
-With an entirely cherrypicked reframing of history, to support the extension of his claimed Austrian school roots, with an argument that breaks the axioms of one of its leading founders he cites over 50 times, and and argument that runs antithetical to anthropological views of historical evidence,  Saifedean declares the deduction of what is the theoretical ideal money, which HAPPENS to fit Bitcoin and in his view only Bitcoin:
+With an entirely cherrypicked reframing of history, to support the extension of his claimed Austrian school roots, with an argument that breaks the axioms of one of its leading founders he cites over 50 times, and an argument that runs antithetical to anthropological views of historical evidence,  Saifedean declares the deduction of what is the theoretical ideal money, which HAPPENS to fit Bitcoin and in his view only Bitcoin:
 
-A theoretically ideal money would be one whose supply is fixed, meaning nobody could produce more of it.
+> A theoretically ideal money would be one whose supply is fixed, meaning nobody could produce more of it.
 
-Does Saifedean Know What He Has Done In Regard To Attempting to Extend the Austrian School With a Praxeologically Invalid Argument?
+Does Saifedean know what he has done in regard to attempting to extend the Austrian school with a praxeologically invalid argument?
 
 Here we ask if Saifedean is not a professor at the Austrian school then what is he a professor of?  Certainly not logic.
 
@@ -407,15 +404,15 @@ Saleability is a key concept to Saifedean’s arguments.  Throughout his argumen
 
 > From examining such human choices in market situations, Carl Menger, the father of the Austrian school of economics and founder of marginal analysis in economics, came up with an understanding of the key property that leads to a good being adopted freely as money on the market, and that is salability—the ease with which a good can be sold on the market whenever its holder desires, with the least loss in its price.
 
-The relative salability of goods can be assessed in terms of how well they address the three facets of the problem of the lack of coincidence of wants mentioned earlier: their salability across scales, across space, and across time
+> The relative salability of goods can be assessed in terms of how well they address the three facets of the problem of the lack of coincidence of wants mentioned earlier: their salability across scales, across space, and across time
 
-A decent simile for Saleabiltiy for the general reader of today’s time is: liquidity and idealness of transport and storage properties (low cost to transport and doesn’t decay).
+A decent simile for salability for the general reader of today’s time is: liquidity and idealness of transport and storage properties (low cost to transport and doesn’t decay).
 
-Saifdean points to the salability across time as equivalent to storing value:
+Saifedean points to the salability across time as equivalent to storing value:
 
 > It is the third element, salability across time, which is the most crucial. A good’s salability across time refers to its ability to hold value into the future, allowing the holder to store wealth in it, which is the second function of money: store of value
 
-And then notes that a not to drastic rate of supply if necessary for that value:
+And then notes that a not too drastic rate of supply is necessary for that value:
 
 > For the good to maintain its value, it is also necessary that the supply of the good not increase too drastically during the period during which the holder owns it.
 
@@ -423,11 +420,11 @@ What he means to do and will continue to do in his argument is argue that each m
 
 What he can’t do is claim that Bitcoin is the most saleable good because it has been valued as being so above all other goods.  This would be nonsensical by Menger’s account.
 
-Bitcoin Saifedean must argue, is the ideal money, because it has all of the same properties that the most saleable goods historically had, like divisibility, even though bitcoin itself is very not saleable (we will go into this).
+Bitcoin, Saifedean must argue, is the ideal money, because it has all of the same properties that the most saleable goods historically had, like divisibility, even though bitcoin itself is very not saleable (we will go into this).
 
 ## Re-visiting Mises Construction of Menger
 
-How far must we traverse Menger in order to validate or invalidate Saifedean?  No distance.  Menger’s concept of saleability is measurement of a commodities mony-ness but in regard to the origins of money BEFORE money and money based prices can exist. 
+How far must we traverse Menger in order to validate or invalidate Saifedean?  No distance.  Menger’s concept of saleability is measurement of a commodity's mony-ness but in regard to the origins of money BEFORE money and money based prices can exist. 
 
 Consider Mises Regression theorem as an earlier synthetic construct by Mises to resolve the problem of how a money inherits its saleability based commodity valuation (to consider it a construct is our addition, that he explores how money inherits its ability to serve as a medium of exchange from its commodity based saleability scoring is commonly accepted). 
 
@@ -451,7 +448,7 @@ Saleability relies on the ability to exchange the good in question at the ‘eco
 
 The general reader is no doubt confused because in this observation and scenario there is not yet money for market prices to be evaluated. This matters not however since what we want to call attention to is the saleability of Bitcoin, as an already established post Menger-Origin-of-Money world when the cost to transact Bitcoin renders every day coffee type transactions absurd as well as the observation that there is hardly market price for Bitcoin almost anywhere today and its illegal in many ways, in many counties.  
 
-To be clear, the author supports the view that Bitcoin is likely to be a boon society.  But at this time it’s saleability is not ideal and optimal. 
+To be clear, the author supports the view that Bitcoin is likely to be a boon for society but at this time it’s saleability is not ideal and optimal. 
 
 In fact by these points and Mengers definition Bitcoin isn’t very saleable at all. Consider that political implications matter: 
 
@@ -493,7 +490,7 @@ What we are alluding to and discovering at this point is the problem with observ
 
 Consider that over the history of man we haven’t had until recently much evidence to go on to see the EVOLUTION of money in relation to the EVOLUTION of the changing circumstance of its corresponding time (nor time for the great thinkers to re-evaulate their works past a single lifetime). 
 
-Our suggestion here is that authors would have been more careful to first define nature AND the context of the money they wish to observe and philosophize about with their readers.  Such a deconstruction might be represented like this:
+Our suggestion here is that authors would have been more careful to first define the nature AND the context of the money they wish to observe and philosophize about with their readers.  Such a deconstruction might be represented like this:
 
 > historyOfMoney{money}
 
@@ -509,11 +506,11 @@ We feel this method, although more complex and involving more effort, will proba
 
 That in some sense we can think of similar money scenarios or mediums as having different wrappers but parallel or horizontal functions.  Or that we can think of some circumstance in which wrapping money of a time is necessary for it to serve some culture evolution and see this as a vertical difference. These are loose ideas of which we are taking the opportunity presented in this essay to briefly present before we fully expound on them in later writings.
 
-By recursive we mean to suggest that as we traverse the vertical depth of historyOfMoney{money} we should find wrapper upon wrapper of useful evolutions of it. Of course the distinctions we call ‘wrappers’ are subjective ascribed, but we will eventually have given a strongly defined framework constructed from a synthesis with Szabo’s work in order tease the most properly useful wrappers of money out.
+By recursive we mean to suggest that as we traverse the vertical depth of historyOfMoney{money} we should find wrapper upon wrapper of useful evolutions of it. Of course the distinctions we call ‘wrappers’ are subjectively ascribed, but we will eventually have given a strongly defined framework constructed from a synthesis with Szabo’s work in order tease the most properly useful wrappers of money out.
 
 ## In Regard to the Saleability of Shells and Referencing Nick Szabo’s Shelling Out As Confirmation
 
-Saifedean cites Szabo and makes the assertion that Seashells, being used as money around the world throughout history, are an example that scarcity and being difficult to find cause the most saleable seashells to rise to the top of the saleability gauntlet become money:
+Saifedean cites Szabo and makes the assertion that Seashells, being used as money around the world throughout history, are an example that scarcity and being difficult to find cause the most saleable seashells to rise to the top of the saleability gauntlet to become money:
 
 > Seashells are another monetary medium that was widely used in many places around the world, from North America to Africa and Asia. Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily.3
 
@@ -537,7 +534,7 @@ Szabo is deconstructing Menger:
 > Menger{money}
 
 Saifedean is constructing a construction of Szabo: 
->saifedean{saifean{Szabo{Menger{money}}
+>saifedean{saifedean{Szabo{Menger{money}}
 
 Szabo is speaking to the apparent failure of the Austrian school of economics to consider how a medium or object that hasn’t had a previous market based value might be instilled with such a value.  That is to say Szabo’s argument precludes the necessity of the Mises regression theorem as a re-solving synthesis to Menger’s work and emerging economic theories.
 
@@ -545,13 +542,13 @@ Saifedean is trying to extend Menger and skipping the regression paradox by wrap
 
 But Szabo deconstructed Menger.  Saifedean’s construction falls apart.
 
-Szabo shows scarcity is an outcome of our culture habits and institution (the reader is invited to test the idea that money is an artifact of practical usefulness); Saifedeans argument rather relies on our want for scarcity to be the cause of our culture and habits.
+Szabo shows scarcity is an outcome of our culture habits and institution (the reader is invited to test the idea that money is an artifact of practical usefulness); Saifedean's argument rather relies on our want for scarcity to be the cause of our culture and habits.
 
 He can’t cite Szabo for this with consistency. Ask Szabo.
 
 ## On the Idea of Markets Participants In Historical Civilizations Ordering Shells By Saleability
 
-Saifeans readership is no doubt fooled by the concept of a pre-money price.  Imagine a market where there is no mony of the time, no unit of account.  How does a trader in the fervor of a marketplace of many goods and many types of shells (for whatever reason they are valued in the market we don’t know but are curious about) decide that one shell over another will fetch the economic price of its time more so than another shell?
+Saifedean's readership is no doubt fooled by the concept of a pre-money price.  Imagine a market where there is no mony of the time, no unit of account.  How does a trader in the fervor of a marketplace of many goods and many types of shells (for whatever reason they are valued in the market we don’t know but are curious about) decide that one shell over another will fetch the economic price of its time more so than another shell?
 
 Economic price here means to be able to trade the shells for what they are worth, in the goods you are trading them for, at any time you want to trade them.   
 
@@ -593,11 +590,11 @@ An anthropologically inconsistent construction-his readers can’t vet it and he
 
 ## Saifedean’s Construction of Bitcoin as the Most Saleable Good
 
-Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily.3
+> Historical accounts show that the most salable seashells were usually the ones that were scarcer and harder to find, because these would hold value more than the ones that can be found easily.3
 
 Saifedean’s account of the history of salability of different goods is an attempt to build an argument that Bitcoin is the most saleable good because it has all of the properties that all of the most saleable goods have (minus a reason to have a commodity price in the first place):
 
-> saifedeadean{Bitcoin}
+> saifedean{Bitcoin}
 
 Saifedean wraps Bitcoin with his own wrapping of Menger by saying that Bitcoin is to be the most saleable good because it has all of the same properties that all of the most saleable goods of the past had.
 
@@ -618,9 +615,9 @@ It’s not a coincidence Saifedean would say, Satoshi was obviously an Austrian 
 
 We disagree.  We believe Satoshi deconstructed the Austrian School.
 
-And of course Bitcoin doesn’t have all of the perfectly ideal qualities of all of the things that were none of the history of money.  And Satoshi never implied it.
+And of course Bitcoin doesn’t have all of the perfectly ideal qualities of all of the things that were known of the history of money.  And Satoshi never implied it.
 
-Many people custody it for these reasons.  Many people avoid it because of the way the law treats it.  It’s costly to send. It’s value it’s very reliable. It’s only socially scarce. It requires electricity to exist etc. 
+Many people custody it for these reasons.  Many people avoid it because of the way the law treats it.  It’s costly to send. It’s value is not very reliable (ie stable). It’s only socially scarce. It requires electricity to exist etc. 
 
 It’s very interesting.  It's very valuable.  But it's also limited in many ways as money.
 
@@ -638,13 +635,13 @@ Szabo has a different idea for what is the usefulness of Bitcoin:
 
 > Instead, the secret to Bitcoin’s success is that its prolific resource consumption and poor computational scalability is buying something even more valuable: social scalability.
 
-Szabo highlights not only the existence of the limitations of Bitcoin but the importance of the acceptance of them. He calls it the observation of Satoshi’s brilliant tradeoff (effectively computational inefficiency for social scalability):
+Szabo highlights not only the existence of the limitations of Bitcoin but the importance of the acceptance of them. He calls it the observation of Satoshi’s brilliant tradeoff (effectively trading computational inefficiency for social scalability):
 
 > In computer science there are fundamental security versus performance tradeoffs. 
 
 > These necessary tradeoffs, sacrificing performance in order to achieve the security necessary for independent, seamlessly global, and automated integrity, mean that the Bitcoin blockchain itself cannot possibly come anywhere near Visa transaction-per-second numbers and maintain the automated integrity that creates its distinctive advantages versus these traditional financial systems. 
 
- That is Satoshi’s brilliant tradeoff. 
+> That is Satoshi’s brilliant tradeoff. 
 
 Szabo notes the weaknesses Bitcoin has that Saifedean means to deny:
 
@@ -688,13 +685,13 @@ That the general individual doesn’t seem concerned about 2% inflation isn’t 
 
 This highlights a motivation for a call to take action by the Saifedeanians.  A crusade to educate and purify the world of unholy falsehoods claiming to be truths.
 
-## On the Low Time Preference of Stakes and Type of Time Preference Saifedean’s Expensive Courses Are
+## On the Low Time Preference of Steaks and Type of Time Preference Saifedean’s Expensive Courses Are
 
-The concern is that Saifedean is wrapping the idea of expensive stake as the concept of ‘low time preference’ choice but really while convincing his audience that their investment into an inconsistent (and anthropologically/historically unsound) system of economics is a low preference choice he’s really just taking money from unfortunate, downtrodden, unsuspecting persons and using it to make fiat based investments his system couldn’t possible support without again breaking its own consistency.
+The concern is that Saifedean is wrapping the idea of expensive steak as the concept of ‘low time preference’ choice but really while convincing his audience that their investment into an inconsistent (and anthropologically/historically unsound) system of economics is a low preference choice he’s really just taking money from unfortunate, downtrodden, unsuspecting persons and using it to make fiat based investments his system couldn’t possible support without again breaking its own consistency.
 
 ## Stock-To-Flow and PlanB as Plan B
 
-Here we note the shallowness of complexity between our deconstruction of Saifedean's arguments and the claim of a well known internet personality ['planB' aka @100trillionUSD](https://twitter.com/100trillionUSD?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor) that memes the argument that Bitcoin's scarcity and particularly in regard to its stock-t-flow (or ration of additional units to total existing supply), gives it an intrinsic range of value that it will follow.
+Here we note the shallowness of complexity between our deconstruction of Saifedean's arguments and the claim of a well known internet personality ['planB' aka @100trillionUSD](https://twitter.com/100trillionUSD?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor) that memes the argument that Bitcoin's scarcity and particularly in regard to its stock-to-flow (or ration of additional units to total existing supply), gives it an intrinsic range of value that it will follow.
 
 We are noting the shallowness of the distance complexity between these two arguments and suggesting the complexity distance to be nearly non-existent.
 

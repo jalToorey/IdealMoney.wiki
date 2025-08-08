@@ -1,3 +1,4 @@
+(A video here of me reading this essay aloud with annotations: https://x.com/Soaker_Patoshi/status/1943494471431393671)
 
 ### Bitcoin and An Existential Question For The Misean School of Economics
 
@@ -30,7 +31,7 @@ Szabonian deconstruction is our construction or re-framing of something Nick Sza
 
 Our example of xc gives us a good starting point for how we can use language to carefully highlight different ‘lenses’ from which a presenter is meaning to induce their viewership to view and consider something from and the exploration of Bitcoin’s potential violation of Mises regression theorem gives us a very good case study of the usefulness of Szabonian deconstruction. 
 
-Here I think it is also helpful if we refer to each source of explanation as ‘wrapping’ the phenomenon in question in an intentionally helpful ‘interface’.  To deconstruct such an ‘interface’, to separate the presenter’s contribution, opinions, biases etc, from the source material that they (the presenter) referrers to (also called their ‘object’) then is in some way to unwrap it.  
+Here I think it is also helpful if we refer to each source of explanation as ‘wrapping’ the phenomenon in question in an intentionally helpful ‘interface’.  To deconstruct such an ‘interface’, to separate the presenter’s contribution, opinions, biases etc, from the source material that they (the presenter) refers to (also called their ‘object’) then is in some way to unwrap it.  
 
 Objects, wrappers, wrapping, interfaces are computer science lingo. We are purposefully mixing computer science into the lexicon of this essay and purposefully being loose and informal while doing so as part of our inquiry and experiment.
 
@@ -54,7 +55,7 @@ We should note a paragraph as simple and short as the previous has many pitfalls
 
 Conversely if we wrap something in an explanation, we expect, especially if we made it more useful, that we added complexity.  
 
-We also don’t need, at this time, to define what is ‘useful’ in this context, but no doubt later in proceeding essays it will be conducive with ‘that which more people use’ etc.
+We also don’t need, at this time, to define what is ‘useful’ in this context, but no doubt later in subsequent essays it will be conducive with ‘that which more people use’ etc.
 
 ### Possible Agreeable Lexicon and Symbols
 
@@ -70,7 +71,7 @@ Through Szabonian deconstruction, we unwrap from Mises regression theorem xc’s
 
 Although we can't claim a perfectly impartial (unwrapped) view we want to understand Mises regression theorem by MISES’ sincere intent of it.  We want Mises, if he were here today, to approve of our application of his idea in regard to our inquiry into whether or not bitcoin violates the principle he explains.  
 
-xc and Rothbard may not have given or used a framework to view Mises regression theorem that Mises would approve of and we so have to take great caution in how we tease out Mises intentions from his texts.  
+xc and Rothbard may not have given or used a framework to view Mises regression theorem that Mises would approve of and so we have to take great caution in how we tease out Mises intentions from his texts.  
 
 Here we have an appropriate dual functioning judge on the accuracy of our finding but one that is only unbiased for sure in a certain sense.
 
@@ -82,7 +83,7 @@ Here however truth and justice to reason do not go unguarded, because they have 
 
 ### In Mises Own Words (But Translated Into English (But While He Was Alive and After he Revised))
 
-Obviously we want to refer to Mises' own words however we must note that not only are we traversing the contexts of culture and time but Mises originally wrote the Theory of Money and Credit in German and it was translated into English.  Although Mises was alive made later revisions such that it seems he was able to supervise the translation to the extent that he did.  
+Obviously we want to refer to Mises' own words however we must note that not only are we traversing the contexts of culture and time but Mises originally wrote the Theory of Money and Credit in German and it was translated into English.  Although Mises was alive and made later revisions such that it seems he was able to supervise the translation to the extent that he did.  
 
 In this essay we feel we make a case satisfactory to the general reader and the Mises institute,  that the translation component doesn’t affect our ability to understand Mises regression theory.
 
@@ -114,9 +115,9 @@ It is our wrapper to suggest that Mises extends the marginal utility theory to p
 
 > …the marginal-utility theory attempts to base the exchange value of goods on the degree of their utility to the individual, the degree of utility of money to the individual quite obviously depends on its exchange value, since money can have utility only if it has exchange value, and the degree of the utility is determined by the level of the exchange value. Money is valued subjectively according to the amount of consumable goods that can be obtained in exchange for it, or according to what other goods have to be given in order to obtain the money needed for making payments. The marginal utility of money to any individual, that is, the marginal utility derivable from the goods that can be obtained with the given quantity of money or that must be surrendered for the required money, presupposes a certain exchange value of the money; so the latter cannot be derived from the former. 
 
-Mises is responding to the observation that if:
+Mises is responding to the observation that:
 
-1.  Money is subject to the same universal laws as other market goods, and
+1. Money is subject to the same universal laws as other market goods, and
 2. Our want of money comes from the amount of market goods it buys,
 
 But how does money attract our want for it if we don’t know the amount of goods it buys beforehand?
@@ -125,7 +126,7 @@ It is Mises Regression Theorem that addresses and re-solve this ‘apparent’ c
 
 > Those who have realized the significance of historically transmitted values in the determination of the objective exchange value of money will not find great difficulty in escaping from this apparently circular argument.
 
-To do this in his he puts forth the concept of the continuity of prices from the time when a money was a commodity to whenever the time of observation of them is:
+To explain this, he introduces the concept of price continuity—from the time a money functioned as a commodity to the point at which it is observed as money:
 
 > Once an exchange ratio between money and commodities has been established in the market, it continues to exercise an influence beyond the period during which it is maintained; it provides the basis for the further valuation of money. Thus the past objective exchange value of money has a certain significance for its present and future valuation. The money prices of today are linked with those of yesterday and before, and with those of tomorrow and after.
 
@@ -157,7 +158,7 @@ He attaches this citation to the word ‘valueless’ in this sentence of the pr
 
 Here, we can attempt to make a Szabonian deconstruction of Mises{Locke{money}} that our 3 judges would hopefully approve of.  Although we are probably running into computational limits or in other words we might be worried that Locke will send us on more deconstruction efforts in order to understand his points to our 3 judges satisfaction (and also to Locke’s satisfaction and his schools’ satisfaction etc). 
 
-It seems maybe Mises is referring to this sentiment of Locke’s (we expected to be corrected  by our judges otherwise):
+It seems maybe Mises is referring to this sentiment of Locke’s (we expect to be corrected  by our judges otherwise):
 
 > ....For Mankind, having consented to put an imaginary Value upon Gold and
 Silver by reason of their Durableness, Scarcity, and not being very liable to be
@@ -205,7 +206,7 @@ Thus the 3 judges (admittedly we can only really consult Mises as a judge throug
 
 ### Our Wrapped Representation of Mises Regression Theorem Or The Satisfactory Representation of It
 
-The logic behind the theorem is very well and succinctly captured in this paragraph (an assertion statement is to be judged):
+The logic behind the theorem is very well and succinctly captured in this paragraph (an assertion to be judged):
 
 > If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins, it already possesses an objective exchange value based on some other use.
 
@@ -227,7 +228,7 @@ Moreover if Bitcoin isn’t a money, that you CAN buy things with it, and that i
 
 How well would the argument sit with the general audience that Bitcoin simply MUST have a non-monetary use case but that no one can show what it is and it seems easier to argue that it doesn’t? How did such a use case create a market value for market participants if no one knows what that use case was?
 
-At the root and heart of Misean theory, based in praxeology a word we will explore later, you cannot prove that Bitcoin is a money, simply because ‘it has a price and that the Miseans can’t come up with a non-money based use case’. However, we also suggest it would be really hard to convince an impartial observer that Bitcoin isn’t money by the Misean schools definition, if they spent any amount of time with Mises’ works (hint we mean to begin to Szabonian deconstruct money in a proceeding essay and include an inquiry into the Misean definition of it).
+At the root and heart of Misean theory, based in praxeology (a word we will explore later), you cannot prove that Bitcoin is a money, simply because ‘it has a price regardless that the Miseans can’t come up with a non-money based use case’. However, we also suggest it would be really hard to convince an impartial observer that Bitcoin isn’t money by the Misean schools definition, if they spent any amount of time with Mises’ works (note: we mean to Szabonian deconstruct money in a subsequent essay and include an inquiry into the Misean definition of it).
 
 Although such effort is not likely to be expended, it's not necessary anyways.  
 
@@ -278,7 +279,7 @@ In order to extend Szabo’s concept of deconstruction and the formalization of 
 
 ### Re-visiting The Propriety of Action
 
-This charge to be defended ignites an interesting experiment to observe as the Misean school struggles to re-solve the apparent discordance that the general reader will no doubt see.  If left unresolved, then the general reader cannot sympathize with the school and its uselessness, as opposed to a general usefulness,  will cause it to fall out of favor and history.
+This charge to be defended ignites an interesting experiment to observe as the Misean school struggles to re-solve the apparent discordance that the general reader will no doubt see.  If left unresolved, then the general reader cannot sympathize with the school and its uselessness, as opposed to a general usefulness, and this will cause it to fall out of favor and history.
 
 Left undefended Bitcoin will have defeated it.
 
@@ -286,7 +287,7 @@ Left undefended Bitcoin will have defeated it.
 
 Szabo got the idea of construction/deconstruction we are referring to from objects he wrapped. Our phrase “Szabonian construction” is our wrapper or our interpretation, evolution, and useful application of his ideas in this regard.
 
-The ‘Szabonian’ aspect speaks to how the construction of our inquiry, or how the presentation of the argument of this essay, aligns with Szabo’s work. But in this essay this is more done by example rather than explaining how or why the examples are relevant. 
+The ‘Szabonian’ aspect speaks to how the construction of our inquiry or how the presentation of the argument of this essay aligns with Szabo’s work. But in this essay this is more done by example rather than explaining how or why the examples are relevant. 
 
 Szabo gives us an explanation and some ideas for re-solving discordance of objects:
 
@@ -323,7 +324,7 @@ Obviously Satoshi’s authority and opinion should have no bearing on reason but
 
 Perhaps too judges can take note how under the scrutiny of the leadup arguments of this essay it appear even more so (than to the otherwise average and impartial reader that hadn’t traversed this essay) of Satoshi’s sentiments that Satoshi was in fact PROPERLY speaking to the question and problem of whether or not Bitcoin satisfies or breaks the intention of mises regression theorem explanation.
 
-He gave a very good and clear answer that he believes a medium with no non-monetary usefulness can become money, and at least by the way he explains (ie as a szabonian collectible).
+He gave a very good and clear answer that he believes a medium with no non-monetary usefulness can become money, and at least by the way he explains (ie as a [Szabonian collectible](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/shell.html)).
 
 ### Previous Attempts to Construct Re-solutions of Bitcoin and Mises Regression Theorem
 
@@ -384,7 +385,7 @@ More specifically they contend:
 
 Without first going into the reasoning we can say (and expect the general reader to follow) we take issue with this assertion for reason and examples such as Mises exact English wording: 
 
-> If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins…
+> If the objective exchange value of money must always be linked with a preexisting market exchange ratio between money and other economic goods (since otherwise individuals would not be in a position to estimate the value of the money), it follows that an object cannot be used as money unless, at the moment when its use as money begins it already possesses an objective exchange value based on some other use.
 
 And this comes from a section entitled: 
 
@@ -434,9 +435,9 @@ Davidson/Block continue:
 
 ### The Conclusion of Our Dual Purpose Essay
 
-It is for the general audience and the Mises institute to decide whether or not Davidson/Block have made a proper deconstruction or rather have wrapped Mises original intention of the regression theorem in her own interface. 
+It is for the general audience and the Mises institute to decide whether or not Davidson/Block have made a proper deconstruction or rather have wrapped Mises original intention of the regression theorem in their own interface. 
 
-But now we have laid grounds to consider a comparison and relevance to the system or school of Misean thought with the concepts of godel consistency and completeness.  
+But now we have laid grounds to consider a comparison and the relevance to the system or school of Misean thought with the concepts of godel consistency and completeness.  
 
 In the situation Bitcoin has put the Misean school in it is as if they (the school supporters) had asserted their consistency and ran into a contradiction that although started in nature ended up allegedly and apparently corrupting the consistency of the system itself. 
 In such a scenario we would expect to see humans in real time ‘defend their gods’ so to speak.  We can think of such responses in regard to Szabo’s possible synthetic (ie merging ideas) based responses:
@@ -469,6 +470,6 @@ Mises Theory of Human Action explains that his school of thought is an extension
 
 In a sense it can be viewed as if it’s a system that evolved to state its own consistency. We find that interesting, however, in sincere defense Mises means to say he means to expound on a system based on logic, such that if done correctly, no empirical observations could disprove it.  
 
-If this is still unpalatable just consider the caution that witnessing a phenomenon is only proof so far as a magician can fool an audience. Mises system means to caution against this, or against making historically based deductions and assert them as economic laws. 
+If this is still unpalatable just consider the caution that witnessing a phenomenon is only proof so far as a magician can fool an audience. Mises system means to caution against this, or against making historically based deductions and asserting them as economic laws. 
 
 For this it's interesting to consider and very important that Mises would perhaps point out that if the regression theorem has been invalidated it's not because of the existence of Bitcoin-you don’t invalidate reason with empirical evidence.  But yet we can see how in this context it's still important we have it as an apparent natural counter-example.
