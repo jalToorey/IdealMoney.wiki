@@ -1,3 +1,5 @@
+note: I've made the error thinking that Einstein recalled the story but I see now it was Morgenstern ;p  Not sure if I need to change the title.
+
 > All over the world varieties of states make claims to have governments very properly or even ideally devoted to the interests of the citizens or nationals of those states and always an externally located critic can argue that the government is actually a sort of despotism. ~Ideal Money
 
 https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics
