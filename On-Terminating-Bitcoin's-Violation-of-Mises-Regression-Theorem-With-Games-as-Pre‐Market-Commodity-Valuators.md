@@ -54,7 +54,7 @@ It wouldn’t be hard to argue games are fundamental to our social evolution. Ou
 
 ## On the Archeological Test of our Theory
 
-The suggestion in times when something like shells arose to be a money they weren't necessarily ordered by scarcity (which is somewhat an absurdity) but chosen by game rules and customs not explainable by scarcity properties or other monetary properties.
+The suggestion is, in times when something like shells arose to be a money, they weren't necessarily ordered by scarcity (which is somewhat an absurdity) but chosen by game rules and customs not explainable by scarcity properties or other monetary properties.
 
 ## On Games as a Pre-Money Non-Monetary Usefulness For Bitcoin
 
