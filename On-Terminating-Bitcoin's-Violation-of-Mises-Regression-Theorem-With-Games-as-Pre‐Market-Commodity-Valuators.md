@@ -38,7 +38,7 @@ Here we are thinking about Satoshi Nakamoto’s reply to the question of whether
 
 From our view it seems possible and likely that pre-market commodities were ordered not by the saleability but by their game-worthy ness.  
 
-As a crude example, children that stayed at home in a hunt-gather situation, played with shells discarded from eating.  The shells would be byproduct, made thus with no cost in that sense, and produced but not at all for a market value.
+As a crude example, children that stayed at home in a hunter-gather situation, played with shells discarded from eating.  The shells would be byproduct, made thus with no cost in that sense, and produced but not at all for a market value.
 
 The value they will incur would come out of the bargaining gauntlet the games provided.
 
