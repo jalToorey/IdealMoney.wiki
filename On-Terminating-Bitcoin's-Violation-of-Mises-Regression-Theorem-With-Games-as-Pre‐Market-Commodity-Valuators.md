@@ -44,7 +44,7 @@ The value they will incur would come out of the bargaining gauntlet the games pr
 
 ## Relinquishing the Origins of Money to Anthropology etc.
 
-This suggestion would be relieving to the anthropologist we believe. Firstly it's not an argument based on that, but something to look for.  It relieves any tensions from past economic theories that are empirically or praxeological based. 
+This suggestion would be relieving to the anthropologist we believe. Firstly it's not an argument based on that, but something to look for.  It relieves any tensions from past economic theories that are empirically or praxeologically based. 
 
 It extends Szabo slightly to suggest that proto-money could quite easily have come from INTRA-kin behavior before intra-kin etc.  
 
