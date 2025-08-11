@@ -4,9 +4,7 @@ The possibility that money arose from something intra-kin still needs further de
 
 There is money now however, this is unarguable, and there must have been a time we feel in which there was no money.  Recurse these down, and therefore there must have been a time in history when money originated. 
 
-But to the civilized human today that explanation breeds calculus considerations that we attribute Newton to memeing into our common frameworks.  It begs the question of how money originated in the time that it did and in the way that it did.  
-
-Rather than, to give an extreme counter example, asking what market, in what city, and what civilization, and what day was money created, as this would be to obviously frame money as something it is not (and then look for an origin for it that couldn’t possibly be found.). 
+But to the civilized human today that explanation breeds calculus considerations that we attribute Newton to memeing into our common frameworks.  It begs the question of how money originated in the time that it did and in the way that it did rather than, to give an extreme counter example, asking what market, in what city, and what civilization, and what day was money created, as this would be to obviously frame money as something it is not (and then look for an origin for it that couldn’t possibly be found.). 
 
 ## Games as Pre-Market Money Valuators
 
