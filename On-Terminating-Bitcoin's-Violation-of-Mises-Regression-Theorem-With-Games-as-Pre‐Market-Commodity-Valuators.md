@@ -18,7 +18,7 @@ Voskuil also writes in accordance with our notes on the inconsistency of support
 
 > Yet the rational economic theory on which it is based, and the theorem itself, explicitly reject empiricism.
 
-Lastly Voskuil notes of Satoshi of which we agree and he cites Satoshi’s response to the does Bitcoin violate Mises thread:
+Lastly Voskuil notes of Satoshi of which we agree and he cites Satoshi’s response to the "Does Bitcoin violate Mises" thread:
 
 > It can clearly be observed that Satoshi intended to create a money, for its first use as money.
 
