@@ -1,4 +1,4 @@
-## Bitcoin as a Wrapper of Hash Cash as a Solution to the Network Problem Sybil Attack
+## Bitcoin as a Wrapper of Hash Cash as a Solution to the Network Problem "Sybil Attack"
 
 Consider the concept of a [Sybil attack](https://en.wikipedia.org/wiki/Sybil_attack):
 
