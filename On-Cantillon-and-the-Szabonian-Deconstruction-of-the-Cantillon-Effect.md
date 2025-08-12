@@ -169,7 +169,7 @@ Cantillon uses cattle in comparison  to wheat from markets in different regions,
 
 > It is not the same with cattle prices, which will necessarily be determined by the quantity of money offered for meat in proportion to the quantity of this meat and the number of cattle bred there. A bullock, weighing eight hundred pounds, sells currently in Poland and Hungary for 2 or 3 ounces of silver, whereas it is usually sold on the London market for more than 40 ounces of silver. However, the bushel of wheat does not sell in London for double the price that it sells for in Poland and Hungary. The expansion of money increases the price of commodities and merchandise only by the difference in the cost of transport when this transport is permitted. However, in many cases this transport could cost more than a good is worth, so that timber is often redundant in many places. 
 
-## On the Special Nature of the Zero Distance Cost of Transport of Goods Produced and Bought In Provines Distant From The Capital
+## On the Special Nature of the Zero Distance Cost of Transport of Goods Produced and Bought In Provinces Distant From The Capital
 
 Cantillon makes a distinction between markets in the provinces versus the capital noting the effects of not having to transport the goods from the provinces to the capital:
 
@@ -193,7 +193,7 @@ Cantillon summarizes on the ways to increase the supply of (commodity) money in 
 
 ## On the Degradation of A Nation By the Increase of Gold or Silver as Money
 
-We move further in complexity from the wiki and swanBitcoin’s wrapping of Cantillon as he continues to explain nature of the supply of money and more specifically on its effects on labor cost:
+We move further in complexity from the wiki and swanBitcoin’s wrapping of Cantillon as he continues to explain the nature of the supply of money and more specifically on its effects on labor cost:
 
 >  The continuation of this trade, however, gradually introduces a great abundance of money and, little by little, expands consumption. To meet this, a great number of commodities need to be imported from abroad, and this results in part of the annual balance being used to pay for them. On the other hand, the habit of spending pushes up the cost of labor so that the prices of manufactured articles keep rising.
 
@@ -203,7 +203,7 @@ What is inevitable, Cantillon points out, is that the increase in money in the o
 
 ##  On the Effects of the Cost of Shipping on the Profits of Respective States of Manufacturing Same Goods
 
-Cantillon begins to extend his observation of the cost of transport from the capital/province paradigm to the nation level (a higher level or meta-view but with distance complexity) with regards to maritime shipping.  Comparative efficiencies in this kind of transport cost would undercut cheaper labor and draw the flow of money form the object state:
+Cantillon begins to extend his observation of the cost of transport from the capital/province paradigm to the nation level (a higher level or meta-view but with distance complexity) with regards to maritime shipping.  Comparative efficiencies in this kind of transport cost would undercut cheaper labor and draw the flow of money from the object state:
 
 > However, if some other maritime state tries to perfect similar articles along with its shipping, it will, through its cheap prices, capture many branches of trade from the state in question. Consequently, this latter state will start to lose its balance of trade and will be obliged every year to send abroad part of its money to pay for the commodities that it imports.
 
@@ -237,7 +237,7 @@ Here he even sympathizes with the Sovereign who has no proper way to measure the
 
 His example is incredibly rich from a Szabonian deconstruction perspective if we consider the relationship between the conflict of systems of thought (aka religions) versus the overall economic forces:
 
-> It does not take many years to bring a state to the highest point of its abundance, and it takes even less time for it to plunge into poverty due to the lack of trade and manufactures. Leaving aside the rise and fall of the Venetian Republic, the Hanseatic Towns, Flanders, Brabant, and the Dutch Republic,among others, who have succeeded each other in the profitable branches of trade, it may be said that the power of France started to expand only from 1646, when manufacture were established to produce cloth so as to substitute for those previously imported, until 1684, when a number of Protestant entrepreneurs and craftsmen were driven out of the country. This kingdom has done nothing but decline since this last era
+> It does not take many years to bring a state to the highest point of its abundance, and it takes even less time for it to plunge into poverty due to the lack of trade and manufactures. Leaving aside the rise and fall of the Venetian Republic, the Hanseatic Towns, Flanders, Brabant, and the Dutch Republic, among others, who have succeeded each other in the profitable branches of trade, it may be said that the power of France started to expand only from 1646, when manufacture were established to produce cloth so as to substitute for those previously imported, until 1684, when a number of Protestant entrepreneurs and craftsmen were driven out of the country. This kingdom has done nothing but decline since this last era
 
 Cantillon’s concluding point about measuring the abundance of scarcity of money does comport to a modern day observation (but there is certain complexity distance as we have noted): 
 
@@ -245,11 +245,11 @@ Cantillon’s concluding point about measuring the abundance of scarcity of mone
 
 ## On Cantillon And the Ideal Monetary Equilibrium
 
-But Cantillon further express the corollary: 
+But Cantillon further expresses the corollary: 
 
 > I know of no better rule to measure the abundance or scarcity of money in circulation than that of the landlords’ leases and rents. When lands are rented at a high price it is an indicator that money is abundant in the state. But when it is necessary to rent them at a much lower price, this shows, all other things being equal, that money is scarce.
 
-That money could be too scarce is something does NOT comport with the Austrian/Misesean view (we will attend to Hayek separately later), nor the Saifedeanian view, nor the money-printing theory view and most importantly the wikipedia and swanBitcoin explanation of Cantillon.
+That money could be too scarce is something does NOT comport with the NEO-Austrian/Misesean view (we will attend to Hayek separately later), nor the Saifedeanian view, nor the money-printing theory view and most importantly the wikipedia and swanBitcoin explanation of Cantillon.
 
 Cantillon gives an example which exemplifies a demand theory of money-the idea that there can be too little money:
 
@@ -283,7 +283,7 @@ Notice again the incongruent nature of this framework with the wikipedia and swa
 
 Firstly Cantillon's sympathies are with the princes, which as evil as Austians and Libertarians would claim that is, it exposes their nefarious construction of his work.  
 
-Moreover by the wording, that is without any further deconstruction or construction, it is clear that it is the quality of money in regard to satisfying the demand for it that is necessary to pay the guards with something ‘reliable’.
+Moreover by the wording, that is without any further deconstruction or construction, it is clear that it is the QUANTITY of money in regard to satisfying the demand for it that is necessary to pay the guards with something ‘reliable’.
 
 It’s not a statement that states are obsessed with funding war with money-printing.  It's not even an argument that money-printing is the cause of war.  It's a point that there must be enough money to satiate the demand and the usefulness of the ABUNDANCE of that equilibrium.
 
