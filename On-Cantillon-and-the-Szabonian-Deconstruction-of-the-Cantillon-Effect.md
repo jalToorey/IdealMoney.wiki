@@ -2,7 +2,7 @@
 
 The Cantillon effect is often cited by those that tout gold or bitcoin as the savior of the global economy.  This is a framework that bitcoiners can also easily enter into and so theirs and the gold bug's systems of thought overlap here.
 
-The Cantillon effect is usually cited by these groups with the implication that it shows that money printed by central banks makes the rich richer. That new money introduced benefits those that receive it first and those that receive it first are the wealthy and political privileged.
+The Cantillon effect is usually cited by these groups with the implication that it shows that money printed by central banks makes the rich richer. That new money introduced benefits those that receive it first and those that receive it first are the wealthy and politically privileged.
 
 These groups advocate the end of central banking and return to commodity backed money.
 
@@ -33,7 +33,7 @@ Thus we can see the framework Cantillon studied economic philosophy from, ‘mon
 
 Here we haven’t defined commodity money but a loose pointer is sufficent.  It certainly runs in contrast to the type of framework for money in which a government chooses to ‘print’ money and devalue it by its own whims.  There is at least SOME distance complexity between the two concepts.
 
-(A relevant side note to keep in mind, regardless, that commodity money was the useful framework for money of his time, at least for his inquiry, shouldn’t cause us to only consider money as being commodity money when we consider monetary theory.)
+(A relevant side note to keep in mind, regardless, that commodity money was the useful framework for money of his time, at least for his inquiry, this shouldn’t cause us to only consider money as being commodity money when we consider monetary theory.)
 
 Cantillon continues with what he feels is an accepted theory of the nature of (commodity) monies supply and its corresponding effects to market prices: 
 
@@ -41,7 +41,7 @@ Cantillon continues with what he feels is an accepted theory of the nature of (c
 
 ##  On the Distance Complexity of 'Cantillon Wraps Locke' From the Quantity Theory of Money
 
-Cantillon’s intent is to give an explanation of the theory of money concordant with Locke-the ‘quantity’ of money is proportionate to the prices of goods for the market it serves:
+Cantillon’s intent is to give an explanation of the theory of money concordant with Locke-ie that the ‘quantity’ of money is proportionate to the prices of goods for the market it serves:
 
 >  Mr. Locke presents as a fundamental maxim that market prices are determined by the quantity of commodities and merchandise in proportion to the quantity of money. I have tried to throw light on his idea in the previous chapters: he clearly understood that the abundance of money makes everything dearer, but he has not examined how this happens. 
 
@@ -58,11 +58,11 @@ And more specifically Cantillon explains his intent and the caution involved in 
 
 > The great difficulty of this research is in knowing in what way and in what proportion the increase in money raises prices.
 
-This is the framework from which, what is now generally referred to as, the Cantillon effect was drawn-but as framed by Cantillon.
+This is the framework from which what is now generally referred to as the Cantillon effect was drawn-but as framed by Cantillon.
 
 ## On the Accordance of Cantillon with the Wikipedia Wrapping of the Cantillon Effect
 
-Cantillon expounds on the effects of the addition of new money to the economy.  The effects are in accord with the general explanation of the Cantillon effect, increasing the prices as the money enters the economy, although there is no talk about the initial receiver of the new money being the only party to benefit the landowner class starts to outlast the manufacturing class: 
+Cantillon expounds on the effects of the addition of new money to the economy.  The effects are in accord with the general explanation of the Cantillon effect, increasing the prices as the money enters the economy, although there is no talk about the initial receiver of the new money being the only party to benefit (although as we will see he does make distinctions on the landowner class versus the manufacturing class): 
 
 > I reckon in general that an increase in actual money produces a proportional increase in consumption in a state, which gradually increases prices. If the increase in actual money comes from a state’s gold and silver mines, the mines’ owner, the entrepreneurs, the smelters, the refiners, and generally all those who work in them will increase their expenditure in line with their gains. At home they will consume more meat and wine or beer than they used to, and they will become accustomed to having better clothes, finer linen, and more ornate houses and other soughtafter commodities. Consequently they will give employment to some craftsmen who hitherto had not as much work and who, for the same reason, will increase their expenditure.  All of this increased expenditure on meat, wine, wool, and the like will necessarily reduce the share of other people in the state who are not the initial beneficiaries from the wealth of the mines in question. The bargaining in the market, with the demand for meat, wine, wool, and the like being stronger than usual, will not fail to increase their prices.
 
@@ -76,7 +76,7 @@ When more money from the mines is drawn and added to the economy.  Everyone at t
 
 ## On the Discordance of Cantillon with the Wikipedia Wrapping of the Cantillon Effect
 
-After reducing the quality of labor, and or increasing the cost of it, and increasing the ‘wealth’ only of landlords of servants the excess money flows oversea, because goods etc. are thus comparatively cheaper:
+After reducing the quality of labor, and or increasing the cost of it, and increasing the ‘wealth’ only of landlords (of servants) the excess money flows oversea, because goods etc. are thus comparatively cheaper:
 
 >  The money made from the mines will necessarily flow overseas to pay for what is imported when an excessive abundance of money from the mines has reduced the population of a state, accustomed those who remain to lavish expenditure, increased excessively the prices of the output of land and labor, and ruined the state’s manufactures because of the landlords’ and mineworkers’ recourse to foreign goods. 
 
@@ -88,7 +88,7 @@ There is obvious distance complexity here. It's not explained in the wiki, nor i
 
 ## On the Effects of Locally Over-Mining a Globally Held Commodity Money
 
-Cantillon continues with effects of this over drawing of money suggesting it impoverishes the state the overdraws:
+Cantillon continues with effects of this over drawing of money suggesting it impoverishes the STATE that overdraws:
 
 > This will imperceptibly impoverish this state and make it, in some manner, dependent on the foreign countries to whom it is obliged to send the money annually as it is drawn from the mines. The great circulation of money, which was general at the start, ceases; poverty and misery follow, and the mines’ output appears to be of benefit only to those employed in them, and to the foreigners who profit from them.
 
@@ -146,7 +146,7 @@ His point is about the different nuances in economic demand for bread versus mea
 
 ## CANTILLON On the Cantillon Effect
 
-At this point Cantillon gives the scenario that leads to to the conclusion that wiki and swanBitcoin wrap as the Cantillon effect:
+At this point Cantillon gives the scenario that leads to the conclusion that wiki and swanBitcoin wrap as the Cantillon effect:
 
 > Now let us suppose that the ambassadors’ and travelers’ residence in England has brought into circulation as much money as there was at the start. This money will first pass through the hands of a number of craftsmen, servants, entrepreneurs, and others who will have had some share of the work providing these foreigners with carriages, amusements, etc. The manufacturers, farmers, and other entrepreneurs will feel the benefit of this increase of money, which will accustom a great number of people to far greater expenditure than in the past, something that will consequently increase market prices. Even the children of these entrepreneurs and craftsmen will enter into new expenditures: thanks to such abundance, their fathers will give them some money for their small pleasures, with which they will buy cakes, small pate´s, etc. This new quantity of money will be distributed in such a way that many who lived without managing any money will be in a position to have some in the current case. Many of the exchanges that were previously facilitated through the granting of credit will now be carried out with cash, and consequently the circulation of money in England will be more rapid than it was at the outset.
 
