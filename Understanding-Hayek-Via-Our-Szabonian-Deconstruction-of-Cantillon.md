@@ -64,7 +64,7 @@ In this Hayek replaces the intention of a central statistical authority with pri
 
 > The whole acts as one market, not because any of its members survey the whole field, but because their limited individual fields of vision sufficiently overlap so that through many intermediaries the relevant information is communicated to all. The mere fact that there is one price for any commodity—or rather that local prices are connected in a manner determined by the cost of transport, etc.—brings about the solution which (it is just conceptually possible) might have been arrived at by one single mind possessing all the information which is in fact dispersed among all the people involved in the process.
 
-The price system, functions like a telecommunications systems (an analogue we will bring with us going forward) allows us to optimally coordinate at a distance with a type of instantaneity:
+The price system, functions like a telecommunications systems (an analogue we will bring with us going forward) and allows us to optimally coordinate at a distance with a type of instantaneity:
 
 > It is more than a metaphor to describe the price system as a kind of machinery for registering change, or a system of telecommunications which enables individual producers to watch merely the movement of a few pointers, as an engineer might watch the hands of a few dials, in order to adjust their activities to changes of which they may never know more than is reflected in the price movement.
 
@@ -86,7 +86,7 @@ It’s difficult to understand the effects and usefulness of prices-because we h
 
 ## On the Comparability of Nodes With Farms and Networks with Countrysides
 
-In [Transportation, Divergence, and the Dndustrial Revolution](https://unenumerated.blogspot.com/2014/10/transportation-divergence-and.html) Nick Szabo makes a metaphorical comparison combining computer science network theory (and via[ Metcalfe’s law](https://en.wikipedia.org/wiki/Metcalfe%27s_law) to which we will turn to later in this essay):
+In [Transportation, Divergence, and the Industrial Revolution](https://unenumerated.blogspot.com/2014/10/transportation-divergence-and.html) Nick Szabo makes a metaphorical comparison combining computer science network theory (and via[ Metcalfe’s law](https://en.wikipedia.org/wiki/Metcalfe%27s_law) to which we will turn to later in this essay):
 
 >  Metcalfe's Law states that a value of a network is proportional to the square of the number of its nodes.  In an area where good soils, mines, and forests are randomly distributed, the number of nodes valuable to an industrial economy is proportional to the area encompassed.  The number of such nodes that can be economically accessed is an inverse square of the cost per mile of transportation.
 
@@ -198,9 +198,9 @@ In this scenario the merchants interact with the accounting system and they can 
 
 Improvement in language for the system thus affects the transactions of all the merchants and reduces their cost accordingly. We can then further see the effects of efficiency on the accounting system used.  
 
-We could consider the same observation with respect to the humans and the languages the use to interact with the system and the scribes etc.
+We could consider the same observation with respect to the humans and the languages they use to interact with the system and the scribes etc.
 
-## On the Benefit of Centralized Accounting Solution That Isn’t an Authority
+## On the Benefit of a Centralized Accounting Solution That Isn’t an Authority
 Consider Hayek's complaint about the problem of using aggregated statistics to solve the problem of analyzing the knowledge of each individuals particular circumstances of time and place.
 
 > This is, perhaps, also the point where I should briefly mention the fact that the sort of knowledge with which I have been concerned is knowledge of the kind which by its nature cannot enter into statistics and therefore cannot be conveyed to any central authority in statistical form. The statistics which such a central authority would have to use would have to be arrived at precisely by abstracting from minor differences between the things, by lumping together, as resources of one kind, items which differ as regards location, quality, and other particulars, in a way which may be very significant for the specific decision.
@@ -253,7 +253,7 @@ Recall earlier in this essay the equilibrium Cantillon referred to initially and
 
 Money that flows in this framework equilibrates the prices, which means that it ports the price system to the countryside.  THEREFORE the introduction of money has a Metcalfe potential efficiency factor in that it spreads the price system across the area it serves (if you don't believe me ask an economist!).
 
-That Cantillon's observations allowed us to extend the prices throughout the countryside vie the money...the reader should pause here to understand how Cantillon helped us do this. It is the crux of the insight in this essay!
+That Cantillon's observations allowed us to extend the prices throughout the countryside via the money...the reader should pause here to understand how Cantillon helped us do this. It is the crux of the insight in this essay!
 
 ## On the Metcalfe Potential Effects of Lightspeed Information Networks on the Problem of Gathering Supply Demand Statistics Into a Central Body
 
@@ -261,7 +261,7 @@ If the merchants didn’t have a pricing system to bring back to their farms wit
 
 Simultaneity of information is necessary remember, because everyone’s decision depends very much on others' decisions (and more so the more complex and interconnected the market is)-in lieu of prices this would be the equivalent.
 
-Thus the countryside recurses down to the market, which recurses down to the scribes, which recurses to the accounting and the prices, and then to MONEY, and then the analogue can spread to the macro again, BECAUSE of our Cantillion observation on how money extends the price system to the countryside, via the money that establish prices across the land.
+Thus the countryside recurses down to the market, which recurses down to the scribes, which recurses to the accounting and the prices, and then to MONEY, and then the analogue can spread to the macro again, BECAUSE of our Cantillion observation on how money extends the price system to the countryside, via the money that establishes prices across the land.
 
 If we didn’t have those prices, if the merchants needed to communicate their market information in a decentralized fashion, we can understand that as the cost factors and speed of the dispersal and exchange of that information lower to zero the Metcalfe potential factor would be AS IF there was the establishment of general prices across the land.
 
@@ -279,7 +279,7 @@ And this because it has embedded in it all the simultaneous information we could
 
 ## Prices as a Centralization Solution to the Problem of The Need for Simultaneous Information In a Non-Broadcast Network
 
-Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in an countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
+Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in a countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
 
 ## The Szabonian Deconstruction of Hayek
 
