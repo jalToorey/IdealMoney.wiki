@@ -1,12 +1,12 @@
 #  Re-Visiting Our Cantillon Extension of Hayek
 
-In [our last essay](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon) we did a Szabonian deconstruction on Hayek using a framework we earned from doing the same (a Szabonian deconstruction) to Cantillon. Here, we revisit that conclusion, where Hayek explains that the complexity of the data necessary to optimally distribute commodities of society and the necessity of somehow organizing it into a single brain:
+In [our last essay](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon) we did a Szabonian deconstruction on Hayek using a framework we earned from doing the same (a Szabonian deconstruction) to Cantillon. Here, we revisit that conclusion, where Hayek explains the complexity of the data necessary to optimally distribute commodities of society and the necessity of somehow organizing it into a single brain:
 
 > …that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
 
 This suggestion is confusing to some that think that Hayek might be against ANYTHING centralized. Rather, in the inquiry in [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html) Hayek responds to the notion that it is not possible to gather all of the information into a single bureau because of the spatial and changing nature of the data.
 
-In our [previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect) we used Cantillon’s metaphor of a landscape involving farms and a central market.  As we traversed the different aspects of this landscape we noticed that recursive nature of the inquiry considering the central market itself had shops, and the merchants of those shops had to walk to bargain with other merchants (perhaps at their shops), as similar to, as if there was no central marketplace for the countryside, and farmers had to travel  roads to farms to make trades.
+In our [previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect) we used Cantillon’s metaphor of a landscape involving farms and a central market.  As we traversed the different aspects of this landscape we noticed a recursive nature of the inquiry considering the central market itself had shops, and the merchants of those shops had to walk to bargain with other merchants (perhaps at their shops), as similar to, as if there was no central marketplace for the countryside, and farmers had to travel  roads to other farms to make trades.
 
 With help from Szabo, we showed  reductions in transport cost on any of these levels, map nicely to a [factor of Metcalfe’s law](https://github.com/jalToorey/IdealMoney/wiki/constructions).
 
@@ -14,7 +14,7 @@ One such simple example is reducing the cost of travel.  Szabo gives an example:
 
 > Decreasing the costs of getting to port from field or mine by a factor of two increased the number of fields and mines accessible by a factor of four, and increased the number of possible ways to divide labor, and thus the value, by an even greater factor via Metcalfe's law. 
 
-In our Cantillon framework we noted the same factor efficiency gain if the farms could have a central market node rather than having to all travel to each farm, perhaps multiple times a week etc. (thus our market example which has a equatable but smaller framing of the countryside framework).
+In our Cantillon framework we noted the same factor efficiency gain if the farms could have a central market node rather than having to all travel to each farm, perhaps multiple times a week etc. (thus our market example has an equatable but smaller framing of the countryside framework).
 
 We then referenced Szabo again to note the upgrade to having ‘prices’ also maps perfectly to [a factor of Metcalfe](https://github.com/jalToorey/IdealMoney/wiki/constructions) efficiency gain:
 
@@ -24,7 +24,7 @@ And then came our trick to which the unsuspecting reader couldn’t be prepared 
 
 In fact we mean leave the archeologically to the archeologist and the  Anthropology to the Anthropologist ([unlike Saifedean as we have shown](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
 
-This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH (prices without considering HOW that happened as we don’t care for our inquiry!.
+This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH prices (without considering HOW that happened as we don’t care for our inquiry!.
 
 That we don't mean to provide an argument for the nature and origin of money frees us to make a clever synthesis of Cantillon and Hayek by noting that it was Cantillon’s FRAMEWORK that allowed him to explain the nature of the flow of money and its effects on prices between the country and the capital, that ALSO and INCIDENTALLY gives us a basis to suggest that money can port the market prices throughout the countryside.
 
