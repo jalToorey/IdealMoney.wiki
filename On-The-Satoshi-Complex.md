@@ -22,6 +22,6 @@ It is the curious nature of John Nash’s works Ideal Money that we want to poin
 
 Nash wasn’t at all looking to describe what kind of design an ideal money would have but instead he described a setup concordant with the  existing major global currencies adopting bitcoin as a capacitor or gold like standard.
 
-Our work wraps bitcoin in Nash’s proposal and show that John Nash, Satoshi, Hal Finney and Nick Szabo’s theories synthesize pleasantly and usefully:
+Our work wraps bitcoin in Nash’s proposal and shows that John Nash, Satoshi, Hal Finney and Nick Szabo’s theories synthesize pleasantly and usefully:
 
 > idealMoney{bitcoin}
