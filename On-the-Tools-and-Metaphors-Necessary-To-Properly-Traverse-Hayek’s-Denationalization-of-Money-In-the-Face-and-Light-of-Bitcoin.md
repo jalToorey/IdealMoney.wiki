@@ -474,25 +474,25 @@ We are also going to now bring Nash with us.
 
 However, this means something special that only perhaps the general poker player population of the world would most readily enter into. 
 
-First we have to understand what is called ‘the nash equilibrium’ and specifically a particular nature of it.  We can use paper, rock, scissors (Rochambeau) to illustrate what we need to take with us, that is “nash’.  
+First we have to understand what is called ‘the Nash equilibrium’ and specifically a particular nature of it.  We can use paper, rock, scissors (Rochambeau) to illustrate what we need to take with us, that is 'nash’.  
 
 Consider what strategy you would choose versus an ai (since chatGTP is the relevant example to use) that would throw only rock as a choice.  
 
-It’s easy to know to pick paper.
+It’s easy to know to pick: paper.
 
-Then consider the AI will pick rock 2 times out of 3 and paper 1 time in general.
+Then consider the AI will pick rock 2 times out of 3 and paper 1 time, in general.
 
 We don’t know the exact outputs but if it chooses rock more than paper then we can win in the long run with scissors.
 
 Now consider what strategy you would choose if you face versus an AI that would throw as a choice a RANDOM pick of either rock, paper, scissors.
 
-We are left indifferent and there is no strategy that can exploit the AI. We can throw whatever we want and not have the power to respond to the AI in a way to win in the long term.
+We are left indifferent and there is no strategy with which we can exploit the AI. We can throw whatever we want and not have the power to respond to the AI in a way to win in the long term.
 
 The AI’s strategy here happens to be the nash equilibrium of paper rock scissors, but only because if we also enter into the same strategy, we are then and thus locked such that neither us nor the AI, in a continuous and infinitely iterative amount of sessions, can gain upon the other by changing strategies. 
 
  It’s a very limited observation in the requirement for its application and it is very often applied where it shouldn’t be. 
 
-The natural and most proper application is simply to suggest that between two rational self interested agents (that is in the game theoretical sense that they don’t have, beyond immediately specified utility functions, ability to foresee the consequence of present actions to future decisions and interactions of and with their opponents) there is no ability without exogeneity for the players to change their strategies once they are each entered into a corresponding nash equilibrium strategy set.
+The natural and most proper application is simply to suggest that between two rational self interested agents (that is in the game theoretical sense that they don’t have, beyond immediately specified utility functions, ability to foresee the consequence of present actions to future decisions and interactions of and with their opponents) there is no ability without exogeneity for the players to change their strategies once they are each entered into a corresponding Nash equilibrium strategy set and gain.
 
 For Bitcoin, for example, the game theoretical assumption of rational-self interest,  was relevant to Bitcoin because cooperation doesn’t scale.  On that account at the bounds of scalability you need to axiomize the system on individual self-interest.
 
@@ -509,21 +509,21 @@ If we say, ‘Our opponent throws TOO much rock’ how much is too much?  We are
 
 What Nash showed was special about this strategy (with this special property of having no ability to gain from the deviation between opponents locked in it) is that it applies to all non-cooperative finite games with finite players.  
 
-Why it’s special is homework for the reader but we are going to use it nefariously with Nash’s implicit permission-where it’s not supposed to apply.  That is to say the shocking corollary to Nash’s observation that all such games have Nash Equilibrium is simply:
+Why it’s special is homework for the reader but we are going to use it nefariously with Nash’s implicit permission-where it’s not supposed to apply.  That is to say the shocking corollary to Nash’s observation that all such games have a Nash Equilibrium is simply:
 
  > that if you can render a problem down to that of a game of this sort, you have thus rendered it solvable. 
  
   You can see the complaint and the folly we are about to make.  We are going to pre-define our Nash Equilibrium and then as we follow Hayek we are going to render the problem he expressed down to a game. Once we have perfectly done that we are going to say the Nash Equilibrium thus applies.
 
-This would otherwise be the grossest application of the Nash Equilibrium one could imagine. It is quite the opposite of how to apply it as it is a formal game theory concept and very well defined with mathematical syntax etc.
+This would otherwise be the grossest application of the Nash Equilibrium one could imagine. It is quite the opposite of how to apply it as it is a formal game theory concept very well defined with mathematical syntax etc.
 
 However, we aren’t trying to make claims in the realm of game theory.  We simply feel that this will help our framework for not only traversing Hayek but extending his work to understand Bitcoin through the Nashian orientation of it.
 
-When the poker players make a play it is perhaps too loose, with too weak of hands, or too tight with only good hands and not enough bluff hands, or whether they feel they played perfectly they will declare this all in relation to the nash equilibrium of their game. 
+When the poker players make a play it is perhaps too loose, with too weak of hands, or too tight with only good hands and not enough bluff hands, or whether they feel they played perfectly they will declare this all in relation to the Nash equilibrium of their game. 
 
-It is such a normal custom between players to relate their play to the Nash Equilibrium they will say, “I would go with Nash here” or “I would play together than Nash here”.  Some of them no doubt without really knowing who Nash is.
+It is such a normal custom between players to relate their play to the Nash Equilibrium they will say, “I would go with Nash here” or “I would play tighter than Nash here”.  Some of them no doubt without really knowing who Nash is.
 
-In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept and also all along the way in our arguments draw out wisdom from this Equilibrium as the balancing anchor of our framework.
+In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept and also all along the way in our arguments draw out wisdom from this equilibrium as the balancing anchor of our framework.
 
 ## Machiavellian Studies of Money
 Nash often references Machiavelli as an early game theorist which offers some computationally short insights. 
@@ -596,13 +596,13 @@ Remember in Saifedean’s system that cites and claims to extend hayek Saifedean
 
 > A theoretically ideal money would be one whose supply is fixed, meaning nobody could produce more of it.
 
- This is in direct contrast to Hayek’s work and argument.  It's in perfect contrast to the idea of the most embarrassing development being a rapid growth of demand that’s satiated by the creation of a new and its new money:
+ This is in direct contrast to Hayek’s work and argument.  It's in perfect contrast to the idea of the most embarrassing development being a rapid growth of demand that’s satiated by the creation of a new bank and its new money:
 
 > The most embarrassing development might be a rapid growth of demand beyond the limits a private institution likes to handle. But we can be fairly sure that, in the event of such success, new competition would soon relieve a bank of this anxiety.
 
-Saifedean is playing by the rules of the quantity theory of money.  That's how he’s tricking his audience. And he certainly know’s hes doing this, it's how he’s convincing people to give them their wealth. 
+Saifedean is playing by the rules of the quantity theory of money.  That's how he’s tricking his audience. And he certainly knows hes doing this, it's how he’s convincing people to give him their wealth. 
 
-Consider how he would twist this statement by Hayek to make it seems like Hayek isn’t reference to Saifedean
+Consider how he would twist this statement by Hayek to make it seems like Hayek isn’t in contrast to Saifedean
 
 >  The inflationists would protest because in the end only very 'hard' money would remain.
 
