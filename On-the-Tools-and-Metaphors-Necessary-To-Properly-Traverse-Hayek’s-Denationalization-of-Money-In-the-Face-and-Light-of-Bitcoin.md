@@ -26,13 +26,13 @@ In fact we mean leave the archeologically to the archeologist and the  Anthropol
 
 This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH prices (without considering HOW that happened as we don’t care for our inquiry!.
 
-That we don't mean to provide an argument for the nature and origin of money frees us to make a clever synthesis of Cantillon and Hayek by noting that it was Cantillon’s FRAMEWORK that allowed him to explain the nature of the flow of money and its effects on prices between the country and the capital, that ALSO and INCIDENTALLY gives us a basis to suggest that money can port the market prices throughout the countryside.
+That we don't mean to provide an argument for the nature and origin of money frees us to make a clever synthesis of Cantillon and Hayek by noting that it was Cantillon’s FRAMEWORK that allowed him to explain the nature of the flow of money and its effects on prices between the country and the capital-and which ALSO and INCIDENTALLY gives us a basis to suggest that money can port the market prices throughout the countryside.
 
 We then consider a countryside with a city capital, now having money and thus prices everywhere, as another factor of favorable gain in Metcalfe potential and notice how such a metaphor re-compares with our earlier notion of a marketplace with prices and a distributed network of merchants with shops (each merchant representing a farm from the countryside).
 
-Prices then, are a strange phenomenon, as if we compressed all of our continuous knowledge so locally that the signal of it somehow then spread across the entire field (albeit because of money on our instance):
+Prices then, are a strange phenomenon, as if we compressed all of our continuous knowledge so locally that the signal of it somehow then spread across the entire field (albeit because of money in our instance):
 
-> Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in an countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
+> Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in a countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
 
 This might SEEM complex at first introduction, however,  we feel this is an accurate representation of Hayek that he would approve of. Furthermore we make the point in  our past essay he is not warning against the folly of relying on the morality, infallibility, and corruptibility, of central authority. 
 
@@ -46,13 +46,13 @@ This essay will expand on these observations.  But in a curious way.
 
 The insights we are about to expose are immense.  They are to release an immense amount of energy as this will be a very important discovery we enter into.  
 
-For this, this writing and the one it leads to are not superficial.  They are not quick and effortless reads. Thus, to help the ease reader’s efforts in traversing a proper understanding of money as taught by the great monetary theorists of our time Hayek and Nash (who we will invoke) the design of these essays are such that they compartmentalized to reveal many smaller satisfying observations along the way.
+For this, this writing and the one it leads to are not superficial.  They are not quick and effortless reads. Thus, to help ease the reader’s efforts in traversing a proper understanding of money as taught by the great monetary theorists of our time Hayek and Nash (who we will invoke) the design of these essays are such that they compartmentalized to reveal many smaller satisfying observations along the way.
 
-It will be lengthy as we are about to traverse much of Hayek’s Denationalization of Money. However we offer the reader have no sympathy.   To re-synthesize the observations of all of the past history of economics philosophers of mankind, to find some unbiased generalization of their theories, to which empirical observations have never in the history of man ever run in discordance to (ie a theory that nature hasn’t broken), SHOULD be a massive endeavor of enormous energy.
+It will be lengthy as we are about to traverse much of Hayek’s Denationalization of Money. However we offer the reader no sympathy. To re-synthesize the observations of all of the past history of economics philosophers of mankind, to find some unbiased generalization of their theories, to which empirical observations have never in the history of man ever run in discordance to (ie a theory that nature hasn’t broken), SHOULD be a massive endeavor of enormous energy.
 
 Thankfully we have Hayek’s work as a computational shortcut. 
 
-## Bitcoin as a Conceptual But Naturally Existing, Tool For Traversing Hayek’s Denationalization of Money
+## Bitcoin as a Conceptual But Naturally Existing Tool For Traversing Hayek’s Denationalization of Money
 
 Hayek, it seems, has inadvertently, we will show, given us the complete narrative to understand how humanity might actionably solve the greatest problem it faces and the greatest problem at this time it has the ability to solve.  A problem Hayek will outline for us.
 
@@ -98,7 +98,7 @@ On the one hand, we do NEED those reasons in order to properly assess if maybe t
 
 However, nevertheless, we can, at least especially in today’s time with the existence of Bitcoin, loosely understand  what Hayek is pointing to.
 
-Our computational shortcut and tool we will take with us from this is that since Bitcoin makes it implicit that Hayek’s axiom stands, its reasonable to represent in Hayek’s argument, Satoshi, as a God to our realm.  In Hayek's realm its relevant that Bitcoin not only provides a non-government currency option but also its existence implies competition.  A useful representation of this need for an 'axiom of competition' for Hayek's argument as if it were commanded from Satoshi as a God we perhaps be:
+Our computational shortcut and tool we will take with us from this is that since Bitcoin makes it implicit that Hayek’s axiom stands, its reasonable to represent in Hayek’s argument, Satoshi, as a God to our realm.  In Hayek's realm its relevant that Bitcoin not only provides a non-government currency option but also its existence implies competition.  A useful representation of this need for an 'axiom of competition' for Hayek's argument as if it were commanded from Satoshi as a God would perhaps be:
 
 > Let there be no government monopoly on the issuance of currencies.
 
@@ -148,7 +148,7 @@ We have a nice way to represent this in our formal language:
 
 Shit{!Bitcoin}
 
-Thus we bring along with us our next pleasant and easy to enter into thought device-the definition of the Bitcoin Maximalist, slightly modified from any commonly used definition today. That is to say when we reference the Bitcoin maximization from here on out, we refer to those that wrap anything that isn't Bitcoin as being shit. 
+Thus we bring along with us our next pleasant and easy to enter into thought device-the definition of the Bitcoin Maximalist, slightly modified from any commonly used definition today. That is to say when we reference the Bitcoin Maximalist from here on out, we refer to those that wrap anything that isn't Bitcoin as being shit. 
 
 ## On the Grave Significance of Understanding and Applying Hayek’s Proposal in His Words
 
@@ -172,7 +172,7 @@ All along the way, stop after stop, we will show how discordant a view of wrappi
 
 Obviously the Bitcoin Maximalist will claim ours is the nefarious construction hoping the complexity distance of their argument, since its based on traversing Hayek to prove it inconsistent, is such that their sincere agents won’t become aware of the inconsistency. 
 
-However, since ours is a PROPER read of Hayek, we fully expect all non-maximalist systems to fully support our disambiguation or more specifically all reputable Hayekians.  The claim here is not subjective, it's simple, our observations will be uncontroversial except with the Bitcoin maximalist who I dare say will not answer to a single point of inconsistency this essay proves their wrapping of Hayek.
+However, since ours is a PROPER read of Hayek, we fully expect all non-maximalist systems to fully support our disambiguation or more specifically all reputable Hayekians.  The claim here is not subjective, it's simple, our observations will be uncontroversial except with the Bitcoin maximalist who I dare say will not answer to a single point of inconsistency this essay proves of their wrapping of Hayek.
 
 Their arguments are therefore now immediately made inconsistent, and they will now need to resolve this inconsistency with the new axiom:
 
@@ -182,9 +182,9 @@ Their arguments are therefore now immediately made inconsistent, and they will n
 
 The Maximalists then hid the fact that Satoshi really provides us with empirical grounds to consider the relevance and significance of Hayek’s proposal. 
 
-The Bitcion Maximalist will cry to us not to do this.  They will say it wasn’t Hayek’s intention-Bitcoin changes things.  They will say Hayek didn’t have Bitcoin to consider else he would adopt 'the axiom of Bitcoin monopoly over competing currencies'.
+The Bitcoin Maximalist will cry to us not to do this.  They will say it wasn’t Hayek’s intention-Bitcoin changes things.  They will say Hayek didn’t have Bitcoin to consider else he would adopt 'the axiom of Bitcoin monopoly over competing currencies'.
 
-As turing machines, let us validate the truth of that.
+As Turing machines, let us validate the truth of that.
 
 And so in the Bitcoin Maximalist system no doubt we are threatening to walk to the edge of the earth. They claim we will fall off if we dare do so. However Hayek is explicit about the purpose of his scheme:
 
@@ -210,11 +210,11 @@ We point this out also because our construction on the ducat, our wrapping of it
 
 In a sense the nature of the existence of the usefulness of it comes from the liveness of Hayek’s framework.  He hadn’t yet removed himself from it.  
 
-Thus there is a curious nature in the naturalness of this construction. Installing Bitcoin as the great assertor or placeholder of the most mystical part of his argument (thus enforcing the necessity that competing currencies be an axiom), allow us to free from the ducat the part of it’s design that Hayek only intended to use it for to assert,imply, and illuminate the axiom with.
+Thus there is a curious nature in the naturalness of this construction. Installing Bitcoin as the great assertor or placeholder of the most mystical part of his argument (thus enforcing the necessity that competing currencies be an axiom), allow us to free from the ducat the part of it’s design that Hayek only intended to use it for to assert, imply, and illuminate the axiom with.
 
 Put more simply, there is a reduction in complexity when we add this construction (perhaps because it could rather be framed as deconstructing something Hayek constructed), yet it is a construction.
 
-We point this out for increased transparency but also because the simplicity of our observation should not let the clever never of it go unnoticed.  
+We point this out for increased transparency but also because the simplicity of our observation should not let the cleverness of it go unnoticed.  
 
 It's the cusp and implementation of the cumulative history of the greatest economics philosophers of mankind and because of their observations of the historical and natural evidence they have drawn as a civilization thus far. 
 
@@ -230,7 +230,7 @@ We also introduce a computational shortcut with our evolution in regard to synta
 > 
 > ducat-
 
-The Bitcoin and Bitcoin Maximalist looking to prove or show where Bitcoin fits into Hayek’s argument will be forever lost at this point. 
+The Bitcoin Maximalist looking to prove or show where Bitcoin fits into Hayek’s argument will be forever lost at this point. 
 
 But for the sincere readers of those systems and other sincere readers that aren’t so well versed in the concepts we can loosely wrap as ‘free-banking’ (because those well versed in free banking don’t need an explanation as to the incredible amount of complexity our syntax has removed from economy theory), the nuance that our ducat syntax highlights, as we will explain, expresses a special and certain nature of the ducat that is critical to grasp in order to understand Hayek’s proposal.
 
