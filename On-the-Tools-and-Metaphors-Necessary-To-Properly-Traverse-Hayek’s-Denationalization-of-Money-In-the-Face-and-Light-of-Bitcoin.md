@@ -610,7 +610,7 @@ Saifedean will tell you that its BITCOIN that is the hard money, and that it wil
 
 But the truth is that Hayek is saying that only ducatH stable money will remain.  He’s not saying only 1 currency will remain.  That would be a horrible perversion of Hayek’s arguments that leads on the terrible road he warns us of.  
 
-Only ducatH money will remain.  And so whether it is private banks from free-banking, Bitcoin, alt-crypto currencies, national and international currencies and any other currencies as they all fit under Satoshi's protection of the axiom of competing currencies. 
+Only ducatH monies will remain.  And so whether it is private banks from free-banking, Bitcoin, alt-crypto currencies, national and international currencies and any other currencies as they all fit under Satoshi's protection of the axiom of competing currencies. 
 
 And all of those currencies that were survived only because they had ducatH stability, because of all them had trustworthy issuers that properly managed the supply demand ratio of their issuances would be called HARD money by Hayek’s account and by all Hayekians, all Miseans, all those from the Austrian schools of economic philosophy, and all Saifedeanians and secretly Saifedean.
 
@@ -622,7 +622,7 @@ And somehow we are supposed to believe that Saifedean respects and is studied in
 
 >  What matters in money is its purchasing power, not its quantity, and as such, any quantity of money is enough to fulfil the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
 
-How is Saifedean able to straight-face says he is extending and citing Hayek when Hayek most perfectly disagrees completely: 
+How is Saifedean able to straight-face say he is extending and citing Hayek when Hayek most perfectly disagrees completely: 
 
 > It may be that, with free competition between different kinds of money, gold coins might at first prove to be the most popular. But this very fact, the increasing demand for gold, would probably lead to such a rise (and perhaps also violent fluctua- [130] tions) of the price of gold that, though it might still be widely used for hoarding, it would soon cease to be convenient as the unit for business transactions and accounting. There should certainly be the same freedom for its use, but I should not expect this to lead to its victory over other forms of privately issued money, the demand for which rested on its quantity being successfully regulated so as to keep its purchasing power constant.
 
@@ -632,7 +632,7 @@ To bury point and Saifedean further:
 
 And this is where in history he earned his reference to the snake-Snaikedean.  And he doesn’t care. He’s mad with power. He tells people he cares about Gaza but he knows his economic philosophy hurts the world by Hayek’s account.
 
-He deserves the Gazian that others unjustly suffer but rather he eats expensive steaks and tells his followers its holy to do so.
+He deserves the Gazian fate that others unjustly suffer but rather he eats expensive steaks and tells his followers its holy to do so.
 
 ## The Re-Solution of the DucatH and Nash’s Conceptual ICPI and Saifedean’s Willingness to Convince Unsuspecting People to Learn to Give Him Their Savings
 
@@ -644,7 +644,7 @@ However, consider Nash said of Hayek that their works were 'apparently quite par
 
 > Subsequent to that time, after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).)
 
-The truth can’t be more the opposite of Saifedean's accusations.  Consider the value proposition of Hayek’s ducatH and how its means to be tied to a continuously re-selected basket of commodity and then later simply commodity prices:
+The truth can’t be more the opposite of Saifedean's accusations.  Consider the value proposition of Hayek’s ducatH and how it means to be tied to a continuously re-selected basket of commodities and then later simply commodity prices:
 
 > Constant but not fixed value 
 
@@ -660,9 +660,9 @@ Saifedean’s lies become problematic when you put Nash’s proposal side by sid
 
 It’s impossible to cite one and call the other ridiculous and have a consistent thought system.
 
-And in case anyone is worried that Saifedean might turn a 180 and say he was wrong and now agrees with Nash and the REAL Hayek (rather than the twisted version Saifedean paints over it) they can be reminded that Saifedean’s entire system has wrapped the ACTUAL arguments of Nash and Hayek as the concepts of ‘shit’ and he told everyone the argument Nash and Hayek share is rediculous and blasphemous.  
+And in case anyone is worried that Saifedean might turn a 180 and say he was wrong and now agrees with Nash and the REAL Hayek (rather than the twisted version Saifedean paints over it) they can be reminded that Saifedean’s entire system has wrapped the ACTUAL arguments of Nash and Hayek as the concepts of ‘shit’ and he told everyone the argument Nash and Hayek share is ridiculous and blasphemous.  
 
-We remind the reader that Saifedean’s profits from selling the idea he is the high priest of this order of knowledge, of how to give your shit money (cause you don’t want shit money) to him in exchange for this special knowledge,  and that at first chance he probably goes straight to the bank for fiat loans. He will say ‘Yes but they are ‘shit’ loans that I use to buy Bitcoin. And his followers will be left wondering why Saifedean functions like the central bank he says are whorehouses. 
+We remind the reader that Saifedean profits from selling the idea he is the high priest of this order of knowledge, of how to give your shit money (cause you don’t want shit money) to him in exchange for this special knowledge,  and that at first chance he probably goes straight to the bank for fiat loans. He will say ‘Yes but they are ‘shit’ loans that I use to buy Bitcoin. And his followers will be left wondering why Saifedean functions like the central bank he says are whorehouses. 
 
 There is scarce a quote in Hayek’s book, nor Saifedean’s, nor Nash’s work, that doesn’t scream Saifedean is a snake oil salesman.
 
@@ -676,7 +676,7 @@ That a ‘payment system’ could be the use-case to re-solve the inconsistency 
 
 ## On Saifedean as the Priest of the Great Inflationists
 
-It will come as a shock only at first to the few sincere Bitcoiners that exist (compared to the sybil attack of apparently different but only with shallow distance complexity) that Saifedeanian's and hyperbitcoinization supporters are themselves inflationists in disguise by Hayek’s definition.  
+It will come as a shock only at first to the few sincere Bitcoiners that exist (compared to the sybil attack of apparently different arguments but only with shallow distance complexity) that Saifedeanian's and hyperbitcoinization supporters are themselves inflationists in disguise by Hayek’s definition.  
 
 These wolves in sheep's clothing beg for the day of global mass hyperinflation, or some of them call for the slow onset of it, a slow death to the otherwise competing (ducat, because central banked currencies have the property of ducat management) currencies.
 
@@ -686,8 +686,8 @@ He will tell you that Jal is the twister of truth, but ALL OF THE HAYEKIANS AND 
 
 ## On Saifedean and Other Nefarious Systems that Trick Their Audience Into Confusing The Quantity Theory of Money With the Subjective Theory of Value
 
-Consider this paragraph again and Hayek’s example of the need to increase the money supply
-:
+Consider this paragraph again and Hayek’s example of the need to increase the money supply:
+
 > As regards Professor Friedman's proposal of a legal limit on the rate at which a monopolistic issuer of money was to be allowed to increase the quantity in circulation, I can only say that I would not like to see what would happen if under such a provision it ever became known that the amount of cash in circulation was approaching the upper limit and that therefore a need for increased liquidity could not be met.
 
 How does a Bitcoin only world serve this problem?  
@@ -713,12 +713,12 @@ Those that served as beacon’s for these two accounts and their arguments shoul
 
 ## Bitcoin in Place of Ducats With “Privacy” Baked Into the Base Layer
 
-With Satoshi already declaring the axiom of competing currencies and Hayek’s clearly stated intention of the need for the existence of multiple currencies (and not at all an argument that they will coalesce into one we can ask about the concept of different types of money that could arise as layers that could arise on ducat money in a Hayekian landscape.  
+With Satoshi already declaring the axiom of competing currencies and Hayek’s clearly stated intention of the need for the existence of multiple currencies (and not at all an argument that they will coalesce into one) we can ask about the concept of different types of money that could arise as layers and that could arise on ducat money in a Hayekian landscape.  
 
-This is an analogue that ports well to Bitcoin.  Notice that privacy on the base layer creates problem of forgery:
+This is an analogue that ports well to Bitcoin.  Notice that privacy on the base layer creates a problem of forgery:
 
 > Clearly not all banks would wish to issue, or probably could issue, a currency of their own. Those that did not would have no choice but to accept deposits and grant credits in terms of some other currency, and would prefer to do so in the best currency available. Nor would the original issuer wish altogether to prevent this, although he might dislike the issue of notes more than the mere running of accounts subject to cheque in terms of his currency. Notes issued by a secondary issuer would, of course, have to show clearly that they were not the original ducats issued by the bank that owned that trade mark, but merely claims for ducats, since otherwise they would simply be a forgery.
 
-The Bitcoin maximalist, that is really an inflationist, will tell you that the evil banks will take your money if there isn’t privacy.  Really its criminals, tax evaders, and those that would exploit privacy to benefit from their own induced inflationary schemes, that means to tell you that its the government that will take your money.
+The Bitcoin maximalist, that is really an inflationist, will tell you that the evil banks will take your money if there isn’t privacy.  Really its criminals, tax evaders, and those that would exploit privacy to benefit from their own induced inflationary schemes, that mean to tell you that its the government that will take your money.
 
 They will trade you any scam they can for your government ‘shit’ money which they are obsessed with and can never get enough of.
