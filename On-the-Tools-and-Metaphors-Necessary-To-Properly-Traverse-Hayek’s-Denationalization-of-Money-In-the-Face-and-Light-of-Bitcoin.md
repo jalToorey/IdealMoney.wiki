@@ -480,9 +480,9 @@ Consider what strategy you would choose versus an ai (since chatGTP is the relev
 
 It’s easy to know to pick: paper.
 
-Then consider the AI will pick rock 2 times out of 3 and paper 1 time, in general.
+Then consider the AI will pick paper 2 times out of 3 and rock 1 time, in general.
 
-We don’t know the exact outputs but if it chooses rock more than paper then we can win in the long run with scissors.
+We don’t know the exact outputs but if it chooses paper more than rock (and scissors) then we can win in the long run by always choosing scissors.
 
 Now consider what strategy you would choose if you face versus an AI that would throw as a choice a RANDOM pick of either rock, paper, scissors.
 
@@ -572,7 +572,7 @@ Because inflationary money is shit and gold is good, sound, and hard money Saife
 
 But HOW? How does the gold standard check the inflationist?
 
-Because in the gold standard, the gold standard Hayek is referring, to gold equilibrates the ducat ratio!
+Because in the gold standard, the gold standard Hayek is referring, the gold equilibrates the ducat ratio of national currencies!
 
 Saifedean isn’t smiling now.  Because we have reduced the distance of complexity for the important readers.  The sincere one’s.
 
@@ -590,7 +590,7 @@ And so we complain to Satoshi that his followers are inflationists in disguise a
 
 And so Bitcoin protected the world from inflation.
 
-## Of Saifedean the Denationalization of Hayek
+## On Saifedean and the Denationalisation of Money
 
 Remember in Saifedean’s system that cites and claims to extend hayek Saifedean declared:
 
@@ -656,7 +656,7 @@ Of course we have already explained that the ducat was a metaphorical device to 
 
 > The concept I developed of "Ideal Money" became, in my view of it, sufficiently advanced when I conceived of a practical basis for a standardization of the comparison of the value of a currency with an appropriate standard or ideal. And the key to that was the idea of an ICPI or (international) "Industrial Consumption Price Index". 
 
-Saifedean’s lies become problematic when you put Nash’s proposal side by side with Hayek’s because, as it is our ultimate argument of his works, that their proposals have zero complexity difference between them.  It’s as if they are the same author, writing about the same subject, and from the same vantage point.
+Saifedean’s lies become problematic when you put Nash’s proposal side by side with Hayek’s because, as it is our ultimate argument of his works, that their proposals have zero complexity distance between them.  It’s as if they are the same author, writing about the same subject, and from the same vantage point.
 
 It’s impossible to cite one and call the other ridiculous and have a consistent thought system.
 
@@ -697,7 +697,6 @@ Saifedean will trick you and tell you that Hayek calls for sound and hard money,
 It seems only for Saifedean there would be no problems if only you would give him your shit money to learn the truth or learn the truth to give him your shit money.
 
 But furthermore listen to Saifedean explain, based on citing Hayek, how money works:
-
 
 > What matters in money is its purchasing power, not its quantity, and as such, any quantity of money is enough to fulfill the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
 
