@@ -244,7 +244,7 @@ And so when we traverse Hayek's proposal, we will bring the Nashian orientation 
 
 > I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).)
 
-Rather they are the except that Nash makes a special extension of Hayek.
+Rather they are the same except that Nash makes a special extension of Hayek.
 
 That as we traverse Hayek we will lay the grounds to extend the Hayekian framework to explain the insight that is in Nash's proposal. We will arrange our understanding of Hayek, in order to arrange Nash's proposal like this:
 
