@@ -1,6 +1,6 @@
 In [Objective Versus Intersubjective Truth](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html) Nick Szabo gives us some ideas for sorting through types of complex information that might reflexively involve our subjective beliefs (i.e. we want to observe a complex phenomenon but through complexity distance).  
 
-He ask which methods should we use to traverse the complexity of culture and suggests there is usefulness the metaphor of ‘god(s)' (and the use of games):
+He ask which methods should we use to traverse the complexity of culture and suggests there is usefulness in the metaphor of ‘god(s)' (and the use of games):
 
 > What are the proper methods for critiquing traditions related to interpersonal behavior? The methods of the humanities include at their core methods for examining the subjective source(s) and interpreters of a tradition. Here, most arguments center around subjects, the authorities who are sources, transmitters, and/or interpreters of a tradition. Arguments may also revolve around the "subjects" referenced in the traditional texts: as heroic figures, strategic players, and so on. An interesting book on game theory, _Negotiation Games_, by Steven Brams, reinterprets several Torah/Old Testament stories as games between the characters in the stories. God becomes just one of several strategic players, albeit often with some tricks up His sleeve. Somehow I think my old Sunday school teacher would not have approved, but these are fascinating and potentially valuable interpretations.
 
@@ -8,7 +8,7 @@ He also warns against the social sciences as having shallow complexity and thus 
 
 > We must conclude that "social sciences", "rational ethics", "legal realism", "law and economics", and other such shallowly rational approaches to interpersonal problems can sometimes provide justifications in the sense of (c), but it is a severe misapplication to use them to refute highly evolved traditions.
 
-The the superficial cultures that arise are easily understood to be shallow and not valuable-not derived from the history and knowledge of man:
+The superficial cultures that arise are easily understood to be shallow and not valuable-not derived from the history and knowledge of man:
 
 > Thus, a discovery in social science which contradicts a highly evolved belief is most likely hermeneutically false: ultimately destructive to the individuals or groups who believe it in preference to the highly evolved beliefs
 
