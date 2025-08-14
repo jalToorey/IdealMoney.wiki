@@ -42,7 +42,7 @@ Bitcoin is finite in supply, and thus by Hayek’s account could never serve the
 
 >  The usual assumptions of monetary theory, that there is only one kind of currency, the money, and that there is no sharp distinction between full money and mere money substitutes, thus disappear. So does the applicability of what is called the quantity theory of the value of money-even as a rough approximation to a theoretically more satisfactory explanation of the determination of the value of money, which is all that it can ever be.
 
-Hayek is very clear about the problem with Bitcoin only world where money one money is only finitely supplied:
+Hayek is very clear about the problem with a Bitcoin only world where only one money is finitely supplied:
 
 > A stable price level and a high and stable level of employment do not require or permit the total quantity of money to be kept constant or to change at a constant rate. It demands something similar yet still significantly different, namely that the quantity of money (or rather the aggregate value of all the most liquid assets) be kept such that people will not reduce or increase their outlay for the purpose of adapting their balances to their altered liquidity preferences. Keeping the quantity of money constant does not assure that the money stream will remain constant, and in order to make the volume of the money stream behave in a desired manner the supply of money must possess considerable elasticity.
 
@@ -52,9 +52,9 @@ Hayek is very clear about the problem with Bitcoin only world where money one mo
 
 > Since readers will probably at once ask how such issues can come to be generally accepted as money, the best way to begin is probably to describe how I would proceed if I were in charge of, say, one of the major Swissjoint stock banks. 
 
-Because of the present day circumstances of bitcoin and an insight we had we upgraded the ducat to instil in it the concept of a ‘range’ by add - and + signs.  We claim this is perfectly inline with Hayek’s original intentions and he would approve of it in the context of his time and ours. 
+Because of the present day circumstances of bitcoin and an insight we had we upgraded the ducat to instill in it the concept of a ‘range’ by adding - and + signs.  We claim this is perfectly inline with Hayek’s original intentions and he would approve of it in the context of his time and ours. 
 
-This helps the reader conceive that the ducat as a type of money that is managed to have a supply that can be either too much (ducat+) or too little (ducat-) but in relation to the demand for it (and at the perfect balance we considered maybe calling it ducatH for Hayek’s intention of a perfectly balanced money). 
+This helps the reader conceive that the ducat as a type of money that is managed to have a supply that can be either too much (ducat+) or too little (ducat-) in supply but in relation to the demand for it (and at the perfect balance we considered maybe calling it ducatH for Hayek’s intention of a perfectly balanced money). 
 
 The intention of the constancy of this ratio is to manage the Bank of Hayek ducat such that it will have an asymptotically stable purchasing power in a competing market of currencies (remember it’s critical that there are multiple and not just one currency!):
 
@@ -65,7 +65,7 @@ It is on Hayek’s intention then, not just ours, that we bring with us, that we
 Bitcoin is the opposite of this.  No one, not even its creator, can manage its supply.  That we have bitcoin to point to as exactly what the ducat is NOT is helpful.
 
 ## On Saifedean’s Wrapping of Hayek To Sell Lies About Hayek
-We noted that Hayek’s concerns about the misapplication of the quantity theory of money are unfortunately found in prominent Bitcoin’s celebrity and thought leader's arguments most notably including Saifedean Ammous’ The Bitcoin Standard.  In it Saifedean crafts a very sneaky and snakey argument that acts AS IF it doesn’t rely on the limited framework of the quantity theory money (ignoring the subjective theory of money that Hayek’s argument relies on).
+We noted that Hayek’s concerns about the misapplication of the quantity theory of money are unfortunately found in prominent Bitcoin’s celebrities' and thought leaders' arguments most notably including Saifedean Ammous’ The Bitcoin Standard.  In it Saifedean crafts a very sneaky and snakey argument that acts AS IF it doesn’t rely on the limited framework of the quantity theory money (ignoring the subjective theory of money that Hayek’s argument relies on).
 
 In this sentence he starts off as if saying “What matters is Hayek’s subjective theory of value, not the quantity theory of value….
 
@@ -104,7 +104,7 @@ The limitation of a finitely supplied currency, he points out, would be the caus
 
 > 1 To such a situation the classic account of Walter Bagehot [3, penultimate paragraph] would apply: 'In a sensitive state of the English money market the near approach to the legal limit of reserve would be a sure incentive to panic.
 
-The ENTIRE purpose of the introduction of the concept of ducat money is to show the management of the supply in the face of competition optimize the elasticity with respect to the demand: 
+The ENTIRE purpose of the introduction of the concept of ducat money is to show the management of the supply in the face of competition optimizes the elasticity with respect to the demand: 
 
 > A stable price level and a high and stable level of employment do not require or permit the total quantity of money to be kept constant or to change at a constant rate. It demands something similar yet still significantly different, namely that the quantity of money (or rather the aggregate value of all the most liquid assets) be kept such that people will not reduce or increase their outlay for the purpose of adapting their balances to their altered liquidity preferences. Keeping the quantity of money constant does not assure that the money stream will remain constant, and in order to make the volume of the money stream behave in a desired manner the supply of money must possess considerable elasticity.
 
@@ -114,7 +114,7 @@ As we bring along Saifedean and the Bitcoin Maximalists as Inflationists who mis
 
 > And I would announce that I proposed from time to time to state the precise commodity equivalent in terms of which I intended to keep the value of the ducat constant, but that I reserved the right, after announcement, to alter the composition of the commodity standard as experience and the revealed preferences of the public suggested.
 
-It’s as if from the land of Hayek, he is the manager of the central bank and he has declared the monetary policy of his land. The only point we mean to convey saying this is that there is ‘tinkerer’ with the ducat. Bitcoin doesn’t have a ‘tinkerer’.  There is no manager.
+It’s as if from the land of Hayek, he is the manager of the central bank and he has declared the monetary policy of his land. The only point we mean to convey saying this is that there is ‘tinkerer’ with the ducat. Bitcoin doesn’t have a ‘tinkerer’.  There is no supply manager.
 
 Obviously then to the bitcoin Maximalist and Saifedean it must be the holy property of bitcoin that it needs no manager-even though Hayek says ideal money does.
 
