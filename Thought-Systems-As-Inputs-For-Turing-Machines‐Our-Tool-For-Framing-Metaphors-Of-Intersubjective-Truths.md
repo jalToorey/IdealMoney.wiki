@@ -26,6 +26,8 @@ In [An Introduction to Algorithmic Information Theory](https://www.fon.hum.uva.n
 > K(x) = min|p|:U(p)=x
 where U is a universal Turing machine.
 
+(K of x equals the minimum length of a program p such that U of p equals x)
+
 Civilizations are in this sense seen like a natural simulation that allows us to look back and understand actual nature by observing what Szabo hints at:
 
 > i) whether or when it flourished or faded, 
