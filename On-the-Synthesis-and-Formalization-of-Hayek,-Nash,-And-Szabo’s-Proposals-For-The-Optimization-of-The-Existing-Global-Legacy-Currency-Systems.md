@@ -292,9 +292,9 @@ Remember that we derived from Hayek’s ducatH the comparable implementation tha
 
 >  given the initial value of x I will periodically readjust to remain stable in relation to x
 
-We mean to reduce the complexity distance between dead-reckoning and the difficulty adjustment algorithm by noting that in dead-reckoning the entire point is you cannot lose the chain of tuples that reduce to x (here it might be confusing the reader because we aren’t pointing to a block-chain in the sense of linked transaction but we are point out that each tuple in dead-reckoning depends on its connection to the previous tuple).
+We mean to reduce the complexity distance between dead-reckoning and the difficulty adjustment algorithm by noting that in dead-reckoning the entire point is you cannot lose the chain of tuples that reduce to x (here it might be confusing the reader because we aren’t pointing to a block-chain in the sense of linked transaction but we are pointing out that each tuple in dead-reckoning depends on its connection to the previous tuple).
 
-It's a very difficult orientation to find that x doesn’t matter or in terms of Mises regression theorem ANY non-zero valuation will do and. 
+It's a very difficult orientation to find that x doesn’t matter or in terms of Mises regression theorem ANY non-zero valuation will do. 
 
 It’s a brilliant observation that Satoshi based bitcoin on.
 
@@ -306,7 +306,7 @@ Thus with regard to Szabo’s bitgold, we consider a predetermined supply schedu
 
 Notice Szabo doesn’t assume a finite supply nor is our formalization bound by it (nor was the ducatH contrary to Saifedean’s lies).  
 
-For each period then, we want to adjust the computation factor offset in response to the  total efforts of the architecture. Satoshi introduced metaphors of mining for gold (this is a hermeneutic statement rather than of the history and etymology)-we want to find out how we can adjust the proof of work function to counter the changes mining power. 
+For each period then, we want to adjust the computation factor offset in response to the  total efforts of the architecture. Satoshi introduced metaphors of mining for gold (this is a hermeneutic statement rather than of the history and etymology)-we want to find out how we can adjust the proof of work function to counter the changes in mining power. 
 
  We have found the impasse from Szabo:
 
@@ -322,7 +322,7 @@ We find the answer as a process control solution:
 
 ## On Mapping Szabo’s Bitgold to Nash’s Proposal for Ideal Money and Hayek’s Ducat Proposal
 
-Here are able to borrow from a special framing from Nash’s proposal or rather the concept of Idealness as a higher order implementation of Hayek’s ducat. Consider what we suggested was Szabo’s eureka observation:
+Here we are able to borrow from a special framing from Nash’s proposal or rather the concept of Idealness as a higher order implementation of Hayek’s ducat. Consider what we suggested was Szabo’s eureka observation:
 
 > …since bit gold is timestamped, the time created as well as the mathematical difficulty of the work can be automatically proven. From this, it can usually be inferred what the cost of producing during that time period was.
 
