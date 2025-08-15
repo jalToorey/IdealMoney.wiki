@@ -103,7 +103,7 @@ It seems we ascribe to such phenomena as being the concept of superstition.
 
 ## Nick Szabo On Dead-Reckoning and The Mystery of the Exploration Explosion 
 
-We can think of [Nick Szabo’s observations on dead-reckoning](https://unenumerated.blogspot.com/2012/10/dead-reckoning-and-exploration-explosion.html) to help us navigate complex intersubjective truths.  Szabo inquire was such that he was trying to understand how the sea-voyage explosion occurred when it did:
+We can think of [Nick Szabo’s observations on dead-reckoning](https://unenumerated.blogspot.com/2012/10/dead-reckoning-and-exploration-explosion.html) to help us navigate complex intersubjective truths.  Szabo inquiry was such that he was trying to understand how the sea-voyage explosion occurred when it did:
 
 >I also hope to someday figure out just why the exploration explosion occurred when it did.
 
