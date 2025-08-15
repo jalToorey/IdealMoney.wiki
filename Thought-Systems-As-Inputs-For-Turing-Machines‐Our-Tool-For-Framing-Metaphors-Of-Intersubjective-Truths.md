@@ -64,7 +64,7 @@ This is the type of framework that Szabo shows us is useful.
 
 Consider then with this framework the effects of Gödel's second theorem that no consistent system can prove its own consistency. 
 
-And yet in the face of inconsistency don’t we expect a cultural or a thought system, one that is highly evolved to be survivable, to at least attempt to survive, and if by nothing else by adding an axiom of self-consistency?
+And yet in the face of inconsistency don’t we expect a culture or a thought system, one that is highly evolved to be survivable, to at least attempt to survive, and if by nothing else by adding an axiom of self-consistency?
 
 “Ah but you have broken Gödel's truth”, you might say.
 
