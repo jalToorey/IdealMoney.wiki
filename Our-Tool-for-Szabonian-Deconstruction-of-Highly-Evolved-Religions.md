@@ -34,7 +34,7 @@ The following is a slightly awkward suggestion.  It means (perhaps), in order to
 
 > In other words, treat God or the gods as a metaphor for our modern insights into cultural evolution
 
-In physics there can be be repeatable and possible experiments, or those of ‘parsimony’ for determining truth:
+In physics there can be repeatable and possible experiments, or those of ‘parsimony’ for determining truth:
 
 >  In the physical sciences, experiments are usually possible and repeatable, or there are other objective means (such as parsimony) for determining the truth of a statement.
 
