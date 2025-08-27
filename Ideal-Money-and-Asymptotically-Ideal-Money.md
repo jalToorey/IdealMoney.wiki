@@ -1,4 +1,4 @@
-> by John Nash
+> Asymptotically Ideal Money by John Nash https://fermatslibrary.com/p/213f2919
 
 
 After writing and speaking on a concept of "ideal money" I later also thought of a parallel concept which can be called "asymptotically ideal money". The former concept was finally described in a paper published in July 2002 and it essentially involves the concept of some sort of an international convention which would define a good basis for standardizing the value of currencies. The concept presented in "Ideal Money" was there described as not suited to the conceivable situation where a world empire would exist and provide a global currency.
