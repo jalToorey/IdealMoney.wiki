@@ -39,9 +39,9 @@ The Great Eagle of America for example symbolizes patriotism and freedom to so m
 
 Within the system of the Great Eagle there is the concept of the Dove and the Hawk with respect to the direction of the monetary policy of the USD.
 
-From a Hermeneutic Perspective we can think Nash's observation of Newton's signal of the gold standard and the relevance of the King:
+From a Hermeneutic Perspective we can think of Nash's observation of Newton's signal of the gold standard and the relevance of the King:
 
-> ...its value pegged to gold in 1717 by Isaac Newton who was then Master of the Mint. (Of course it was not irrelevant that George II, the king then, was an earlyHanoverian and also ruled territories in Germany.)
+> ...its value pegged to gold in 1717 by Isaac Newton who was then Master of the Mint. (Of course it was not irrelevant that George II, the king then, was an early Hanoverian and also ruled territories in Germany.)
 
 ## On Games and Their Comparison to Metaphors
 
@@ -95,11 +95,15 @@ There is a phenomenon the bermuda triangle where planes and ships were said to e
 
 It was Smith that noted of person’s that had felt as if, in the presence of ghosts when recreationally occupying a notable relic of great and past architecture (we will look for the citation later).  He notes this arises from the spookiness of not understanding how giants could have built such marvels.
 
+note: some year or more later I found the passage from TOMS....
+
+> Noble palaces, magnificent villas, great collections of books, statues, pictures, and curiosities of architecture and of the arts, are the amusements of the rich. In the ruins of ancient magnificence, in the remains of ancient architecture, we feel a reverence for the great antiquity of the works, and are disposed to bestow upon them a sort of veneration, beyond what is due to the merit of the work itself. The reverence which we feel for them seems to arise from the thought of the great and noble persons who once inhabited them, or from the idea of the greatness of the power, and the greatness of the wealth, which could erect such monuments.
+
 It seems we ascribe to such phenomena as being the concept of superstition.
 
 ## Nick Szabo On Dead-Reckoning and The Mystery of the Exploration Explosion 
 
-We can think of [Nick Szabo’s observations on dead-reckoning](https://unenumerated.blogspot.com/2012/10/dead-reckoning-and-exploration-explosion.html) to help us navigate complex intersubjective truths.  Szabo inquire was such that he was trying to understand how the sea-voyage explosion occurred when it did:
+We can think of [Nick Szabo’s observations on dead-reckoning](https://unenumerated.blogspot.com/2012/10/dead-reckoning-and-exploration-explosion.html) to help us navigate complex intersubjective truths.  Szabo inquiry was such that he was trying to understand how the sea-voyage explosion occurred when it did:
 
 >I also hope to someday figure out just why the exploration explosion occurred when it did.
 

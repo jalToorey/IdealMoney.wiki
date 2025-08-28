@@ -240,6 +240,8 @@ We assert that would be to axiomize away the problem of economics that any schoo
 
 ## On Remedies of Falling Into Quicksand
 
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d65322a1-1408-4f22-9310-7c98f988d532" />
+
 As a shortcut for understanding and expressing the implication of Saifedean’s account of the history of economy versus the history of money standards we would like to offer the image of Homer Simpson reaching down into quicksand to pull his own legs out. 
 
 From experience and intuition we caution the general reader that Saifedean may try to use the synthesis of a Homer Quicksand escape construction to re-solve the discordance pointed out with the absurdity of implying an economy can declare itself into prosperity.

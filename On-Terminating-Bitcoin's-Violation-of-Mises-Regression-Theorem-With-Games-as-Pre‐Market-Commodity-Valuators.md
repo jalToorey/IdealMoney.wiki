@@ -18,7 +18,7 @@ Voskuil also writes in accordance with our notes on the inconsistency of support
 
 > Yet the rational economic theory on which it is based, and the theorem itself, explicitly reject empiricism.
 
-Lastly Voskuil notes of Satoshi of which we agree and he cites Satoshi’s response to the does Bitcoin violate Mises thread:
+Lastly Voskuil notes of Satoshi of which we agree and he cites Satoshi’s response to the "Does Bitcoin violate Mises" thread:
 
 > It can clearly be observed that Satoshi intended to create a money, for its first use as money.
 
@@ -38,15 +38,15 @@ Here we are thinking about Satoshi Nakamoto’s reply to the question of whether
 
 From our view it seems possible and likely that pre-market commodities were ordered not by the saleability but by their game-worthy ness.  
 
-As a crude example, children that stayed at home in a hunt-gather situation, played with shells discarded from eating.  The shells would be byproduct, made thus with no cost in that sense, and produced but not at all for a market value.
+As a crude example, children that stayed at home in a hunter-gather situation, played with shells discarded from eating.  The shells would be byproduct, made thus with no cost in that sense, and produced but not at all for a market value.
 
 The value they will incur would come out of the bargaining gauntlet the games provided.
 
 ## Relinquishing the Origins of Money to Anthropology etc.
 
-This suggestion would be relieving to the anthropologist we believe. Firstly it's not an argument based on that, but something to look for.  It relieves any tensions from past economic theories that are empirically or praxeological based. 
+This suggestion would be relieving to the anthropologist we believe. Firstly it's not an argument based on that, but something to look for.  It relieves any tensions from past economic theories that are empirically or praxeologically based. 
 
-It extends Szabo slightly to suggest that proto-money could quite easily have come from INTRA-kin behavior before intra-kin etc.  
+It extends Szabo slightly to suggest that proto-money could quite easily have come from INTRA-kin behavior before inter-kin etc.  
 
 ## On the Origins of the Instinct to Play Games and Naturally Value Certain Objects
 
@@ -54,7 +54,7 @@ It wouldn’t be hard to argue games are fundamental to our social evolution. Ou
 
 ## On the Archeological Test of our Theory
 
-The suggestion in times when something like shells arose to be a money they weren't necessarily ordered by scarcity (which is somewhat an absurdity) but chosen by game rules and customs not explainable by scarcity properties or other monetary properties.
+The suggestion is, in times when something like shells arose to be a money, they weren't necessarily ordered by scarcity (which is somewhat an absurdity) but chosen by game rules and customs not explainable by scarcity properties or other monetary properties.
 
 ## On Games as a Pre-Money Non-Monetary Usefulness For Bitcoin
 

@@ -11,7 +11,7 @@ It is effectively the covenant by Satoshi of:
 
 > the current target miss shall be the new target adjustment
 
-Which we stated in a more technically language as:
+Which we stated in a more technical language as:
 
 >  …the current computation factor prediction shall make up for the discrepancy between the last prediction
 
@@ -21,7 +21,7 @@ This covenant drawn out in this form allowed us to declare:
 
 > They are thus as if from the same but somehow unique perspective.
 
-From [Szabo’s framework of deconstruction](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html), we make the conclusion, that the apparent coincidental parallels between the three arguments is simultaneously so shallow from complexity consideration and standpoint both vertical (philosophizing inter-temporally) and horizontally (philosophizing inter-culturally), it's implausible that there is no significant connection between the three.
+From [Szabo’s framework of deconstruction](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/tradition.html), we make the conclusion, that the apparent coincidental parallels between the three arguments is simultaneously so shallow from complexity consideration and standpoint both vertically (philosophizing inter-temporally) and horizontally (philosophizing inter-culturally), it's implausible that there is no significant connection between the three.
 
 ## On the Re-Solution of Mises and Hayek
 
@@ -51,7 +51,7 @@ This way the only nefarious construction that can meme is a pointer to the truth
 
 We expect then the associated social sybil attacks to dissipate in response to our works.
 
-## On extending The ducat To The Nash Equilibrium
+## On Extending The ducat To The Nash Equilibrium
 
 Previously we used our tool{cantilon} which allows us to port prices from markets using money, in order to establish the theoretical claim that Bitcoin was a FULLY free flowing commodity in the field of currency exchanges simply IF it had an associated exchange price. 
 
@@ -75,7 +75,7 @@ These are considerations of a “Hayekian” landscape that he paints as follows
 
 ## On the Re-solution Of Private Banks and Commercial Banks
 
-There is the ability to make observations of an economic and culture kind in regard to the horizontal type of the vertical type. This kind of observation of recursive parallels is well captured in Nash’s observations and sentiments here:
+There is the ability to make observations of an economic and culture kind in regard to the horizontal type and of the vertical type. This kind of observation of recursive parallels is well captured in Nash’s observations and sentiments here:
 
 > National Money and Provincial Money
 If the money used in the central capital areas of a nation is also used in the provinces and if the provinces also have governments and local taxes then the quality of the money ordained by the Sovereign on the national level will affect the conditions for trade and investment, etc. in any province. For example we could think of the UK and of Scotland as the province. If, say, a Scot named Adam Smith has a temporary surplus of earned income over expenses then what can he do with this surplus that is both cautious and wise?
@@ -113,7 +113,7 @@ Consider Nash’s inquiry into the axioms of central banking:
 
 > I think there is a good analogy to mathematical theories like, for example, "class field theory". In mathematics a set of axioms can be taken as a found- ation and then an area for theoretical study is brought into being. For example, if one set of axioms is specified and accepted we have the theory of rings while if another set of axioms is the foundation we have the theory of Moufang loops
 
-We want to consider the axioms and implicit axioms of central banking that may be illuminated from Satoshi’s view.  That is to say before Bitcoin Satoshi existed we didn’t know we were thinking with a limited framework.  We consider the axioms that define our limiting framework:
+We want to consider the axioms and implicit axioms of central banking that may be illuminated from Satoshi’s view.  That is to say before Bitcoin existed we didn’t know we were thinking with a limited framework.  We consider the axioms that define our limiting framework:
 
 > So I feel that the macroeconomics of the Keynesians is comparable to a scientific study of a mathematical area which is carried out with an insuffic- ient set of axioms. 
 
@@ -124,7 +124,7 @@ We want to consider here the missing axiom Nash highlights is in a sense the hid
 ## On Embedding a Hayekian Field Into an Existing Central Banking Framework
 > Most people seem to imagine that any proposal for private agencies to be allowed to issue money means that they should be allowed to issue the same money as anybody else (in token money this would, of course, simply amount to forgery) rather than different kinds of money clearly distinguishable by different denominations among which the public could choose freely. ~ Hayek The Denationalisation of Money
 
-We want to consider how we would introduce the field of private banking in which banks are axiomized to treat all other currencies with comparative relation and caution (rather than as being intrinsically valuable such as gold can be easily thought of) versus a field in which the framework is such that there existing hierarchies of currencies that fall under a handful of major currencies.
+We want to consider how we would introduce the field of private banking in which banks are axiomized to treat all other currencies with comparative relation and caution (rather than as being intrinsically valuable such as gold) versus a field in which the framework is such that there are existing hierarchies of currencies that fall under a handful of major currencies.
 
 In the latter the commercial banks are axiomized on the belief that their national or major sponsor works on the quantity theory money basis as if it is gold.  
 
@@ -152,7 +152,7 @@ Isn’t it a corollary then that the local concerns of a central bank are differ
 
 ## On Embedding a Private Banking Framework In a Central Banking Landscape
 
-How does the organization of a set of private banks under a clearing house differ, in its efforts, from a central banking that forces a monopoly on the commercial banks that serve its monopolistic currency?
+How does the organization of a set of private banks under a clearing house differ, in its efforts, from a central banking landscape that forces a monopoly on the commercial banks that serve its monopolistic currency?
 
 From an international Hayekian consideration of the organization and optimization of the major currency supplies with respect to the inter-relational stability of their prices, _their internal organization is irre-levant!_
 
@@ -198,7 +198,7 @@ This is because prices can bring together all of the necessary information that 
 
 > The whole acts as one market, not because any of its members survey the whole field, but because their limited individual fields of vision sufficiently overlap so that through many intermediaries the relevant information is communicated to all. The mere fact that there is one price for any commodity—or rather that local prices are connected in a manner determined by the cost of transport, etc.—brings about the solution which (it is just conceptually possible) might have been arrived at by one single mind possessing all the information which is in fact dispersed among all the people involved in the process.
 
-It is as if these Hayekian prices allowed Satoshi, who knows all of the inner workings of all of the economies of all of the nations, to spread his knowledge continuously and simultaneously across such nations. Each of the nations, regardless of their intentions and efforts, both give clear and instantaneous information of their own local orders as well as receive the same from all other nations with their currencies exchange prices. 
+It is as if these Hayekian prices allowed Satoshi, who knows all of the inner workings of all of the economies of all of the nations, to spread his knowledge continuously and simultaneously across such nations. Each of the nations, regardless of their intentions and efforts, both give clear and instantaneous information of their own local orders as well as receive the same from all other nations with their currency's exchange prices. 
 
 ## On the Mapping of the Satoshian Landscape As a Factor of Metcalfe Efficiency Improvements in the Global Economy
 

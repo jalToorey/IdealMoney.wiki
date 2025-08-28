@@ -1,12 +1,12 @@
 #  Re-Visiting Our Cantillon Extension of Hayek
 
-In [our last essay](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon) we did a Szabonian deconstruction on Hayek using a framework we earned from doing the same (a Szabonian deconstruction) to Cantillon. Here, we revisit that conclusion, where Hayek explains that the complexity of the data necessary to optimally distribute commodities of society and the necessity of somehow organizing it into a single brain:
+In [our last essay](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon) we did a Szabonian deconstruction on Hayek using a framework we earned from doing the same (a Szabonian deconstruction) to Cantillon. Here, we revisit that conclusion, where Hayek explains the complexity of the data necessary to optimally distribute commodities of society and the necessity of somehow organizing it into a single brain:
 
 > …that the values of the factors of production do not depend solely on the valuation of the consumers’ goods but also on the conditions of supply of the various factors of production. Only to a mind to which all these facts were simultaneously known would the answer necessarily follow from the facts given to it
 
 This suggestion is confusing to some that think that Hayek might be against ANYTHING centralized. Rather, in the inquiry in [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html) Hayek responds to the notion that it is not possible to gather all of the information into a single bureau because of the spatial and changing nature of the data.
 
-In our [previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect) we used Cantillon’s metaphor of a landscape involving farms and a central market.  As we traversed the different aspects of this landscape we noticed that recursive nature of the inquiry considering the central market itself had shops, and the merchants of those shops had to walk to bargain with other merchants (perhaps at their shops), as similar to, as if there was no central marketplace for the countryside, and farmers had to travel  roads to farms to make trades.
+In our [previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect) we used Cantillon’s metaphor of a landscape involving farms and a central market.  As we traversed the different aspects of this landscape we noticed a recursive nature of the inquiry considering the central market itself had shops, and the merchants of those shops had to walk to bargain with other merchants (perhaps at their shops), as similar to, as if there was no central marketplace for the countryside, and farmers had to travel  roads to other farms to make trades.
 
 With help from Szabo, we showed  reductions in transport cost on any of these levels, map nicely to a [factor of Metcalfe’s law](https://github.com/jalToorey/IdealMoney/wiki/constructions).
 
@@ -14,7 +14,7 @@ One such simple example is reducing the cost of travel.  Szabo gives an example:
 
 > Decreasing the costs of getting to port from field or mine by a factor of two increased the number of fields and mines accessible by a factor of four, and increased the number of possible ways to divide labor, and thus the value, by an even greater factor via Metcalfe's law. 
 
-In our Cantillon framework we noted the same factor efficiency gain if the farms could have a central market node rather than having to all travel to each farm, perhaps multiple times a week etc. (thus our market example which has a equatable but smaller framing of the countryside framework).
+In our Cantillon framework we noted the same factor efficiency gain if the farms could have a central market node rather than having to all travel to each farm, perhaps multiple times a week etc. (thus our market example has an equatable but smaller framing of the countryside framework).
 
 We then referenced Szabo again to note the upgrade to having ‘prices’ also maps perfectly to [a factor of Metcalfe](https://github.com/jalToorey/IdealMoney/wiki/constructions) efficiency gain:
 
@@ -24,15 +24,15 @@ And then came our trick to which the unsuspecting reader couldn’t be prepared 
 
 In fact we mean leave the archeologically to the archeologist and the  Anthropology to the Anthropologist ([unlike Saifedean as we have shown](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
 
-This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH (prices without considering HOW that happened as we don’t care for our inquiry!.
+This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH prices (without considering HOW that happened as we don’t care for our inquiry!.
 
-That we don't mean to provide an argument for the nature and origin of money frees us to make a clever synthesis of Cantillon and Hayek by noting that it was Cantillon’s FRAMEWORK that allowed him to explain the nature of the flow of money and its effects on prices between the country and the capital, that ALSO and INCIDENTALLY gives us a basis to suggest that money can port the market prices throughout the countryside.
+That we don't mean to provide an argument for the nature and origin of money frees us to make a clever synthesis of Cantillon and Hayek by noting that it was Cantillon’s FRAMEWORK that allowed him to explain the nature of the flow of money and its effects on prices between the country and the capital-and which ALSO and INCIDENTALLY gives us a basis to suggest that money can port the market prices throughout the countryside.
 
 We then consider a countryside with a city capital, now having money and thus prices everywhere, as another factor of favorable gain in Metcalfe potential and notice how such a metaphor re-compares with our earlier notion of a marketplace with prices and a distributed network of merchants with shops (each merchant representing a farm from the countryside).
 
-Prices then, are a strange phenomenon, as if we compressed all of our continuous knowledge so locally that the signal of it somehow then spread across the entire field (albeit because of money on our instance):
+Prices then, are a strange phenomenon, as if we compressed all of our continuous knowledge so locally that the signal of it somehow then spread across the entire field (albeit because of money in our instance):
 
-> Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in an countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
+> Because of our Cantillon framework, we can understand Hayek's thesis that prices can create a simultaneous signal in a countryside extended from the capital which established them like as if the consensus from '...standard communication model of synchronous networks in which each pair of processors is connected by a private communication line'
 
 This might SEEM complex at first introduction, however,  we feel this is an accurate representation of Hayek that he would approve of. Furthermore we make the point in  our past essay he is not warning against the folly of relying on the morality, infallibility, and corruptibility, of central authority. 
 
@@ -46,13 +46,13 @@ This essay will expand on these observations.  But in a curious way.
 
 The insights we are about to expose are immense.  They are to release an immense amount of energy as this will be a very important discovery we enter into.  
 
-For this, this writing and the one it leads to are not superficial.  They are not quick and effortless reads. Thus, to help the ease reader’s efforts in traversing a proper understanding of money as taught by the great monetary theorists of our time Hayek and Nash (who we will invoke) the design of these essays are such that they compartmentalized to reveal many smaller satisfying observations along the way.
+For this, this writing and the one it leads to are not superficial.  They are not quick and effortless reads. Thus, to help ease the reader’s efforts in traversing a proper understanding of money as taught by the great monetary theorists of our time Hayek and Nash (who we will invoke) the design of these essays are such that they compartmentalized to reveal many smaller satisfying observations along the way.
 
-It will be lengthy as we are about to traverse much of Hayek’s Denationalization of Money. However we offer the reader have no sympathy.   To re-synthesize the observations of all of the past history of economics philosophers of mankind, to find some unbiased generalization of their theories, to which empirical observations have never in the history of man ever run in discordance to (ie a theory that nature hasn’t broken), SHOULD be a massive endeavor of enormous energy.
+It will be lengthy as we are about to traverse much of Hayek’s Denationalization of Money. However we offer the reader no sympathy. To re-synthesize the observations of all of the past history of economics philosophers of mankind, to find some unbiased generalization of their theories, to which empirical observations have never in the history of man ever run in discordance to (ie a theory that nature hasn’t broken), SHOULD be a massive endeavor of enormous energy.
 
 Thankfully we have Hayek’s work as a computational shortcut. 
 
-## Bitcoin as a Conceptual But Naturally Existing, Tool For Traversing Hayek’s Denationalization of Money
+## Bitcoin as a Conceptual But Naturally Existing Tool For Traversing Hayek’s Denationalization of Money
 
 Hayek, it seems, has inadvertently, we will show, given us the complete narrative to understand how humanity might actionably solve the greatest problem it faces and the greatest problem at this time it has the ability to solve.  A problem Hayek will outline for us.
 
@@ -98,7 +98,7 @@ On the one hand, we do NEED those reasons in order to properly assess if maybe t
 
 However, nevertheless, we can, at least especially in today’s time with the existence of Bitcoin, loosely understand  what Hayek is pointing to.
 
-Our computational shortcut and tool we will take with us from this is that since Bitcoin makes it implicit that Hayek’s axiom stands, its reasonable to represent in Hayek’s argument, Satoshi, as a God to our realm.  In Hayek's realm its relevant that Bitcoin not only provides a non-government currency option but also its existence implies competition.  A useful representation of this need for an 'axiom of competition' for Hayek's argument as if it were commanded from Satoshi as a God we perhaps be:
+Our computational shortcut and tool we will take with us from this is that since Bitcoin makes it implicit that Hayek’s axiom stands, its reasonable to represent in Hayek’s argument, Satoshi, as a God to our realm.  In Hayek's realm its relevant that Bitcoin not only provides a non-government currency option but also its existence implies competition.  A useful representation of this need for an 'axiom of competition' for Hayek's argument as if it were commanded from Satoshi as a God would perhaps be:
 
 > Let there be no government monopoly on the issuance of currencies.
 
@@ -148,7 +148,7 @@ We have a nice way to represent this in our formal language:
 
 Shit{!Bitcoin}
 
-Thus we bring along with us our next pleasant and easy to enter into thought device-the definition of the Bitcoin Maximalist, slightly modified from any commonly used definition today. That is to say when we reference the Bitcoin maximization from here on out, we refer to those that wrap anything that isn't Bitcoin as being shit. 
+Thus we bring along with us our next pleasant and easy to enter into thought device-the definition of the Bitcoin Maximalist, slightly modified from any commonly used definition today. That is to say when we reference the Bitcoin Maximalist from here on out, we refer to those that wrap anything that isn't Bitcoin as being shit. 
 
 ## On the Grave Significance of Understanding and Applying Hayek’s Proposal in His Words
 
@@ -172,7 +172,7 @@ All along the way, stop after stop, we will show how discordant a view of wrappi
 
 Obviously the Bitcoin Maximalist will claim ours is the nefarious construction hoping the complexity distance of their argument, since its based on traversing Hayek to prove it inconsistent, is such that their sincere agents won’t become aware of the inconsistency. 
 
-However, since ours is a PROPER read of Hayek, we fully expect all non-maximalist systems to fully support our disambiguation or more specifically all reputable Hayekians.  The claim here is not subjective, it's simple, our observations will be uncontroversial except with the Bitcoin maximalist who I dare say will not answer to a single point of inconsistency this essay proves their wrapping of Hayek.
+However, since ours is a PROPER read of Hayek, we fully expect all non-maximalist systems to fully support our disambiguation or more specifically all reputable Hayekians.  The claim here is not subjective, it's simple, our observations will be uncontroversial except with the Bitcoin maximalist who I dare say will not answer to a single point of inconsistency this essay proves of their wrapping of Hayek.
 
 Their arguments are therefore now immediately made inconsistent, and they will now need to resolve this inconsistency with the new axiom:
 
@@ -182,9 +182,9 @@ Their arguments are therefore now immediately made inconsistent, and they will n
 
 The Maximalists then hid the fact that Satoshi really provides us with empirical grounds to consider the relevance and significance of Hayek’s proposal. 
 
-The Bitcion Maximalist will cry to us not to do this.  They will say it wasn’t Hayek’s intention-Bitcoin changes things.  They will say Hayek didn’t have Bitcoin to consider else he would adopt 'the axiom of Bitcoin monopoly over competing currencies'.
+The Bitcoin Maximalist will cry to us not to do this.  They will say it wasn’t Hayek’s intention-Bitcoin changes things.  They will say Hayek didn’t have Bitcoin to consider else he would adopt 'the axiom of Bitcoin monopoly over competing currencies'.
 
-As turing machines, let us validate the truth of that.
+As Turing machines, let us validate the truth of that.
 
 And so in the Bitcoin Maximalist system no doubt we are threatening to walk to the edge of the earth. They claim we will fall off if we dare do so. However Hayek is explicit about the purpose of his scheme:
 
@@ -210,11 +210,11 @@ We point this out also because our construction on the ducat, our wrapping of it
 
 In a sense the nature of the existence of the usefulness of it comes from the liveness of Hayek’s framework.  He hadn’t yet removed himself from it.  
 
-Thus there is a curious nature in the naturalness of this construction. Installing Bitcoin as the great assertor or placeholder of the most mystical part of his argument (thus enforcing the necessity that competing currencies be an axiom), allow us to free from the ducat the part of it’s design that Hayek only intended to use it for to assert,imply, and illuminate the axiom with.
+Thus there is a curious nature in the naturalness of this construction. Installing Bitcoin as the great assertor or placeholder of the most mystical part of his argument (thus enforcing the necessity that competing currencies be an axiom), allow us to free from the ducat the part of it’s design that Hayek only intended to use it for to assert, imply, and illuminate the axiom with.
 
 Put more simply, there is a reduction in complexity when we add this construction (perhaps because it could rather be framed as deconstructing something Hayek constructed), yet it is a construction.
 
-We point this out for increased transparency but also because the simplicity of our observation should not let the clever never of it go unnoticed.  
+We point this out for increased transparency but also because the simplicity of our observation should not let the cleverness of it go unnoticed.  
 
 It's the cusp and implementation of the cumulative history of the greatest economics philosophers of mankind and because of their observations of the historical and natural evidence they have drawn as a civilization thus far. 
 
@@ -230,13 +230,13 @@ We also introduce a computational shortcut with our evolution in regard to synta
 > 
 > ducat-
 
-The Bitcoin and Bitcoin Maximalist looking to prove or show where Bitcoin fits into Hayek’s argument will be forever lost at this point. 
+The Bitcoin Maximalist looking to prove or show where Bitcoin fits into Hayek’s argument will be forever lost at this point. 
 
 But for the sincere readers of those systems and other sincere readers that aren’t so well versed in the concepts we can loosely wrap as ‘free-banking’ (because those well versed in free banking don’t need an explanation as to the incredible amount of complexity our syntax has removed from economy theory), the nuance that our ducat syntax highlights, as we will explain, expresses a special and certain nature of the ducat that is critical to grasp in order to understand Hayek’s proposal.
 
 And so again we will say that anyone well versed in free-banking will find what we highlight as being uncontroversial.  And that these free banking experts will almost certainly be well versed in Hayek, and will find our intention and explanation with regard to the ducat absolutely pleasing and concordant with their view of Hayek’s work.
 
-I know of no better judges on this other than perhaps Szabo and Selgin et al (Selgin could list a group) who I claim (if they had no reason to be bias otherwise) would give the same support of what I have done here (aside from the non-fatal corrections necessarily to which I can hardly be blamed for and welcome).
+I know of no better judges on this other than perhaps Szabo and Selgin et al (Selgin could list a group) who I claim (if they had no reason to be bias otherwise) would give the same support of what I have done here (aside from the non-fatal corrections necessary to which I can hardly be blamed for and welcome).
 
 
 ## On the Nature of the Ducat in Regard to the Axiom of Competition
@@ -269,7 +269,7 @@ Again this runs in contrast the maximalist view and we dare them to cite Hayek w
 
 ## On the Nature of the Market Pressures On the Currencies They Valuate
 
-Of the competition of currencies, which Satoshi bestowed, Hayek says of the implicate nature of them, the issuers will have control of their market respective value based on how they control the supply of their currencies, and the market will compel them to strive for constant the most approximately constant purchasing power:
+Of the competition of currencies, which Satoshi bestowed, Hayek says of the implicate nature of them, the issuers will have control of their respective  market value based on how they control the supply of their currencies, and the market will compel them to strive for the most approximately constant purchasing power:
 
 > It seems to me to be fairly certain that: 
 
@@ -281,7 +281,7 @@ Of the competition of currencies, which Satoshi bestowed, Hayek says of the impl
 
 > (d) such a regulation of the quantity of each currency would constitute the best of all practicable methods of regulating the quantity of media of exchange for all possible purposes. 
 
-This is again only because of the axiom of competition in we express as Satoshi having bestowed (perhaps today there aren’t many or multiple competing currencies where private ventures can control their respective issuance but if we believe Bitcoin is immortal then so is the claim that governments no longer have a monopoly on issuance-somewhere between those truths we should find religious metaphor helpful): 
+This is again only because of the axiom of competition in which we express as Satoshi having bestowed (perhaps today there aren’t many or multiple competing currencies where private ventures can control their respective issuance but if we believe Bitcoin is immortal then so is the claim that governments no longer have a monopoly on issuance-somewhere between those truths we should find religious metaphor helpful): 
 
 > Clearly a number of competing issuers of different currencies would have to compete in the quality of the currencies they offered for loan or sale.
 
@@ -324,21 +324,21 @@ In the demand theory of money there is both the supply of it and the demand for 
 
 Bitcoin certainly has these things.  But what it doesn’t have is the management of it.  
 
-Let's be clear, there is some determination of it, since the mechanism that Satoshi embedded in it effectively forces the honesty of its forecasted supply. However there is no such mechanism that means to target the management of the ratio of supply to demand.
+Let's be clear, there is some determination of it, since the mechanism that Satoshi embedded in it effectively forces the honesty of its forecasted supply. However there is no such mechanism that means to target the management of the ratio of SUPPLY to demand.
 
 To Bitcoin maximalists that misrepresent Hayek this is part of Bitcoin’s holy nature.  They will claim Hayek supports the argument that an unmanaged currency is the best currency. 
 
-Hayek never made that argument, in fact he was expressly against it when he addressed Friedmans argument, which Hayek felt was quantify theory based, and summarizes by Friedman as: 
+Hayek never made that argument, in fact he was expressly against it when he addressed Friedmans argument, which Hayek felt was quantity theory based, and summarizes by Friedman as: 
 
 > The stock of money [should be] increased at a fixed rate year-in and year-out without any variation in the rate of increase to meet cyclical needs.
 
-What is important to understand, is that it doesn’t matter that Friedman’s money is not finite, that its only like Bitcoin but with an infinite tail.  The issue Hayek take’s is that there is no MANAGEMENT of its ‘ducat ratio’:
+What is important to understand, is that it doesn’t matter that Friedman’s money is not finite, that its only like Bitcoin but with an infinite tail.  The issue Hayek takes is that there is no MANAGEMENT of its ‘ducat ratio’:
 
 > My fundamental objection to the adequacy of the pure quantity theory of money is that, even with a single currency in circulation within a territory, there is, strictly speaking, no such thing as the quantity of money, and that any attempt to delimit certain groups of the media of exchange expressed in terms of a single unit as if they were homogeneous or perfect substitutes is misleading even for the usual situation. This objection becomes of decisive importance, of course, when we contemplate different concurrent currencies.
 
 > A stable price level and a high and stable level of employment do not require or permit the total quantity of money to be kept constant or to change at a constant rate. It demands something similar yet still significantly different, namely that the quantity of money (or rather the aggregate value of all the most liquid assets) be kept such that people will not reduce or increase their outlay for the purpose of adapting their balances to their altered liquidity preferences. Keeping the quantity of money constant does not assure that the money stream will remain constant, and in order to make the volume of the money stream behave in a desired manner the supply of  money must possess considerable elasticity.
 
-What Hayek has says flies in the face of an hyper-Bitcoinization argument that means to assert an axiom of monopoly as wrapping the axiom of competing currencies:
+What Hayek has said flies in the face of a hyper-Bitcoinization argument that means to assert an axiom of monopoly as wrapping the axiom of competing currencies:
 
 axiomOfMonopoly{axiomOfCompetingCurrencies}
 
@@ -346,13 +346,13 @@ Hayek also perfectly states that a money with a fixed supply does not attend to 
 
 > As regards Professor Friedman's proposal of a legal limit on the rate at which a monopolistic issuer of money was to be allowed to increase the quantity in circulation, I can only say that I would not like to see what would happen if under such a provision it ever became known that the amount of cash in circulation was approaching the upper limit and that therefore a need for increased liquidity could not be met.
 
-The outcome of such a scenario, Hayek footnotes, is the action of the call I fear of the Neo-Marxist (this is not political declaration against Marx but a pointer to nefarious persons that see civil unrest as means and am ends).  The call for panic:
+The outcome of such a scenario, Hayek footnotes, is the action of the call we should fear of the Neo-Marxist (this is not political declaration against Marx but a pointer to nefarious persons that see civil unrest as means and an ends).  The call for panic:
 
 > 1 To such a situation the classic account of Walter Bagehot [3, penultimate paragraph] would apply: 'In a sensitive state of the English money market the near approach to the legal limit of reserve would be a sure incentive to panic.
 
 ## On the Ducat Rating of Bitcoin
 
-To help us further distinguish between the quantity theory view of Hayek’s work (which is a misrepresentation of it) and the subjective value theory of money view (or what we could also call the freebanking view) we can understand that Bitcoin has no management of its supply to targets its ration versus the demand for it. 
+To help us further distinguish between the quantity theory view of Hayek’s work (which is a misrepresentation of it) and the subjective value theory of money view (or what we could also call the freebanking view) we can understand that Bitcoin has no management of its supply to target its ratio versus the demand for it. 
 
 Thus if the purchasing power continued to rise, given that it has a finite supply, its loosely agreeable to suggest that Bitcoin is a ducat- money:
 
@@ -368,7 +368,7 @@ And in fact Hayek stated emphatically:
 
 > No authority can beforehand ascertain, and only the market can discover, the 'optimal quantity of money'.
 
-And so we can see again that the BitcoinMaximalist and the Saifdeanian’s who all mostly only exist as a sybil attack have perverted both Hayek and Satoshi’s intent, knowing they have since until now wrapped his argument as if it is their own, and worse, wrapped Satoshi's in it as if it was his own.  
+And so we can see again that the Bitcoin Maximalist and the Saifdeanian’s who all mostly only exist as a sybil attack have perverted both Hayek and Satoshi’s intent, knowing they have since until now wrapped his argument as if it is his own, and worse, wrapped Satoshi's in it as if it was his own.  
 
 So of our inquiry, because of a complaint from Hayek to Satoshi about Satoshi’s followers to which Satoshi agrees, he commands:
 
@@ -390,7 +390,7 @@ What Hayek is saying in our ducat language is that he will do everything he can 
 
 Thus we can see a very prominent distinction between the type of money that facilitates Hayek’s argument and Bitcoin.  A scenario where we ASSUME ducatH is exactly the assumption that removes mechanism for Hayek's proposal. 
 
-That is to say the assumption of ducatH, or that a currency is perfectly well managed in regard to it supply to demand, and that the currency has no managed of this ratio is the assumption of the quantity theory of money (this statement might need slight alteration but the author is convinced there is a conducive comparison to be made).
+That is to say the assumption of ducatH, or that a currency is perfectly well managed in regard to it supply to demand, and that the currency has no management of this ratio is the assumption of the quantity theory of money (this statement might need slight alteration but the author is convinced there is a conducive comparison to be made).
 
 ## Cantillon And the Quantity Theory of Money
 
@@ -398,9 +398,9 @@ Another interesting easter egg for those that have taken the time to understand 
 
 The exact same mistake that those that cite the Cantillon effect make (and including Swan Bitcoin that somehow defines it on wiki for the human race), to think of Cantillon's argument in terms of centrally banked money, is Hayek’s complaint of Bitcoin and Gold Maximalists here.
 
-In Cantillon’s framework central banking hadn’t developed for him to make the complaint of it that other's today make. The quantity theory of money was the relevant view so it was part of the premise for the argument Cantillon made, which was essentially: GIVEN the quantity theory of money isn’t it strange that a sudden increase in the supply of gold doesn’t also result in uniform increases the prices of the economic it invades.
+In Cantillon’s framework central banking hadn’t developed for him to make the complaint of it that other's today make. The quantity theory of money was the relevant view so it was part of the premise for the argument Cantillon made, which was essentially: GIVEN the quantity theory of money isn’t it strange that a sudden increase in the supply of gold doesn’t always and exactly result in uniform increases the prices of the economy it invades.
 
-Put another way and using our new syntax, entire argument of Cantillon was to show that even with a ducatH money, even with just a pure gold money and the assumption that a gold coin has its own commodity based value, there can be a general phenomenon that would be AS IF the money was either ducat- or ducat+.
+Put another way and using our new syntax, the entire argument of Cantillon was to show that even with a ducatH money, even with just a pure gold money and the assumption that a gold coin has its own commodity based value, there can be a general phenomenon that would be AS IF the money was either ducat- or ducat+.
 
 ## On the Mathematics Behind the Re-Solution of the Quantity Theory and Subjective Value of Money
 
@@ -408,7 +408,7 @@ Imagine units of gold have their own value bestowed and maintained by a benevole
 
 From today’s perspective or the subjective value theory of money thats absurd.  Instead if you double the money people get twice as poor!
 
-‘But how could they be poorer their wages double!’ Cantillon will tell you! And the economic action increases perhaps he would add.
+‘But how could they be poorer if their wages double!’ Cantillon will tell you! And the economic action increases perhaps he would add.
 
 This must be the messed up world of the quantity theory of money Hayek complains about!
 
@@ -424,7 +424,7 @@ Hayek for his argument conversely needs the concept of the subjective valuation 
 
  Cantillon  made the argument that an increase in the supply of gold money has a not uniform effect on the prices of the economy. Although it's a very important point, critical to Hayek’s argument even, it does NOT show that a commodity money based economy is free from the concept of inflation nor the lag, nor the not uniform distribution of it. 
 
-In this the concept of the EFFECTS of the change of the supply and demand curve ratios of a money are the same for either theory. Or in other words they are part of a bigger generalization  (I don’t feel this is something that hasn’t been said probably many times by main monetary philosopher)
+In this the concept of the EFFECTS of the change of the supply and demand curve ratios of a money are the same for either theory. Or in other words they are part of a bigger generalization  (I don’t feel this is something that hasn’t been said probably many times by many monetary philosophers)
 
 This is thus where the the quantity and demand theories synthesize and re-solve.
 
@@ -434,11 +434,11 @@ It is a mischaracterization and nefarious construction of the maximalists view t
 
 >  I feel I ought to tell the reader at the outset that in the field of money I do not want to prohibit government from doing anything except preventing others from doing things they might do better.
 
-Ours is a SZABONIAN deconstruction as the insertion of governments, who’s currencies clearly have ducat ratios, and ducat management, have the ability to enact Hayek’s ducat policies shows the minimalists argument inconsistent with their claims that Hayek argued for or preferred a fatal result for our central banking system and to replace it with something new: 
+Ours is a SZABONIAN deconstruction as the insertion of governments, who’s currencies clearly have ducat ratios, and ducat management, and who have the ability to enact Hayek’s ducat policies shows the Bitcoin maximalists argument inconsistent with their claims that Hayek argued for or preferred a fatal result for our central banking system and to replace it with something new: 
 
 > What is now urgently required is not the construction of a new system but the prompt removal of all the legal obstacles which have for two thousand years blocked the way for an evolution which is bound to throw up beneficial results which we cannot now foresee.
 
-Thus in our toolbox we will also take with us also the question of what is the optimal Hayekian policy (ducatH?) for central banks in a setting where the axiom of competing currencies applies. Thus we will take with us the question of what the optimal management for CBDC’s and traditionally central banked currencies in this setting might be as well.
+Thus in our toolbox we will take with us also the question of what is the optimal Hayekian policy (ducatH?) for central banks in a setting where the axiom of competing currencies applies. Moreover, we will take with us the question of what the optimal management for CBDC’s and traditionally central banked currencies in this setting might be as well.
 
 We bring along with us then central banking as a whole in our inquiry into Hayek’s work.  Something that is blasphemous to the maximalists and Saifedean Ammous.  This is our clue we are about to expose these snakes.
 
@@ -454,7 +454,7 @@ Then it's an added construction, a hidden, ignorant, and nefarious construction,
 
 To the contrary, but the simple observation of the actual words, and what we argue was his actual intention, Satoshi realized the thermodynamic limitations of Bitcoin did not preclude it from serving to organize the central-banking economy into a Hayekian landscape.
 
-Although we have jumped into the concept of a ‘Hayekian landscape’ that we haven’t quite defined, the read should find it natural, if they reader our essay on Cantillon where were traverse a Cantillon framework that was simply the metaphor of a country side of farms surrounding a city.
+Although we have jumped into the concept of a ‘Hayekian landscape’ that we haven’t quite defined, the reader should find it natural, if they read our essay on Cantillon where were traverse a Cantillon framework that was simply the metaphor of a country side of farms surrounding a city.
 
 Our comparable Hayekian framework then is simply where the axiom of currency competition applies in consideration and we simply mean to suggest that central banks certainly implicitly exist in this consideration and Hayek certainly mean them to:
 
@@ -474,25 +474,25 @@ We are also going to now bring Nash with us.
 
 However, this means something special that only perhaps the general poker player population of the world would most readily enter into. 
 
-First we have to understand what is called ‘the nash equilibrium’ and specifically a particular nature of it.  We can use paper, rock, scissors (Rochambeau) to illustrate what we need to take with us, that is “nash’.  
+First we have to understand what is called ‘the Nash equilibrium’ and specifically a particular nature of it.  We can use paper, rock, scissors (Rochambeau) to illustrate what we need to take with us, that is 'nash’.  
 
 Consider what strategy you would choose versus an ai (since chatGTP is the relevant example to use) that would throw only rock as a choice.  
 
-It’s easy to know to pick paper.
+It’s easy to know to pick: paper.
 
-Then consider the AI will pick rock 2 times out of 3 and paper 1 time in general.
+Then consider the AI will pick paper 2 times out of 3 and rock 1 time, in general.
 
-We don’t know the exact outputs but if it chooses rock more than paper then we can win in the long run with scissors.
+We don’t know the exact outputs but if it chooses paper more than rock (and scissors) then we can win in the long run by always choosing scissors.
 
 Now consider what strategy you would choose if you face versus an AI that would throw as a choice a RANDOM pick of either rock, paper, scissors.
 
-We are left indifferent and there is no strategy that can exploit the AI. We can throw whatever we want and not have the power to respond to the AI in a way to win in the long term.
+We are left indifferent and there is no strategy with which we can exploit the AI. We can throw whatever we want and not have the power to respond to the AI in a way to win in the long term.
 
 The AI’s strategy here happens to be the nash equilibrium of paper rock scissors, but only because if we also enter into the same strategy, we are then and thus locked such that neither us nor the AI, in a continuous and infinitely iterative amount of sessions, can gain upon the other by changing strategies. 
 
  It’s a very limited observation in the requirement for its application and it is very often applied where it shouldn’t be. 
 
-The natural and most proper application is simply to suggest that between two rational self interested agents (that is in the game theoretical sense that they don’t have, beyond immediately specified utility functions, ability to foresee the consequence of present actions to future decisions and interactions of and with their opponents) there is no ability without exogeneity for the players to change their strategies once they are each entered into a corresponding nash equilibrium strategy set.
+The natural and most proper application is simply to suggest that between two rational self interested agents (that is in the game theoretical sense that they don’t have, beyond immediately specified utility functions, ability to foresee the consequence of present actions to future decisions and interactions of and with their opponents) there is no ability without exogeneity for the players to change their strategies once they are each entered into a corresponding Nash equilibrium strategy set and gain.
 
 For Bitcoin, for example, the game theoretical assumption of rational-self interest,  was relevant to Bitcoin because cooperation doesn’t scale.  On that account at the bounds of scalability you need to axiomize the system on individual self-interest.
 
@@ -509,21 +509,21 @@ If we say, ‘Our opponent throws TOO much rock’ how much is too much?  We are
 
 What Nash showed was special about this strategy (with this special property of having no ability to gain from the deviation between opponents locked in it) is that it applies to all non-cooperative finite games with finite players.  
 
-Why it’s special is homework for the reader but we are going to use it nefariously with Nash’s implicit permission-where it’s not supposed to apply.  That is to say the shocking corollary to Nash’s observation that all such games have Nash Equilibrium is simply:
+Why it’s special is homework for the reader but we are going to use it nefariously with Nash’s implicit permission-where it’s not supposed to apply.  That is to say the shocking corollary to Nash’s observation that all such games have a Nash Equilibrium is simply:
 
  > that if you can render a problem down to that of a game of this sort, you have thus rendered it solvable. 
  
   You can see the complaint and the folly we are about to make.  We are going to pre-define our Nash Equilibrium and then as we follow Hayek we are going to render the problem he expressed down to a game. Once we have perfectly done that we are going to say the Nash Equilibrium thus applies.
 
-This would otherwise be the grossest application of the Nash Equilibrium one could imagine. It is quite the opposite of how to apply it as it is a formal game theory concept and very well defined with mathematical syntax etc.
+This would otherwise be the grossest application of the Nash Equilibrium one could imagine. It is quite the opposite of how to apply it as it is a formal game theory concept very well defined with mathematical syntax etc.
 
 However, we aren’t trying to make claims in the realm of game theory.  We simply feel that this will help our framework for not only traversing Hayek but extending his work to understand Bitcoin through the Nashian orientation of it.
 
-When the poker players make a play it is perhaps too loose, with too weak of hands, or too tight with only good hands and not enough bluff hands, or whether they feel they played perfectly they will declare this all in relation to the nash equilibrium of their game. 
+When the poker players make a play it is perhaps too loose, with too weak of hands, or too tight with only good hands and not enough bluff hands, or whether they feel they played perfectly they will declare this all in relation to the Nash equilibrium of their game. 
 
-It is such a normal custom between players to relate their play to the Nash Equilibrium they will say, “I would go with Nash here” or “I would play together than Nash here”.  Some of them no doubt without really knowing who Nash is.
+It is such a normal custom between players to relate their play to the Nash Equilibrium they will say, “I would go with Nash here” or “I would play tighter than Nash here”.  Some of them no doubt without really knowing who Nash is.
 
-In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept and also all along the way in our arguments draw out wisdom from this Equilibrium as the balancing anchor of our framework.
+In the spirit of all this we say ‘we're bringing Nash along with us here’ and thus we will put the Nash Equilibrium exactly where it most usefully belongs  in concept and also all along the way in our arguments draw out wisdom from this equilibrium as the balancing anchor of our framework.
 
 ## Machiavellian Studies of Money
 Nash often references Machiavelli as an early game theorist which offers some computationally short insights. 
@@ -572,7 +572,7 @@ Because inflationary money is shit and gold is good, sound, and hard money Saife
 
 But HOW? How does the gold standard check the inflationist?
 
-Because in the gold standard, the gold standard Hayek is referring, to gold equilibrates the ducat ratio!
+Because in the gold standard, the gold standard Hayek is referring, the gold equilibrates the ducat ratio of national currencies!
 
 Saifedean isn’t smiling now.  Because we have reduced the distance of complexity for the important readers.  The sincere one’s.
 
@@ -590,19 +590,19 @@ And so we complain to Satoshi that his followers are inflationists in disguise a
 
 And so Bitcoin protected the world from inflation.
 
-## Of Saifedean the Denationalization of Hayek
+## On Saifedean and the Denationalisation of Money
 
 Remember in Saifedean’s system that cites and claims to extend hayek Saifedean declared:
 
 > A theoretically ideal money would be one whose supply is fixed, meaning nobody could produce more of it.
 
- This is in direct contrast to Hayek’s work and argument.  It's in perfect contrast to the idea of the most embarrassing development being a rapid growth of demand that’s satiated by the creation of a new and its new money:
+ This is in direct contrast to Hayek’s work and argument.  It's in perfect contrast to the idea of the most embarrassing development being a rapid growth of demand that’s satiated by the creation of a new bank and its new money:
 
 > The most embarrassing development might be a rapid growth of demand beyond the limits a private institution likes to handle. But we can be fairly sure that, in the event of such success, new competition would soon relieve a bank of this anxiety.
 
-Saifedean is playing by the rules of the quantity theory of money.  That's how he’s tricking his audience. And he certainly know’s hes doing this, it's how he’s convincing people to give them their wealth. 
+Saifedean is playing by the rules of the quantity theory of money.  That's how he’s tricking his audience. And he certainly knows hes doing this, it's how he’s convincing people to give him their wealth. 
 
-Consider how he would twist this statement by Hayek to make it seems like Hayek isn’t reference to Saifedean
+Consider how he would twist this statement by Hayek to make it seems like Hayek isn’t in contrast to Saifedean
 
 >  The inflationists would protest because in the end only very 'hard' money would remain.
 
@@ -610,7 +610,7 @@ Saifedean will tell you that its BITCOIN that is the hard money, and that it wil
 
 But the truth is that Hayek is saying that only ducatH stable money will remain.  He’s not saying only 1 currency will remain.  That would be a horrible perversion of Hayek’s arguments that leads on the terrible road he warns us of.  
 
-Only ducatH money will remain.  And so whether it is private banks from free-banking, Bitcoin, alt-crypto currencies, national and international currencies and any other currencies as they all fit under Satoshi's protection of the axiom of competing currencies. 
+Only ducatH monies will remain.  And so whether it is private banks from free-banking, Bitcoin, alt-crypto currencies, national and international currencies and any other currencies as they all fit under Satoshi's protection of the axiom of competing currencies. 
 
 And all of those currencies that were survived only because they had ducatH stability, because of all them had trustworthy issuers that properly managed the supply demand ratio of their issuances would be called HARD money by Hayek’s account and by all Hayekians, all Miseans, all those from the Austrian schools of economic philosophy, and all Saifedeanians and secretly Saifedean.
 
@@ -622,7 +622,7 @@ And somehow we are supposed to believe that Saifedean respects and is studied in
 
 >  What matters in money is its purchasing power, not its quantity, and as such, any quantity of money is enough to fulfil the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
 
-How is Saifedean able to straight-face says he is extending and citing Hayek when Hayek most perfectly disagrees completely: 
+How is Saifedean able to straight-face say he is extending and citing Hayek when Hayek most perfectly disagrees completely: 
 
 > It may be that, with free competition between different kinds of money, gold coins might at first prove to be the most popular. But this very fact, the increasing demand for gold, would probably lead to such a rise (and perhaps also violent fluctua- [130] tions) of the price of gold that, though it might still be widely used for hoarding, it would soon cease to be convenient as the unit for business transactions and accounting. There should certainly be the same freedom for its use, but I should not expect this to lead to its victory over other forms of privately issued money, the demand for which rested on its quantity being successfully regulated so as to keep its purchasing power constant.
 
@@ -632,7 +632,7 @@ To bury point and Saifedean further:
 
 And this is where in history he earned his reference to the snake-Snaikedean.  And he doesn’t care. He’s mad with power. He tells people he cares about Gaza but he knows his economic philosophy hurts the world by Hayek’s account.
 
-He deserves the Gazian that others unjustly suffer but rather he eats expensive steaks and tells his followers its holy to do so.
+He deserves the Gazian fate that others unjustly suffer but rather he eats expensive steaks and tells his followers its holy to do so.
 
 ## The Re-Solution of the DucatH and Nash’s Conceptual ICPI and Saifedean’s Willingness to Convince Unsuspecting People to Learn to Give Him Their Savings
 
@@ -644,7 +644,7 @@ However, consider Nash said of Hayek that their works were 'apparently quite par
 
 > Subsequent to that time, after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).)
 
-The truth can’t be more the opposite of Saifedean's accusations.  Consider the value proposition of Hayek’s ducatH and how its means to be tied to a continuously re-selected basket of commodity and then later simply commodity prices:
+The truth can’t be more the opposite of Saifedean's accusations.  Consider the value proposition of Hayek’s ducatH and how it means to be tied to a continuously re-selected basket of commodities and then later simply commodity prices:
 
 > Constant but not fixed value 
 
@@ -656,13 +656,13 @@ Of course we have already explained that the ducat was a metaphorical device to 
 
 > The concept I developed of "Ideal Money" became, in my view of it, sufficiently advanced when I conceived of a practical basis for a standardization of the comparison of the value of a currency with an appropriate standard or ideal. And the key to that was the idea of an ICPI or (international) "Industrial Consumption Price Index". 
 
-Saifedean’s lies become problematic when you put Nash’s proposal side by side with Hayek’s because, as it is our ultimate argument of his works, that their proposals have zero complexity difference between them.  It’s as if they are the same author, writing about the same subject, and from the same vantage point.
+Saifedean’s lies become problematic when you put Nash’s proposal side by side with Hayek’s because, as it is our ultimate argument of his works, that their proposals have zero complexity distance between them.  It’s as if they are the same author, writing about the same subject, and from the same vantage point.
 
 It’s impossible to cite one and call the other ridiculous and have a consistent thought system.
 
-And in case anyone is worried that Saifedean might turn a 180 and say he was wrong and now agrees with Nash and the REAL Hayek (rather than the twisted version Saifedean paints over it) they can be reminded that Saifedean’s entire system has wrapped the ACTUAL arguments of Nash and Hayek as the concepts of ‘shit’ and he told everyone the argument Nash and Hayek share is rediculous and blasphemous.  
+And in case anyone is worried that Saifedean might turn a 180 and say he was wrong and now agrees with Nash and the REAL Hayek (rather than the twisted version Saifedean paints over it) they can be reminded that Saifedean’s entire system has wrapped the ACTUAL arguments of Nash and Hayek as the concepts of ‘shit’ and he told everyone the argument Nash and Hayek share is ridiculous and blasphemous.  
 
-We remind the reader that Saifedean’s profits from selling the idea he is the high priest of this order of knowledge, of how to give your shit money (cause you don’t want shit money) to him in exchange for this special knowledge,  and that at first chance he probably goes straight to the bank for fiat loans. He will say ‘Yes but they are ‘shit’ loans that I use to buy Bitcoin. And his followers will be left wondering why Saifedean functions like the central bank he says are whorehouses. 
+We remind the reader that Saifedean profits from selling the idea he is the high priest of this order of knowledge, of how to give your shit money (cause you don’t want shit money) to him in exchange for this special knowledge,  and that at first chance he probably goes straight to the bank for fiat loans. He will say ‘Yes but they are ‘shit’ loans that I use to buy Bitcoin. And his followers will be left wondering why Saifedean functions like the central bank he says are whorehouses. 
 
 There is scarce a quote in Hayek’s book, nor Saifedean’s, nor Nash’s work, that doesn’t scream Saifedean is a snake oil salesman.
 
@@ -676,7 +676,7 @@ That a ‘payment system’ could be the use-case to re-solve the inconsistency 
 
 ## On Saifedean as the Priest of the Great Inflationists
 
-It will come as a shock only at first to the few sincere Bitcoiners that exist (compared to the sybil attack of apparently different but only with shallow distance complexity) that Saifedeanian's and hyperbitcoinization supporters are themselves inflationists in disguise by Hayek’s definition.  
+It will come as a shock only at first to the few sincere Bitcoiners that exist (compared to the sybil attack of apparently different arguments but only with shallow distance complexity) that Saifedeanian's and hyperbitcoinization supporters are themselves inflationists in disguise by Hayek’s definition.  
 
 These wolves in sheep's clothing beg for the day of global mass hyperinflation, or some of them call for the slow onset of it, a slow death to the otherwise competing (ducat, because central banked currencies have the property of ducat management) currencies.
 
@@ -686,8 +686,8 @@ He will tell you that Jal is the twister of truth, but ALL OF THE HAYEKIANS AND 
 
 ## On Saifedean and Other Nefarious Systems that Trick Their Audience Into Confusing The Quantity Theory of Money With the Subjective Theory of Value
 
-Consider this paragraph again and Hayek’s example of the need to increase the money supply
-:
+Consider this paragraph again and Hayek’s example of the need to increase the money supply:
+
 > As regards Professor Friedman's proposal of a legal limit on the rate at which a monopolistic issuer of money was to be allowed to increase the quantity in circulation, I can only say that I would not like to see what would happen if under such a provision it ever became known that the amount of cash in circulation was approaching the upper limit and that therefore a need for increased liquidity could not be met.
 
 How does a Bitcoin only world serve this problem?  
@@ -697,7 +697,6 @@ Saifedean will trick you and tell you that Hayek calls for sound and hard money,
 It seems only for Saifedean there would be no problems if only you would give him your shit money to learn the truth or learn the truth to give him your shit money.
 
 But furthermore listen to Saifedean explain, based on citing Hayek, how money works:
-
 
 > What matters in money is its purchasing power, not its quantity, and as such, any quantity of money is enough to fulfill the monetary functions, as long as it is divisible and groupable enough to satisfy holders' transaction and storage needs. Any quantity of economic transactions could be supported by a money supply of any size as long as the units are divisible enough.
 
@@ -713,12 +712,12 @@ Those that served as beacon’s for these two accounts and their arguments shoul
 
 ## Bitcoin in Place of Ducats With “Privacy” Baked Into the Base Layer
 
-With Satoshi already declaring the axiom of competing currencies and Hayek’s clearly stated intention of the need for the existence of multiple currencies (and not at all an argument that they will coalesce into one we can ask about the concept of different types of money that could arise as layers that could arise on ducat money in a Hayekian landscape.  
+With Satoshi already declaring the axiom of competing currencies and Hayek’s clearly stated intention of the need for the existence of multiple currencies (and not at all an argument that they will coalesce into one) we can ask about the concept of different types of money that could arise as layers and that could arise on ducat money in a Hayekian landscape.  
 
-This is an analogue that ports well to Bitcoin.  Notice that privacy on the base layer creates problem of forgery:
+This is an analogue that ports well to Bitcoin.  Notice that privacy on the base layer creates a problem of forgery:
 
 > Clearly not all banks would wish to issue, or probably could issue, a currency of their own. Those that did not would have no choice but to accept deposits and grant credits in terms of some other currency, and would prefer to do so in the best currency available. Nor would the original issuer wish altogether to prevent this, although he might dislike the issue of notes more than the mere running of accounts subject to cheque in terms of his currency. Notes issued by a secondary issuer would, of course, have to show clearly that they were not the original ducats issued by the bank that owned that trade mark, but merely claims for ducats, since otherwise they would simply be a forgery.
 
-The Bitcoin maximalist, that is really an inflationist, will tell you that the evil banks will take your money if there isn’t privacy.  Really its criminals, tax evaders, and those that would exploit privacy to benefit from their own induced inflationary schemes, that means to tell you that its the government that will take your money.
+The Bitcoin maximalist, that is really an inflationist, will tell you that the evil banks will take your money if there isn’t privacy.  Really its criminals, tax evaders, and those that would exploit privacy to benefit from their own induced inflationary schemes, that mean to tell you that its the government that will take your money.
 
 They will trade you any scam they can for your government ‘shit’ money which they are obsessed with and can never get enough of.

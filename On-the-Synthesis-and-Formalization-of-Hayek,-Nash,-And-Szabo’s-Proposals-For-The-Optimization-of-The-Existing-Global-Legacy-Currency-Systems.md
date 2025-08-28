@@ -18,7 +18,7 @@ Notice the wikipedia concept of a trilemma (Epicurean Paradox):
 
 >If God is both willing and able to prevent evil, then why does evil exist?
 
-Notice there is the possibility of Szabonian comparison in that the trilemma example is already framed such that it at least loosely fits into Szabo's complexity framework for traverse complex intersubjective truths:
+Notice there is the possibility of Szabonian comparison in that the trilemma example is already framed such that it at least loosely fits into Szabo's complexity framework for traversing complex intersubjective truths:
 
 > Gods are objectively imaginary, but serve as a very useful metaphor for the theory of the intersubjective I have outlined. In other words, God exists -- and belief in Him constitutes a true belief -- intersubjectively, but not objectively.
 
@@ -30,7 +30,7 @@ And so we are grateful to have Szabo’s useful tools:
 
 > God as a metaphor for cultural evolution accounts for some of the theological divine traits. 
 
-Perhaps then from a Hermeneutic inquiry into metaphors of intersubjective truths and our tools that look for axioms of consistency added to inconsistency arguments we wonder if we should view the unresolvable trilemma itself as the added axiom and ask if people maybe should simply not wrestle with such a trilemma in the first place (ie don't look at the world through the lens of a paradox and don't accept the authority that forces you to!).
+Perhaps then from a Hermeneutic inquiry into metaphors of intersubjective truths and our tools that look for axioms of consistency added to inconsistent arguments we wonder if we should view the unresolvable trilemma itself as the added axiom and ask if people maybe should simply not wrestle with such a trilemma in the first place (ie don't look at the world through the lens of a paradox and don't accept the authority that forces you to!).
 
 ## On the Intersubjective Considerations of The impossible trinity 
 
@@ -94,9 +94,9 @@ We will consider a Szabonian construct by imagining ourselves in the position th
 
 That we should consider entering to the position that Satoshi stood with omnipotence and commanded into being the principles that Hayek wished for (but with the context of designing a programmable money) should be something natural for the reader to enter into-after all Hayek, as if from a position of god in his proposal, decreed his ducatH to exist in our natural world that otherwise wouldn’t allow it.
 
-And so we put to ourselves as Satoshi, how could we program the SUPPLY to organize itself in relation or response to the DEMAND, or rather in in Hayek’s ducat case more specifically, in relation to the chosen and relevant commodity prices.  
+And so we put to ourselves as Satoshi, how could we program the SUPPLY to organize itself in relation or response to the DEMAND, or rather in Hayek’s ducat case more specifically, in relation to the chosen and relevant commodity prices.  
 
-And we have Satoshi comments on this to help us enter in to it as Satoshi responded to [these questions](https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/threads/1/#6):
+And we have Satoshi's comments on this to help us enter in to it as Satoshi responded to [these questions](https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/threads/1/#6):
 
 > Is there a formula to decide on what should be the total amount of tokens, and if so, what is the formula? If there is no formula, who gets to make that decision and based on what criteria will it be made?
 
@@ -120,7 +120,7 @@ And so we let Satoshi make the infallible declaration:
 
 > I shall declare this supply schedule in which I shall make adjustments of the demand to meet.
 
-This achieves the ends of ducatH money, but by adjusting the DEMAND side to match the PREVIOUSLY STATED SUPPLY instead of the supply the match the demand.
+This achieves the ends of ducatH money, but by adjusting the DEMAND side to match the PREVIOUSLY STATED SUPPLY instead of the supply to match the demand.
 
 It's a clever corollary of Hayek's implementation of a ducatH:
 
@@ -176,7 +176,7 @@ Such a derivation of Hayek's intent has zero complexity distance from this state
 
 > The ultimately launched concept of "Ideal Money" became possible when I conceived of a practical basis for a standardization of the comparison of the value of the currency with an appropriate standard or ideal. And the key to that was the idea of an ICPI or (international) "Industrial Consumption Price Index".
 
-The IMPLEMENTATION Nash says, that we showed is DERIVABLE and DERIVED from either and both the ducatH AND the ICPI, made what Nash’s calls “Ideal money” possible.
+The IMPLEMENTATION Nash says, that we showed is DERIVABLE and DERIVED from either and both the ducatH AND the ICPI, made what Nash calls “Ideal money” possible.
 
 ## On the Zero Distance Complexity Peculiarity Between Nash and Hayek’s Theoretical Devices
 
@@ -202,7 +202,7 @@ He needed an initial exchange price so he could say this:
 
 > The real value at the price at which the ducats were first sold would serve as the standard the issuer would have to try to keep constant.
 
-What he is expressing is that it matters not exactly INITIAL value of the unit of the ducatH.  Rather its only that the value proposition needs a declaration of any sort.  
+What he is expressing is that it matters not exactly the INITIAL value of the unit of the ducatH.  Rather its only that the value proposition needs a declaration of any sort.  
 
 Consider then that Hayek meant to say:
 
@@ -292,9 +292,9 @@ Remember that we derived from Hayek’s ducatH the comparable implementation tha
 
 >  given the initial value of x I will periodically readjust to remain stable in relation to x
 
-We mean to reduce the complexity distance between dead-reckoning the difficulty adjustment algorithm by noting that in dead-reckoning the entire point is you cannot lose the chain of tuples that reduce to x (here is might be confusing the reader because we aren’t pointing to a block-chain in the sense of linked transaction but we are point out that each tuple in dead-reckoning depends on its connection to the previous tuple).
+We mean to reduce the complexity distance between dead-reckoning and the difficulty adjustment algorithm by noting that in dead-reckoning the entire point is you cannot lose the chain of tuples that reduce to x (here it might be confusing the reader because we aren’t pointing to a block-chain in the sense of linked transaction but we are pointing out that each tuple in dead-reckoning depends on its connection to the previous tuple).
 
-It's a very difficult orientation to find that x doesn’t matter or in terms of Mises regression theorem ANY non-zero valuation will do and. 
+It's a very difficult orientation to find that x doesn’t matter or in terms of Mises regression theorem ANY non-zero valuation will do. 
 
 It’s a brilliant observation that Satoshi based bitcoin on.
 
@@ -306,7 +306,7 @@ Thus with regard to Szabo’s bitgold, we consider a predetermined supply schedu
 
 Notice Szabo doesn’t assume a finite supply nor is our formalization bound by it (nor was the ducatH contrary to Saifedean’s lies).  
 
-For each period then, we want to adjust the computation factor offset in response to the  total efforts of the architecture. Satoshi introduced metaphors of mining for gold (this is a hermeneutic statement rather than of the history and etymology)-we want to find out how we can adjust the proof of work function to counter the changes mining power. 
+For each period then, we want to adjust the computation factor offset in response to the  total efforts of the architecture. Satoshi introduced metaphors of mining for gold (this is a hermeneutic statement rather than of the history and etymology)-we want to find out how we can adjust the proof of work function to counter the changes in mining power. 
 
  We have found the impasse from Szabo:
 
@@ -322,7 +322,7 @@ We find the answer as a process control solution:
 
 ## On Mapping Szabo’s Bitgold to Nash’s Proposal for Ideal Money and Hayek’s Ducat Proposal
 
-Here are able to borrow from a special framing from Nash’s proposal or rather the concept of Idealness as a higher order implementation of Hayek’s ducat. Consider what we suggested was Szabo’s eureka observation:
+Here we are able to borrow from a special framing from Nash’s proposal or rather the concept of Idealness as a higher order implementation of Hayek’s ducat. Consider what we suggested was Szabo’s eureka observation:
 
 > …since bit gold is timestamped, the time created as well as the mathematical difficulty of the work can be automatically proven. From this, it can usually be inferred what the cost of producing during that time period was.
 

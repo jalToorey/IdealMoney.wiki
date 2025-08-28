@@ -26,6 +26,8 @@ In [An Introduction to Algorithmic Information Theory](https://www.fon.hum.uva.n
 > K(x) = min|p|:U(p)=x
 where U is a universal Turing machine.
 
+(K of x equals the minimum length of a program p such that U of p equals x)
+
 Civilizations are in this sense seen like a natural simulation that allows us to look back and understand actual nature by observing what Szabo hints at:
 
 > i) whether or when it flourished or faded, 
@@ -62,7 +64,7 @@ This is the type of framework that Szabo shows us is useful.
 
 Consider then with this framework the effects of Gödel's second theorem that no consistent system can prove its own consistency. 
 
-And yet in the face of inconsistency don’t we expect a cultural or a thought system, one that is highly evolved to be survivable, to at least attempt to survive, and if by nothing else by adding an axiom of self-consistency?
+And yet in the face of inconsistency don’t we expect a culture or a thought system, one that is highly evolved to be survivable, to at least attempt to survive, and if by nothing else by adding an axiom of self-consistency?
 
 “Ah but you have broken Gödel's truth”, you might say.
 

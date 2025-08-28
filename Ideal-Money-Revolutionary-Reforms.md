@@ -1,4 +1,5 @@
-> Ideal Money by John Nash
+> Ideal Money and Asymptotically
+Ideal Money by John Nash https://www.mathnet.ru/links/f4f11e927f8feb0868fac6d4f9d33114/cgtm56.pdf
 
 ### Preliminary Remarks
 

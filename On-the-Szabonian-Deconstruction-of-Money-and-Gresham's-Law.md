@@ -4,9 +4,7 @@ The possibility that money arose from something intra-kin still needs further de
 
 There is money now however, this is unarguable, and there must have been a time we feel in which there was no money.  Recurse these down, and therefore there must have been a time in history when money originated. 
 
-But to the civilized human today that explanation breeds calculus considerations that we attribute Newton to memeing into our common frameworks.  It begs the question of how money originated in the time that it did and in the way that it did.  
-
-Rather than, to give an extreme counter example, asking what market, in what city, and what civilization, and what day was money created, as this would be to obviously frame money as something it is not (and then look for an origin for it that couldn’t possibly be found.). 
+But to the civilized human today that explanation breeds calculus considerations that we attribute Newton to memeing into our common frameworks.  It begs the question of how money originated in the time that it did and in the way that it did rather than, to give an extreme counter example, asking what market, in what city, and what civilization, and what day was money created, as this would be to obviously frame money as something it is not (and then look for an origin for it that couldn’t possibly be found.). 
 
 ## Games as Pre-Market Money Valuators
 
@@ -16,7 +14,7 @@ We have some ideas about games and their evolution as proto-markets.
 
 Over the history philosophers on the concept of money have wrapped it with their understanding of it:
 
-> historyOfPhilosopher{money}
+> historyOfPhilosophers{money}
 
 We want to explore the concept of what money is by considering what it wraps:
 
@@ -48,7 +46,7 @@ To reduce the complexity distance with other fields such as our representation o
 
 > capacitors{storesOfValue}
 
-Then it's suggested that our inability to inquire into the history of money, as a wrapped capacitor, would preclude us from understanding the nature of it and the origins of it (for a better understanding of this we suggest a thorough read of [Nick Szabo’s entire works](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/index.html) and especially [Shelling Out: The Origins of Money](https://nakamotoinstitute.org/shelling-out/), probably take some time to philosophize about the related subjects, and then go back to Shelling Out etc.
+Then it's suggested that our inability to inquire into the history of money, as a wrapped capacitor, would preclude us from understanding the nature of it and the origins of it (for a better understanding of this we suggest a thorough read of [Nick Szabo’s entire works](https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/index.html) and especially [Shelling Out: The Origins of Money](https://nakamotoinstitute.org/shelling-out/), probably take some time to philosophize about the related subjects, and then go back to Shelling Out etc.)
 
 ## On Institutions as the Evolutionary Result of the Customs Created From the Evolution of Games
 
@@ -167,7 +165,7 @@ This is a further deconstruction as to what is good or bad money as well as the 
 
 ## On Extending Thier's Law As an Attempt to Preserve Consistency of an Inconsistent Argument 
 
-As a corollary to Gresham’s law , or rather a construction in order to preserve the consistency of it in the face of naturally observed phenomenon Thier’s law was coined (from the same wiki page): 
+As a corollary to Gresham’s law, or rather a construction in order to preserve the consistency of it in the face of naturally observed phenomenon Thier’s law was coined (from the same wiki page): 
 
 > The experiences of dollarization in countries with weak economies and currencies (such as Israel in the 1980s, Eastern Europe and countries in the period immediately after the collapse of the Soviet bloc, or Ecuador throughout the late 20th and early 21st century) may be seen as Gresham's law operating in its reverse form (Guidotti & Rodriguez, 1992) because in general, the dollar has not been legal tender in such situations, and in some cases, its use has been illegal.[22]
 
@@ -191,6 +189,6 @@ Machiavellian type thinking is generally refered to as a type of devious or nefa
 
 Machaivellian thinking thus includes a type of thinking which considers strategy options that the church and leading authority of his time had wrapped as being ‘bad’.  
 
-At the same time as deconstructing the wrapper of ‘badness’ in which such authority has historically beset on machiavellian type thinking and discourse we want to alleviate taboos and basterdization of discourse on the nature and future Bitcoin in relation to the existing global economy from the same type of stigmatization. Specifically, we want to inquire into the idea of using Bitcoin as a global capacitor while existing major legacy currencies are then and thus free to float against it in moral harmony.
+At the same time as deconstructing the wrapper of ‘badness’ in which such authority has historically beset on machiavellian type thinking and discourse we want to alleviate taboos and basterdization of discourse on the nature and future of Bitcoin in relation to the existing global economy from the same type of stigmatization. Specifically, we want to inquire into the idea of using Bitcoin as a global capacitor while existing major legacy currencies are then and thus free to float against it in moral harmony.
 
 This is, for example, religious taboo to the Saifdeanian system, the Bitcoin Maximalist, the Austrian School in general, etc.
