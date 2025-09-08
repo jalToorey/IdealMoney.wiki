@@ -77,7 +77,7 @@ The ordering is part of the training set in the environment:
 
 ## On Chomskian Simplicity and Bohmian Ordination
 
-The idea is that we can relate the mathematical similarity with the APPERENT observable irreversibility as having some form a distance complexity with our syntax.  
+The idea is that we can relate the mathematical similarity with the APPARENT observable irreversibility as having some form a distance complexity with our syntax.  
 ***
 
 Our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax) is meant to capture higher order (inter-culture) inter-subjective truths and so we feel it represents Chomsky's distinction about the simplicity and complexity (symmetrical complexity) of language well: 
