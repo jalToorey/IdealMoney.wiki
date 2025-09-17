@@ -433,6 +433,10 @@ Davidson/Block continue:
 
 > But these criticisms of Mises were misplaced, because they were founded on a misinterpretation of the regression theorem. That theorem does not contend that a new or subsequent money must arise out of a state of barter. Nor does it attempt to explain why new monies that have not arisen from barter replace existing ones. It merely implies that in order for the new money to be used in economic calculation, there must be an existing price system in place upon which the new money can be superimposed, which was clearly the case with the Rentenmark.
 
+Edit: I may find a better place for this but as a placeholder Rothbard's sentiments here dispute Davidson/Blocks claim: 
+
+> Hayek’s plan for the denationalization of money is Utopian in the worst sense: not because it is radical, but because it would not and could not work. Print different names on paper all one wishes, and these new tickets still would not be accepted or function as money; the dollar (or pound or mark) would still reign unchecked. Even the removal of the legal tender privilege would not work, for **the new names would not have emerged out of useful commodities on the free market, as the regression theorem demonstrates they must.** (A Genuine Gold Dollar vs. the Federal Reservhttps://mises.org/library/book/genuine-gold-dollar-vs-federal-reserve)
+
 ### The Conclusion of Our Dual Purpose Essay
 
 It is for the general audience and the Mises institute to decide whether or not Davidson/Block have made a proper deconstruction or rather have wrapped Mises original intention of the regression theorem in their own interface. 
