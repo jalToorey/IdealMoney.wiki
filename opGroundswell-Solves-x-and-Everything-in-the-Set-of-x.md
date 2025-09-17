@@ -41,4 +41,5 @@ To express that #op_groundswell is the solution to the set `{x}`, you can write:
    ```
    where `P` is a predicate that asserts the relationship between `{x}` and #op_groundswell.
 
-These notations provide different ways to represent that #op_groundswell is the solution related to the set `{x}` depending on the context and the level of formality you need.
+These notations provide different ways to represent that #op_groundswell is the solution related to the set `{x}` depending on the context and the level of formality you need. 
+
