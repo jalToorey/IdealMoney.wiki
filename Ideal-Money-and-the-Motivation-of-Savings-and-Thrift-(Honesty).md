@@ -1,5 +1,7 @@
 > Ideal Money by John Nash
 
+video lecture: https://mediatheque.lindau-nobel.org/recordings/31344
+
 ### Introduction
 
 I have been talking, at meetings, about my ideas on the topic of Ideal Money for a few years now while the world, by coincidence, has passed through and into some financial/economic crises that have been quite interrelated to the systems or varieties of money that have been recently in use.
