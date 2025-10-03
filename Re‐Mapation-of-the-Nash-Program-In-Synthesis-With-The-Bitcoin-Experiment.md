@@ -145,6 +145,7 @@ This is reminiscent perhaps of the limited supply and block limitations that imp
 
 > this inflation discussion was before the transaction fee mechanism and fixed plan of 21 million coins was posted, so it may not be as applicable anymore
 
+
 ## Considerations of State-Funded Security Budgets
 newer.perspective.304.2005.txt
 > The concept of the next major research project, in terms of mathematical efforts of calculation, is that of studying again the same sort of three-person games (of "bargaining and negotiation") but with a model of agencies in which the "agents" will be like attorneys of a robotic variety. The agents will themselves play to maximize their income from fees, but this will be as if their cost (in fees) is truly infinitesimal and paid by "the state".
