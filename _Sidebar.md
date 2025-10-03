@@ -228,7 +228,7 @@ Rheomode Construction Examples
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Decentralized-Open-Source-Intelligence)
 - [Declassifying Otherwise Classified Programs]()
 - [Extraterrestrials As Assets]()
-- [On Pegasus Prime, Lavender Prime, and the Double‐Edged Nature of Pre‐Crime Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Pegasus-Prime)
+- [On Pegasus Prime, Lavender Prime, and the Double‐Edged Nature of Pre‐Crime Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Pegasus-Prime%2C-Lavender-Prime%2C-and-the-Double%E2%80%90Edged-Nature-of-Pre%E2%80%90Crime-Programs)
 
 ### Nash Program Upgrade
 
