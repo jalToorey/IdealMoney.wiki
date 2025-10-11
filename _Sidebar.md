@@ -166,6 +166,7 @@ Rheomode Construction Examples
 - [On Bohmian Re‐versation and Re‐Ordination](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
 - [Bohmian Holonomy](https://github.com/jalToorey/IdealMoney/wiki/Bohmian-Holonomy)
 - [Derivations For The Bohmian Holomorphic Nash Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Derivations-For-The-Bohmian-Holomorphic-Nash-Equilibrium)
+- [Forum 2.0](https://github.com/jalToorey/IdealMoney/wiki/Forum-2.0)
 
 # Chomsky
 
