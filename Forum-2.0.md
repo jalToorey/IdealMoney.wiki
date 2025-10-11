@@ -116,4 +116,4 @@ I mean to point out the true problem outlined by Olivier Janssens, which is real
 
 In order to truly rewrite the democratic process, to expedite our decision making and integrity check system processes, we need to move the technology and function of a forum in tandem. The truest solution to bringing back the spirit of Bitcoin involves bringing both democracy and the function of forums back to their ancient roots or at least their intended roots. Once we have done that we can begin to understand and enact the communication protocol laid out by David Bohm. Now we might better understand why Satoshi was so effective in dialogue with such a small but intelligent group, and why Satoshi might have left once the project was started. By writing here I suggest Satoshi dissolved “Godwin’s law”, and somehow I figure this specific realization might make sense to certain people.
 
-http://en.wikipedia.org/wiki/Fodwin%27s_law  
+http://en.wikipedia.org/wiki/Godwin%27s_law  
