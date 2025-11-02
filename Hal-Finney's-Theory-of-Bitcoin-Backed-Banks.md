@@ -2,6 +2,10 @@ I came across this post only recently and yet its basically supposed in this ser
 
 <img width="349" height="138" alt="image" src="https://github.com/user-attachments/assets/a6e01923-5e78-473b-aab7-fe4a2735ca39" />
 
+Also relevant from Selgin: 
+
+<img width="537" height="234" alt="image" src="https://github.com/user-attachments/assets/b82c3e62-aeaa-4750-8043-48097463bb17" />
+
 ### Introduction
 
 In the early Bitcoin days the possibility of an exploit caused Satoshi to add a transactional throughput limitation to the system.  The implications of these limitations are widely disagreed upon and range from the need to remove it to the need to innovate around it.
