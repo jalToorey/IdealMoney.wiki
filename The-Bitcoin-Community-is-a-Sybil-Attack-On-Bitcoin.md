@@ -99,7 +99,7 @@ We wrap Bitcoin in Ideal Money via Szabo, Finney, and Selgin, among others:
 
 ## On the Truth of Truthcoin and the Shallowness of Complexity Distance From the Mt Gox Thieves
 
-(NOTE: I'm wrestling with whether or not I have captured Truthcoin's point/perspective properly and thus my own here in hindsight. Perhaps Paul will comment at some point.)
+(NOTE: I'm wrestling with whether or not I have captured Truthcoin's point/perspective properly and thus my own here in hindsight. Perhaps Paul will comment at some point. This article however does seems relevant regardless:  https://protos.com/sztorc-vs-gladstein-can-lightning-scale-bitcoin/)
 
 Below is [a video of an interview with Paul Sztorc](https://twitter.com/Sovereign_Matt/status/1717455222279188973) where tries to explain how the concept of 'the thermodynamic limitations of Bitcoin being such that it can only be used for capacitance rather than an everyday coffee money' is psychological corruption.  
 
