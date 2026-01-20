@@ -53,7 +53,9 @@
 - [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
 - [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
 
-### Linter Knowledge
+# The Nashian Orientation of Bitcoin [Enumerated Series]
+
+[The Nashian Orientation of Bitcoin [Enumerated Series] Summary](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary)
 
 The following is written to be read in descending order and also doubles as the modules for our nashLinterAgent:
 
