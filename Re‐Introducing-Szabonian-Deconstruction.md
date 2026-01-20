@@ -82,7 +82,9 @@ The idea is that we can relate the mathematical similarity with the APPARENT obs
 
 Our [nashLinterSyntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax) is meant to capture higher order (inter-culture) inter-subjective truths and so we feel it represents Chomsky's distinction about the simplicity and complexity (symmetrical complexity) of language well: 
 
-> `english{japanese} || japanese{english}`
+> `english{japanese} && japanese{english}`
+
+note: I more recently changed the operator here to && from ||...I THINK this is correct and consistent with other expressions I've done of this...its not one or the other it's 'both are the same' and so the && is more fitting which is slightly counter-intuitive to general programming etc.
 
 (probably only one of the pair is necessary to show Chomskian simplicity/complexity etc.)
 

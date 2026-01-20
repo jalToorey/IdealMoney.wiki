@@ -170,7 +170,7 @@ And thus we have mapped our orientation perfectly to Hayek’s proposal:
 
 ## On the Zero Complexity Distance of Considering A Hayekian Landscape of Central Banks as Private Banks By Ignoring Their Underlying Commercial Bank Networks And the Nashian Orientation of Bitcoin
 
-This also extend and maps Nash’s observations in the same way as Hayek’s:
+This also extends and maps Nash’s observations in the same way as Hayek’s:
 
 > Now, after some years of thought and observations, I feel that the sort of authority or agency that would be able to establish any version of ideal money (money intrinsically not subject to inflation) would be necessarily comparable to classical “Sovereigns” or “Seigneurs” who have provided practical media for use in traders’ exchanges. We can prepare to appropriately respect the functioning of such an agency (conceivably like the IMF or BIS or ECB) and concede to the effective agency some discretion about the specific form of a guiding index of prices.
 

@@ -53,7 +53,9 @@
 - [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
 - [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
 
-### Linter Knowledge
+# The Nashian Orientation of Bitcoin [Enumerated Series]
+
+[The Nashian Orientation of Bitcoin [Enumerated Series] Summary](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary)
 
 The following is written to be read in descending order and also doubles as the modules for our nashLinterAgent:
 
@@ -166,6 +168,7 @@ Rheomode Construction Examples
 - [On Bohmian Re‐versation and Re‐Ordination](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
 - [Bohmian Holonomy](https://github.com/jalToorey/IdealMoney/wiki/Bohmian-Holonomy)
 - [Derivations For The Bohmian Holomorphic Nash Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Derivations-For-The-Bohmian-Holomorphic-Nash-Equilibrium)
+- [Forum 2.0](https://github.com/jalToorey/IdealMoney/wiki/Forum-2.0)
 
 # Chomsky
 
@@ -228,7 +231,7 @@ Rheomode Construction Examples
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Decentralized-Open-Source-Intelligence)
 - [Declassifying Otherwise Classified Programs]()
 - [Extraterrestrials As Assets]()
-- [On Pegasus Prime, Lavender Prime, and the Double‐Edged Nature of Pre‐Crime Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Pegasus-Prime)
+- [On Pegasus Prime, Lavender Prime, and the Double‐Edged Nature of Pre‐Crime Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Pegasus-Prime%2C-Lavender-Prime%2C-and-the-Double%E2%80%90Edged-Nature-of-Pre%E2%80%90Crime-Programs)
 
 ### Nash Program Upgrade
 
