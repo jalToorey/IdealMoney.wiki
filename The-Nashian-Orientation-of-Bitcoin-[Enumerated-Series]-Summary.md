@@ -1,3 +1,5 @@
+# Intro
+
 The essays are enumerated for reasons that are two fold.  Firstly they build on each other in chronological order such that they need to be read start to finish even though they are modulated to each have self-contained insights, and secondly they are referred to as “enumerated essays” in contrast and as a pointer to Nick Szabo’s blog “unenumerated” which is a name that is a pointer to the concept of implicit (but not enumerated etc.) rights.
 
 **Rheomodes**-In these and other essays rheomodes are used, often (but not necessarily) denoted and prefixed by ‘re-’, which are an experimental extension of language designed by David Bohm. They are not explained or highlighted in these essays but are explained in other companion essays and Bohm explains them in detail in his book “Wholeness and the Implicate Order”.  Rheomodes are awareness concepts and so they map well with the related subjects, such as consensus games, coalitional formation, Nash’s proposal Ideal Money, and Bitcoin etc. 
@@ -5,6 +7,8 @@ The essays are enumerated for reasons that are two fold.  Firstly they build on 
 **Factors of Metcalfe Potential**-Along the way different framings are made that allow the observed content to fit as represented by Metcalfe's law. 
 
 **Szabonian Deconstruction**-a method of usefully traversing complex social systems is introduced by examples as well as a basic foundation for a syntax to represent it (this syntax is used throughout the series in various ways).  The method is extended from Nick Szabo’s method of hermeneutical analysis he derived from complexity theory. 
+
+# Essay Summary Notes
 
 1. **Bitcoin Most Certainly Violates Mises Regression Theorem and This Fact Compels Clarification or Re‐Solution from the Mises Institute; And An Introduction to Szabonian Deconstruction**-The first essay is dual purpose.  Firstly it takes a specific orientation of the question of whether or not bitcoin violates “Mises Regression Theorem" in regard to the origins or evolution of what can become a money and how an object becomes money. The specific orientation is an observation of various Mises Institute writers that don’t seem to agree on what the implications of Bitcoin existing are in regard to Mises’s Regression Theorem and his system of economic philosophy ‘praxelogy’.  
 
