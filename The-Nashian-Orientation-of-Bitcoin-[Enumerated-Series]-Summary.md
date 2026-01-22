@@ -24,7 +24,7 @@ The essays are enumerated for reasons that are two fold.  Firstly they build on 
 
 5. **The Bitcoin Community is a Sybil Attack On Bitcoin**-The types of persons that share the same nefarious goal to narrate and influence the development of Bitcoin as something that it isn’t, shouldn’t, and can never be-namely a scalable, private, everyday ‘coffee money’.  These groups include thieves, conmen, tax evaders, and Saifedean Amous.
 
-6. On The Satoshi Complex-Bitcoin was born from accepting limitations on what it could be, not from designing it with respect to what it should be.
+6. **On The Satoshi Complex**-Bitcoin was born from accepting limitations on what it could be, not from designing it with respect to what it should be.
 
 7. **On Cantillon and the Szabonian Deconstruction of the Cantillon Effect**-Szabonian Deconstruction is exemplified again to peel the “Cantillon Effect” from Cantillon’s work (An Essay On Economique Theory) in order to reveal a deeper and more relevant point of from Cantillon that the reserve currency issuer necessarily outsources their labour.  His countryside/province vs market/capital framework is captured and highlighted in order to bring it forward for traversing other’s works in subsequent essays.
 
