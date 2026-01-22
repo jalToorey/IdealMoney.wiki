@@ -36,7 +36,7 @@ The essays are enumerated for reasons that are two fold.  Firstly they build on 
 
 11. **Our Tool for Szabonian Deconstruction of Highly Evolved Religions**-begins to touch on the basis for Szabonian Deconstruction by illuminating an approach Szabo describes for traversing “Highly Evolved Religions” aka intersubjectively held beliefs. 
 
-12. **Thought Systems As Inputs For Turing Machines**‐Our Tool For Framing Metaphors Of Intersubjective Truths-How humans hold and validate intersubjective truths is framed with respect to the concept of Turing machines parsing the halting problem and verifying truth versus falseness of codified culturally held beliefs.
+12. **Thought Systems As Inputs For Turing Machines‐Our Tool For Framing Metaphors Of Intersubjective Truths**-How humans hold and validate intersubjective truths is framed with respect to the concept of Turing machines parsing the halting problem and verifying truth versus falseness of codified culturally held beliefs.
 
 13. **On the Szabonian Metaphorical Framework For Objectively Traversing the Complex History of Mankind**-Some observable metaphors as intersubjectively held truths are traversed with consideration of Szabo’s method of parsing culturally held complexity. 
 
