@@ -39,3 +39,7 @@ Mark Karpeles
 Eric Voskuil
 
 Mike Benz
+
+Margo Perez
+
+David Bailey
