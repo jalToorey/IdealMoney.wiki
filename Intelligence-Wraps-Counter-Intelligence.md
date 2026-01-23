@@ -1,5 +1,7 @@
 ## intelligence{counterIntelligence}
 
+<img width="617" height="278" alt="chomnashlintersyntax" src="https://github.com/user-attachments/assets/3e3e43d9-5b53-4d5c-a2ac-0b1671c1965c" />
+
 Nash’s work (on coalitional formation in cooperative games etc.) shows that (stable) consensus boils down to negotiations between two major players with the possibility of considerations of the influence of a third player.
 
 This suggests that a proper intelligence program would always consider how to divide and influence a population into two most controllable divisions.
