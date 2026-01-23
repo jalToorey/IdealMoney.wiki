@@ -34,6 +34,10 @@
 
 - [Ideal Poker](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Poker)
 
+## Bitcoin Conmen
+
+- [Bitcoin Conmen](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Conmen)
+
 ## Bip
 
 - [A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
