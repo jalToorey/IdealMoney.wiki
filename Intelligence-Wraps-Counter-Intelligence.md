@@ -11,3 +11,7 @@ Obviously a useful program would be an intelligence program disguised as a count
 Another useful program would be dividing a population into “easy to influence” versus “less easy to influence” and then to create narratives in which each believes that they are in the know.
 
 Also to divide such groups such that they have emotional difficulty comparing realities in order to converge them.
+
+[On Concordance Among Otherwise Discordant or Fragmented Realities](https://github.com/jalToorey/IdealMoney/wiki/On-Concordance-Among-Otherwise-Discordant-or-Fragmented-Realities)
+
+[Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
