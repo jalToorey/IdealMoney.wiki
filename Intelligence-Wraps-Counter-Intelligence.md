@@ -1,6 +1,6 @@
 ## intelligence{counterIntelligence}
 
-Nash’s work (on coalitional formation in cooperative games etc.) shows that (stable) consensus boils down to negotiations between two major players with the possibility of considerations of influence of a third.
+Nash’s work (on coalitional formation in cooperative games etc.) shows that (stable) consensus boils down to negotiations between two major players with the possibility of considerations of the influence of a third player.
 
 This suggests that a proper intelligence program would always consider how to divide and influence a population into two most controllable divisions.
 
