@@ -1,18 +1,34 @@
 Adam Back
 Mark Goodwin
+
 Whitney Webb
+
 Shinobi
+
 Nothing Much
+
 Lyn Alden
+
 Lawrence Leopold
+
 Peter McCormack
+
 Aaron Von Wirdrum
+
 Saifedean Ammous 
+
 Parker Lewis
+
 Jeffrey Tucker
+
 Paul Sztorc
+
 Mike In Space
+
 Luke Dash Jr.
+
 Daniel Krawisz
+
 Roger Ver
+
 Mark Karpeles
