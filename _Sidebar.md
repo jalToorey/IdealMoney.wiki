@@ -30,29 +30,6 @@
 - [The Nashian Orientation of Bitcoin: A Theory of Bitcoin and Money](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
 - [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
 
-## Ideal Poker
-
-- [Ideal Poker](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Poker)
-
-## Bip
-
-- [A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
-
-## Nashian Orientation vs Drivechains
-
-- [The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
-- [On Reverse Drivechains And Byzantine Encryption
-  ](https://github.com/jalToorey/IdealMoney/wiki/On-Reverse-Drivechains-And-Byzantine-Encryption)
-
-# nashLinter chatGPT Agent
-
-[nashLinterGPT Demo](https://chat.openai.com/g/g-CcNlCDjI1-nash-linter)
-
-- [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/nashLinter)
-- [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
-- [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
-- [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
-
 # The Nashian Orientation of Bitcoin [Enumerated Series]
 
 [The Nashian Orientation of Bitcoin [Enumerated Series] Summary](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary)
@@ -77,6 +54,34 @@ The following is written to be read in descending order and also doubles as the 
     ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
 
 ---
+
+## Ideal Poker
+
+- [Ideal Poker](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Poker)
+
+## Bitcoin Conmen
+
+- [Bitcoin Conmen](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Conmen)
+
+## Bip
+
+- [A Bitcoin Fiat Proposal](https://github.com/jalToorey/IdealMoney/wiki/A-Bitcoin-Fiat-Proposal)
+
+## Nashian Orientation vs Drivechains
+
+- [The Nashian Orientation of Bitcoin, the Axiom of Resistance, and Tail Emission vs. Drivechains as a Solution to the Security Budget Problem](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin,-the-Axiom-of-Resistance,-and-Tail-Emission-vs.-Drivechains-as-a-Solution-to-the-Security-Budget-Problem)
+- [On Reverse Drivechains And Byzantine Encryption
+  ](https://github.com/jalToorey/IdealMoney/wiki/On-Reverse-Drivechains-And-Byzantine-Encryption)
+
+# nashLinter chatGPT Agent
+
+[nashLinterGPT Demo](https://chat.openai.com/g/g-CcNlCDjI1-nash-linter)
+
+- [Linter Prompt](https://github.com/jalToorey/IdealMoney/wiki/nashLinter)
+- [nashLinterToolbox](https://github.com/jalToorey/IdealMoney/wiki/nashLinterToolbox)
+- [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
+- [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
+
 
 ## Extra (these aren't added to the demo yet)
 
@@ -232,6 +237,7 @@ Rheomode Construction Examples
 - [Declassifying Otherwise Classified Programs]()
 - [Extraterrestrials As Assets]()
 - [On Pegasus Prime, Lavender Prime, and the Double‐Edged Nature of Pre‐Crime Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Pegasus-Prime%2C-Lavender-Prime%2C-and-the-Double%E2%80%90Edged-Nature-of-Pre%E2%80%90Crime-Programs)
+- [Intelligence Wraps Counter Intelligence](https://github.com/jalToorey/IdealMoney/wiki/Intelligence-Wraps-Counter-Intelligence)
 
 ### Nash Program Upgrade
 
