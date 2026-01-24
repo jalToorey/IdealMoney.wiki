@@ -19,3 +19,4 @@ Here we offer a more local re-framing of [Cantillon re: the Cantillon effect](ht
 
 > The money… will necessarily flow overseas to pay for what is imported when an excessive abundance of money… has reduced the population of a state, accustomed those who remain to lavish expenditure, increased excessively the prices of the output of land and labor, and ruined the state’s manufactures because of the landlords’ and mineworkers’ recourse to foreign goods.
 
+...
