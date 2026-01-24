@@ -6,7 +6,7 @@ The essays are enumerated for reasons that are two fold.  Firstly they build on 
 
 **Factors of Metcalfe Potential**-Along the way different framings are made that allow the observed content to fit as represented by Metcalfe's law. 
 
-**Szabonian Deconstruction** [[link](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Introducing-Szabonian-Deconstruction)]-a method of usefully traversing complex social systems is introduced by examples as well as a basic foundation for a syntax to represent it (this syntax is used throughout the series in various ways).  The method is extended from Nick Szabo’s method of hermeneutical analysis he derived from complexity theory. 
+**Szabonian Deconstruction** [[link](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Introducing-Szabonian-Deconstruction)]-a method of usefully traversing complex social systems is introduced by examples as well as a basic foundation for a syntax to represent it (this syntax is used throughout the series in various ways).  The method is extended from [Nick Szabo’s method of hermeneutical analysis](https://web.archive.org/web/20160417035001/http://szabo.best.vwh.net/hermeneutics.html) [he derived from complexity theory](http://szabo.best.vwh.net/kolmogorov.html). 
 
 # Essay Summary Notes
 
