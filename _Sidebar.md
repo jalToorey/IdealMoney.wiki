@@ -30,6 +30,31 @@
 - [The Nashian Orientation of Bitcoin: A Theory of Bitcoin and Money](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
 - [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
 
+# The Nashian Orientation of Bitcoin [Enumerated Series]
+
+[The Nashian Orientation of Bitcoin [Enumerated Series] Summary](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary)
+
+The following is written to be read in descending order and also doubles as the modules for our nashLinterAgent:
+
+1. [Bitcoin Most Certainly Violates Mises Regression Theorem and This Fact Compels Clarification or Re‐Solution from the Mises Institute; And An Introduction to Szabonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction)
+2. [Of The Fatal Inconsistencies In Saifedean Ammous' Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)
+3. [On Terminating Bitcoin's Violation of Mises Regression Theorem With Games as Pre‐Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators)
+4. [On the Szabonian Deconstruction of Money and Gresham's Law](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Deconstruction-of-Money-and-Gresham's-Law)
+5. [The Bitcoin Community is a Sybil Attack On Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin)
+6. [On The Satoshi Complex](https://github.com/jalToorey/IdealMoney/wiki/On-The-Satoshi-Complex)
+7. [On Cantillon and the Szabonian Deconstruction of the Cantillon Effect](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect)
+8. [Understanding Hayek Via Our Szabonian Deconstruction of Cantillon](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon)
+9. [On the Tools and Metaphors Necessary To Properly Traverse Hayek’s Denationalization of Money In the Face and Light of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Tools-and-Metaphors-Necessary-To-Properly-Traverse-Hayek%E2%80%99s-Denationalization-of-Money-In-the-Face-and-Light-of-Bitcoin)
+10. [On the Sharpening of the Tools Necessary As a Computational Shortcut for Understanding Hayek’s Proposal The Denationalization of Money in The Context of the Existence of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Sharpening-of-the-Tools-Necessary-As-a-Computational-Shortcut-for-Understanding-Hayek%E2%80%99s-Proposal-The-Denationalization-of-Money-in-The-Context-of-the-Existence-of-Bitcoin)
+11. [Our Tool for Szabonian Deconstruction of Highly Evolved Religions](https://github.com/jalToorey/IdealMoney/wiki/Our-Tool-for-Szabonian-Deconstruction-of-Highly-Evolved-Religions)
+12. [Thought Systems As Inputs For Turing Machines‐Our Tool For Framing Metaphors Of Intersubjective Truths](https://github.com/jalToorey/IdealMoney/wiki/Thought-Systems-As-Inputs-For-Turing-Machines%E2%80%90Our-Tool-For-Framing-Metaphors-Of-Intersubjective-Truths)
+13. [On the Szabonian Metaphorical Framework For Objectively Traversing the Complex History of Mankind](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Metaphorical-Framework-For-Objectively-Traversing-the-Complex-History-of-Mankind)
+14. [On the Synthesis and Formalization of Hayek, Nash, And Szabo’s Proposals For The Optimization of The Existing Global Legacy Currency Systems](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems)
+15. [On The Re‐Solution of Central Banking and Hayekian Landscapes
+    ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
+
+---
+
 ## Ideal Poker
 
 - [Ideal Poker](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Poker)
@@ -57,30 +82,6 @@
 - [Our Linter Syntax](https://github.com/jalToorey/IdealMoney/wiki/nashLinterSyntax)
 - [On Error Handling](https://github.com/jalToorey/IdealMoney/wiki/On-Error-Handling)
 
-# The Nashian Orientation of Bitcoin [Enumerated Series]
-
-[The Nashian Orientation of Bitcoin [Enumerated Series] Summary](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary)
-
-The following is written to be read in descending order and also doubles as the modules for our nashLinterAgent:
-
-1. [Bitcoin Most Certainly Violates Mises Regression Theorem and This Fact Compels Clarification or Re‐Solution from the Mises Institute; And An Introduction to Szabonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Bitcoin-Most-Certainly-Violates-Mises-Regression-Theorem-and-This-Fact-Compels-Clarification-or-Re%E2%80%90Solution-from-the-Mises-Institute;-And-An-Introduction-to-Szabonian-Deconstruction)
-2. [Of The Fatal Inconsistencies In Saifedean Ammous' Bitcoin Standard](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)
-3. [On Terminating Bitcoin's Violation of Mises Regression Theorem With Games as Pre‐Market Commodity Valuators](https://github.com/jalToorey/IdealMoney/wiki/On-Terminating-Bitcoin's-Violation-of-Mises-Regression-Theorem-With-Games-as-Pre%E2%80%90Market-Commodity-Valuators)
-4. [On the Szabonian Deconstruction of Money and Gresham's Law](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Deconstruction-of-Money-and-Gresham's-Law)
-5. [The Bitcoin Community is a Sybil Attack On Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/The-Bitcoin-Community-is-a-Sybil-Attack-On-Bitcoin)
-6. [On The Satoshi Complex](https://github.com/jalToorey/IdealMoney/wiki/On-The-Satoshi-Complex)
-7. [On Cantillon and the Szabonian Deconstruction of the Cantillon Effect](https://github.com/jalToorey/IdealMoney/wiki/On-Cantillon-and-the-Szabonian-Deconstruction-of-the-Cantillon-Effect)
-8. [Understanding Hayek Via Our Szabonian Deconstruction of Cantillon](https://github.com/jalToorey/IdealMoney/wiki/Understanding-Hayek-Via-Our-Szabonian-Deconstruction-of-Cantillon)
-9. [On the Tools and Metaphors Necessary To Properly Traverse Hayek’s Denationalization of Money In the Face and Light of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Tools-and-Metaphors-Necessary-To-Properly-Traverse-Hayek%E2%80%99s-Denationalization-of-Money-In-the-Face-and-Light-of-Bitcoin)
-10. [On the Sharpening of the Tools Necessary As a Computational Shortcut for Understanding Hayek’s Proposal The Denationalization of Money in The Context of the Existence of Bitcoin](https://github.com/jalToorey/IdealMoney/wiki/On-the-Sharpening-of-the-Tools-Necessary-As-a-Computational-Shortcut-for-Understanding-Hayek%E2%80%99s-Proposal-The-Denationalization-of-Money-in-The-Context-of-the-Existence-of-Bitcoin)
-11. [Our Tool for Szabonian Deconstruction of Highly Evolved Religions](https://github.com/jalToorey/IdealMoney/wiki/Our-Tool-for-Szabonian-Deconstruction-of-Highly-Evolved-Religions)
-12. [Thought Systems As Inputs For Turing Machines‐Our Tool For Framing Metaphors Of Intersubjective Truths](https://github.com/jalToorey/IdealMoney/wiki/Thought-Systems-As-Inputs-For-Turing-Machines%E2%80%90Our-Tool-For-Framing-Metaphors-Of-Intersubjective-Truths)
-13. [On the Szabonian Metaphorical Framework For Objectively Traversing the Complex History of Mankind](https://github.com/jalToorey/IdealMoney/wiki/On-the-Szabonian-Metaphorical-Framework-For-Objectively-Traversing-the-Complex-History-of-Mankind)
-14. [On the Synthesis and Formalization of Hayek, Nash, And Szabo’s Proposals For The Optimization of The Existing Global Legacy Currency Systems](https://github.com/jalToorey/IdealMoney/wiki/On-the-Synthesis-and-Formalization-of-Hayek,-Nash,-And-Szabo%E2%80%99s-Proposals-For-The-Optimization-of-The-Existing-Global-Legacy-Currency-Systems)
-15. [On The Re‐Solution of Central Banking and Hayekian Landscapes
-    ](https://github.com/jalToorey/IdealMoney/wiki/On-The-Re%E2%80%90Solution-of-Central-Banking-and-Hayekian-Landscapes)
-
----
 
 ## Extra (these aren't added to the demo yet)
 
