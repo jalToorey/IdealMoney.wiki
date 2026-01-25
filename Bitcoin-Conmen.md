@@ -52,4 +52,6 @@ Michael Finney
 
 Jack Kruse/Post Capone
 
+Jameson Lopp
+
 Mr. Hodl
