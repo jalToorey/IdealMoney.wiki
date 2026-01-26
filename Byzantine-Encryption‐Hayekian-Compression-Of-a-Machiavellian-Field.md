@@ -190,6 +190,6 @@ Here we are thinking about [cypherPoker](https://github.com/monicanagent/cypherp
 
 ## On The Genesis Block and Mt.Doom
 
-> One ring to rule them all, one ring to find them, One ring to bring them all and in the darkness bLind them. 
+> One ring to rule them all, one ring to find them, One ring to bring them all and in the darkness blind them. 
 
 
