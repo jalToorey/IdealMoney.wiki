@@ -14,11 +14,13 @@ by John Nash
   ](<https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-the-Motivation-of-Savings-and-Thrift-(ultra)>)
 - [Ideal Money and Asymptotically Ideal Money (groundswell)](<https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-Asymptotically-Ideal-Money-(groundswell)>)
 
-## Global Games and “Globalization” by John Nash
+## Global Games and “Globalization” 
+by John Nash
 
 - [Global Games and “Globalization”](https://github.com/jalToorey/IdealMoney/wiki/Global-Games-and-%E2%80%9CGlobalization%E2%80%9D)
 
-## Hierarchical Introspective Logics by John Nash
+## Hierarchical Introspective Logics 
+by John Nash
 
 - [Hierarchical Introspective Logics](https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics)
 
