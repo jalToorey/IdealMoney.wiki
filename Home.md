@@ -1,4 +1,4 @@
-### Ideal Money Intro
+### Intro
 
 This is the github wiki that I will be dedicating to organizing Nash's works as related to Ideal Money as well as my explanation of it and synthesis with Bitcoin.
 
