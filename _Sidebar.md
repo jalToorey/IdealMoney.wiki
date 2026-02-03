@@ -77,6 +77,7 @@ The following is written to be read in descending order and also doubles as the 
   ](https://github.com/jalToorey/IdealMoney/wiki/On-Reverse-Drivechains-And-Byzantine-Encryption)
 
 # nashLinter chatGPT Agent
+(note: this is a demo that is very much outdated atm) 
 
 [nashLinterGPT Demo](https://chat.openai.com/g/g-CcNlCDjI1-nash-linter)
 
