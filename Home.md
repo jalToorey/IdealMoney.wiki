@@ -2,7 +2,7 @@
 
 This is the github wiki that I will be dedicating to organizing Nash's works as related to Ideal Money as well as my explanation of it and synthesis with Bitcoin.
 
-The writings under the "Ideal Money" heading are all John Nash's versions of it (there are many revisions... I tried to capture the main DISTINCT versions) and the writings under "The Nashian Orientation of Bitcoin" is my extension and synthesis of his work (with Bitcoin, Satoshi, Hayek, Szabo, and others etc).
+The writings under the "Ideal Money Versions" heading are all John Nash's versions of it (there are many revisions... I tried to capture the main DISTINCT versions) and the writings under two "The Nashian Orientation of Bitcoin" series are my extension and synthesis of his work (with Bitcoin, Satoshi, Hayek, Szabo, and others etc).
 
 ### Outline - The Nashian Orientation of Bitcoin 
 (this is the shorter version/series whereas the "enumerated series" is much more dense and exhaustive)
