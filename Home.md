@@ -4,7 +4,7 @@ This is the github wiki that I will be dedicating to organizing [John Nash](http
 
 The writings under the "Ideal Money Versions" heading are all John Nash's versions of it, mostly from his [Princeton University Homepage](https://web.math.princeton.edu/jfnj/) (there are many revisions... I tried to capture the main DISTINCT versions), and the writings under two "The Nashian Orientation of Bitcoin" series are my extension and synthesis of his work with Bitcoin, Satoshi Nakamoto, FA Hayek, [Nick Szabo](https://unenumerated.blogspot.com/), and others etc).
 
-All of the essays are meant to be well-suited/structured for use/study with llms. 
+All of the essays are meant to be well-suited/structured for use/study with llms/ai (such as chatGTP and Grok etc). 
 
 ### Outline - The Nashian Orientation of Bitcoin 
 (this is the shorter 6 part version/series whereas the "enumerated series" (see sidebar) is much more dense and exhaustive)
