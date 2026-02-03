@@ -2,7 +2,8 @@
 
 [Home](https://github.com/jalToorey/IdealMoney/wiki)
 
-## Ideal Money Versions by John Nash
+## Ideal Money Versions 
+by John Nash
 
 - [Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money)
 - [Ideal Money Southern Economic Journal](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-Southern-Economic-Journal)
