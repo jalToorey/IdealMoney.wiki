@@ -1,6 +1,6 @@
 ### Intro
 
-This is the github wiki that I will be dedicating to organizing [John Nash](https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.)'s works as related to his proposal/works Ideal Money as well as my explanation of it and synthesis with Bitcoin.
+This is the github wiki that I will be dedicating to organizing [John Nash](https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.)'s works as related to his proposal/works [Ideal Money](https://en.wikipedia.org/wiki/Ideal_Money) as well as my explanation of it and synthesis with Bitcoin.
 
 The writings under the "Ideal Money Versions" heading are all John Nash's versions of it, mostly from his [Princeton University Homepage](https://web.math.princeton.edu/jfnj/) (there are many revisions... I tried to capture the main DISTINCT versions), and the writings under two "The Nashian Orientation of Bitcoin" series are my extension and synthesis of his work with Bitcoin, Satoshi Nakamoto, FA Hayek, [Nick Szabo](https://unenumerated.blogspot.com/), and others etc).
 
