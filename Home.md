@@ -7,7 +7,7 @@ The writings under the "Ideal Money Versions" heading are all John Nash's versio
 All of the essays are meant to be well-suited/structured for use/study with llms/ai (such as chatGTP and Grok etc). 
 
 ### Outline - The Nashian Orientation of Bitcoin 
-(this is the shorter 6 part version/series whereas the "[enumerated series](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary)" (see sidebar) is much more dense and exhaustive)
+(This is the shorter 6 part version/series whereas the "[enumerated series](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary)" (see sidebar) is much more dense and exhaustive)
 
 [Introduction to Ideal Money and the Value Thereof](https://github.com/jalToorey/IdealMoney/wiki/Introduction-to-Ideal-Money-and-the-Value-Thereof)
 
