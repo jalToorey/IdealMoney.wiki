@@ -1,3 +1,5 @@
+Mike Benz
+
 Adam Back
 
 Mark Goodwin
@@ -38,8 +40,6 @@ Mark Karpeles
 
 Eric Voskuil
 
-Mike Benz
-
 Margo Perez
 
 David Bailey
@@ -52,4 +52,16 @@ Michael Finney
 
 Jack Kruse/Post Capone
 
+Jameson Lopp
+
 Mr. Hodl
+
+Luke Gromen
+
+Peter and Spencer Schiff
+
+Jeff Booth
+
+Micheal Saylor
+
+Jack Mallers

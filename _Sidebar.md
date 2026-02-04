@@ -2,7 +2,8 @@
 
 [Home](https://github.com/jalToorey/IdealMoney/wiki)
 
-## Ideal Money Versions by John Nash
+## Ideal Money Versions 
+by John Nash
 
 - [Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money)
 - [Ideal Money Southern Economic Journal](https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-Southern-Economic-Journal)
@@ -13,11 +14,13 @@
   ](<https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-the-Motivation-of-Savings-and-Thrift-(ultra)>)
 - [Ideal Money and Asymptotically Ideal Money (groundswell)](<https://github.com/jalToorey/IdealMoney/wiki/Ideal-Money-and-Asymptotically-Ideal-Money-(groundswell)>)
 
-## Global Games and “Globalization” by John Nash
+## Global Games and “Globalization” 
+by John Nash
 
 - [Global Games and “Globalization”](https://github.com/jalToorey/IdealMoney/wiki/Global-Games-and-%E2%80%9CGlobalization%E2%80%9D)
 
-## Hierarchical Introspective Logics by John Nash
+## Hierarchical Introspective Logics 
+by John Nash
 
 - [Hierarchical Introspective Logics](https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics)
 
@@ -74,6 +77,7 @@ The following is written to be read in descending order and also doubles as the 
   ](https://github.com/jalToorey/IdealMoney/wiki/On-Reverse-Drivechains-And-Byzantine-Encryption)
 
 # nashLinter chatGPT Agent
+(note: this is a demo that is very much outdated atm) 
 
 [nashLinterGPT Demo](https://chat.openai.com/g/g-CcNlCDjI1-nash-linter)
 
@@ -174,6 +178,7 @@ Rheomode Construction Examples
 - [Bohmian Holonomy](https://github.com/jalToorey/IdealMoney/wiki/Bohmian-Holonomy)
 - [Derivations For The Bohmian Holomorphic Nash Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Derivations-For-The-Bohmian-Holomorphic-Nash-Equilibrium)
 - [Forum 2.0](https://github.com/jalToorey/IdealMoney/wiki/Forum-2.0)
+- [The Medici Cyphers](https://github.com/jalToorey/IdealMoney/wiki/The-Medici%C2%A0Cyphers)
 
 # Chomsky
 

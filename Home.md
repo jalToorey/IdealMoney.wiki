@@ -1,10 +1,13 @@
-### Ideal Money Intro
+### Intro
 
-This is the github wiki that I will be dedicating to organizing Nash's works as related to Ideal Money as well as my explanation of it and synthesis with Bitcoin.
+This is the github wiki that I will be dedicating to organizing [John Nash](https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.)'s works as related to his proposal/works [Ideal Money](https://en.wikipedia.org/wiki/Ideal_Money) as well as my explanation of it and synthesis with Bitcoin.
 
-The writings under the "Ideal Money" heading are all John Nash's versions of it (there are many revisions... I tried to capture the main DISTINCT versions) and the writings under "The Theory of Bitcoin And Money" is my extension and synthesis of his work.
+The writings under the "Ideal Money Versions" heading are all John Nash's versions of it, mostly from his [Princeton University Homepage](https://web.math.princeton.edu/jfnj/) (there are many revisions... I tried to capture the main DISTINCT versions), and the writings under two "The Nashian Orientation of Bitcoin" series are my extension and synthesis of his work with Bitcoin, Satoshi Nakamoto, FA Hayek, [Nick Szabo](https://unenumerated.blogspot.com/), and others etc).
 
-### Outline - The Nashian Orientation of Bitcoin
+All of the essays are meant to be well-suited/structured for use/study with llms/ai (such as chatGTP and Grok etc). 
+
+### Outline - The Nashian Orientation of Bitcoin 
+(This is the shorter 6 part version/series whereas the "[enumerated series](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary)" (see sidebar) is much more dense and exhaustive)
 
 [Introduction to Ideal Money and the Value Thereof](https://github.com/jalToorey/IdealMoney/wiki/Introduction-to-Ideal-Money-and-the-Value-Thereof)
 
@@ -29,19 +32,3 @@ This writing extends Nick Szabo's theory of 'collectibles' and their quality of 
 [Ergo, Bitcoin is Nash's Ideal Money](https://github.com/jalToorey/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
 
 In conclusion, this writing extends Nick Szabo's bitgold concept to Satoshi's bitgold implementation through a basic process control solution and shows how this solution and implementation match the formal definition of Nash's (asymptotically) Ideal Money. 
-
-> ### Note: 
-
-> Since this repo was started chatGTP has advanced to the point where the ideas presented can be formalized and implemented in a rudimentary form (from here it can just self upgrade with the llm systems etc.).  A basic implementation of the 'nashLinter' can be found here: https://chat.openai.com/g/g-CcNlCDjI1-nash-linter
-
-> The nashLinter files themselves (see sidebar under sub-title ChatGTP Linter Agent) compile to make it but are also human readable and organized first to last as a human might want to read them or think about how they are linked.  
-
-> The files or essays that are modules for the nashLinter are separated into human useful divisions and each essay has the same useful division-they are fun to read!
-
-> The files or essays also use examples of the formalizations we did, so it understands our formal expressions and so it can explain them to the user.  
-
-> Simply ask for instructions and explanations of its nature etc.
-
-### Consensus Field Theory 
-
-The concept of generalizing bitcoin's consensus system is emerging here and extended to other considerations and fields. 
