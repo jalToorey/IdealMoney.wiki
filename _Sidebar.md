@@ -178,6 +178,7 @@ Rheomode Construction Examples
 - [Bohmian Holonomy](https://github.com/jalToorey/IdealMoney/wiki/Bohmian-Holonomy)
 - [Derivations For The Bohmian Holomorphic Nash Equilibrium](https://github.com/jalToorey/IdealMoney/wiki/Derivations-For-The-Bohmian-Holomorphic-Nash-Equilibrium)
 - [Forum 2.0](https://github.com/jalToorey/IdealMoney/wiki/Forum-2.0)
+- [The Medici Cyphers](https://github.com/jalToorey/IdealMoney/wiki/The-Medici%C2%A0Cyphers)
 
 # Chomsky
 
