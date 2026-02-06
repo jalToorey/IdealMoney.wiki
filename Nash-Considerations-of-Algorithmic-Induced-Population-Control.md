@@ -5,6 +5,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * COVID as a false flag for forced infection and social distancing as a double entendre opposite (ie everyone go home and scroll social media without social circle based fact checking
 * non-continuous/contiguous infection through feeds where infection is encrypted by being broken into parts ie subliminal advertising through feeds
 * feeds that require user touch scrolling credit physio-neuro connections. 
+* pre-crime detection as a double entendre opposite for induced crime
 
 Obviously Plato's Cave Allegory is re-levant: 
 
