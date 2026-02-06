@@ -15,5 +15,6 @@ Obviously Plato's Cave Allegory is re-levant:
 Some notes/ideas for immunization:
 
 -[Encrypted Social Fragmentation and Decryptive Awareness](https://github.com/jalToorey/IdealMoney/wiki/Encrypted-Social-Fragmentation-and-Decryptive-Awareness)
+
 -[On Concordance Among Otherwise Discordant or Fragmented Realities
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Concordance-Among-Otherwise-Discordant-or-Fragmented-Realities)
