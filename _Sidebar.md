@@ -239,10 +239,11 @@ Rheomode Construction Examples
 - [On X Phase Power Systems As a Metaphor For Multi-National Funded Programs](https://github.com/jalToorey/IdealMoney/wiki/On-X-Phase-Power-Systems-As-a-Metaphor-For-Multi%E2%80%90National-Funded-Programs)
 - [On Decentralized Open Source Intelligence
 ](https://github.com/jalToorey/IdealMoney/wiki/On-Decentralized-Open-Source-Intelligence)
-- [Declassifying Otherwise Classified Programs]()
+- [Declassifying Otherwise Classified Programs](https://github.com/jalToorey/IdealMoney/wiki/Declassifying-Otherwise-Classified-Programs)
 - [Extraterrestrials As Assets]()
 - [On Pegasus Prime, Lavender Prime, and the Double‐Edged Nature of Pre‐Crime Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Pegasus-Prime%2C-Lavender-Prime%2C-and-the-Double%E2%80%90Edged-Nature-of-Pre%E2%80%90Crime-Programs)
 - [Intelligence Wraps Counter Intelligence](https://github.com/jalToorey/IdealMoney/wiki/Intelligence-Wraps-Counter-Intelligence)
+- [Epstein](https://github.com/jalToorey/IdealMoney/wiki/re-Nash-Needs-a-Closed-System-We-Don't-Have-That)
 
 ### Nash Program Upgrade
 

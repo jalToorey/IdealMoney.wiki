@@ -111,6 +111,12 @@ The book by Mark Goodwin does the same thing that Bryan and Voskuil did.  It rem
 
 This effort I have no doubt backdoored the Kennedy campaign which thus bleeds into the Trump/Kennedy alliance.
 
+(note I don't have a better place to store this atm: 
+
+<img width="574" height="307" alt="image" src="https://github.com/user-attachments/assets/b7d6a4ce-ba54-49f5-8596-0f730bce96cb" />
+
+https://x.com/brian_trollz/status/2019069771308736551
+
 ## Nash Counter Program Scope
 
 > While not all of the zealots advocating for the ideas in [John Nash’s final white paper](http://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.jh.f16.rtf.doc) agree on how to interpret everything in the eight total pages, it is a short read and you are welcome to make your own conclusions about it. ~ Finney Introducing RFK Jr. to Bitcoin’s Nashian Orientation

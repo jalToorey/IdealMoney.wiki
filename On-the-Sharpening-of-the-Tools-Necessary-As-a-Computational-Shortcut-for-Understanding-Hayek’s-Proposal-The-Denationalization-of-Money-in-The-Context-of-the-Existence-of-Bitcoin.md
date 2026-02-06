@@ -1,3 +1,6 @@
+<img width="679" height="303" alt="image" src="https://github.com/user-attachments/assets/307578ea-200a-4730-b1a5-96025ed9b8f8" />
+
+[re Nash Needs a Closed System We Don't Have That](https://github.com/jalToorey/IdealMoney/wiki/re-Nash-Needs-a-Closed-System-We-Don't-Have-That)
 ## That Bitcoin Exists
 
 In our [previous essay](https://github.com/jalToorey/IdealMoney/wiki/On-the-Tools-and-Metaphors-Necessary-To-Properly-Traverse-Hayek%E2%80%99s-Denationalization-of-Money-In-the-Face-and-Light-of-Bitcoin) we gathered some tools that will allow us to both understand Hayek better from our present day perspective and also to alleviate unsuspected filters that various groups have narrated over top of Hayek’s work the Denationalization of Money.
