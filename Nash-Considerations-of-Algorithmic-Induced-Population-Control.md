@@ -1,10 +1,10 @@
 Here we consider different conspiracy level possibilities of ([Nash](https://rextar4444.medium.com/machiavellian-considerations-of-the-future-ai-and-the-nash-equilibrium-057f9d476ec8) ([equilibrium extension etc.](https://rextar4444.medium.com/nash-equilibrium-extensions-of-hollywood-and-the-music-industries-19ff97532bdd))) optimal social media feed tricks designed and extended from programs such as MKUltra. Simply a brainstorming session meant to inspire the population to consider the double entendre effects of COVID as a pandemic of infection. 
 
--optimizing unregretted seconds a double entendre for programs that infect a user with the most minimal interaction time.
--feed/scroll decks that suss out users physical tendencies.  Create a norm for such.  And then categorize a database etc.  
--COVID as a false flag for forced infection and social distancing as a double entendre opposite (ie everyone go home and scroll social media without social circle based fact checking
--non-continuous/contiguous infection through feeds where infection is encrypted by being broken into parts ie subliminal advertising through feeds
--feeds that require user touch scrolling credit physio-neuro connections. 
+* optimizing unregretted seconds a double entendre for programs that infect a user with the most minimal interaction time.
+* feed/scroll decks that suss out users physical tendencies.  Create a norm for such.  And then categorize a database etc.  
+* COVID as a false flag for forced infection and social distancing as a double entendre opposite (ie everyone go home and scroll social media without social circle based fact checking
+* non-continuous/contiguous infection through feeds where infection is encrypted by being broken into parts ie subliminal advertising through feeds
+* feeds that require user touch scrolling credit physio-neuro connections. 
 
 Obviously Plato's Cave Allegory is re-levant: 
 
