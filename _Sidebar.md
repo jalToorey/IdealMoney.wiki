@@ -244,6 +244,7 @@ Rheomode Construction Examples
 - [On Pegasus Prime, Lavender Prime, and the Double‐Edged Nature of Pre‐Crime Programs](https://github.com/jalToorey/IdealMoney/wiki/On-Pegasus-Prime%2C-Lavender-Prime%2C-and-the-Double%E2%80%90Edged-Nature-of-Pre%E2%80%90Crime-Programs)
 - [Intelligence Wraps Counter Intelligence](https://github.com/jalToorey/IdealMoney/wiki/Intelligence-Wraps-Counter-Intelligence)
 - [Epstein](https://github.com/jalToorey/IdealMoney/wiki/re-Nash-Needs-a-Closed-System-We-Don't-Have-That)
+- [Nash Considerations of Algorithmic Induced Population Control](https://github.com/jalToorey/IdealMoney/wiki/Nash-Considerations-of-Algorithmic-Induced-Population-Control)
 
 ### Nash Program Upgrade
 
