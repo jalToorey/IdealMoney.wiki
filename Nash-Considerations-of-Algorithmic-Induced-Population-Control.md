@@ -7,6 +7,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * feeds that require user touch scrolling credit physio-neuro connections. 
 * pre-crime detection as a double entendre opposite for induced crime
 * strong predictive capability of past memories give a euphoric feeling and psychic ability of the media feed (also using decades old meta-data the population doesn't otherwise know exists)
+* [Using perceived propriety to sway individual moral sentiments](https://rextar4444.medium.com/on-social-distancing-and-the-algorithmically-engineered-re-calibration-of-our-moral-sentiments-62f68d39a031). 
 
 Obviously Plato's Cave Allegory is re-levant: 
 
