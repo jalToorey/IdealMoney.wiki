@@ -1,4 +1,4 @@
--Using [Szbonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Introducing-Szabonian-Deconstruction)
+-Using [Szabonian Deconstruction](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Introducing-Szabonian-Deconstruction)
 
 Such programs implicitly start with:
 
