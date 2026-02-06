@@ -6,6 +6,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * non-continuous/contiguous infection through feeds where infection is encrypted by being broken into parts ie subliminal advertising through feeds
 * feeds that require user touch scrolling credit physio-neuro connections. 
 * pre-crime detection as a double entendre opposite for induced crime
+* strong predictive capability of past memories give a euphoric feeling and psychic ability of the media feed (also using decades old meta-data the population doesn't otherwise know exists)
 
 Obviously Plato's Cave Allegory is re-levant: 
 
