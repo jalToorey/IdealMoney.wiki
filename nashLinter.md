@@ -75,4 +75,3 @@ https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics
 
 And here:
 https://www.rand.org/content/dam/rand/pubs/research_memoranda/2008/RM1361.pdf
---
