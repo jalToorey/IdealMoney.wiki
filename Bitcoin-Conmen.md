@@ -65,3 +65,7 @@ Jeff Booth
 Micheal Saylor
 
 Jack Mallers
+
+Jack Dorsey
+
+Elon Musk
