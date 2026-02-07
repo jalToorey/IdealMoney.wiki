@@ -17,7 +17,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * using ai for optimal divisions but also to create content that serves as double edged entendres for both/all sets of a population
 * perceived reach
 * ai agents as a humans
-* dummy advertising to hide subliminal advertising
+* dummy advertising to obfuscate the existence of feed driven subliminal advertising
 
 Obviously Plato's Cave Allegory is re-levant: 
 
