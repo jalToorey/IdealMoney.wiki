@@ -4,6 +4,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * feed/scroll decks that suss out users physical tendencies.  Create a norm for such.  And then categorize a database etc.  
 * COVID as a false flag for forced infection (infection/immunization as double entendre/edged) and social distancing as a double entendre/edged (ie everyone go home and scroll social media without social circle based fact checking
 * non-continuous/contiguous infection through feeds where infection is encrypted by being broken into parts ie subliminal advertising through feeds
+* the former and/but across different platforms
 * feeds that require user touch scrolling credit physio-neuro connections. 
 * pre-crime detection as a double entendre opposite for induced crime
 * strong predictive capability of past memories give a euphoric feeling and psychic ability of the media feed (also using decades old meta-data the population doesn't otherwise know exists)
