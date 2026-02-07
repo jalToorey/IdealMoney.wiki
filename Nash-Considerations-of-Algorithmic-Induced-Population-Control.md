@@ -21,7 +21,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * injecting propaganda headlines into local news brands (this is real, in Canada for example we get pentagon headlines with our local news brands on facebook)
 * Encrypted Social Fragmentation - creating political division between CERTAIN relationships (ie ai targeting) that don't have time to sort out the complexity (and using emotional topics for increased difficulty)
 * social distancing for reduced complexity
-* inducing supportive partners to slide with their easy to influence partner
+* inducing supportive partners to slide with their easy to influence partner (generally will be towards the female or ie emotional brain)
 
 Obviously Plato's Cave Allegory is re-levant: 
 
