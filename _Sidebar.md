@@ -245,6 +245,7 @@ Rheomode Construction Examples
 - [Intelligence Wraps Counter Intelligence](https://github.com/jalToorey/IdealMoney/wiki/Intelligence-Wraps-Counter-Intelligence)
 - [Epstein](https://github.com/jalToorey/IdealMoney/wiki/re-Nash-Needs-a-Closed-System-We-Don't-Have-That)
 - [Nash Considerations of Algorithmic Induced Population Control](https://github.com/jalToorey/IdealMoney/wiki/Nash-Considerations-of-Algorithmic-Induced-Population-Control)
+- [Block Box Science](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Science)
 
 ### Nash Program Upgrade
 
