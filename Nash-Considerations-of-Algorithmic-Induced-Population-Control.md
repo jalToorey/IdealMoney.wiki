@@ -15,6 +15,9 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * re-skinning as a relaunch
 * dividing a population into two (or four) between those that are easily fooled and influenced and those that aren't and showing the former whatever and the latter a feeling of "in the know truth". 
 * using ai for optimal divisions but also to create content that serves as double edged entendres for both/all sets of a population
+* perceived reach
+* ai agents as a humans
+* dummy advertising to hide subliminal advertising
 
 Obviously Plato's Cave Allegory is re-levant: 
 
