@@ -10,6 +10,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * [Using perceived propriety to sway individual moral sentiments](https://rextar4444.medium.com/on-social-distancing-and-the-algorithmically-engineered-re-calibration-of-our-moral-sentiments-62f68d39a031). 
 * Releasing AI in controlled steps to trick the public into not seeing it's already being used to control population.
 * calibration techniques (ie showing content a user obviously doesn't want or like)
+* calibration with hardware/heuristics such as eye scans etc.
 * boiling frog - creating trust such as fostering good communication and dialogue for years
 * testing on smaller populations such as [cuban twitter](https://en.wikipedia.org/wiki/ZunZuneo) etc. 
 * re-skinning as a relaunch
