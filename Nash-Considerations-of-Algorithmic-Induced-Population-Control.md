@@ -24,6 +24,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * social distancing for reduced complexity
 * inducing supportive partners to slide with their easy to influence partner (generally will be towards the female or ie emotional brain)
 * Milgram experiment support/induction ie science coat authority
+* Using parents inability to admit they poisoned their children (even unknowingly) 
 
 Obviously Plato's Cave Allegory is re-levant: 
 
