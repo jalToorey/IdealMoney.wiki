@@ -19,7 +19,8 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * ai agents as a humans
 * dummy advertising to obfuscate the existence of feed driven subliminal advertising
 * injecting propaganda headlines into local news brands (this is real, in Canada for example we get pentagon headlines with our local news brands on facebook)
-* Encrypted Social Fragmentation - creating political division between CERTAIN relationship that don't have time to sort out the complexity (and using emotional topics for increased difficulty)
+* Encrypted Social Fragmentation - creating political division between CERTAIN relationships (ie ai targeting) that don't have time to sort out the complexity (and using emotional topics for increased difficulty)
+* social distancing for reduced complexity
 
 Obviously Plato's Cave Allegory is re-levant: 
 
