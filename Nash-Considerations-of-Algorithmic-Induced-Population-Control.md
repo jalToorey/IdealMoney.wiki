@@ -13,6 +13,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * boiling frog - creating trust such as fostering good communication and dialogue for years
 * testing on smaller populations such as [cuban twitter](https://en.wikipedia.org/wiki/ZunZuneo) etc. 
 * re-skinning as a relaunch
+* dividing a population into two (or four) between those that are easily fooled and influenced and those that aren't and showing the former whatever and the latter a feeling of "in the know truth". 
 
 Obviously Plato's Cave Allegory is re-levant: 
 
