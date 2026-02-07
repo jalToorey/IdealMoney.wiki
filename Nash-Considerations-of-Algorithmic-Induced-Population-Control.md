@@ -18,6 +18,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * perceived reach
 * ai agents as a humans
 * dummy advertising to obfuscate the existence of feed driven subliminal advertising
+* injecting propaganda headlines into local news brands (this is real, in Canada for example we get pentagon headlines with our local news brands on facebook)
 
 Obviously Plato's Cave Allegory is re-levant: 
 
