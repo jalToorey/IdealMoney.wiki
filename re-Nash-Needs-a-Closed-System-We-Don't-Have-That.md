@@ -6,7 +6,7 @@ I DO point out in many writings of mine that the Nash Equilibrium is a type of b
 
 **The Nash Equilibrium of a game is the necessary strategy to know how to derive ALL best responses for ALL scenarios.**
 
-Thus we can see in the Epstein email/question not only what is being asked for with regard to the existence of Bitcoin, and with respect to the global financial system, but also that the question shows the questioner understands what I have explained here (ie above) and what is in bold. 
+Thus we can consider in this email not only what is being asked for perhaps with regard to the existence of Bitcoin, and with respect to the global financial system, but also that the question shows the questioner (and Epstein) understands what I have explained here (ie above) and what is in bold. 
 
 The question is answered by Jal and only by Jal in the essay series The Nashian Orientation of Bitcoin [Enumerated Series](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary) 
 
