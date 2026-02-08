@@ -8,7 +8,7 @@ I DO point out in many writings of mine that the Nash Equilibrium is a type of b
 
 Thus we can consider in this email not only what is being asked for perhaps with regard to the existence of Bitcoin, and with respect to the global financial system, but also that the question shows the questioner (and Epstein) understands what I have explained here (ie above) and what is in bold. 
 
-The question is answered by Jal and only by Jal in the essay series The Nashian Orientation of Bitcoin [Enumerated Series](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary) 
+The question is answered by Jal and only by Jal (as opposed to conmen, imposters, and plagiarizers) in the essay series The Nashian Orientation of Bitcoin [Enumerated Series](https://github.com/jalToorey/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-%5BEnumerated-Series%5D-Summary) 
 
 And one can start with this essay to see that it IS DIRECTLY addressed here: 
 
