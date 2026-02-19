@@ -4,5 +4,7 @@ For example that some things that work on a national level change from a supra-n
 
 I'll extend this overtime I just wanted to get a basic scaffold up for it. 
 
+George Selgin's Theory of Free Banking is relevant as well as our enumerated series (will find references later). 
+
 Nash's [Hierarchical Introspective Logics
 ](https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics) is relevant. 
