@@ -1,4 +1,4 @@
-This is a reference to the concept of changing perspective in order to invert/subvert the security paradigms of systems.  Named as a reference to Mike Benz's expressions and sentiments re:Milton Friedman in regard to the CIA/Soros overthrow of national (etc.) political/economic etc structures via different inter/intra etc attack vectors.  
+This is a reference to the concept of changing perspective in order to invert/subvert the security paradigms of systems.  Named as a reference to Mike Benz's expressions and sentiments of Milton Friedman free market theory with regard to the CIA/Soros overthrow of national (etc.) political/economic etc structures via different inter/intra etc attack vectors.  
 
 For example that some things that work on a national level change from a supra-national level.  Or private ventures within a nation have different implications on an international level etc. 
 
