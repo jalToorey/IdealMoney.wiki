@@ -246,6 +246,7 @@ Rheomode Construction Examples
 - [Epstein](https://github.com/jalToorey/IdealMoney/wiki/re-Nash-Needs-a-Closed-System-We-Don't-Have-That)
 - [Nash Considerations of Algorithmic Induced Population Control](https://github.com/jalToorey/IdealMoney/wiki/Nash-Considerations-of-Algorithmic-Induced-Population-Control)
 - [Black Box Science](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Science)
+- [The Friedman Paradox](https://github.com/jalToorey/IdealMoney/wiki/The-Friedman-Paradox)
 
 ### Nash Program Upgrade
 
