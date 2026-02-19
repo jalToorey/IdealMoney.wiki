@@ -4,5 +4,5 @@ For example that some things that work on a national level change from a supra-n
 
 I'll extend this overtime I just wanted to get a basic scaffold up for it. 
 
-Nash's[Hierarchical Introspective Logics
+Nash's [Hierarchical Introspective Logics
 ](https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics) is relevant. 
