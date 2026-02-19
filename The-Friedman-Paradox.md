@@ -1,8 +1,8 @@
-This is a reference to the concept of changing perspective in order to invert the security paradigms of systems.  Named as a reference to Milton Friedman in regard to the CIA/Soros overthrow of national (etc.) political/economic etc structures via different inter/intra etc vectors.  
+This is a reference to the concept of changing perspective in order to invert the security paradigms of systems.  Named as a reference to Mike Benz's expressions and sentiments re:Milton Friedman in regard to the CIA/Soros overthrow of national (etc.) political/economic etc structures via different inter/intra etc vectors.  
 
-For example that some things that work on a national level change from a supra national level.  Or private ventures within a nation have different implications on an international level etc. 
+For example that some things that work on a national level change from a supra-national level.  Or private ventures within a nation have different implications on an international level etc. 
 
-Ill extend this overtime I just wanted to get a basic scaffold up for it. 
+I'll extend this overtime I just wanted to get a basic scaffold up for it. 
 
 [Hierarchical Introspective Logics
 ](https://github.com/jalToorey/IdealMoney/wiki/Hierarchical-Introspective-Logics) is relevant. 
