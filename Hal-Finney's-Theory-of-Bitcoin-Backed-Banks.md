@@ -222,7 +222,7 @@ Economy that is facilitated by, and links to, Bitcoin is good for the (external)
 
 ### Competition of Clearance Coins
 
-In cryptoexchangelandea there is no monopoly issuer so competitors are allowed to naturally arise who will themselves, at least at first, resist any sort of clearing union that prevent thems from issuing their own settlement cost saving private digital currency.  Keeping in mind we mean to show that cryptoexchangelandea leads to self-regulating supplies of privately issued digital currencies we can compare this evolution with Ruritania:
+In cryptoexchangelandea there is no monopoly issuer so competitors are allowed to naturally arise who will themselves, at least at first, resist any sort of clearing union that prevent them from issuing their own settlement cost saving private digital currency.  Keeping in mind we mean to show that cryptoexchangelandea leads to self-regulating supplies of privately issued digital currencies we can compare this evolution with Ruritania:
 
 > During that period, banks' sought to bankrupt their rivals by "note dueling"-aggressively buying large amounts of their rival's notes and presenting them for redemption all at once. For a bank to stay solvent during such raids it has to keep substantial reserves, so that its contribution to the process of fiduciary substitution is small. 
 
