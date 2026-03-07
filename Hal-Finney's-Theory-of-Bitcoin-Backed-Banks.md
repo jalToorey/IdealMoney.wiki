@@ -104,7 +104,7 @@ The continuous storage demand of a fungible commodity money are necessary drivin
 
 ### Early Digital Commodities as Proto-Digital Commodity Money
 
-There are some simliarities between Ruritanian banks and cryptoexchanges but one notable difference is that they offer a market for different digital commodities. When customers deposit onto an exchange it is as if they are storing commodity money (whether Bitcoin litecoin or gold or silver) in exchange for the inside money which functions ‘inside the local market of that specific exchange’.  
+There are some similarities between Ruritanian banks and cryptoexchanges but one notable difference is that they offer a market for different digital commodities. When customers deposit onto an exchange it is as if they are storing commodity money (whether Bitcoin litecoin or gold or silver) in exchange for the inside money which functions ‘inside the local market of that specific exchange’.  
 
 Because cryptoexchangelandea has multiple exchanges with their own prices which digital commodities can be sent to in order to be exchanged for there arises an ability for arbitrage. Prices across accessible exchanges should converge to reveal the truth of the cost of arbitrage. In our inquiry we draw on the present day evolution that there is an external valuation of market assets to reveal the reasonableness of a local exchange price of a digital commodity. 
 
