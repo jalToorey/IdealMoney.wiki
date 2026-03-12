@@ -1,3 +1,6 @@
+>Though the principles of the banking trade may appear somewhat abstruse, the practice is capable of being reduced to strict rules. To depart upon any occasion from these rules, in consequence of some flattering speculation of extraordinary gain, is almost always extremely dangerous, and frequently fatal to the banking company which attempts it.
+Chapter I, Part III, p. 820. ~Adam Smith TWON
+
 I came across this post only recently and yet its basically supposed in this series...
 
 <img width="349" height="138" alt="image" src="https://github.com/user-attachments/assets/a6e01923-5e78-473b-aab7-fe4a2735ca39" />
