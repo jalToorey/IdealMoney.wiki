@@ -247,6 +247,7 @@ Rheomode Construction Examples
 - [Nash Considerations of Algorithmic Induced Population Control](https://github.com/jalToorey/IdealMoney/wiki/Nash-Considerations-of-Algorithmic-Induced-Population-Control)
 - [Black Box Science](https://github.com/jalToorey/IdealMoney/wiki/Black-Box-Science)
 - [The Friedman Paradox](https://github.com/jalToorey/IdealMoney/wiki/The-Friedman-Paradox)
+- [Cryptographic Nooses and Commutative Cryptography](https://github.com/jalToorey/IdealMoney/wiki/Cryptographic-Nooses-and-Commutative-Cryptography)
 
 ### Nash Program Upgrade
 
