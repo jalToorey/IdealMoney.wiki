@@ -254,3 +254,4 @@ Rheomode Construction Examples
 - [Re‐Mapation of the Nash Program In Synthesis With The Bitcoin Experiment](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Mapation-of-the-Nash-Program-In-Synthesis-With-The-Bitcoin-Experiment)
 - [On The Evolving Definition of Players in the Nash Program](https://github.com/jalToorey/IdealMoney/wiki/On-The-Evolving-Definition-of-Players-in-the-Nash-Program)
 - [Unsolvable Games](https://github.com/jalToorey/IdealMoney/wiki/Unsolvable-Games)
+- [On Nash Reciprocity and Nash Reparations](https://github.com/jalToorey/IdealMoney/wiki/On-Nash-Reciprocity-and-Nash-Reparations)
