@@ -4,7 +4,7 @@ The essays are enumerated for reasons that are two fold.  Firstly they build on 
 
 **Rheomodes** [[link](https://github.com/jalToorey/IdealMoney/wiki/On-Rheomodes)]-In these and other essays rheomodes are used, often (but not necessarily) denoted and prefixed by ‘re-’, which are an experimental extension of language designed by David Bohm. They are not explained or highlighted in these essays but are explained in other companion essays and Bohm explains them in detail in his book “Wholeness and the Implicate Order”.  Rheomodes are awareness concepts and so they map well with the related subjects, such as consensus games, coalitional formation, Nash’s proposal Ideal Money, and Bitcoin etc. 
 
-**Factors of Metcalfe Potential**-Along the way different framings are made that allow the observed content to fit as represented by Metcalfe's law. 
+**Factors of Metcalfe Potential** [[link](https://github.com/jalToorey/IdealMoney/wiki/On-Mapping-Factors-of-Metcalfe-Potential)]-Along the way different framings are made that allow the observed content to fit as represented by Metcalfe's law. 
 
 **Szabonian Deconstruction** [[link](https://github.com/jalToorey/IdealMoney/wiki/Re%E2%80%90Introducing-Szabonian-Deconstruction)]-a method of usefully traversing complex social systems is introduced by examples as well as a basic foundation for a syntax to represent it (this syntax is used throughout the series in various ways).  The method is extended from [Nick Szabo’s method of hermeneutical analysis](https://web.archive.org/web/20160417035001/http://szabo.best.vwh.net/hermeneutics.html) he extended from [algorithmic information theory](http://szabo.best.vwh.net/kolmogorov.html). 
 
