@@ -90,3 +90,6 @@ note: I more recently changed the operator here to && from ||...I THINK this is 
 
 Furthermore, the ordering maps well with [the concept of Bohmian Order.](https://github.com/jalToorey/IdealMoney/wiki/On-Bohmian-Re%E2%80%90versation-and-Re%E2%80%90Ordination)
 
+<img width="388" height="257" alt="image" src="https://github.com/user-attachments/assets/47dc276c-7931-4282-8160-6f00d029bbcd" />
+
+
