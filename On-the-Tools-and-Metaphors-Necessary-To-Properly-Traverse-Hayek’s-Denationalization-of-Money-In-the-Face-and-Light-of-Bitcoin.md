@@ -22,9 +22,9 @@ We then referenced Szabo again to note the upgrade to having ‘prices’ also m
 > 
 And then came our trick to which the unsuspecting reader couldn’t be prepared to put into proper context (thus the reason for this essay which picks this up where the last essay only introduced this clever 'trick'). The trick that is only available because we aren’t trying to prove the nature nor the origins and evolution of money-thus our thought experiment isn’t bound to the rationality or validity of such arguments. 
 
-In fact we mean leave the archeologically to the archeologist and the  Anthropology to the Anthropologist ([unlike Saifedean as we have shown](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
+In fact we mean leave the archeology to the archeologist and the  Anthropology to the Anthropologist ([unlike Saifedean as we have shown](https://github.com/jalToorey/IdealMoney/wiki/Of-The-Fatal-Inconsistencies-In-Saifedean-Ammous'-Bitcoin-Standard)).
 
-This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH prices (without considering HOW that happened as we don’t care for our inquiry!.
+This allows us to conceive of the (Metcalfe) VALUE of moving from a marketplace WITHOUT prices to one WITH prices (without considering HOW that happened as we don’t care for our inquiry!).
 
 That we don't mean to provide an argument for the nature and origin of money frees us to make a clever synthesis of Cantillon and Hayek by noting that it was Cantillon’s FRAMEWORK that allowed him to explain the nature of the flow of money and its effects on prices between the country and the capital-and which ALSO and INCIDENTALLY gives us a basis to suggest that money can port the market prices throughout the countryside.
 
