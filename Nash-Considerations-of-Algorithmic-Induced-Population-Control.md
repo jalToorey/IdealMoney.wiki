@@ -27,6 +27,7 @@ Here we consider different conspiracy level possibilities of ([Nash](https://rex
 * Milgram experiment support/induction ie science coat authority
 * using parents inability to admit they poisoned their children (even unknowingly) 
 * using network friends to induce sanctioning of posts/idea/comments etc.
+* having users chase for subjects/posts that see but missed.
 
 Obviously Plato's Cave Allegory is re-levant: 
 
