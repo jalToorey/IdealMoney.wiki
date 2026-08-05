@@ -1,3 +1,5 @@
+edit: aug 2026 There is wording that's too strong here in regard to the stabilization of cost per unit of bitcoin etc.  It's not what was meant to be said and I'll be fixing this up soon basically to the "governing" of cost per block versus intensity of demand.  Suits Nash's proposal as a basis but not what the quest for ideal money typically has been etc.  
+
 _The math here might need fixing, but the idea presented is the correct direction to think._
 
 Satoshi Nakamoto stated, “Bitcoin is an implementation… Nick Szabo’s Bitgold proposal”  Here we want to explore the relationship between the two projects from a generalized view of Bitgold and in relation to Nash’s Ideal Money. 
